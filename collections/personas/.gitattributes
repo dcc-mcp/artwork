@@ -1,0 +1,9 @@
+# Imported artwork, visual definitions and notice retain their upstream bytes.
+*.svg -text
+*.png binary
+*.webp binary
+*.json -text
+*.txt -text
+/source-manifest.json text eol=lf
+/README.md text eol=lf
+/.gitattributes text eol=lf
