@@ -1,0 +1,2503 @@
+{
+  "schemaVersion": 1,
+  "collection": "platforms",
+  "pathsRelativeTo": "this collection, except existingArchivePath which is relative to the artwork repository root",
+  "selection": "First-party platform identities, separate distributable icon files, documented website marketing stills and named organization squad marks. No grant of new rights or trademark use.",
+  "verification": "Public default-branch commit and tree IDs resolved together. Untruncated Git trees bind source paths to blobs. Exact source bytes checked against the Git blob OID, byte length and SHA-256. Physical copies are unique by SHA-256 within the collection; identical source paths carried by other projects are listed as aliases. The byte cap is 25 MiB per source.",
+  "counts": {
+    "uniqueArtworkFiles": 73,
+    "artworkSourcePaths": 80,
+    "artworkAliases": 7,
+    "artworkBytes": 27874456,
+    "uniqueNoticeFiles": 10,
+    "noticeSourcePaths": 13,
+    "crossCollectionUniqueFiles": 1,
+    "crossCollectionSourcePaths": 3,
+    "referenceGroups": 24,
+    "sourceRepositoriesWithCopies": 7,
+    "repositoriesConsidered": 17,
+    "oversizeInSelectedCandidates": 0,
+    "byGroup": {
+      "buddy": 27,
+      "cuemesh": 6,
+      "cua": 11,
+      "plugins": 7,
+      "website": 18,
+      "squads": 4
+    }
+  },
+  "repositories": [
+    {
+      "repository": "dcc-mcp/.github",
+      "defaultBranch": "main",
+      "commit": "447bc0af5ee97173426c62b4a80c10497ad08eca",
+      "tree": "cb0d9c1ba5f37190ebad85a3f282a75dfcfc08c2",
+      "url": "https://github.com/dcc-mcp/.github/tree/447bc0af5ee97173426c62b4a80c10497ad08eca",
+      "review": "Named organization team badges, not social author profiles or Persona Lab roles.",
+      "treeEntries": 90,
+      "standaloneImagePaths": 11,
+      "evidence": [
+        "https://github.com/dcc-mcp/.github/tree/447bc0af5ee97173426c62b4a80c10497ad08eca/assets/multica-squad-logos",
+        "https://github.com/dcc-mcp/.github/blob/447bc0af5ee97173426c62b4a80c10497ad08eca/NOTICE",
+        "https://github.com/dcc-mcp/.github/blob/447bc0af5ee97173426c62b4a80c10497ad08eca/TRADEMARKS.md"
+      ],
+      "preservedNotices": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/organization/NOTICE",
+        "rights/organization/TRADEMARKS.md"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/agent-buddy",
+      "defaultBranch": "main",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "tree": "d6ef0f8c5854d55718aafaa1f372d509e76ce6c9",
+      "url": "https://github.com/dcc-mcp/agent-buddy/tree/64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "review": "Platform icon exports only. Primary mark and wordmark are separate from character designs and animation.",
+      "treeEntries": 549,
+      "standaloneImagePaths": 241,
+      "evidence": [
+        "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/README.md",
+        "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/LICENSE"
+      ],
+      "preservedNotices": [
+        "rights/agent-buddy/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/cuemesh",
+      "defaultBranch": "main",
+      "commit": "5fefeef42e48a043cc92930e5f31246239393cd6",
+      "tree": "be50fc7da02ae868d7cdb3bf36f6b951bd19e319",
+      "url": "https://github.com/dcc-mcp/cuemesh/tree/5fefeef42e48a043cc92930e5f31246239393cd6",
+      "review": "Native CLI resource and standalone web/mobile/PWA icons. Wordmarks and the kit are separate.",
+      "treeEntries": 294,
+      "standaloneImagePaths": 8,
+      "evidence": [
+        "https://github.com/dcc-mcp/cuemesh/blob/5fefeef42e48a043cc92930e5f31246239393cd6/README.md",
+        "https://github.com/dcc-mcp/cuemesh/blob/5fefeef42e48a043cc92930e5f31246239393cd6/web/chat/public/site.webmanifest",
+        "https://github.com/dcc-mcp/cuemesh/blob/5fefeef42e48a043cc92930e5f31246239393cd6/crates/cuemesh-cli/branding/app.rc",
+        "https://github.com/dcc-mcp/cuemesh/blob/5fefeef42e48a043cc92930e5f31246239393cd6/LICENSE"
+      ],
+      "preservedNotices": [
+        "rights/cuemesh/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-assistant",
+      "defaultBranch": "main",
+      "commit": "012296f67b761b44d2d86e5b2c5a6f1df43375e6",
+      "tree": "798327ed8f59187bcefa0d804438609782928187",
+      "url": "https://github.com/dcc-mcp/dcc-assistant/tree/012296f67b761b44d2d86e5b2c5a6f1df43375e6",
+      "review": "Documentation scaffold without standalone brand artwork at this pin.",
+      "treeEntries": 8,
+      "standaloneImagePaths": 0
+    },
+    {
+      "repository": "dcc-mcp/dcc-cua",
+      "defaultBranch": "main",
+      "commit": "06bbc21dae28fc13018c87d86e1ad8ed8378f800",
+      "tree": "fd07d6fa206f9cfa0f0b0d6a5f008cb3eec96a0e",
+      "url": "https://github.com/dcc-mcp/dcc-cua/tree/06bbc21dae28fc13018c87d86e1ad8ed8378f800",
+      "review": "Project lockup, compact project emblem, extension and store artwork. Not a store approval or live UI capture.",
+      "treeEntries": 1182,
+      "standaloneImagePaths": 23,
+      "evidence": [
+        "https://github.com/dcc-mcp/dcc-cua/blob/06bbc21dae28fc13018c87d86e1ad8ed8378f800/assets/brand/SOURCES.md",
+        "https://github.com/dcc-mcp/dcc-cua/blob/06bbc21dae28fc13018c87d86e1ad8ed8378f800/browser-extension/chrome/artwork/README.md",
+        "https://github.com/dcc-mcp/dcc-cua/blob/06bbc21dae28fc13018c87d86e1ad8ed8378f800/LICENSE"
+      ],
+      "preservedNotices": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-agent-plugins",
+      "defaultBranch": "main",
+      "commit": "6b2a99dd2ff6da80500a36d78547db6d88ea70f1",
+      "tree": "0d0a2df2e2e4f014d7534ad61aa7b440caa09dd2",
+      "url": "https://github.com/dcc-mcp/dcc-mcp-agent-plugins/tree/6b2a99dd2ff6da80500a36d78547db6d88ea70f1",
+      "review": "Three documented design sources, standalone image wrapper and three marketplace assets.",
+      "treeEntries": 269,
+      "standaloneImagePaths": 7,
+      "evidence": [
+        "https://github.com/dcc-mcp/dcc-mcp-agent-plugins/blob/6b2a99dd2ff6da80500a36d78547db6d88ea70f1/brand/README.md",
+        "https://github.com/dcc-mcp/dcc-mcp-agent-plugins/blob/6b2a99dd2ff6da80500a36d78547db6d88ea70f1/plugins/dcc-mcp/.codex-plugin/plugin.json",
+        "https://github.com/dcc-mcp/dcc-mcp-agent-plugins/blob/6b2a99dd2ff6da80500a36d78547db6d88ea70f1/LICENSE"
+      ],
+      "preservedNotices": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-cli",
+      "defaultBranch": "main",
+      "commit": "e2cf3e34ae3606de7b4825d9c981ac32ef5f2c14",
+      "tree": "b96fe625186287c7ca81a1aaeb1d49b648e1ca94",
+      "url": "https://github.com/dcc-mcp/dcc-mcp-cli/tree/e2cf3e34ae3606de7b4825d9c981ac32ef5f2c14",
+      "review": "No standalone image or native icon at this public revision. Do not attribute local candidate marks to this release.",
+      "treeEntries": 273,
+      "standaloneImagePaths": 0
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-core",
+      "defaultBranch": "main",
+      "commit": "7639976b92129b07de050171778702d72e79d5c1",
+      "tree": "e7cf7803bb7bab98559e90ed3842ff93039318bf",
+      "url": "https://github.com/dcc-mcp/dcc-mcp-core/tree/7639976b92129b07de050171778702d72e79d5c1",
+      "review": "Core brand masters are in the family/identity collection; documentation screenshots and host icons are not platform branding.",
+      "treeEntries": 3545,
+      "standaloneImagePaths": 38
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "defaultBranch": "main",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "tree": "7cfcb067deb99ee195bb58c8eaffa3ae0e166a18",
+      "url": "https://github.com/dcc-mcp/dcc-mcp-desktop/tree/a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "review": "Tauri bundle, desktop and web app icons. Primary identity, press illustrations and kit are not duplicated.",
+      "treeEntries": 545,
+      "standaloneImagePaths": 70,
+      "evidence": [
+        "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/src-tauri/tauri.conf.json",
+        "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/index.html",
+        "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/NOTICE",
+        "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/TRADEMARKS.md"
+      ],
+      "preservedNotices": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp-desktop/NOTICE",
+        "rights/dcc-mcp-desktop/TRADEMARKS.md"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-runtime",
+      "defaultBranch": "main",
+      "commit": "3a6c3a9a8b06e6432029df24c5189af109ceff5e",
+      "tree": "abd3d3d1aabf9c7cb81c730f8feea2c5a8f91677",
+      "url": "https://github.com/dcc-mcp/dcc-mcp-runtime/tree/3a6c3a9a8b06e6432029df24c5189af109ceff5e",
+      "review": "No standalone native or brand image in this tree.",
+      "treeEntries": 46,
+      "standaloneImagePaths": 0
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "defaultBranch": "main",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "tree": "99ac0b32f0c56b07ec4245a0ff62dafce218f1f2",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/tree/ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "review": "Public website brand and workflow concept stills, not a mirror of showcase examples or creative crew characters.",
+      "treeEntries": 563,
+      "standaloneImagePaths": 129,
+      "evidence": [
+        "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/README.md",
+        "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/showcase/README.md",
+        "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/videos/dcc-mcp-hero-particles/assets/index.md",
+        "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/NOTICE",
+        "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/TRADEMARKS.md"
+      ],
+      "preservedNotices": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/homebrew-tap",
+      "defaultBranch": "main",
+      "commit": "f697224f5cde9ec8f6ac74ba5fbdd960c0013512",
+      "tree": "308870b352028daff63372fbb2f339c7d9fec06d",
+      "url": "https://github.com/dcc-mcp/homebrew-tap/tree/f697224f5cde9ec8f6ac74ba5fbdd960c0013512",
+      "review": "Package formulae; no standalone image in this tree.",
+      "treeEntries": 3,
+      "standaloneImagePaths": 0
+    },
+    {
+      "repository": "dcc-mcp/marketplace",
+      "defaultBranch": "main",
+      "commit": "f6d998c43da1654b7ea264f9d903d529fd0a4b35",
+      "tree": "d85b966b2d787573c5e798a54f66166f2edd8722",
+      "url": "https://github.com/dcc-mcp/marketplace/tree/f6d998c43da1654b7ea264f9d903d529fd0a4b35",
+      "review": "Data-only catalog at this pin. Do not infer ownership of package art from catalog URLs.",
+      "treeEntries": 33,
+      "standaloneImagePaths": 0
+    },
+    {
+      "repository": "dcc-mcp/maya-assistant",
+      "defaultBranch": "main",
+      "commit": "9c7b8cf830556541e034244d5a8270e57d3ec34e",
+      "tree": "30aae41a7f88c1d1ab4bb3e5aa1d8f68c19ec30e",
+      "url": "https://github.com/dcc-mcp/maya-assistant/tree/9c7b8cf830556541e034244d5a8270e57d3ec34e",
+      "review": "Documentation scaffold without standalone brand artwork at this pin.",
+      "treeEntries": 5,
+      "standaloneImagePaths": 0
+    },
+    {
+      "repository": "dcc-mcp/mcpcall",
+      "defaultBranch": "main",
+      "commit": "592bb8a2607e97b0bf77f24f43cd27a1b4eebc19",
+      "tree": "5cd5ce4d6eb27b9f590366b5966f232af6648081",
+      "url": "https://github.com/dcc-mcp/mcpcall/tree/592bb8a2607e97b0bf77f24f43cd27a1b4eebc19",
+      "review": "No standalone image in the public default branch snapshot.",
+      "treeEntries": 50,
+      "standaloneImagePaths": 0
+    },
+    {
+      "repository": "dcc-mcp/showcase",
+      "defaultBranch": "main",
+      "commit": "e4501ce11f3c1ce45704d7194313559115a4eb4f",
+      "tree": "248faf5fe36dd58cbd9ee890bb22520307bf2437",
+      "url": "https://github.com/dcc-mcp/showcase/tree/e4501ce11f3c1ce45704d7194313559115a4eb4f",
+      "review": "Reviewed brand gallery and creative-case inventories. Neutral masters and host family lockups are separate.",
+      "treeEntries": 1737,
+      "standaloneImagePaths": 366
+    },
+    {
+      "repository": "dcc-mcp/winget-releaser",
+      "defaultBranch": "pinned/v2-dcc-mcp",
+      "commit": "81b8c0c49ff68179b42a8077802d4c9bbaad9860",
+      "tree": "104aa5bbae597235c533a41f347eb05a3a9d1283",
+      "url": "https://github.com/dcc-mcp/winget-releaser/tree/81b8c0c49ff68179b42a8077802d4c9bbaad9860",
+      "review": "Forked distribution tooling: excluded as a source, not treated as DCC-MCP-owned artwork.",
+      "forkExcluded": true
+    }
+  ],
+  "groups": [
+    {
+      "id": "buddy",
+      "name": "DCC Buddy desktop and tray",
+      "rightsEvidence": "DCC Buddy brand kit identifies these app, favicon and tray exports as generated from canonical Voxy geometry. Native and web consumers confirm distribution; trademark clearance for the DCC Buddy name was pending in the upstream brand guide."
+    },
+    {
+      "id": "cuemesh",
+      "name": "CueMesh native and mobile web",
+      "rightsEvidence": "The first-party CueMesh project documents its cross-platform identity; the CLI resource and web manifest identify the distributed icon files."
+    },
+    {
+      "id": "cua",
+      "name": "DCC-CUA and browser extension",
+      "rightsEvidence": "Project brand and browser-artwork records identify original Voxy/CUA vector art and deterministic store renditions. Host names appear as descriptive capability text, not included host logo files."
+    },
+    {
+      "id": "plugins",
+      "name": "Agent Plugins distribution",
+      "rightsEvidence": "The upstream record identifies an approved DCC-MCP-derived four-port motif with no vendor marks. The wrapper contains the packaged light PNG; it is not a native vector redesign."
+    },
+    {
+      "id": "website",
+      "name": "Website concepts and social card",
+      "rightsEvidence": "First-party marketing art, not a verified execution capture. The brand/illustration source records distinguish original concepts and deterministic derivatives from third-party showcase material."
+    },
+    {
+      "id": "squads",
+      "name": "Organization squad badges",
+      "rightsEvidence": "Four project-branded team identities explicitly labeled DCC MCP and CORE, CI, DOCS or UI; preserved from the organization squad-logo directory under its original repository notices. No person or agent identity is inferred."
+    }
+  ],
+  "files": [
+    {
+      "file": "assets/buddy/kit-exports/dcc-buddy-app-icon-bright.svg",
+      "group": "buddy",
+      "format": "SVG",
+      "viewBox": "0 0 1024 1024",
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/dcc-buddy-app-icon-bright.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/dcc-buddy-app-icon-bright.svg",
+      "gitBlob": "a6e912383b6f20d5dd45b0427152c3cf4803acae",
+      "sha256": "7d8c10519482cee100a95b6fbf51ef498a8fae7497d286971d889f91df6ebca6",
+      "bytes": 2205,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/buddy/kit-exports/dcc-buddy-favicon.svg",
+      "group": "buddy",
+      "format": "SVG",
+      "viewBox": "0 0 64 64",
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/dcc-buddy-favicon.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/dcc-buddy-favicon.svg",
+      "gitBlob": "89bf47721addb0a5130cf7d9ff971add468a78d3",
+      "sha256": "948b4311c34e0de122ca1335d85c8f73d8aa2c69a9626d2a2edbbff71d57d601",
+      "bytes": 785,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/buddy/kit-exports/dcc-buddy-tray-light.svg",
+      "group": "buddy",
+      "format": "SVG",
+      "viewBox": "0 0 32 32",
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/dcc-buddy-tray-light.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/dcc-buddy-tray-light.svg",
+      "gitBlob": "200e6cd130eba63ba0e63109e6f50e9b3702bb43",
+      "sha256": "0f28df9f88194ce4d7f59711b177940cdb1dcee108cb66b3d8b3c21bef48fba0",
+      "bytes": 660,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/buddy/kit-exports/dcc-buddy-tray-template.svg",
+      "group": "buddy",
+      "format": "SVG",
+      "viewBox": "0 0 32 32",
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/dcc-buddy-tray-template.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/dcc-buddy-tray-template.svg",
+      "gitBlob": "f0ab788c773b8ef09d664d884e846b0d66bf67c4",
+      "sha256": "a679b808efcee3e6054dbcb3bb5d62e8700c35a737f7802f261021414e12d2fa",
+      "bytes": 660,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/buddy/kit-exports/ico/favicon.ico",
+      "group": "buddy",
+      "format": "ICO",
+      "pixelSizes": [
+        16,
+        32
+      ],
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/ico/favicon.ico",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/ico/favicon.ico",
+      "gitBlob": "e86bcc185d02229b8d82c0ef03ed1eba41c27ae9",
+      "sha256": "b4442d6049bd948cf70145a395667f61fe5d8b0ad9a6896c87ee0a0e792e7e48",
+      "bytes": 1300,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/buddy/kit-exports/png/dcc-buddy-1024.png",
+      "group": "buddy",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024,
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/png/dcc-buddy-1024.png",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-1024.png",
+      "gitBlob": "d8d8688d322e73cdfc2410751b8f971a07df8737",
+      "sha256": "84ee561e86ed03cd26ac46a3329a8ab9552f7c50dc38c3df579b7ba96be8f1a6",
+      "bytes": 33828,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/buddy/kit-exports/png/dcc-buddy-16.png",
+      "group": "buddy",
+      "format": "PNG",
+      "width": 16,
+      "height": 16,
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/png/dcc-buddy-16.png",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-16.png",
+      "gitBlob": "9cb8b81ee287201619e020c621db456771f66c25",
+      "sha256": "0948025b34e98837a90800a72d8fed34f04030a2ba72e539648e0278d2dc8fd6",
+      "bytes": 448,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/buddy/kit-exports/png/dcc-buddy-24.png",
+      "group": "buddy",
+      "format": "PNG",
+      "width": 24,
+      "height": 24,
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/png/dcc-buddy-24.png",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-24.png",
+      "gitBlob": "ff8acef248188d93d60257529bb0e5af72b7ae54",
+      "sha256": "a8892e2b00099bf8c51a253196c43ae9b93d88ee16a74624c9c2a29d7ca387e6",
+      "bytes": 651,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/buddy/kit-exports/png/dcc-buddy-48.png",
+      "group": "buddy",
+      "format": "PNG",
+      "width": 48,
+      "height": 48,
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/png/dcc-buddy-48.png",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-48.png",
+      "gitBlob": "f2d765c157cd3dbdf7cb032965ec839a6613ed29",
+      "sha256": "ca3d4d6381dd9f6af25c74273fe7b45f91345d752a3ab2050b36b736cf834101",
+      "bytes": 1550,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/buddy/kit-exports/png/dcc-buddy-64.png",
+      "group": "buddy",
+      "format": "PNG",
+      "width": 64,
+      "height": 64,
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/png/dcc-buddy-64.png",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-64.png",
+      "gitBlob": "dc1c867bcdfc5a5e8caad1e5884ed6e9ff371b6a",
+      "sha256": "4d7a30c6741dd6ad000f1581eaeb0c338001df83fa2b3280cabfa9bd755f8678",
+      "bytes": 2042,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/buddy/kit-exports/png/dcc-buddy-bright-512.png",
+      "group": "buddy",
+      "format": "PNG",
+      "width": 512,
+      "height": 512,
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/png/dcc-buddy-bright-512.png",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-bright-512.png",
+      "gitBlob": "1441ed412c6dd467d7d0468c4c7dc28b84bf65df",
+      "sha256": "407a899901fa1294f4785312a45c802b04c1771cbab6db67b4320b1a6dc65ee3",
+      "bytes": 21750,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/buddy/kit-exports/png/dcc-buddy-tray-light-16.png",
+      "group": "buddy",
+      "format": "PNG",
+      "width": 16,
+      "height": 16,
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/png/dcc-buddy-tray-light-16.png",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-tray-light-16.png",
+      "gitBlob": "93ab18eb87e2fd15ad5f8bed011dd6f6e1fd2f71",
+      "sha256": "709e68f107e802a473224a824d729be0c17e03dc87457df49fd1a7faeb46786e",
+      "bytes": 239,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/buddy/kit-exports/png/dcc-buddy-tray-light-32.png",
+      "group": "buddy",
+      "format": "PNG",
+      "width": 32,
+      "height": 32,
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/png/dcc-buddy-tray-light-32.png",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-tray-light-32.png",
+      "gitBlob": "090ca37e66ddea73cd0c44b9933b2a5b179a2731",
+      "sha256": "81c5c583368c4bf713950fb4ea2f8322af90010f835b7d5d781e43dfc67b77da",
+      "bytes": 377,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/buddy/kit-exports/png/dcc-buddy-tray-light-64.png",
+      "group": "buddy",
+      "format": "PNG",
+      "width": 64,
+      "height": 64,
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/png/dcc-buddy-tray-light-64.png",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-tray-light-64.png",
+      "gitBlob": "5f887505750dc407b4ebe3e4dd65ccceab875664",
+      "sha256": "4b18302c417c2a9ca3405e1f217d57dbf93ea98188f850b3c3aa8981bb3e4acd",
+      "bytes": 721,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/buddy/kit-exports/png/dcc-buddy-tray-template-16.png",
+      "group": "buddy",
+      "format": "PNG",
+      "width": 16,
+      "height": 16,
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/png/dcc-buddy-tray-template-16.png",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-tray-template-16.png",
+      "gitBlob": "06cec2777c752d10fb2402e0512d41a0f6306ca0",
+      "sha256": "160af5dc3a1387a209922129922506587c4cbe4dd8057ea3e4ecca75d84fe312",
+      "bytes": 232,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/buddy/kit-exports/png/dcc-buddy-tray-template-32.png",
+      "group": "buddy",
+      "format": "PNG",
+      "width": 32,
+      "height": 32,
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/png/dcc-buddy-tray-template-32.png",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-tray-template-32.png",
+      "gitBlob": "f68e98ffeacc1bbc07e99b98b69493e23faf7b77",
+      "sha256": "db0c2b493bf81401991ddb9a26aad61e8ceb38e4be296dd7281cfc157c2f72eb",
+      "bytes": 343,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/buddy/kit-exports/png/dcc-buddy-tray-template-64.png",
+      "group": "buddy",
+      "format": "PNG",
+      "width": 64,
+      "height": 64,
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/png/dcc-buddy-tray-template-64.png",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-tray-template-64.png",
+      "gitBlob": "5bb0bde4239d92f02ec1d0b4b2c7ccc0458e602e",
+      "sha256": "b248579691dbb53394f6fbe2bb7a6ef352ab9e32b0de5bfecf3fcb69cc746e72",
+      "bytes": 637,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/buddy/native/128x128.png",
+      "group": "buddy",
+      "format": "PNG",
+      "width": 128,
+      "height": 128,
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "src-tauri/icons/128x128.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/src-tauri/icons/128x128.png",
+      "gitBlob": "4ec3ebe07438a38417c274545aeb3359622ae910",
+      "sha256": "4d2e78a24754aadec07f956e2e276566db52b70616d9c0f2ac162d4153f62ed9",
+      "bytes": 4046,
+      "aliases": [
+        {
+          "repository": "dcc-mcp/agent-buddy",
+          "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+          "sourcePath": "brand/png/dcc-buddy-128.png",
+          "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-128.png",
+          "gitBlob": "4ec3ebe07438a38417c274545aeb3359622ae910"
+        }
+      ],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE",
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp-desktop/NOTICE",
+        "rights/dcc-mcp-desktop/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/buddy/native/32x32.png",
+      "group": "buddy",
+      "format": "PNG",
+      "width": 32,
+      "height": 32,
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "src-tauri/icons/32x32.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/src-tauri/icons/32x32.png",
+      "gitBlob": "977ee9cf7d8c074a65398dc269ccf252733f78e3",
+      "sha256": "faa6c3317139a9fb4a5cceeba82519eeefce09431c66a87f3cc36f69453172e6",
+      "bytes": 814,
+      "aliases": [
+        {
+          "repository": "dcc-mcp/agent-buddy",
+          "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+          "sourcePath": "brand/png/dcc-buddy-32.png",
+          "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-32.png",
+          "gitBlob": "977ee9cf7d8c074a65398dc269ccf252733f78e3"
+        }
+      ],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE",
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp-desktop/NOTICE",
+        "rights/dcc-mcp-desktop/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/buddy/native/512x512.png",
+      "group": "buddy",
+      "format": "PNG",
+      "width": 512,
+      "height": 512,
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "src-tauri/icons/512x512.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/src-tauri/icons/512x512.png",
+      "gitBlob": "697f96a019973abce4fac06216df4c32cd9dc64d",
+      "sha256": "1c1d0f00273bbdc4549b3a166500a9c0b2d152597f430756e1818e67481fd070",
+      "bytes": 16063,
+      "aliases": [
+        {
+          "repository": "dcc-mcp/agent-buddy",
+          "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+          "sourcePath": "brand/png/dcc-buddy-512.png",
+          "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-512.png",
+          "gitBlob": "697f96a019973abce4fac06216df4c32cd9dc64d"
+        }
+      ],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE",
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp-desktop/NOTICE",
+        "rights/dcc-mcp-desktop/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/buddy/native/icon.icns",
+      "group": "buddy",
+      "format": "ICNS",
+      "representations": [
+        {
+          "type": "ic07",
+          "pixels": 128
+        },
+        {
+          "type": "ic08",
+          "pixels": 256
+        },
+        {
+          "type": "ic09",
+          "pixels": 512
+        },
+        {
+          "type": "ic10",
+          "pixels": 1024
+        },
+        {
+          "type": "ic11",
+          "pixels": 32
+        },
+        {
+          "type": "ic12",
+          "pixels": 64
+        },
+        {
+          "type": "ic13",
+          "pixels": 256
+        },
+        {
+          "type": "ic14",
+          "pixels": 512
+        }
+      ],
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "src-tauri/icons/icon.icns",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/src-tauri/icons/icon.icns",
+      "gitBlob": "f55bcf257d3b003c89bce73a5e316f11682de59f",
+      "sha256": "e2defef61d3baa0b263f64c954f02e86fd11e7d3735146b9022a5b992ebf5192",
+      "bytes": 124972,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp-desktop/NOTICE",
+        "rights/dcc-mcp-desktop/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/buddy/native/icon.ico",
+      "group": "buddy",
+      "format": "ICO",
+      "pixelSizes": [
+        16,
+        24,
+        32,
+        48,
+        64,
+        128,
+        256
+      ],
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "src-tauri/icons/icon.ico",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/src-tauri/icons/icon.ico",
+      "gitBlob": "5abed008487295d24cf70c49c15015e562bdc127",
+      "sha256": "f6be922277329a46371c2abebe5741983564bc5158bacc2c932f53b8d0909ed0",
+      "bytes": 17838,
+      "aliases": [
+        {
+          "repository": "dcc-mcp/agent-buddy",
+          "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+          "sourcePath": "brand/ico/dcc-buddy.ico",
+          "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/ico/dcc-buddy.ico",
+          "gitBlob": "5abed008487295d24cf70c49c15015e562bdc127"
+        }
+      ],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE",
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp-desktop/NOTICE",
+        "rights/dcc-mcp-desktop/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/buddy/native/icon.png",
+      "group": "buddy",
+      "format": "PNG",
+      "width": 256,
+      "height": 256,
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "src-tauri/icons/icon.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/src-tauri/icons/icon.png",
+      "gitBlob": "1be4d2d392da88ebb1d7e873f0597bf924a2edd6",
+      "sha256": "51afc06993df795edeb282ba07033b725f0ab5963f62ff581532816ea51ab4cb",
+      "bytes": 8169,
+      "aliases": [
+        {
+          "repository": "dcc-mcp/agent-buddy",
+          "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+          "sourcePath": "brand/png/dcc-buddy-256.png",
+          "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-256.png",
+          "gitBlob": "1be4d2d392da88ebb1d7e873f0597bf924a2edd6"
+        }
+      ],
+      "rightsFiles": [
+        "rights/agent-buddy/LICENSE",
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp-desktop/NOTICE",
+        "rights/dcc-mcp-desktop/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/buddy/native/tray-template.png",
+      "group": "buddy",
+      "format": "PNG",
+      "width": 22,
+      "height": 22,
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "src-tauri/icons/tray-template.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/src-tauri/icons/tray-template.png",
+      "gitBlob": "34c7b4bece39d0bed9c91b287cb5d5db75bf0f63",
+      "sha256": "a6e1a33f2dca42ce5c853550ec2135c799b4a905e0be9b49080f6ff1f8b87299",
+      "bytes": 284,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp-desktop/NOTICE",
+        "rights/dcc-mcp-desktop/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/buddy/web/apple-touch-icon.png",
+      "group": "buddy",
+      "format": "PNG",
+      "width": 180,
+      "height": 180,
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "public/apple-touch-icon.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/public/apple-touch-icon.png",
+      "gitBlob": "01923e18f67188201c1e8d3484572669bc0572aa",
+      "sha256": "880a77eb383754b6da1c5df6a51fc719c2d2f764369f9b2b5a1ce7e040f7c857",
+      "bytes": 1434,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp-desktop/NOTICE",
+        "rights/dcc-mcp-desktop/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/buddy/web/favicon.ico",
+      "group": "buddy",
+      "format": "ICO",
+      "pixelSizes": [
+        16,
+        32,
+        48
+      ],
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "public/favicon.ico",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/public/favicon.ico",
+      "gitBlob": "b77c27a4d90aa4a48304bf8cc547b9465e4c138c",
+      "sha256": "db708a5422a0ed47e0c361c464604535cd2aa1644ca7981ba5a0a32ceace6f20",
+      "bytes": 1988,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp-desktop/NOTICE",
+        "rights/dcc-mcp-desktop/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/buddy/web/favicon.svg",
+      "group": "buddy",
+      "format": "SVG",
+      "viewBox": "0 0 16 16",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "public/favicon.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/public/favicon.svg",
+      "gitBlob": "a89a7ce79ac727a796959a77612da666a4332efd",
+      "sha256": "cf77be22776bde175fb85c282ea2d20d53bb524eff948128d7d7d549186199b2",
+      "bytes": 402,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp-desktop/NOTICE",
+        "rights/dcc-mcp-desktop/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/cua/brand/dcc-cua-logo.png",
+      "group": "cua",
+      "format": "PNG",
+      "width": 1600,
+      "height": 520,
+      "repository": "dcc-mcp/dcc-cua",
+      "commit": "06bbc21dae28fc13018c87d86e1ad8ed8378f800",
+      "sourcePath": "assets/brand/dcc-cua-logo.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-cua/blob/06bbc21dae28fc13018c87d86e1ad8ed8378f800/assets/brand/dcc-cua-logo.png",
+      "gitBlob": "5f6835074d87c0570d3636d2ea85086681b21622",
+      "sha256": "3c9cc29acbced325ba1babe6483389b787334fef2247cab0bdfccb0f57c8265b",
+      "bytes": 185166,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/cua/brand/dcc-cua-logo.svg",
+      "group": "cua",
+      "format": "SVG",
+      "viewBox": "0 0 1600 520",
+      "repository": "dcc-mcp/dcc-cua",
+      "commit": "06bbc21dae28fc13018c87d86e1ad8ed8378f800",
+      "sourcePath": "assets/brand/dcc-cua-logo.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-cua/blob/06bbc21dae28fc13018c87d86e1ad8ed8378f800/assets/brand/dcc-cua-logo.svg",
+      "gitBlob": "f3bb98f0d442c3a965f8daa1806671defb06cf99",
+      "sha256": "1b40b0694008d9eb83f35721effec887f30e0b5e9475a18dd9bbb8f770fdc5cc",
+      "bytes": 7661,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/cua/brand/dcc-mcp-voxy-mark.svg",
+      "group": "cua",
+      "format": "SVG",
+      "viewBox": "0 0 1024 1024",
+      "repository": "dcc-mcp/dcc-cua",
+      "commit": "06bbc21dae28fc13018c87d86e1ad8ed8378f800",
+      "sourcePath": "assets/brand/dcc-mcp-voxy-mark.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-cua/blob/06bbc21dae28fc13018c87d86e1ad8ed8378f800/assets/brand/dcc-mcp-voxy-mark.svg",
+      "gitBlob": "9f2bfafb6b832f4e1f55d9612b62fc4b00a123c6",
+      "sha256": "3e50495577b0718fc0b7796b300a72d44dac51c17482948efb38cc61bb74b689",
+      "bytes": 3033,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/cua/extension-icons/icon-128.png",
+      "group": "cua",
+      "format": "PNG",
+      "width": 128,
+      "height": 128,
+      "repository": "dcc-mcp/dcc-cua",
+      "commit": "06bbc21dae28fc13018c87d86e1ad8ed8378f800",
+      "sourcePath": "browser-extension/chrome/public/icons/icon-128.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-cua/blob/06bbc21dae28fc13018c87d86e1ad8ed8378f800/browser-extension/chrome/public/icons/icon-128.png",
+      "gitBlob": "8b39b4370c60517caa84cfdac0822acaa143794d",
+      "sha256": "cfb2911448a2b12cb52bccd2af8bd075e39297c9419386b248fc0eb503f174b2",
+      "bytes": 10927,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/cua/extension-icons/icon-16.png",
+      "group": "cua",
+      "format": "PNG",
+      "width": 16,
+      "height": 16,
+      "repository": "dcc-mcp/dcc-cua",
+      "commit": "06bbc21dae28fc13018c87d86e1ad8ed8378f800",
+      "sourcePath": "browser-extension/chrome/public/icons/icon-16.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-cua/blob/06bbc21dae28fc13018c87d86e1ad8ed8378f800/browser-extension/chrome/public/icons/icon-16.png",
+      "gitBlob": "7becc521100efdb49146f62ba8f842ed3f722b28",
+      "sha256": "7112fe6de464b15df5936ec972c7de4ea1635c120f23f52259070f3c4fad2afa",
+      "bytes": 823,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/cua/extension-icons/icon-32.png",
+      "group": "cua",
+      "format": "PNG",
+      "width": 32,
+      "height": 32,
+      "repository": "dcc-mcp/dcc-cua",
+      "commit": "06bbc21dae28fc13018c87d86e1ad8ed8378f800",
+      "sourcePath": "browser-extension/chrome/public/icons/icon-32.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-cua/blob/06bbc21dae28fc13018c87d86e1ad8ed8378f800/browser-extension/chrome/public/icons/icon-32.png",
+      "gitBlob": "f7d0ecc80442792ebbf896f16187408a87108c93",
+      "sha256": "fcb0a1ba93e8bcccc0f6c83871d637f3a0951f004ecad952bad6ea22496ed584",
+      "bytes": 2287,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/cua/extension-icons/icon-48.png",
+      "group": "cua",
+      "format": "PNG",
+      "width": 48,
+      "height": 48,
+      "repository": "dcc-mcp/dcc-cua",
+      "commit": "06bbc21dae28fc13018c87d86e1ad8ed8378f800",
+      "sourcePath": "browser-extension/chrome/public/icons/icon-48.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-cua/blob/06bbc21dae28fc13018c87d86e1ad8ed8378f800/browser-extension/chrome/public/icons/icon-48.png",
+      "gitBlob": "1c439e8346b746b53337c3cb867cf786db9ddfef",
+      "sha256": "b9db8abce8cdae19ae262124e0c8395cfe64e8dc4728afa2754fa797da73aace",
+      "bytes": 3930,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/cua/extension-sources/browser-icon-source.png",
+      "group": "cua",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024,
+      "repository": "dcc-mcp/dcc-cua",
+      "commit": "06bbc21dae28fc13018c87d86e1ad8ed8378f800",
+      "sourcePath": "browser-extension/chrome/artwork/browser-icon-source.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-cua/blob/06bbc21dae28fc13018c87d86e1ad8ed8378f800/browser-extension/chrome/artwork/browser-icon-source.png",
+      "gitBlob": "aa2a4d3cc1d74fcacffe19834cdbbe6fc824e42d",
+      "sha256": "a1e4159e0d0016b042ecaf95303e85afad86671c17b8becaafd8b48ea42a8505",
+      "bytes": 145509,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/cua/extension-sources/promo-source.png",
+      "group": "cua",
+      "format": "PNG",
+      "width": 880,
+      "height": 560,
+      "repository": "dcc-mcp/dcc-cua",
+      "commit": "06bbc21dae28fc13018c87d86e1ad8ed8378f800",
+      "sourcePath": "browser-extension/chrome/artwork/promo-source.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-cua/blob/06bbc21dae28fc13018c87d86e1ad8ed8378f800/browser-extension/chrome/artwork/promo-source.png",
+      "gitBlob": "6cd414ab808a9d2857ac9b7fbca4d8da87dfca22",
+      "sha256": "ea87f047b834d5398fda76da5ea8ff572680474f2c097fd33a29da7cf00c8d74",
+      "bytes": 136023,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/cua/store/logo-300.png",
+      "group": "cua",
+      "format": "PNG",
+      "width": 300,
+      "height": 300,
+      "repository": "dcc-mcp/dcc-cua",
+      "commit": "06bbc21dae28fc13018c87d86e1ad8ed8378f800",
+      "sourcePath": "browser-extension/chrome/store/assets/logo-300.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-cua/blob/06bbc21dae28fc13018c87d86e1ad8ed8378f800/browser-extension/chrome/store/assets/logo-300.png",
+      "gitBlob": "3f42d99095e8ea0eccc6bbf4b2abe35bd339514e",
+      "sha256": "ac06a0aebd14d83080d806dfc927e95744ea7908b2293b45ee6a15ad77b24728",
+      "bytes": 43359,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/cua/store/promo-440x280.png",
+      "group": "cua",
+      "format": "PNG",
+      "width": 440,
+      "height": 280,
+      "repository": "dcc-mcp/dcc-cua",
+      "commit": "06bbc21dae28fc13018c87d86e1ad8ed8378f800",
+      "sourcePath": "browser-extension/chrome/store/assets/promo-440x280.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-cua/blob/06bbc21dae28fc13018c87d86e1ad8ed8378f800/browser-extension/chrome/store/assets/promo-440x280.png",
+      "gitBlob": "b9d3201554179a680e9d87fe64553af1c43cfb90",
+      "sha256": "50fa826fc0335b1530e543e34c0cc1ceb368fe0f2469109e645db1c3f41d3535",
+      "bytes": 59135,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/cuemesh/web/apple-touch-icon.png",
+      "group": "cuemesh",
+      "format": "PNG",
+      "width": 180,
+      "height": 180,
+      "repository": "dcc-mcp/cuemesh",
+      "commit": "5fefeef42e48a043cc92930e5f31246239393cd6",
+      "sourcePath": "web/chat/public/apple-touch-icon.png",
+      "sourceUrl": "https://github.com/dcc-mcp/cuemesh/blob/5fefeef42e48a043cc92930e5f31246239393cd6/web/chat/public/apple-touch-icon.png",
+      "gitBlob": "6016e19ffe1eaa64c153e8b562cd03b665a49362",
+      "sha256": "d6c90f45ae9d03e6f71e49fac76912c58d2f5365a71d9d0a127921fd57d702bb",
+      "bytes": 2760,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/cuemesh/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/cuemesh/web/favicon.ico",
+      "group": "cuemesh",
+      "format": "ICO",
+      "pixelSizes": [
+        16,
+        32,
+        48
+      ],
+      "repository": "dcc-mcp/cuemesh",
+      "commit": "5fefeef42e48a043cc92930e5f31246239393cd6",
+      "sourcePath": "web/chat/public/favicon.ico",
+      "sourceUrl": "https://github.com/dcc-mcp/cuemesh/blob/5fefeef42e48a043cc92930e5f31246239393cd6/web/chat/public/favicon.ico",
+      "gitBlob": "71b239bfd592c91c27fe579f4a04c88c597ba4f1",
+      "sha256": "5903eba04ed71f83b8343840b9d5607dd6cc1b30ad96d33c5bb49f0eb27bb40e",
+      "bytes": 2554,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/cuemesh/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/cuemesh/web/favicon.svg",
+      "group": "cuemesh",
+      "format": "SVG",
+      "viewBox": "0 0 16 16",
+      "repository": "dcc-mcp/cuemesh",
+      "commit": "5fefeef42e48a043cc92930e5f31246239393cd6",
+      "sourcePath": "web/chat/public/favicon.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/cuemesh/blob/5fefeef42e48a043cc92930e5f31246239393cd6/web/chat/public/favicon.svg",
+      "gitBlob": "07b07d3bd516d470914e95880afbf2240e179f04",
+      "sha256": "e1d19868a5d8154c798e523e37a515ed9ea1bf168fb9cd3908b7eda7557e20e4",
+      "bytes": 478,
+      "aliases": [
+        {
+          "repository": "dcc-mcp/dcc-mcp-desktop",
+          "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+          "sourcePath": "public/branding/cuemesh-mark.svg",
+          "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/public/branding/cuemesh-mark.svg",
+          "gitBlob": "07b07d3bd516d470914e95880afbf2240e179f04"
+        }
+      ],
+      "rightsFiles": [
+        "rights/cuemesh/LICENSE",
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp-desktop/NOTICE",
+        "rights/dcc-mcp-desktop/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/cuemesh/web/maskable-192.png",
+      "group": "cuemesh",
+      "format": "PNG",
+      "width": 192,
+      "height": 192,
+      "repository": "dcc-mcp/cuemesh",
+      "commit": "5fefeef42e48a043cc92930e5f31246239393cd6",
+      "sourcePath": "web/chat/public/maskable-192.png",
+      "sourceUrl": "https://github.com/dcc-mcp/cuemesh/blob/5fefeef42e48a043cc92930e5f31246239393cd6/web/chat/public/maskable-192.png",
+      "gitBlob": "6549fe80f7296d11e24dd3d2acd68481295755ff",
+      "sha256": "5abd4f306b9b1ebc4bcac9d02e737d319b117ef37908239c79558ddb00115793",
+      "bytes": 2670,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/cuemesh/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/cuemesh/web/maskable-512.png",
+      "group": "cuemesh",
+      "format": "PNG",
+      "width": 512,
+      "height": 512,
+      "repository": "dcc-mcp/cuemesh",
+      "commit": "5fefeef42e48a043cc92930e5f31246239393cd6",
+      "sourcePath": "web/chat/public/maskable-512.png",
+      "sourceUrl": "https://github.com/dcc-mcp/cuemesh/blob/5fefeef42e48a043cc92930e5f31246239393cd6/web/chat/public/maskable-512.png",
+      "gitBlob": "92f8daafce9dcfe7319c661d66a766fd70937566",
+      "sha256": "f4f0ecc6940c5af1b777441a9e421b929a0e5c6dc486e1b30a04384fde317876",
+      "bytes": 7200,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/cuemesh/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/cuemesh/windows/icon.ico",
+      "group": "cuemesh",
+      "format": "ICO",
+      "pixelSizes": [
+        16,
+        20,
+        24,
+        32,
+        48,
+        64,
+        128,
+        256
+      ],
+      "repository": "dcc-mcp/cuemesh",
+      "commit": "5fefeef42e48a043cc92930e5f31246239393cd6",
+      "sourcePath": "crates/cuemesh-cli/branding/icon.ico",
+      "sourceUrl": "https://github.com/dcc-mcp/cuemesh/blob/5fefeef42e48a043cc92930e5f31246239393cd6/crates/cuemesh-cli/branding/icon.ico",
+      "gitBlob": "6829675b1454eaadbd4e4f59616fd117cc74f0f0",
+      "sha256": "fd0a71e6150caa18b8b421cbc74c9a51ef136f9bc3f4face9cc8795c64b90c6d",
+      "bytes": 13396,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/cuemesh/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/plugins/design-sources/agent-plugins-dark-imagegen.png",
+      "group": "plugins",
+      "format": "PNG",
+      "width": 1836,
+      "height": 856,
+      "repository": "dcc-mcp/dcc-mcp-agent-plugins",
+      "commit": "6b2a99dd2ff6da80500a36d78547db6d88ea70f1",
+      "sourcePath": "brand/source/agent-plugins-dark-imagegen.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-agent-plugins/blob/6b2a99dd2ff6da80500a36d78547db6d88ea70f1/brand/source/agent-plugins-dark-imagegen.png",
+      "gitBlob": "dcd74aed4d3cc11d9cea9b949d98e27f5483217a",
+      "sha256": "1d1300de4a65c892a90a74342b0c00d149b4c6861cacdd71db7cee903fb51aee",
+      "bytes": 1090590,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/plugins/design-sources/agent-plugins-icon-imagegen.png",
+      "group": "plugins",
+      "format": "PNG",
+      "width": 1254,
+      "height": 1254,
+      "repository": "dcc-mcp/dcc-mcp-agent-plugins",
+      "commit": "6b2a99dd2ff6da80500a36d78547db6d88ea70f1",
+      "sourcePath": "brand/source/agent-plugins-icon-imagegen.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-agent-plugins/blob/6b2a99dd2ff6da80500a36d78547db6d88ea70f1/brand/source/agent-plugins-icon-imagegen.png",
+      "gitBlob": "a0bf11d62ad7f9f55fbe5dfdc6ec632fd944c02d",
+      "sha256": "ecdcce16fe80942273e2a60b24abcc72d50f6b5d3728f7ac6da56dee257521c0",
+      "bytes": 982654,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/plugins/design-sources/agent-plugins-light-imagegen.png",
+      "group": "plugins",
+      "format": "PNG",
+      "width": 1836,
+      "height": 857,
+      "repository": "dcc-mcp/dcc-mcp-agent-plugins",
+      "commit": "6b2a99dd2ff6da80500a36d78547db6d88ea70f1",
+      "sourcePath": "brand/source/agent-plugins-light-imagegen.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-agent-plugins/blob/6b2a99dd2ff6da80500a36d78547db6d88ea70f1/brand/source/agent-plugins-light-imagegen.png",
+      "gitBlob": "49a64db02d8892d137bf342a9e2e2bad98fd5fb6",
+      "sha256": "754fcc9dd8c379514f5c6b58f800e000a3c36313af4d0dbae1568e2d24bdae4d",
+      "bytes": 922701,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/plugins/marketplace/icon.png",
+      "group": "plugins",
+      "format": "PNG",
+      "width": 512,
+      "height": 512,
+      "repository": "dcc-mcp/dcc-mcp-agent-plugins",
+      "commit": "6b2a99dd2ff6da80500a36d78547db6d88ea70f1",
+      "sourcePath": "plugins/dcc-mcp/assets/icon.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-agent-plugins/blob/6b2a99dd2ff6da80500a36d78547db6d88ea70f1/plugins/dcc-mcp/assets/icon.png",
+      "gitBlob": "87e13d44570059e309120f72fecb622f4dab123f",
+      "sha256": "6aefa0bbb93deb4c030f8eb8fac5a03370308fa9c544346eab55e2435b7f9950",
+      "bytes": 210457,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/plugins/marketplace/logo-dark.png",
+      "group": "plugins",
+      "format": "PNG",
+      "width": 1200,
+      "height": 560,
+      "repository": "dcc-mcp/dcc-mcp-agent-plugins",
+      "commit": "6b2a99dd2ff6da80500a36d78547db6d88ea70f1",
+      "sourcePath": "plugins/dcc-mcp/assets/logo-dark.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-agent-plugins/blob/6b2a99dd2ff6da80500a36d78547db6d88ea70f1/plugins/dcc-mcp/assets/logo-dark.png",
+      "gitBlob": "8e1a0e94f93d58c3705dc4c14e706f3915fed2ce",
+      "sha256": "5500b7d68bb1f0bec5a7855d369634592d21178730e06569630e19d381cae70b",
+      "bytes": 532873,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/plugins/marketplace/logo.png",
+      "group": "plugins",
+      "format": "PNG",
+      "width": 1200,
+      "height": 560,
+      "repository": "dcc-mcp/dcc-mcp-agent-plugins",
+      "commit": "6b2a99dd2ff6da80500a36d78547db6d88ea70f1",
+      "sourcePath": "plugins/dcc-mcp/assets/logo.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-agent-plugins/blob/6b2a99dd2ff6da80500a36d78547db6d88ea70f1/plugins/dcc-mcp/assets/logo.png",
+      "gitBlob": "919ad0eb630f36b9f6982c7dff92e3626ea43a2b",
+      "sha256": "d4dd202dfc92a7dae4c58050270fbbaa5a2d90938d917ee4a4a8d27dca632e23",
+      "bytes": 458705,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/plugins/wrapper/dcc-mcp-agent-plugins.svg",
+      "group": "plugins",
+      "format": "SVG",
+      "viewBox": "0 0 1200 560",
+      "encoding": "SVG wrapper with a single embedded PNG",
+      "embeddedPngSha256": "d4dd202dfc92a7dae4c58050270fbbaa5a2d90938d917ee4a4a8d27dca632e23",
+      "repository": "dcc-mcp/dcc-mcp-agent-plugins",
+      "commit": "6b2a99dd2ff6da80500a36d78547db6d88ea70f1",
+      "sourcePath": "brand/dcc-mcp-agent-plugins.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-agent-plugins/blob/6b2a99dd2ff6da80500a36d78547db6d88ea70f1/brand/dcc-mcp-agent-plugins.svg",
+      "gitBlob": "b64d53519df5b61c8b365d2209408e3ba2c0d6e1",
+      "sha256": "67a46a20424f900caeb08d7278119f4aa62b4ebd239d8827efe2d5cd2e7b26c1",
+      "bytes": 611998,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-cua/LICENSE"
+      ]
+    },
+    {
+      "file": "assets/squads/dcc-mcp-ci-release-squad-logo.png",
+      "group": "squads",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024,
+      "repository": "dcc-mcp/.github",
+      "commit": "447bc0af5ee97173426c62b4a80c10497ad08eca",
+      "sourcePath": "assets/multica-squad-logos/dcc-mcp-ci-release-squad-logo.png",
+      "sourceUrl": "https://github.com/dcc-mcp/.github/blob/447bc0af5ee97173426c62b4a80c10497ad08eca/assets/multica-squad-logos/dcc-mcp-ci-release-squad-logo.png",
+      "gitBlob": "1e8b8d743820d4e72db6a617a8915d4f635108c5",
+      "sha256": "295ce9b3c9348dc4793c80db25fdcd295c0363fe1dc7b3ebe5ce6034dc56fcbf",
+      "bytes": 112877,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/organization/NOTICE",
+        "rights/organization/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/squads/dcc-mcp-core-squad-logo.png",
+      "group": "squads",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024,
+      "repository": "dcc-mcp/.github",
+      "commit": "447bc0af5ee97173426c62b4a80c10497ad08eca",
+      "sourcePath": "assets/multica-squad-logos/dcc-mcp-core-squad-logo.png",
+      "sourceUrl": "https://github.com/dcc-mcp/.github/blob/447bc0af5ee97173426c62b4a80c10497ad08eca/assets/multica-squad-logos/dcc-mcp-core-squad-logo.png",
+      "gitBlob": "08f72f80ce1a97c22e06f5291cf5b64d7a133287",
+      "sha256": "c7f3da87b27a27f2927d040ae599bc8b1d8c2a2a97649fc841b7ba17bfe3820e",
+      "bytes": 108312,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/organization/NOTICE",
+        "rights/organization/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/squads/dcc-mcp-docs-squad-logo.png",
+      "group": "squads",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024,
+      "repository": "dcc-mcp/.github",
+      "commit": "447bc0af5ee97173426c62b4a80c10497ad08eca",
+      "sourcePath": "assets/multica-squad-logos/dcc-mcp-docs-squad-logo.png",
+      "sourceUrl": "https://github.com/dcc-mcp/.github/blob/447bc0af5ee97173426c62b4a80c10497ad08eca/assets/multica-squad-logos/dcc-mcp-docs-squad-logo.png",
+      "gitBlob": "d59b7ef2aa5bedb7fbbb80c1a832f495d1f16936",
+      "sha256": "5fde3d3821a2683aa73b24e1b3680739b14e376ce0500a896dc92aca3b24f41f",
+      "bytes": 102722,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/organization/NOTICE",
+        "rights/organization/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/squads/dcc-mcp-ui-squad-logo.png",
+      "group": "squads",
+      "format": "PNG",
+      "width": 1024,
+      "height": 1024,
+      "repository": "dcc-mcp/.github",
+      "commit": "447bc0af5ee97173426c62b4a80c10497ad08eca",
+      "sourcePath": "assets/multica-squad-logos/dcc-mcp-ui-squad-logo.png",
+      "sourceUrl": "https://github.com/dcc-mcp/.github/blob/447bc0af5ee97173426c62b4a80c10497ad08eca/assets/multica-squad-logos/dcc-mcp-ui-squad-logo.png",
+      "gitBlob": "e70d9137923e9b54b8f9817e8b0b17940bf7bc46",
+      "sha256": "3d580aeeec81245decd14b0d8e9cee60357fab8646158a649c9b5e9f829f30f4",
+      "bytes": 94816,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/organization/NOTICE",
+        "rights/organization/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/website/hero/dcc-mcp-hero-atmosphere-source.png",
+      "group": "website",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/brand/dcc-mcp-hero-atmosphere-source.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-hero-atmosphere-source.png",
+      "gitBlob": "9f61cd1161e231ac6994613801a29db64f52fee6",
+      "sha256": "a160153ef6e81be2200530e52954a4c17cdca89034d9b850e53bd697c81008b9",
+      "bytes": 1546713,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/website/hero/dcc-mcp-hero-atmosphere.webp",
+      "group": "website",
+      "format": "WEBP",
+      "width": 1672,
+      "height": 941,
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/brand/dcc-mcp-hero-atmosphere.webp",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-hero-atmosphere.webp",
+      "gitBlob": "875c15e565cee76604e8fde3398827f489d37679",
+      "sha256": "da909daac8f85a550e7c725ec2031f44ee1ac54d69306ef947f72eb70102db26",
+      "bytes": 102024,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/website/hero/dcc-mcp-hero-stargate-v2-source.png",
+      "group": "website",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/brand/dcc-mcp-hero-stargate-v2-source.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-hero-stargate-v2-source.png",
+      "gitBlob": "64060b12c445fc6721d5c5f84a36ddcb8a2f3d03",
+      "sha256": "6b7836cf6c0c44a6a175cffffaa608bb36b52ecc6ebbd48df63ff5d5cd2378e3",
+      "bytes": 2391790,
+      "aliases": [
+        {
+          "repository": "dcc-mcp/dcc-mcp.github.io",
+          "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+          "sourcePath": "videos/dcc-mcp-hero-particles/.media/images/image_001.png",
+          "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/videos/dcc-mcp-hero-particles/.media/images/image_001.png",
+          "gitBlob": "64060b12c445fc6721d5c5f84a36ddcb8a2f3d03"
+        }
+      ],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/website/hero/dcc-mcp-hero-stargate-v2.webp",
+      "group": "website",
+      "format": "WEBP",
+      "width": 2400,
+      "height": 1350,
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/brand/dcc-mcp-hero-stargate-v2.webp",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-hero-stargate-v2.webp",
+      "gitBlob": "d4ce882a4c181c60b98996579ede936552f5592b",
+      "sha256": "99f27a19ec882a45ff1f9af32262d6ab301e84002b9bb67c87f4a3fa5bbc2b7b",
+      "bytes": 337492,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/website/hero/portal-20261024-1660.webp",
+      "group": "website",
+      "format": "WEBP",
+      "width": 1660,
+      "height": 948,
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/brand/portal-20261024-1660.webp",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/portal-20261024-1660.webp",
+      "gitBlob": "9f6f2130671e8ead015f2352c374811fad985fb9",
+      "sha256": "5283157c47a118541f136a4626f9a4150049757588f696d48fdfac6f17651135",
+      "bytes": 221464,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/website/hero/portal-20261024-960.webp",
+      "group": "website",
+      "format": "WEBP",
+      "width": 960,
+      "height": 548,
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/brand/portal-20261024-960.webp",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/portal-20261024-960.webp",
+      "gitBlob": "457b4cce13b55a08d62db96b2e4743335b90b256",
+      "sha256": "75bce82c79b7ecb4718687b2d053b3bf028c3e1b0fb027de98f14e341f554490",
+      "bytes": 93894,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/website/hero/portal-20261024-source.png",
+      "group": "website",
+      "format": "PNG",
+      "width": 1660,
+      "height": 948,
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/brand/portal-20261024-source.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/portal-20261024-source.png",
+      "gitBlob": "c0316ff6cdfdf818b1fd684bcc0d0e247847f50f",
+      "sha256": "8b681f0a56724fd37a58b23d7991ffbbf62e7a4a019be1088879a5ba91f46160",
+      "bytes": 2433305,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/website/social/social-card.png",
+      "group": "website",
+      "format": "PNG",
+      "width": 1200,
+      "height": 630,
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/brand/social-card.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/social-card.png",
+      "gitBlob": "e9310055590dfee2e4d23562eeca49c25b963e9a",
+      "sha256": "b841d6bedc3477dce6cf6f825a340654d5f1ff14a2aa6a984c71035482b83198",
+      "bytes": 525257,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/website/workflow-concepts/film-vfx-v3-source.png",
+      "group": "website",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/brand/film-vfx-v3-source.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/film-vfx-v3-source.png",
+      "gitBlob": "d14e69425e838ec3e15956b07e796bf83eeeea68",
+      "sha256": "f70fab767448a10e7496c7e7c9d3c3bced7dcf3352b61fddae41a5c541b6c29f",
+      "bytes": 2778789,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/website/workflow-concepts/film-vfx-v3.webp",
+      "group": "website",
+      "format": "WEBP",
+      "width": 1672,
+      "height": 941,
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/showcase-media/film-vfx-v3.webp",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/showcase-media/film-vfx-v3.webp",
+      "gitBlob": "9a0b9e0bf3bda3821c0173edb6c8987d25b57b27",
+      "sha256": "49ba57bf780ea855c1db9635dd00356b8a00be6fb34ece285a45d8edcee3ef0a",
+      "bytes": 353384,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/website/workflow-concepts/game-world-v3-source.png",
+      "group": "website",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/brand/game-world-v3-source.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/game-world-v3-source.png",
+      "gitBlob": "e3ac426db5552ae2c561f5e8a6f84c0d5f2344c3",
+      "sha256": "2a9d6b912885733c2bae6a825c0217b25c398277d06dec485784f57bbe182ab8",
+      "bytes": 3672949,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/website/workflow-concepts/game-world-v3.webp",
+      "group": "website",
+      "format": "WEBP",
+      "width": 1672,
+      "height": 941,
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/showcase-media/game-world-v3.webp",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/showcase-media/game-world-v3.webp",
+      "gitBlob": "5ccb02fdd9ccc3dc4e8c0ded3bb6cf4b10b63aa1",
+      "sha256": "0a45d896e94b9c11128b3860b2730772cf6016bb250b7d32d3a55a430d45ae6f",
+      "bytes": 447034,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/website/workflow-concepts/workflow-material-v2-source.png",
+      "group": "website",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/brand/workflow-material-v2-source.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/workflow-material-v2-source.png",
+      "gitBlob": "23e49bede0b66a45208fb5bc98c48b5ffa838328",
+      "sha256": "57f2cfdea0118f06a026f5ef6112896a94b9bc0d55b4f4dea09b84dd95c8f622",
+      "bytes": 2014352,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/website/workflow-concepts/workflow-material-v2.webp",
+      "group": "website",
+      "format": "WEBP",
+      "width": 1672,
+      "height": 941,
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/showcase-media/workflow-material-v2.webp",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/showcase-media/workflow-material-v2.webp",
+      "gitBlob": "a60cd534ecc41f46ed026b105e54e8ecddec9bf3",
+      "sha256": "b16cd3ee34e850e8ea9cf5e8bf4ff717a0d68dcafc75cfff6fd97240dd5422c2",
+      "bytes": 102542,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/website/workflow-concepts/workflow-scene-v2-source.png",
+      "group": "website",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/brand/workflow-scene-v2-source.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/workflow-scene-v2-source.png",
+      "gitBlob": "f21c225d79e8c919612c4e0d401ea3b508bd2a4d",
+      "sha256": "6790538afb5eaf68a29980d7823458c640363206b98d06c447028d0c8076859c",
+      "bytes": 2133725,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/website/workflow-concepts/workflow-scene-v2.webp",
+      "group": "website",
+      "format": "WEBP",
+      "width": 1672,
+      "height": 941,
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/showcase-media/workflow-scene-v2.webp",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/showcase-media/workflow-scene-v2.webp",
+      "gitBlob": "268b1058cdd424bbc19f99317cf0db5f10d58960",
+      "sha256": "71e554d13b284e0549e5d1ddf6e01c515cf2231a5acc054a4d47b13eb4c46eb3",
+      "bytes": 159052,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/website/workflow-concepts/workflow-world-v2-source.png",
+      "group": "website",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/brand/workflow-world-v2-source.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/workflow-world-v2-source.png",
+      "gitBlob": "2bfa0ce581778a1693aa756fdf201c9d39144ba9",
+      "sha256": "7e4fe2f6061882f471f67b7468d73b1fc3749f21287187b237b0de9b678cb4d9",
+      "bytes": 2260736,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    },
+    {
+      "file": "assets/website/workflow-concepts/workflow-world-v2.webp",
+      "group": "website",
+      "format": "WEBP",
+      "width": 1672,
+      "height": 941,
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/showcase-media/workflow-world-v2.webp",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/showcase-media/workflow-world-v2.webp",
+      "gitBlob": "d3e49976208479810ce70b4cc3ad2891e2010660",
+      "sha256": "610f82ecc128e63bc331a28fe3185272cdd399c4ad76c941359fa2b2ff2173e2",
+      "bytes": 199900,
+      "aliases": [],
+      "rightsFiles": [
+        "rights/dcc-mcp-desktop/LICENSE",
+        "rights/dcc-mcp.github.io/NOTICE",
+        "rights/dcc-mcp.github.io/TRADEMARKS.md"
+      ]
+    }
+  ],
+  "notices": [
+    {
+      "file": "rights/agent-buddy/LICENSE",
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "LICENSE",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/LICENSE",
+      "gitBlob": "d282ef207f40b75028a1e87e6e79f892936792ff",
+      "sha256": "4fcbf46d6c390c9439b10d7dfd6ce69a0708bc39514c59bd90cffa8cc86372bb",
+      "bytes": 1077,
+      "aliases": []
+    },
+    {
+      "file": "rights/cuemesh/LICENSE",
+      "repository": "dcc-mcp/cuemesh",
+      "commit": "5fefeef42e48a043cc92930e5f31246239393cd6",
+      "sourcePath": "LICENSE",
+      "sourceUrl": "https://github.com/dcc-mcp/cuemesh/blob/5fefeef42e48a043cc92930e5f31246239393cd6/LICENSE",
+      "gitBlob": "2d87f3b5be751370d0ec2c3a9c12568f26cb0a9f",
+      "sha256": "ee06a1e2275e5f7027b5eaae1bed6e7b2de5ec25e348d88588c37db3c91976bc",
+      "bytes": 1077,
+      "aliases": []
+    },
+    {
+      "file": "rights/dcc-cua/LICENSE",
+      "repository": "dcc-mcp/dcc-cua",
+      "commit": "06bbc21dae28fc13018c87d86e1ad8ed8378f800",
+      "sourcePath": "LICENSE",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-cua/blob/06bbc21dae28fc13018c87d86e1ad8ed8378f800/LICENSE",
+      "gitBlob": "8f0f47b8b88a4810ea722046b7297e0be940c032",
+      "sha256": "b497f43f3f2affae408c4926dfcef62b5725e231a2976f2f24ee4aa3f2e152a7",
+      "bytes": 1060,
+      "aliases": [
+        {
+          "repository": "dcc-mcp/dcc-mcp-agent-plugins",
+          "commit": "6b2a99dd2ff6da80500a36d78547db6d88ea70f1",
+          "sourcePath": "LICENSE",
+          "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-agent-plugins/blob/6b2a99dd2ff6da80500a36d78547db6d88ea70f1/LICENSE",
+          "gitBlob": "8f0f47b8b88a4810ea722046b7297e0be940c032"
+        }
+      ]
+    },
+    {
+      "file": "rights/dcc-mcp-desktop/LICENSE",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "LICENSE",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/LICENSE",
+      "gitBlob": "dfbdab37d9ec0a29e374c4b893887c7f2631232a",
+      "sha256": "996ccdd37e61acff5617165b3b209bf9f6b5ff8736c9af6b9fe5d13ef4eb215e",
+      "bytes": 1065,
+      "aliases": [
+        {
+          "repository": "dcc-mcp/.github",
+          "commit": "447bc0af5ee97173426c62b4a80c10497ad08eca",
+          "sourcePath": "LICENSE",
+          "sourceUrl": "https://github.com/dcc-mcp/.github/blob/447bc0af5ee97173426c62b4a80c10497ad08eca/LICENSE",
+          "gitBlob": "dfbdab37d9ec0a29e374c4b893887c7f2631232a"
+        },
+        {
+          "repository": "dcc-mcp/dcc-mcp.github.io",
+          "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+          "sourcePath": "LICENSE",
+          "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/LICENSE",
+          "gitBlob": "dfbdab37d9ec0a29e374c4b893887c7f2631232a"
+        }
+      ]
+    },
+    {
+      "file": "rights/dcc-mcp-desktop/NOTICE",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "NOTICE",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/NOTICE",
+      "gitBlob": "d8bc37c44d892b617b645f7cf61850c3247d3cab",
+      "sha256": "8f0bb06816092cfc7c385430863891af68d477e54f5d0ca20ee5182cad357852",
+      "bytes": 906,
+      "aliases": []
+    },
+    {
+      "file": "rights/dcc-mcp-desktop/TRADEMARKS.md",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "TRADEMARKS.md",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/TRADEMARKS.md",
+      "gitBlob": "421dda1760a620ba3733493416c11d58608ae5ee",
+      "sha256": "65be4a05a4815a880316193a8215483fb26244d352e9345fa8b2a1e3c2db49bb",
+      "bytes": 587,
+      "aliases": []
+    },
+    {
+      "file": "rights/dcc-mcp.github.io/NOTICE",
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "NOTICE",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/NOTICE",
+      "gitBlob": "8d0ca47b02120c2c32fb6bc4828c791795247f6a",
+      "sha256": "1e18bd65601174b45fd023425a3dca3b79847f788f1683f5a908720c2119fe09",
+      "bytes": 922,
+      "aliases": []
+    },
+    {
+      "file": "rights/dcc-mcp.github.io/TRADEMARKS.md",
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "TRADEMARKS.md",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/TRADEMARKS.md",
+      "gitBlob": "0f899c04b2a10d8003df03b74888a72383703b6e",
+      "sha256": "fe853fb1e706c224a939f2828730000424caecb9043148dddce82e4529aced66",
+      "bytes": 589,
+      "aliases": []
+    },
+    {
+      "file": "rights/organization/NOTICE",
+      "repository": "dcc-mcp/.github",
+      "commit": "447bc0af5ee97173426c62b4a80c10497ad08eca",
+      "sourcePath": "NOTICE",
+      "sourceUrl": "https://github.com/dcc-mcp/.github/blob/447bc0af5ee97173426c62b4a80c10497ad08eca/NOTICE",
+      "gitBlob": "704f1d9db9029df91c86032c3b3701a1613fb73d",
+      "sha256": "cb4931da2dd8d7a3e8dec922179cede4895d62051aca30ac99bb8fb428837cd0",
+      "bytes": 922,
+      "aliases": []
+    },
+    {
+      "file": "rights/organization/TRADEMARKS.md",
+      "repository": "dcc-mcp/.github",
+      "commit": "447bc0af5ee97173426c62b4a80c10497ad08eca",
+      "sourcePath": "TRADEMARKS.md",
+      "sourceUrl": "https://github.com/dcc-mcp/.github/blob/447bc0af5ee97173426c62b4a80c10497ad08eca/TRADEMARKS.md",
+      "gitBlob": "b875ca4db4fa442c5508343d305ef26ab548909a",
+      "sha256": "59596819743d04ebeb9090f73ed7dcfdc14946c3944462ba2ccace8576e4f7c0",
+      "bytes": 587,
+      "aliases": []
+    }
+  ],
+  "crossCollectionAliases": [
+    {
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "src-tauri/icons/icon.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/src-tauri/icons/icon.svg",
+      "gitBlob": "ff10349726fe0e5d06705b6b4e8dbd622d08deb2",
+      "sha256": "798a57470ad536e980dc217d0a10293f30c3c065cc9ff66a18d4286e73c63817",
+      "bytes": 2205,
+      "aliases": [
+        {
+          "repository": "dcc-mcp/agent-buddy",
+          "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+          "sourcePath": "brand/dcc-buddy-app-icon.svg",
+          "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/dcc-buddy-app-icon.svg",
+          "gitBlob": "ff10349726fe0e5d06705b6b4e8dbd622d08deb2"
+        },
+        {
+          "repository": "dcc-mcp/dcc-mcp-desktop",
+          "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+          "sourcePath": "public/branding/dcc-buddy-app-icon.svg",
+          "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/public/branding/dcc-buddy-app-icon.svg",
+          "gitBlob": "ff10349726fe0e5d06705b6b4e8dbd622d08deb2"
+        }
+      ],
+      "existingArchivePath": "collections/identity-kits/desktop/dcc-buddy-app-icon.svg",
+      "note": "Identical original is already archived once in the primary identity collection."
+    }
+  ],
+  "omissions": [
+    {
+      "title": "Nexus hero source and web rendition",
+      "status": "reference-only",
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "reason": "The site ships these two decorative images, but its public brand and concept records do not establish the origin or independent reuse of this particular background. No inference from visual similarity or publication alone.",
+      "paths": [
+        {
+          "path": "docs/public/brand/dcc-mcp-hero-nexus-source.png",
+          "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-hero-nexus-source.png",
+          "gitBlob": "b757f5b12eed56c892a6e2e313bdb04c55567f99",
+          "bytes": 3450864,
+          "sha256": "ec38e999595ed658545707e891c63da0076b89d89fd791338a1ea342d129946e"
+        },
+        {
+          "path": "docs/public/brand/dcc-mcp-hero-nexus.webp",
+          "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-hero-nexus.webp",
+          "gitBlob": "7a4bd64f86ca475fa34d49d199ea6caa5e4e6b4e",
+          "bytes": 287686,
+          "sha256": "e51d5edb8638382cdf70f1e2a3e54d4b9463b9208a630d43a25376bd049876e5"
+        }
+      ],
+      "matchedPaths": 2
+    },
+    {
+      "title": "Frontier explorer character concept",
+      "status": "reference-only",
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "reason": "The source record identifies a fictional character-lookdev illustration for marketing, not a product mark, an agent role, or an image of an identified person. Reserved for character-art curation.",
+      "paths": [
+        {
+          "path": "docs/public/brand/character-lookdev-v3-source.png",
+          "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/character-lookdev-v3-source.png",
+          "gitBlob": "d783db6c80194860b661e542a288a6ac2ff0b2dc",
+          "bytes": 2335563,
+          "sha256": "70f9654e00093b64cf3a799e616992c8441c3dd03fff7cec6053f703b9f4d4e2"
+        },
+        {
+          "path": "docs/public/showcase-media/character-lookdev-v3.webp",
+          "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/showcase-media/character-lookdev-v3.webp",
+          "gitBlob": "22a02de1dcfb80afc596e3ed64dc5f7b26a0be4d",
+          "bytes": 199956,
+          "sha256": "e834d36cd6ed4ffbd93fee11dc9d051a3407e9bf2ba6d551aee57cbf5d0b81cf"
+        }
+      ],
+      "matchedPaths": 2
+    },
+    {
+      "title": "Particle overlay video",
+      "status": "reference-only",
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "reason": "Original website motion is documented in the production brief. The WebM blob was verified, but the available video decoder could not perform a visual review. Linked, not copied; the live page/composition is not a substitute.",
+      "paths": [
+        {
+          "path": "docs/public/brand/dcc-mcp-hero-particles.webm",
+          "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-hero-particles.webm",
+          "gitBlob": "da32ac09be3595ccc4fb66d8a444d238a0998f71",
+          "bytes": 2628337,
+          "sha256": "b906e3e306d784d6800187980921ee524af5cac9d07fa0f077f6268207009727"
+        }
+      ],
+      "matchedPaths": 1
+    },
+    {
+      "title": "Organization pipeline montage",
+      "status": "reference-only",
+      "repository": "dcc-mcp/.github",
+      "commit": "447bc0af5ee97173426c62b4a80c10497ad08eca",
+      "reason": "A marketing montage with many small workflow panels. The individual panel provenance and absence of capture details could not be established. Not a standalone product mark.",
+      "paths": [
+        {
+          "path": "profile/dcc-mcp-pipeline-banner.png",
+          "url": "https://github.com/dcc-mcp/.github/blob/447bc0af5ee97173426c62b4a80c10497ad08eca/profile/dcc-mcp-pipeline-banner.png",
+          "gitBlob": "81efe0056db18796a35bbb601b53070e543e84b6",
+          "bytes": 1631697,
+          "sha256": "a7a4933ea58e0d37cf51bc0f388590c81f466e79c6afc937ee18319d347b2c5e"
+        }
+      ],
+      "matchedPaths": 1
+    },
+    {
+      "title": "Voxy companion design and role sheets",
+      "status": "reference-only",
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "reason": "Character poses, state plates, sprites and persona illustrations belong to the character/roles lane. Runtime skin configuration and effect code are not art originals.",
+      "paths": [
+        {
+          "path": "docs/design",
+          "url": "https://github.com/dcc-mcp/agent-buddy/tree/64d925b7eeeae98a6e16405ce20948e47e1f8ece/docs/design"
+        },
+        {
+          "path": "docs/assets/persona",
+          "url": "https://github.com/dcc-mcp/agent-buddy/tree/64d925b7eeeae98a6e16405ce20948e47e1f8ece/docs/assets/persona"
+        },
+        {
+          "path": "docs/assets/voxy",
+          "url": "https://github.com/dcc-mcp/agent-buddy/tree/64d925b7eeeae98a6e16405ce20948e47e1f8ece/docs/assets/voxy"
+        }
+      ]
+    },
+    {
+      "title": "DCC Buddy primary artwork",
+      "status": "reference-only",
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "reason": "Primary mark, wordmarks and their graphical exports are held by the separate identity collection.",
+      "paths": [
+        {
+          "path": "brand/dcc-buddy-lockup-dark.svg",
+          "url": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/dcc-buddy-lockup-dark.svg",
+          "gitBlob": "5190006479a7ed10763722e12e67a0ad73cbee82",
+          "bytes": 1787
+        },
+        {
+          "path": "brand/dcc-buddy-lockup-light.svg",
+          "url": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/dcc-buddy-lockup-light.svg",
+          "gitBlob": "cb4a4e24115ecd729e1dfad1e7f1591b1004111f",
+          "bytes": 1731
+        },
+        {
+          "path": "brand/dcc-buddy-mark.svg",
+          "url": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/dcc-buddy-mark.svg",
+          "gitBlob": "7342b4ad63dfd5bebcae228c1ec5c87528d8582d",
+          "bytes": 1272
+        },
+        {
+          "path": "brand/png/dcc-buddy-lockup-dark.png",
+          "url": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-lockup-dark.png",
+          "gitBlob": "65ad398b612f6f28b64b2a8b9c0a11153ac18b58",
+          "bytes": 29255
+        },
+        {
+          "path": "brand/png/dcc-buddy-lockup-light.png",
+          "url": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-lockup-light.png",
+          "gitBlob": "6bb62b1ae0b23beccdf1742f120e3464c34d67ca",
+          "bytes": 30475
+        },
+        {
+          "path": "brand/png/dcc-buddy-mark-512.png",
+          "url": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-mark-512.png",
+          "gitBlob": "55886c3b6ecee1382c1990187efc6080844f5802",
+          "bytes": 9983
+        }
+      ]
+    },
+    {
+      "title": "Desktop editorial and primary identity",
+      "status": "reference-only",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "reason": "Primary marks, press/social previews and archive belong to the separate identity-kits collection. Published app-icon and CueMesh aliases are recorded here by hash, not independently repackaged.",
+      "paths": [
+        {
+          "path": "docs/brand/dcc-mcp-desktop-brand-kit.zip",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/docs/brand/dcc-mcp-desktop-brand-kit.zip",
+          "gitBlob": "687ecd39b543b14faf1753b09950b1f451748ddd",
+          "bytes": 299699
+        },
+        {
+          "path": "docs/assets",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-desktop/tree/a3c805ac4a601290f7b4b139649f580af0e069ef/docs/assets"
+        },
+        {
+          "path": "public/branding",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-desktop/tree/a3c805ac4a601290f7b4b139649f580af0e069ef/public/branding"
+        }
+      ]
+    },
+    {
+      "title": "CueMesh primary lockups and kit",
+      "status": "reference-only",
+      "repository": "dcc-mcp/cuemesh",
+      "commit": "5fefeef42e48a043cc92930e5f31246239393cd6",
+      "reason": "The primary identity collection owns the two wordmarks and original archive; only separately shipped native/web icons are selected here.",
+      "paths": [
+        {
+          "path": "docs/brand/lockup-dark.svg",
+          "url": "https://github.com/dcc-mcp/cuemesh/blob/5fefeef42e48a043cc92930e5f31246239393cd6/docs/brand/lockup-dark.svg",
+          "gitBlob": "981c4c2211fc9964a07af885f86efab6a9bded31",
+          "bytes": 4179
+        },
+        {
+          "path": "docs/brand/lockup-light.svg",
+          "url": "https://github.com/dcc-mcp/cuemesh/blob/5fefeef42e48a043cc92930e5f31246239393cd6/docs/brand/lockup-light.svg",
+          "gitBlob": "69b7174ad36438cf7f009fa753e703d354c4aece",
+          "bytes": 4179
+        },
+        {
+          "path": "docs/brand/cuemesh-brand-kit.zip",
+          "url": "https://github.com/dcc-mcp/cuemesh/blob/5fefeef42e48a043cc92930e5f31246239393cd6/docs/brand/cuemesh-brand-kit.zip",
+          "gitBlob": "69587d404a59d0b0cfacfffb15962bacfc0f8bc5",
+          "bytes": 392264
+        }
+      ]
+    },
+    {
+      "title": "Website primary marks and shared core variants",
+      "status": "reference-only",
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "reason": "Handled as master and primary identity files elsewhere. The social card here is its own fixed composition, not an alternative master.",
+      "paths": [
+        {
+          "path": "docs/public/brand/dcc-mcp-logo-admin-dark.png",
+          "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-logo-admin-dark.png",
+          "gitBlob": "3d34000a51e8ce8803571986997c6e3a03536f36",
+          "bytes": 128585
+        },
+        {
+          "path": "docs/public/brand/dcc-mcp-logo-admin-light.png",
+          "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-logo-admin-light.png",
+          "gitBlob": "ff62fccef484dc180a3b1d6a295cfd6b6c2a940e",
+          "bytes": 145775
+        },
+        {
+          "path": "docs/public/brand/dcc-mcp-logo-dark-source.png",
+          "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-logo-dark-source.png",
+          "gitBlob": "3556c077c30276b40dfc84e454836e00a91f9e3b",
+          "bytes": 1091707
+        },
+        {
+          "path": "docs/public/brand/dcc-mcp-logo-dark-transparent.webp",
+          "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-logo-dark-transparent.webp",
+          "gitBlob": "e064c9dcb84a41a1df511fc56dfc6d74080ca1bf",
+          "bytes": 339842
+        },
+        {
+          "path": "docs/public/brand/dcc-mcp-logo.png",
+          "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-logo.png",
+          "gitBlob": "b541e3483b618429f3b6a5becaee2120b6bd03f2",
+          "bytes": 354889
+        }
+      ]
+    },
+    {
+      "title": "Organization primary mark",
+      "status": "reference-only",
+      "repository": "dcc-mcp/.github",
+      "commit": "447bc0af5ee97173426c62b4a80c10497ad08eca",
+      "reason": "Historical family mark, not an independent platform icon.",
+      "paths": [
+        {
+          "path": "profile/dcc-mcp-logo.png",
+          "url": "https://github.com/dcc-mcp/.github/blob/447bc0af5ee97173426c62b4a80c10497ad08eca/profile/dcc-mcp-logo.png",
+          "gitBlob": "408b444c7e22cbe82b26f15fb3c8240d48027f03",
+          "bytes": 918123
+        }
+      ]
+    },
+    {
+      "title": "Core primary and documentation graphics",
+      "status": "reference-only",
+      "repository": "dcc-mcp/dcc-mcp-core",
+      "commit": "7639976b92129b07de050171778702d72e79d5c1",
+      "reason": "Core originals are separate from platform distribution. No local worktree candidates are substituted for released upstream files.",
+      "paths": [
+        {
+          "path": "docs/assets/brand",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-core/tree/7639976b92129b07de050171778702d72e79d5c1/docs/assets/brand"
+        },
+        {
+          "path": "admin-ui/src/assets/brand",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-core/tree/7639976b92129b07de050171778702d72e79d5c1/admin-ui/src/assets/brand"
+        },
+        {
+          "path": "docs/public/logo.svg",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-core/blob/7639976b92129b07de050171778702d72e79d5c1/docs/public/logo.svg",
+          "gitBlob": "a689b0595d835fb0d673c15f94ca03010f3f67c6",
+          "bytes": 797
+        }
+      ]
+    },
+    {
+      "title": "Showcase gallery",
+      "status": "reference-only",
+      "repository": "dcc-mcp/showcase",
+      "commit": "e4501ce11f3c1ce45704d7194313559115a4eb4f",
+      "reason": "The separate brand gallery publishes the neutral master and nine host-specific lockup families. Its rights records distinguish host assets; these are not additional platform product marks.",
+      "paths": [
+        {
+          "path": "docs/brands/CONTRACT.md",
+          "url": "https://github.com/dcc-mcp/showcase/blob/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/brands/CONTRACT.md",
+          "gitBlob": "beeaeae306bab67571f6f6dbb670e294048aac58",
+          "bytes": 6245
+        },
+        {
+          "path": "docs/brands/brand-family-v2/assets/native",
+          "url": "https://github.com/dcc-mcp/showcase/tree/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/brands/brand-family-v2/assets/native"
+        },
+        {
+          "path": "docs/brands/brand-family-v2/assets/svg",
+          "url": "https://github.com/dcc-mcp/showcase/tree/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/brands/brand-family-v2/assets/svg"
+        },
+        {
+          "path": "docs/brands/brand-family-v2/assets/families",
+          "url": "https://github.com/dcc-mcp/showcase/tree/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/brands/brand-family-v2/assets/families"
+        }
+      ]
+    },
+    {
+      "title": "Showcase examples and games",
+      "status": "reference-only",
+      "repository": "dcc-mcp/showcase",
+      "commit": "e4501ce11f3c1ce45704d7194313559115a4eb4f",
+      "reason": "Scene renders, game covers, creative-case media and incorporated community assets remain under their per-case conditions. They are not independent platform branding.",
+      "paths": [
+        {
+          "path": "docs/showcase",
+          "url": "https://github.com/dcc-mcp/showcase/tree/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/showcase"
+        },
+        {
+          "path": "play",
+          "url": "https://github.com/dcc-mcp/showcase/tree/e4501ce11f3c1ce45704d7194313559115a4eb4f/play"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/dcc-mcp/showcase/blob/e4501ce11f3c1ce45704d7194313559115a4eb4f/LICENSE",
+          "gitBlob": "20236990694bfb48ab0552135e96e6468707fe8e",
+          "bytes": 4612
+        }
+      ]
+    },
+    {
+      "title": "Website creative crew",
+      "status": "reference-only",
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "reason": "Five geometries, static renders and animated characters are curated separately. No personal identity or role mapping is inferred.",
+      "paths": [
+        {
+          "path": "docs/public/brand/agent-crew",
+          "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/tree/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew"
+        }
+      ]
+    },
+    {
+      "title": "Interface reconstruction set",
+      "status": "reference-only",
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "reason": "Five reference-derived interface compositions use the Blender Manual and a Kdenlive screenshot; upstream specifies attribution and CC BY-SA 4.0. No UI reconstructions, screenshots, film frames or prompts copied.",
+      "paths": [
+        {
+          "path": "docs/public/brand/dcc-mcp-workflow-20260914-v3/README.md",
+          "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-workflow-20260914-v3/README.md",
+          "gitBlob": "399e30c658e31f7121c56f5dff5acd3c5bcf4e44",
+          "bytes": 2861
+        }
+      ],
+      "matchedPaths": 5
+    },
+    {
+      "title": "Agent logos from Lobe Icons",
+      "status": "reference-only",
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "reason": "Ten external agents have vendor/Lobe marks. They are not organization-owned regardless of upstream license.",
+      "paths": [
+        {
+          "path": "docs/public/agent-logos/README.md",
+          "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/agent-logos/README.md",
+          "gitBlob": "3f0f860bec16a41f8ff204391d03aee2fd462608",
+          "bytes": 1931
+        }
+      ],
+      "matchedPaths": 10
+    },
+    {
+      "title": "Desktop vendor badges and mobile manifest",
+      "status": "reference-only",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "reason": "Desktop web installation metadata points to the OpenUSD vendor mark. Excluded from DCC-MCP-owned mobile art. The separate Apple touch icon is first-party and is referenced in the desktop web shell.",
+      "paths": [
+        {
+          "path": "public/dcc-logos/NOTICE.md",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/public/dcc-logos/NOTICE.md",
+          "gitBlob": "a596bb267680c55b2197aa64cefef40ab1390b69",
+          "bytes": 2069
+        },
+        {
+          "path": "public/branding/dcc/NOTICE.md",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/public/branding/dcc/NOTICE.md",
+          "gitBlob": "afe4b171ea48aad5e5e049a2a7dc8c0953c7827e",
+          "bytes": 1295
+        },
+        {
+          "path": "public/manifest.webmanifest",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/public/manifest.webmanifest",
+          "gitBlob": "c84a84be162b6a089472dde62ca0cbdebbf75ea0",
+          "bytes": 421
+        },
+        {
+          "path": "public/dcc-logos/openusd.svg",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/public/dcc-logos/openusd.svg",
+          "gitBlob": "00d39cf314c87424582537ab05ac6f124648b883",
+          "bytes": 560
+        }
+      ]
+    },
+    {
+      "title": "Website host logos and showcase mirrors",
+      "status": "reference-only",
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "reason": "External host marks and case media remain with their owners. Only the separately documented original website stills named in this manifest are included.",
+      "paths": [
+        {
+          "path": "docs/public/dcc-logos/README.md",
+          "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/dcc-logos/README.md",
+          "gitBlob": "6a58a7f9f9d93e74196b408504441c18ce5c1373",
+          "bytes": 5851
+        },
+        {
+          "path": "docs/public/showcase-media/README.md",
+          "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/showcase-media/README.md",
+          "gitBlob": "5bc1bc590ce13306b871ea6b2739d7ae916b641b",
+          "bytes": 9625
+        }
+      ]
+    },
+    {
+      "title": "Organization profile captures",
+      "status": "reference-only",
+      "repository": "dcc-mcp/.github",
+      "commit": "447bc0af5ee97173426c62b4a80c10497ad08eca",
+      "reason": "The four captures document interfaces rather than original platform identity.",
+      "paths": [
+        {
+          "path": "profile/admin-ui-marketplace.png",
+          "url": "https://github.com/dcc-mcp/.github/blob/447bc0af5ee97173426c62b4a80c10497ad08eca/profile/admin-ui-marketplace.png",
+          "gitBlob": "fc0fd9d3c8891e96db4e770dc781cebb2004fe35",
+          "bytes": 597814
+        },
+        {
+          "path": "profile/admin-ui-marketplace-zh.png",
+          "url": "https://github.com/dcc-mcp/.github/blob/447bc0af5ee97173426c62b4a80c10497ad08eca/profile/admin-ui-marketplace-zh.png",
+          "gitBlob": "81236f2fffc148619c0d46913c61902d76b274e9",
+          "bytes": 557141
+        },
+        {
+          "path": "profile/admin-ui-overview.png",
+          "url": "https://github.com/dcc-mcp/.github/blob/447bc0af5ee97173426c62b4a80c10497ad08eca/profile/admin-ui-overview.png",
+          "gitBlob": "96d702a959a54a1f4b320f2ccc3eea0aecc290bc",
+          "bytes": 380640
+        },
+        {
+          "path": "profile/admin-ui-overview-zh.png",
+          "url": "https://github.com/dcc-mcp/.github/blob/447bc0af5ee97173426c62b4a80c10497ad08eca/profile/admin-ui-overview-zh.png",
+          "gitBlob": "ded9f540c0173ce15eeb3b5d7a4dd53fe45e1551",
+          "bytes": 316261
+        }
+      ],
+      "matchedPaths": 4
+    },
+    {
+      "title": "Character animation on the organization profile",
+      "status": "reference-only",
+      "repository": "dcc-mcp/.github",
+      "commit": "447bc0af5ee97173426c62b4a80c10497ad08eca",
+      "reason": "Companion and host workflow animation, not a standalone platform identity.",
+      "paths": [
+        {
+          "path": "profile/dcc-mcp-voxy-banner.gif",
+          "url": "https://github.com/dcc-mcp/.github/blob/447bc0af5ee97173426c62b4a80c10497ad08eca/profile/dcc-mcp-voxy-banner.gif",
+          "gitBlob": "6dc4ba1775b2069fe9f8ab18d94cf338b2ea02de",
+          "bytes": 4443001
+        }
+      ]
+    },
+    {
+      "title": "Character animation on the site",
+      "status": "reference-only",
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "reason": "Companion/host-workflow animation, not a platform mark.",
+      "paths": [
+        {
+          "path": "docs/public/dcc-mcp-voxy-banner.gif",
+          "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/dcc-mcp-voxy-banner.gif",
+          "gitBlob": "6dc4ba1775b2069fe9f8ab18d94cf338b2ea02de",
+          "bytes": 4443001
+        }
+      ]
+    },
+    {
+      "title": "CUA interface prototype and mockup references",
+      "status": "reference-only",
+      "repository": "dcc-mcp/dcc-cua",
+      "commit": "06bbc21dae28fc13018c87d86e1ad8ed8378f800",
+      "reason": "External host/game references, productivity/capture evidence and executable prototype pages do not establish first-party static brand assets.",
+      "paths": [
+        {
+          "path": "docs/design/control-surface-v1/assets/SOURCES.md",
+          "url": "https://github.com/dcc-mcp/dcc-cua/blob/06bbc21dae28fc13018c87d86e1ad8ed8378f800/docs/design/control-surface-v1/assets/SOURCES.md",
+          "gitBlob": "6dd766854b5c8683f8973e46bef77b8dccfe5d0a",
+          "bytes": 489
+        },
+        {
+          "path": "docs/design/control-surface-v1",
+          "url": "https://github.com/dcc-mcp/dcc-cua/tree/06bbc21dae28fc13018c87d86e1ad8ed8378f800/docs/design/control-surface-v1"
+        },
+        {
+          "path": "docs/showcase",
+          "url": "https://github.com/dcc-mcp/dcc-cua/tree/06bbc21dae28fc13018c87d86e1ad8ed8378f800/docs/showcase"
+        }
+      ]
+    },
+    {
+      "title": "Website design-board gaps",
+      "status": "reference-only",
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "reason": "The public index names four stellar-gate modeling boards but the four PNGs are absent from the pinned Git tree. No images reconstructed or fetched from another location.",
+      "paths": [
+        {
+          "path": "videos/dcc-mcp-hero-particles/dcc-source/reference/README.md",
+          "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/videos/dcc-mcp-hero-particles/dcc-source/reference/README.md",
+          "gitBlob": "581563c5151c270adfb1e83445fd533de936b8ad",
+          "bytes": 1734
+        }
+      ],
+      "matchedPaths": 0
+    },
+    {
+      "title": "Marketplace catalog",
+      "status": "reference-only",
+      "repository": "dcc-mcp/marketplace",
+      "commit": "f6d998c43da1654b7ea264f9d903d529fd0a4b35",
+      "reason": "Catalog entries point to independently owned packages and their rights; this default branch provides no standalone marketplace logo.",
+      "paths": [
+        {
+          "path": "marketplace.json",
+          "url": "https://github.com/dcc-mcp/marketplace/blob/f6d998c43da1654b7ea264f9d903d529fd0a4b35/marketplace.json",
+          "gitBlob": "4a0f68a5d4f8bc6787e292d254240d9485a59c1a",
+          "bytes": 100436
+        },
+        {
+          "path": "NOTICE",
+          "url": "https://github.com/dcc-mcp/marketplace/blob/f6d998c43da1654b7ea264f9d903d529fd0a4b35/NOTICE",
+          "gitBlob": "fc6f748a8d0fab767d4433ff008ad9adc5dda2dd",
+          "bytes": 901
+        }
+      ]
+    }
+  ]
+}
