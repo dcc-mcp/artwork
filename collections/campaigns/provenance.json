@@ -1,0 +1,96 @@
+{
+  "repository": "dcc-mcp/dcc-mcp.github.io",
+  "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+  "files": [
+    {
+      "file": "workflow/README.md",
+      "sourcePath": "docs/public/brand/dcc-mcp-workflow-20260914-v3/README.md",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-workflow-20260914-v3/README.md",
+      "gitBlob": "399e30c658e31f7121c56f5dff5acd3c5bcf4e44",
+      "sha256": "12f1d4a2d8d785ae685ef548d4921e7a5a4b94cde19e4a41ebb1e659a5e9b166",
+      "bytes": 2861,
+      "terms": "See workflow/README.md: CC BY-SA 4.0 for the five interface illustrations; marks reserved."
+    },
+    {
+      "file": "workflow/blender-after.png",
+      "sourcePath": "docs/public/brand/dcc-mcp-workflow-20260914-v3/blender-after.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-workflow-20260914-v3/blender-after.png",
+      "gitBlob": "15b07dbd7d60572fc4c2dfdbd3e034ae64cd73e6",
+      "sha256": "f60e7e74ea29e265cd3fb1f41db0f03ea0fecf8ff2a6f8197aa4c376fc16fd53",
+      "bytes": 1773406,
+      "terms": "See workflow/README.md: CC BY-SA 4.0 for the five interface illustrations; marks reserved."
+    },
+    {
+      "file": "workflow/blender-batch.png",
+      "sourcePath": "docs/public/brand/dcc-mcp-workflow-20260914-v3/blender-batch.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-workflow-20260914-v3/blender-batch.png",
+      "gitBlob": "cbd3d7558dd12bc32fe28e37b072fc7a470b2c44",
+      "sha256": "1ce276ffab4e90a5a1d508232df044da33d370bbad2869bd2cd2f5c763c06827",
+      "bytes": 2016518,
+      "terms": "See workflow/README.md: CC BY-SA 4.0 for the five interface illustrations; marks reserved."
+    },
+    {
+      "file": "workflow/blender-before.png",
+      "sourcePath": "docs/public/brand/dcc-mcp-workflow-20260914-v3/blender-before.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-workflow-20260914-v3/blender-before.png",
+      "gitBlob": "6bd3f645c202900c2b295f1ebfcfab6df18f730e",
+      "sha256": "bba2d20ecaeb717664f8968cf8d68a92edd6caa2f8d91e8049e96a2a48750921",
+      "bytes": 1374929,
+      "terms": "See workflow/README.md: CC BY-SA 4.0 for the five interface illustrations; marks reserved."
+    },
+    {
+      "file": "workflow/blender-nodes.png",
+      "sourcePath": "docs/public/brand/dcc-mcp-workflow-20260914-v3/blender-nodes.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-workflow-20260914-v3/blender-nodes.png",
+      "gitBlob": "54ab0ecf15b511f47eff56431acedd878d53b9b6",
+      "sha256": "8605b711e489f9e4cf94b02ff4e836a8506c5d03f707640855827e32116e4cd9",
+      "bytes": 1610417,
+      "terms": "See workflow/README.md: CC BY-SA 4.0 for the five interface illustrations; marks reserved."
+    },
+    {
+      "file": "workflow/imagegen-provenance.json",
+      "sourcePath": "docs/public/brand/dcc-mcp-workflow-20260914-v3/imagegen-provenance.json",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-workflow-20260914-v3/imagegen-provenance.json",
+      "gitBlob": "e8103002e1dac2bdd9b15e5310e9c904c5defadb",
+      "sha256": "9575d8773f85fc2bce67f7e79a47d439830535684da894b15ec596905abd78cb",
+      "bytes": 13136,
+      "terms": "See workflow/README.md: CC BY-SA 4.0 for the five interface illustrations; marks reserved."
+    },
+    {
+      "file": "workflow/kdenlive-edit.png",
+      "sourcePath": "docs/public/brand/dcc-mcp-workflow-20260914-v3/kdenlive-edit.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-workflow-20260914-v3/kdenlive-edit.png",
+      "gitBlob": "72cf3aebef8239470b42a0f1665978ca0e706f12",
+      "sha256": "c62c33089b8ce99143e2e21f193affd124c93636c62e538c142b6771f0f03560",
+      "bytes": 1627554,
+      "terms": "See workflow/README.md: CC BY-SA 4.0 for the five interface illustrations; marks reserved."
+    },
+    {
+      "file": "explorer/character-lookdev-v3-source.png",
+      "sourcePath": "docs/public/brand/character-lookdev-v3-source.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/character-lookdev-v3-source.png",
+      "gitBlob": "d783db6c80194860b661e542a288a6ac2ff0b2dc",
+      "sha256": "70f9654e00093b64cf3a799e616992c8441c3dd03fff7cec6053f703b9f4d4e2",
+      "bytes": 2335563,
+      "terms": "See explorer/UPSTREAM-LICENSE.txt and the website brand notes."
+    },
+    {
+      "file": "explorer/character-lookdev-v3.webp",
+      "sourcePath": "docs/public/showcase-media/character-lookdev-v3.webp",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/showcase-media/character-lookdev-v3.webp",
+      "gitBlob": "22a02de1dcfb80afc596e3ed64dc5f7b26a0be4d",
+      "sha256": "e834d36cd6ed4ffbd93fee11dc9d051a3407e9bf2ba6d551aee57cbf5d0b81cf",
+      "bytes": 199956,
+      "terms": "See explorer/UPSTREAM-LICENSE.txt and the website brand notes."
+    },
+    {
+      "file": "explorer/UPSTREAM-LICENSE.txt",
+      "sourcePath": "LICENSE",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/LICENSE",
+      "gitBlob": "dfbdab37d9ec0a29e374c4b893887c7f2631232a",
+      "sha256": "996ccdd37e61acff5617165b3b209bf9f6b5ff8736c9af6b9fe5d13ef4eb215e",
+      "bytes": 1065,
+      "terms": "See explorer/UPSTREAM-LICENSE.txt and the website brand notes."
+    }
+  ]
+}

@@ -2,11 +2,14 @@
 
 **Public design archive of the [DCC-MCP organization](https://github.com/dcc-mcp).** The role-mark snapshot is `0.1.0-rc.1`, not a stable product release. The original Mitre and Return studies are retained. Their Server and Client adaptations below are proposals, not approved replacements for the channel avatar or the horizontal DCC-MCP lockup.
 
+**[Browse all design collections](collections/README.md)** · [Persona Lab and Foldbook](collections/personas/README.md) · [Design history](history/README.md) · [Palette](palette.json)
+
 ![Server and Client role proof](proofs/role-pair.png)
 
 | Need | Start here |
 | --- | --- |
 | Edit the role geometry | [Server: Mitre / Socket](marks/server.svg) · [Client: Return / Sweep](marks/client.svg) |
+| Browse cross-platform and character designs | [Collection index](collections/README.md) · [Persona Lab](collections/personas/) · [Website Agent Crew](collections/agent-crew/) · [Product press kits](collections/identity-kits/) |
 | Find the parent artwork and reasons for each iteration | [Design history](history/README.md) · [unaltered Mitre](history/05-folds/mitre.svg) · [unaltered Return](history/05-folds/return.svg) |
 | Use SVGs, avatars, icons, QR badges or one-ink artwork | [Usage guide](USAGE.md) |
 | Consume colors or find a role programmatically | [sRGB tokens](palette.json) · [role catalog](catalog.json) |

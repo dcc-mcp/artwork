@@ -1,0 +1,1486 @@
+{
+  "collection": "Named repository lockups, sources and historical revisions",
+  "verified_master_references": [
+    {
+      "theme": "dark",
+      "repository": "dcc-mcp/dcc-mcp-powerpoint",
+      "commit": "1ce200618777d3e93a51c4da7a5393e969a3bffc",
+      "source_path": "src/dcc_mcp_powerpoint/brand/assets/dcc-mcp-logo-dark.png",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-powerpoint/blob/1ce200618777d3e93a51c4da7a5393e969a3bffc/src/dcc_mcp_powerpoint/brand/assets/dcc-mcp-logo-dark.png",
+      "sha256": "dae57b6884f0d454dbf520cbfe8cdef03fd5b2c699dfdb471cdae2848f482b8a"
+    },
+    {
+      "theme": "light",
+      "repository": "dcc-mcp/dcc-mcp-powerpoint",
+      "commit": "1ce200618777d3e93a51c4da7a5393e969a3bffc",
+      "source_path": "src/dcc_mcp_powerpoint/brand/assets/dcc-mcp-logo-light.png",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-powerpoint/blob/1ce200618777d3e93a51c4da7a5393e969a3bffc/src/dcc_mcp_powerpoint/brand/assets/dcc-mcp-logo-light.png",
+      "sha256": "39e219475143e9a5077f966eab788091b6a258c8020c8aba4a9d736766047ec0"
+    }
+  ],
+  "assets": [
+    {
+      "repository": "dcc-mcp/dcc-mcp-krita",
+      "commit": "fc7aeac768c5aff17c7c553a83449e7c962800c9",
+      "source_path": "docs/images/dcc-mcp-krita.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-krita/blob/fc7aeac768c5aff17c7c553a83449e7c962800c9/docs/images/dcc-mcp-krita.svg",
+      "git_blob": "093101dedd230c3703cf4dd646c92f6dca23ca74",
+      "bytes": 204566,
+      "at_head": false,
+      "sha256": "cca46c2b8d2ff17d51d7228d8f2ed7ebdf4a7606df092b56d636f9b3f5fa5142",
+      "local_path": "history/dcc-mcp-krita/fc7aeac768c5/dcc-mcp-krita.svg",
+      "role": "historical pre-host-icon lockup",
+      "rights_basis": "Earlier published project-only master and a referential product name, before the host icon was added.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-mcp-krita/blob/fc7aeac768c5aff17c7c553a83449e7c962800c9/README.md",
+      "notice_paths": [
+        "notices/dcc-mcp-krita/fc7aeac768c5/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-material-maker",
+      "commit": "eb67a9536f171832535b2b10b906782362c919c3",
+      "source_path": "docs/images/dcc-mcp-material-maker.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-material-maker/blob/eb67a9536f171832535b2b10b906782362c919c3/docs/images/dcc-mcp-material-maker.svg",
+      "git_blob": "d85b8d972981a23cf622cdc1a73e52144fcd38d2",
+      "bytes": 204584,
+      "at_head": false,
+      "sha256": "fc68035a82189cc48a31545a79572efe5bbe473aa8ded994e515972d8e8cef27",
+      "local_path": "history/dcc-mcp-material-maker/eb67a9536f17/dcc-mcp-material-maker.svg",
+      "role": "historical pre-host-icon lockup",
+      "rights_basis": "Earlier published project-only master and a referential product name, before the host icon was added.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-mcp-material-maker/blob/eb67a9536f171832535b2b10b906782362c919c3/README.md",
+      "notice_paths": [
+        "notices/dcc-mcp-material-maker/eb67a9536f17/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-tiled",
+      "commit": "fc4cb6b5cf82b19e700f5294d41c92328f52ee17",
+      "source_path": "docs/images/dcc-mcp-tiled.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-tiled/blob/fc4cb6b5cf82b19e700f5294d41c92328f52ee17/docs/images/dcc-mcp-tiled.svg",
+      "git_blob": "e201a9c09410ee1f4aacb447dc3e5562c329e959",
+      "bytes": 204566,
+      "at_head": false,
+      "sha256": "b6b05350c79076ef77745324f7db814aee90ab632f530dcf00eae31cf8dab483",
+      "local_path": "history/dcc-mcp-tiled/fc4cb6b5cf82/dcc-mcp-tiled.svg",
+      "role": "historical pre-host-icon lockup",
+      "rights_basis": "Earlier published project-only master and a referential product name, before the host icon was added.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-mcp-tiled/blob/fc4cb6b5cf82b19e700f5294d41c92328f52ee17/README.md",
+      "notice_paths": [
+        "notices/dcc-mcp-tiled/fc4cb6b5cf82/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-ai-hunyuan3d",
+      "commit": "a64c65816278e951ffe70694ef3d6a90b51180b8",
+      "source_path": "docs/assets/dcc-ai-hunyuan3d.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-ai-hunyuan3d/blob/a64c65816278e951ffe70694ef3d6a90b51180b8/docs/assets/dcc-ai-hunyuan3d.svg",
+      "git_blob": "92d0216fe01e635fde5c7226a1c6f4ba64986a69",
+      "bytes": 204550,
+      "at_head": true,
+      "sha256": "fb653c56591ef36dc309da31b32676e0984d04356cfab62b60a29aa358bab4d9",
+      "local_path": "packages/dcc-ai-hunyuan3d/dcc-ai-hunyuan3d.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-ai-hunyuan3d/blob/a64c65816278e951ffe70694ef3d6a90b51180b8/README.md",
+      "notice_paths": [
+        "notices/dcc-ai-hunyuan3d/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-ai-openai-image",
+      "commit": "ee8d9f823d67b4ba0eeba4af86ceb411c9440b92",
+      "source_path": "docs/assets/dcc-ai-openai-image.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-ai-openai-image/blob/ee8d9f823d67b4ba0eeba4af86ceb411c9440b92/docs/assets/dcc-ai-openai-image.svg",
+      "git_blob": "7a78d3ec90e2b38300766f17ad78bf41db0857e6",
+      "bytes": 204556,
+      "at_head": true,
+      "sha256": "edd11096069f85c2e486d951d81f914dffe3149410508f0628c75353bbb05215",
+      "local_path": "packages/dcc-ai-openai-image/dcc-ai-openai-image.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-ai-openai-image/blob/ee8d9f823d67b4ba0eeba4af86ceb411c9440b92/README.md",
+      "notice_paths": [
+        "notices/dcc-ai-openai-image/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-ai-tripo3d",
+      "commit": "d9da9ae88450f85222fed5cf900c8b721f47d297",
+      "source_path": "docs/assets/dcc-ai-tripo3d.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-ai-tripo3d/blob/d9da9ae88450f85222fed5cf900c8b721f47d297/docs/assets/dcc-ai-tripo3d.svg",
+      "git_blob": "4b540d22589be8e8faa8e3098dd4361d80a7d8c5",
+      "bytes": 204546,
+      "at_head": true,
+      "sha256": "c381bfa0a4a9ee1fbf81fa85ca105a311790d454bc1e1a3d6bebe9c7e446f385",
+      "local_path": "packages/dcc-ai-tripo3d/dcc-ai-tripo3d.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-ai-tripo3d/blob/d9da9ae88450f85222fed5cf900c8b721f47d297/README.md",
+      "notice_paths": [
+        "notices/dcc-ai-tripo3d/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-asset-ambientcg",
+      "commit": "f31a68af20b097ef0d10059019102014cf0ef2c2",
+      "source_path": "docs/assets/dcc-asset-ambientcg.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-ambientcg/blob/f31a68af20b097ef0d10059019102014cf0ef2c2/docs/assets/dcc-asset-ambientcg.svg",
+      "git_blob": "95a6e557f9a2cb4b65e615f21356bf8002991be7",
+      "bytes": 204565,
+      "at_head": true,
+      "sha256": "aa42cad379c9d299a72bfbccd0cc39a9ad980ca2f64d3805e24b616897b8aba5",
+      "local_path": "packages/dcc-asset-ambientcg/dcc-asset-ambientcg.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-asset-ambientcg/blob/f31a68af20b097ef0d10059019102014cf0ef2c2/README.md",
+      "notice_paths": [
+        "notices/dcc-asset-ambientcg/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-asset-free-media",
+      "commit": "87490dff0fe839abdf5ab45a5313367ac65dda53",
+      "source_path": "docs/assets/dcc-asset-free-media.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-free-media/blob/87490dff0fe839abdf5ab45a5313367ac65dda53/docs/assets/dcc-asset-free-media.svg",
+      "git_blob": "e4dfa9e8690c78e86af840caa5b4c7ff2e43aada",
+      "bytes": 204567,
+      "at_head": true,
+      "sha256": "9171573f91bf14e16d3c9a066287727e1440252f9a710dae89241f68dac953a4",
+      "local_path": "packages/dcc-asset-free-media/dcc-asset-free-media.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-asset-free-media/blob/87490dff0fe839abdf5ab45a5313367ac65dda53/README.md",
+      "notice_paths": [
+        "notices/dcc-asset-free-media/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-asset-geospatial",
+      "commit": "5d03697efd5cb19f65b99c1b7f1c080c67de5765",
+      "source_path": "docs/assets/dcc-asset-geospatial.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-geospatial/blob/5d03697efd5cb19f65b99c1b7f1c080c67de5765/docs/assets/dcc-asset-geospatial.svg",
+      "git_blob": "48306bdc939eba8345e6747473c0891a39761d61",
+      "bytes": 204567,
+      "at_head": true,
+      "sha256": "8c7cde7ad16b07ba4bcdbd1cd5025dc1ba384b4d2525be2856399184454eadf6",
+      "local_path": "packages/dcc-asset-geospatial/dcc-asset-geospatial.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-asset-geospatial/blob/5d03697efd5cb19f65b99c1b7f1c080c67de5765/README.md",
+      "notice_paths": [
+        "notices/dcc-asset-geospatial/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-asset-gltf-sample-assets",
+      "commit": "5d4b6d8f0aec8b2bf030adc16ce5017c8081b972",
+      "source_path": "docs/assets/dcc-asset-gltf-sample-assets.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-gltf-sample-assets/blob/5d4b6d8f0aec8b2bf030adc16ce5017c8081b972/docs/assets/dcc-asset-gltf-sample-assets.svg",
+      "git_blob": "cc5cd81f97da658578b190f9cfc8d32a54621090",
+      "bytes": 204568,
+      "at_head": true,
+      "sha256": "33e79748f4d0dbb29ee326b26f3507504ebaba6d9dcc338a3b6b65f9ce690958",
+      "local_path": "packages/dcc-asset-gltf-sample-assets/dcc-asset-gltf-sample-assets.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-asset-gltf-sample-assets/blob/5d4b6d8f0aec8b2bf030adc16ce5017c8081b972/README.md",
+      "notice_paths": [
+        "notices/dcc-asset-gltf-sample-assets/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-asset-godot-store",
+      "commit": "2ecde453f731bb488226295c1c7120803c29d6d8",
+      "source_path": "docs/assets/dcc-asset-godot-store.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-godot-store/blob/2ecde453f731bb488226295c1c7120803c29d6d8/docs/assets/dcc-asset-godot-store.svg",
+      "git_blob": "6c2de9fb8672b9d1a8601dedb70c3ef84b32c56a",
+      "bytes": 204567,
+      "at_head": true,
+      "sha256": "8a06c54c18839efc3340bb1a3410f1624648cfcef5584689a5e8b224c2d71f30",
+      "local_path": "packages/dcc-asset-godot-store/dcc-asset-godot-store.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-asset-godot-store/blob/2ecde453f731bb488226295c1c7120803c29d6d8/README.md",
+      "notice_paths": [
+        "notices/dcc-asset-godot-store/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-asset-google-scanned-objects",
+      "commit": "5a7feb43b721dcdc0913992160415cca74cd7a2b",
+      "source_path": "docs/assets/dcc-asset-google-scanned-objects.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-google-scanned-objects/blob/5a7feb43b721dcdc0913992160415cca74cd7a2b/docs/assets/dcc-asset-google-scanned-objects.svg",
+      "git_blob": "b5c4c3395af2664dfbd917b66927ccca2fdfdf72",
+      "bytes": 204577,
+      "at_head": true,
+      "sha256": "0f7ef701974076bcdcebcadec7ce25da9a3989adb11a995e057543a123d32832",
+      "local_path": "packages/dcc-asset-google-scanned-objects/dcc-asset-google-scanned-objects.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-asset-google-scanned-objects/blob/5a7feb43b721dcdc0913992160415cca74cd7a2b/README.md",
+      "notice_paths": [
+        "notices/dcc-asset-google-scanned-objects/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-asset-kenney",
+      "commit": "45f84a1a7b039bfdfff77c9be7a0da31276d8c47",
+      "source_path": "docs/assets/dcc-asset-kenney.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-kenney/blob/45f84a1a7b039bfdfff77c9be7a0da31276d8c47/docs/assets/dcc-asset-kenney.svg",
+      "git_blob": "b38d839b718642196a8457e1be301a37b40ab547",
+      "bytes": 204558,
+      "at_head": true,
+      "sha256": "52751d814d780bf2e36bdea13e766c7284980152005d5411c3b91c596336a309",
+      "local_path": "packages/dcc-asset-kenney/dcc-asset-kenney.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-asset-kenney/blob/45f84a1a7b039bfdfff77c9be7a0da31276d8c47/README.md",
+      "notice_paths": [
+        "notices/dcc-asset-kenney/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-asset-nasa3d",
+      "commit": "64273671d5002d4a31126ca6d56d277da76dc509",
+      "source_path": "docs/assets/dcc-asset-nasa3d.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-nasa3d/blob/64273671d5002d4a31126ca6d56d277da76dc509/docs/assets/dcc-asset-nasa3d.svg",
+      "git_blob": "b4c0a01778f3eeb98d58e3e2aa70f82d5086ddba",
+      "bytes": 204558,
+      "at_head": true,
+      "sha256": "a4bea8822c121dc298e782cfb5f275065d82e6d69c13790842f750a10c74005a",
+      "local_path": "packages/dcc-asset-nasa3d/dcc-asset-nasa3d.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-asset-nasa3d/blob/64273671d5002d4a31126ca6d56d277da76dc509/README.md",
+      "notice_paths": [
+        "notices/dcc-asset-nasa3d/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-asset-objaverse",
+      "commit": "ce00e08b3ec4ce174f5b6e944e521a32c3365303",
+      "source_path": "docs/assets/dcc-asset-objaverse.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-objaverse/blob/ce00e08b3ec4ce174f5b6e944e521a32c3365303/docs/assets/dcc-asset-objaverse.svg",
+      "git_blob": "3cc21a5c9af89f35e6bd6b6547e649be5eb3a76b",
+      "bytes": 204565,
+      "at_head": true,
+      "sha256": "a599d700006843e1f5bf031345ee45f20ef3a52c02abd632d035edf19386020b",
+      "local_path": "packages/dcc-asset-objaverse/dcc-asset-objaverse.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-asset-objaverse/blob/ce00e08b3ec4ce174f5b6e944e521a32c3365303/README.md",
+      "notice_paths": [
+        "notices/dcc-asset-objaverse/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-asset-polyhaven",
+      "commit": "33e0f471041c370a5659a9091904dbc12d100914",
+      "source_path": "docs/assets/dcc-asset-polyhaven.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-polyhaven/blob/33e0f471041c370a5659a9091904dbc12d100914/docs/assets/dcc-asset-polyhaven.svg",
+      "git_blob": "ac6e075fc02fd39a38432c3929d498b5720072e2",
+      "bytes": 204565,
+      "at_head": true,
+      "sha256": "d1d3dde7933a28b04f62d5e7eca86e88702ff1136cc599ffc8b7c716cb7b9468",
+      "local_path": "packages/dcc-asset-polyhaven/dcc-asset-polyhaven.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-asset-polyhaven/blob/33e0f471041c370a5659a9091904dbc12d100914/README.md",
+      "notice_paths": [
+        "notices/dcc-asset-polyhaven/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-asset-quaternius",
+      "commit": "963c7dbdff18a654aebde174855686a887b5721e",
+      "source_path": "docs/assets/dcc-asset-quaternius.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-quaternius/blob/963c7dbdff18a654aebde174855686a887b5721e/docs/assets/dcc-asset-quaternius.svg",
+      "git_blob": "6f3f5524d1087e746668f4eea9950e61400ce2d4",
+      "bytes": 204567,
+      "at_head": true,
+      "sha256": "730894bb96beef1800409087495a9ecf1dc09ccabf1746543a1f0f69741084fa",
+      "local_path": "packages/dcc-asset-quaternius/dcc-asset-quaternius.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-asset-quaternius/blob/963c7dbdff18a654aebde174855686a887b5721e/README.md",
+      "notice_paths": [
+        "notices/dcc-asset-quaternius/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-asset-sketchfab",
+      "commit": "93bc3f16e2b7c6746b8573d362dffc82ec42816e",
+      "source_path": "docs/assets/dcc-asset-sketchfab.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-sketchfab/blob/93bc3f16e2b7c6746b8573d362dffc82ec42816e/docs/assets/dcc-asset-sketchfab.svg",
+      "git_blob": "6a7e1a434a20de7fb82db8d4bd941c28a07c7a20",
+      "bytes": 204565,
+      "at_head": true,
+      "sha256": "23385ae599ef375d30952700e4b7746c1476f7dbacebf2c302bf36ef96d95182",
+      "local_path": "packages/dcc-asset-sketchfab/dcc-asset-sketchfab.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-asset-sketchfab/blob/93bc3f16e2b7c6746b8573d362dffc82ec42816e/README.md",
+      "notice_paths": [
+        "notices/dcc-asset-sketchfab/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-asset-smithsonian3d",
+      "commit": "bccc08a373103c766697c3e827ee36812e0bcd34",
+      "source_path": "docs/assets/dcc-asset-smithsonian3d.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-smithsonian3d/blob/bccc08a373103c766697c3e827ee36812e0bcd34/docs/assets/dcc-asset-smithsonian3d.svg",
+      "git_blob": "41ce5d863074508474d35fe3704a887efa94b513",
+      "bytes": 204572,
+      "at_head": true,
+      "sha256": "d62d7b503d8b007c53c8c5707d80efdda20265451087654a3de07ab0444374e4",
+      "local_path": "packages/dcc-asset-smithsonian3d/dcc-asset-smithsonian3d.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-asset-smithsonian3d/blob/bccc08a373103c766697c3e827ee36812e0bcd34/README.md",
+      "notice_paths": [
+        "notices/dcc-asset-smithsonian3d/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-materialx",
+      "commit": "a2c458f40a293d15986b145b931df39dd65d907d",
+      "source_path": "docs/assets/dcc-materialx.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-materialx/blob/a2c458f40a293d15986b145b931df39dd65d907d/docs/assets/dcc-materialx.svg",
+      "git_blob": "da8644bba84da51f3b1b6cf2085dc7708c4cd706",
+      "bytes": 204550,
+      "at_head": true,
+      "sha256": "c870b8a61f923304a017745eb921c332fc2cb34fd4a653b8be0f0b53ba29bf0e",
+      "local_path": "packages/dcc-materialx/dcc-materialx.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-materialx/blob/a2c458f40a293d15986b145b931df39dd65d907d/README.md",
+      "notice_paths": [
+        "notices/dcc-materialx/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-cache-inspector",
+      "commit": "d21d0e6f977b9f1f53add90e61430bd4407e49fa",
+      "source_path": "docs/assets/dcc-mcp-cache-inspector-dark.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-cache-inspector/blob/d21d0e6f977b9f1f53add90e61430bd4407e49fa/docs/assets/dcc-mcp-cache-inspector-dark.svg",
+      "git_blob": "b70bb7af5d72609b1446c76f901a091dab7e3611",
+      "bytes": 193577,
+      "at_head": true,
+      "sha256": "73b54b691b80f8205c4b846138839a6be1b5d721bdf2641f5c4b12c627a8824f",
+      "local_path": "packages/dcc-mcp-cache-inspector/dcc-mcp-cache-inspector-dark.svg",
+      "role": "capability motif lockup",
+      "rights_basis": "DCC-MCP master and abstract project-owned cache-inspection motif.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-mcp-cache-inspector/blob/d21d0e6f977b9f1f53add90e61430bd4407e49fa/README.md",
+      "notice_paths": [
+        "notices/dcc-mcp-cache-inspector/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-cache-inspector",
+      "commit": "d21d0e6f977b9f1f53add90e61430bd4407e49fa",
+      "source_path": "docs/assets/dcc-mcp-cache-inspector.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-cache-inspector/blob/d21d0e6f977b9f1f53add90e61430bd4407e49fa/docs/assets/dcc-mcp-cache-inspector.svg",
+      "git_blob": "a7fbb92a174359fca6c066b53268eb3fb652bf5d",
+      "bytes": 205817,
+      "at_head": true,
+      "sha256": "66412ef6e9b6c7b944f320d30dbf040d203c7c08ce25a37b127794fb45001380",
+      "local_path": "packages/dcc-mcp-cache-inspector/dcc-mcp-cache-inspector.svg",
+      "role": "capability motif lockup",
+      "rights_basis": "DCC-MCP master and abstract project-owned cache-inspection motif.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-mcp-cache-inspector/blob/d21d0e6f977b9f1f53add90e61430bd4407e49fa/README.md",
+      "notice_paths": [
+        "notices/dcc-mcp-cache-inspector/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-maya",
+      "commit": "cd26d6d1b6e855a6fd24e3ed6872de629307a7ce",
+      "source_path": "docs/public/logo.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-maya/blob/cd26d6d1b6e855a6fd24e3ed6872de629307a7ce/docs/public/logo.svg",
+      "git_blob": "c1e69382fb2b8719b7cb41803ec71cea602072f4",
+      "bytes": 903,
+      "at_head": true,
+      "sha256": "a921b72f99f507b099d0addfa0005b773b90fa536217d16fd38d17b934485553",
+      "local_path": "packages/dcc-mcp-maya/docs-mark.svg",
+      "role": "documentation icon",
+      "rights_basis": "A hand-drawn letter M and abstract connector nodes in plain SVG. Its own published documentation explicitly selects it as the site logo and favicon; it is not the Maya product glyph.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-mcp-maya/blob/cd26d6d1b6e855a6fd24e3ed6872de629307a7ce/docs/.vitepress/config.ts",
+      "notice_paths": [
+        "notices/dcc-mcp-maya/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-touchdesigner",
+      "commit": "55e41b4083266ff74ac00743a8e1daf55ea1e1f5",
+      "source_path": "docs/assets/dcc-mcp-touchdesigner.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-touchdesigner/blob/55e41b4083266ff74ac00743a8e1daf55ea1e1f5/docs/assets/dcc-mcp-touchdesigner.svg",
+      "git_blob": "fb8f70c1a6cef25426701dfa406a799ce2468a4b",
+      "bytes": 206110,
+      "at_head": true,
+      "sha256": "d281572f6bc68155e40dcd250287340043786228c50bc772a085232763f3e396",
+      "local_path": "packages/dcc-mcp-touchdesigner/dcc-mcp-touchdesigner.svg",
+      "role": "referential adapter lockup",
+      "rights_basis": "DCC-MCP master, original operator-network motif and subordinate plain-text reference. No Derivative program icon.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-mcp-touchdesigner/blob/55e41b4083266ff74ac00743a8e1daf55ea1e1f5/README.md",
+      "notice_paths": [],
+      "policy_url": "https://derivative.ca/brand-guidelines-and-assets",
+      "license_note": "No root license file at this commit. The original is archived under owner authorization, with no new license or downstream trademark grant."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-unreal",
+      "commit": "699c7d84641528539065f6de14a592bb463e6727",
+      "source_path": "docs/assets/dcc-mcp-unreal-plugin-icon-source.png",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-unreal/blob/699c7d84641528539065f6de14a592bb463e6727/docs/assets/dcc-mcp-unreal-plugin-icon-source.png",
+      "git_blob": "441edee4c1d2bd797dd91e45e156112474e02e43",
+      "bytes": 971761,
+      "at_head": true,
+      "sha256": "0aa2cb6a60331c4e29ba39b05bd119c03c5b59ab522f17112f231ff20414d816",
+      "local_path": "packages/dcc-mcp-unreal/dcc-mcp-unreal-plugin-icon-source.png",
+      "role": "published plugin icon source raster",
+      "rights_basis": "The source record identifies the original project protocol motif and expressly excludes Epic marks. Its unaltered PNG retains standard signed media provenance (asset identifiers, public service certificates and an inert credential icon), not credentials for accessing a service.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-mcp-unreal/blob/699c7d84641528539065f6de14a592bb463e6727/docs/assets/UNREAL_PLUGIN_ICON_SOURCES.md",
+      "notice_paths": [
+        "notices/dcc-mcp-unreal/LICENSE",
+        "notices/dcc-mcp-unreal/NOTICE",
+        "notices/dcc-mcp-unreal/TRADEMARKS.md"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-unreal",
+      "commit": "699c7d84641528539065f6de14a592bb463e6727",
+      "source_path": "unreal/plugin/Resources/Icon128.png",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-unreal/blob/699c7d84641528539065f6de14a592bb463e6727/unreal/plugin/Resources/Icon128.png",
+      "git_blob": "d01f10d6ec5fd4963fb4883de8d9c2660b21f9e1",
+      "bytes": 18915,
+      "at_head": true,
+      "sha256": "9dbf2205285bcd1320746a2c1e100592c21fe3af18997e8cf3999475ec1a4a3a",
+      "local_path": "packages/dcc-mcp-unreal/Icon128.png",
+      "role": "plugin icon",
+      "rights_basis": "Project-owned protocol geometry. The source record explicitly excludes the Epic circle-U.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-mcp-unreal/blob/699c7d84641528539065f6de14a592bb463e6727/docs/assets/UNREAL_PLUGIN_ICON_SOURCES.md",
+      "notice_paths": [
+        "notices/dcc-mcp-unreal/LICENSE",
+        "notices/dcc-mcp-unreal/NOTICE",
+        "notices/dcc-mcp-unreal/TRADEMARKS.md"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-wwise",
+      "commit": "8624611adbc28fa23a8145c2f9173e3e5454564b",
+      "source_path": "docs/assets/dcc-mcp-wwise-dark.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-wwise/blob/8624611adbc28fa23a8145c2f9173e3e5454564b/docs/assets/dcc-mcp-wwise-dark.svg",
+      "git_blob": "4d4770b34b64cafd0cc5c9423483ecb55736c7e5",
+      "bytes": 193491,
+      "at_head": true,
+      "sha256": "1058a83ef6a8e290fdecc11b1e3d5c8579e0f308a7ddcf55949fb0e5199266d5",
+      "local_path": "packages/dcc-mcp-wwise/dcc-mcp-wwise-dark.svg",
+      "role": "waveform adapter lockup",
+      "rights_basis": "Only the project master is embedded. The remaining elements are a project-drawn waveform, play symbol, footer, and plain WWISE name; no Audiokinetic graphic is embedded.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-mcp-wwise/blob/8624611adbc28fa23a8145c2f9173e3e5454564b/README.md",
+      "notice_paths": [
+        "notices/dcc-mcp-wwise/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-wwise",
+      "commit": "8624611adbc28fa23a8145c2f9173e3e5454564b",
+      "source_path": "docs/assets/dcc-mcp-wwise.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-wwise/blob/8624611adbc28fa23a8145c2f9173e3e5454564b/docs/assets/dcc-mcp-wwise.svg",
+      "git_blob": "8f8aff20fc96d4e4e355c16e50128f0427986633",
+      "bytes": 205731,
+      "at_head": true,
+      "sha256": "b002020a60c33296917a91cdb60d6d7b4b30edef050eee2964edab531ef7d584",
+      "local_path": "packages/dcc-mcp-wwise/dcc-mcp-wwise.svg",
+      "role": "waveform adapter lockup",
+      "rights_basis": "Only the project master is embedded. The remaining elements are a project-drawn waveform, play symbol, footer, and plain WWISE name; no Audiokinetic graphic is embedded.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-mcp-wwise/blob/8624611adbc28fa23a8145c2f9173e3e5454564b/README.md",
+      "notice_paths": [
+        "notices/dcc-mcp-wwise/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-texture-pipeline",
+      "commit": "ab6147f750d1cf96ff6a31a80e2b3b3d9394d0d8",
+      "source_path": "docs/assets/dcc-texture-pipeline.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-texture-pipeline/blob/ab6147f750d1cf96ff6a31a80e2b3b3d9394d0d8/docs/assets/dcc-texture-pipeline.svg",
+      "git_blob": "b0dbbc4d0a1fb8e1ae2dbf9bb2c716aa30be6832",
+      "bytes": 204565,
+      "at_head": true,
+      "sha256": "9fa2293575f92dbe0d5737c5bf85be02c8ba23f04fedddcfe0637751fc35a8bf",
+      "local_path": "packages/dcc-texture-pipeline/dcc-texture-pipeline.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-texture-pipeline/blob/ab6147f750d1cf96ff6a31a80e2b3b3d9394d0d8/README.md",
+      "notice_paths": [
+        "notices/dcc-texture-pipeline/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-ui-qt-actions",
+      "commit": "027b16393e48ed5c69af620f42f80bf11a15ada2",
+      "source_path": "docs/assets/dcc-ui-qt-actions.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-ui-qt-actions/blob/027b16393e48ed5c69af620f42f80bf11a15ada2/docs/assets/dcc-ui-qt-actions.svg",
+      "git_blob": "ad31eb8c0b2fd8393f2e0fc40b0bb2cadd8d5f9a",
+      "bytes": 204558,
+      "at_head": true,
+      "sha256": "6363c451720b3724513e94d1aed7e5acd89fbbd2ec5d3773d9a5aa7326538584",
+      "local_path": "packages/dcc-ui-qt-actions/dcc-ui-qt-actions.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-ui-qt-actions/blob/027b16393e48ed5c69af620f42f80bf11a15ada2/README.md",
+      "notice_paths": [
+        "notices/dcc-ui-qt-actions/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-ui-qt-inspector",
+      "commit": "37a13bb01210d2db33c2458f1a0b18f606b2763a",
+      "source_path": "docs/assets/dcc-ui-qt-inspector.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-ui-qt-inspector/blob/37a13bb01210d2db33c2458f1a0b18f606b2763a/docs/assets/dcc-ui-qt-inspector.svg",
+      "git_blob": "b5f2ad16ff8d71e4a264177c4a88da789943d1c7",
+      "bytes": 204563,
+      "at_head": true,
+      "sha256": "318ee327644e08b32096aebeeb002087708e835b94d6a3ed5467a9e06e15a079",
+      "local_path": "packages/dcc-ui-qt-inspector/dcc-ui-qt-inspector.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-ui-qt-inspector/blob/37a13bb01210d2db33c2458f1a0b18f606b2763a/README.md",
+      "notice_paths": [
+        "notices/dcc-ui-qt-inspector/LICENSE"
+      ]
+    },
+    {
+      "repository": "dcc-mcp/dcc-ui-workflow-memory",
+      "commit": "bc9e4885257a7247a519a4795563b96c8b411512",
+      "source_path": "docs/assets/dcc-ui-workflow-memory.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-ui-workflow-memory/blob/bc9e4885257a7247a519a4795563b96c8b411512/docs/assets/dcc-ui-workflow-memory.svg",
+      "git_blob": "4274845ab1546bef44196628a2c42411013a2e3f",
+      "bytes": 204568,
+      "at_head": true,
+      "sha256": "d52cb9f83dd1119092f52cf8561ede7709a1ba47658ce39a770c019831226d0b",
+      "local_path": "packages/dcc-ui-workflow-memory/dcc-ui-workflow-memory.svg",
+      "role": "published lockup",
+      "rights_basis": "Project master and plain-text package identification; no separate vendor graphic present.",
+      "evidence_url": "https://github.com/dcc-mcp/dcc-ui-workflow-memory/blob/bc9e4885257a7247a519a4795563b96c8b411512/README.md",
+      "notice_paths": [
+        "notices/dcc-ui-workflow-memory/LICENSE"
+      ]
+    }
+  ],
+  "notices": [
+    {
+      "local_path": "notices/dcc-ai-hunyuan3d/LICENSE",
+      "repository": "dcc-mcp/dcc-ai-hunyuan3d",
+      "commit": "a64c65816278e951ffe70694ef3d6a90b51180b8",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-ai-hunyuan3d/blob/a64c65816278e951ffe70694ef3d6a90b51180b8/LICENSE",
+      "git_blob": "48d3db153ae3a2807a8b8e43dd5573f92c01d244",
+      "bytes": 1065,
+      "sha256": "4f432453f59ab4017efec6d740b47b2383234d8bcbf87ec06c3a7a83276e4c52"
+    },
+    {
+      "local_path": "notices/dcc-ai-openai-image/LICENSE",
+      "repository": "dcc-mcp/dcc-ai-openai-image",
+      "commit": "ee8d9f823d67b4ba0eeba4af86ceb411c9440b92",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-ai-openai-image/blob/ee8d9f823d67b4ba0eeba4af86ceb411c9440b92/LICENSE",
+      "git_blob": "4e770e1a7637caddf107d9e440f8383cc5b30db3",
+      "bytes": 1078,
+      "sha256": "55af291598cd2e8cdadeeb03f8c10dddaa4484c1a0529f18bb69de5ea49e54d8"
+    },
+    {
+      "local_path": "notices/dcc-ai-tripo3d/LICENSE",
+      "repository": "dcc-mcp/dcc-ai-tripo3d",
+      "commit": "d9da9ae88450f85222fed5cf900c8b721f47d297",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-ai-tripo3d/blob/d9da9ae88450f85222fed5cf900c8b721f47d297/LICENSE",
+      "git_blob": "48d3db153ae3a2807a8b8e43dd5573f92c01d244",
+      "bytes": 1065,
+      "sha256": "4f432453f59ab4017efec6d740b47b2383234d8bcbf87ec06c3a7a83276e4c52"
+    },
+    {
+      "local_path": "notices/dcc-asset-ambientcg/LICENSE",
+      "repository": "dcc-mcp/dcc-asset-ambientcg",
+      "commit": "f31a68af20b097ef0d10059019102014cf0ef2c2",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-ambientcg/blob/f31a68af20b097ef0d10059019102014cf0ef2c2/LICENSE",
+      "git_blob": "48d3db153ae3a2807a8b8e43dd5573f92c01d244",
+      "bytes": 1065,
+      "sha256": "4f432453f59ab4017efec6d740b47b2383234d8bcbf87ec06c3a7a83276e4c52"
+    },
+    {
+      "local_path": "notices/dcc-asset-free-media/LICENSE",
+      "repository": "dcc-mcp/dcc-asset-free-media",
+      "commit": "87490dff0fe839abdf5ab45a5313367ac65dda53",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-free-media/blob/87490dff0fe839abdf5ab45a5313367ac65dda53/LICENSE",
+      "git_blob": "48d3db153ae3a2807a8b8e43dd5573f92c01d244",
+      "bytes": 1065,
+      "sha256": "4f432453f59ab4017efec6d740b47b2383234d8bcbf87ec06c3a7a83276e4c52"
+    },
+    {
+      "local_path": "notices/dcc-asset-geospatial/LICENSE",
+      "repository": "dcc-mcp/dcc-asset-geospatial",
+      "commit": "5d03697efd5cb19f65b99c1b7f1c080c67de5765",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-geospatial/blob/5d03697efd5cb19f65b99c1b7f1c080c67de5765/LICENSE",
+      "git_blob": "6e787839d62a637ff7c41fb9c3149fd98976bc88",
+      "bytes": 1077,
+      "sha256": "1e336c929a185ded569ea848b23afff478aaba73452e73a9910b86d9923516ce"
+    },
+    {
+      "local_path": "notices/dcc-asset-gltf-sample-assets/LICENSE",
+      "repository": "dcc-mcp/dcc-asset-gltf-sample-assets",
+      "commit": "5d4b6d8f0aec8b2bf030adc16ce5017c8081b972",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-gltf-sample-assets/blob/5d4b6d8f0aec8b2bf030adc16ce5017c8081b972/LICENSE",
+      "git_blob": "c696c8d99dabb46088c54f437097950a2b0bb273",
+      "bytes": 1064,
+      "sha256": "7de39fb50097c0b8e0a7aa4987fbddce4144c5900c5c28aede4f31af7d499440"
+    },
+    {
+      "local_path": "notices/dcc-asset-godot-store/LICENSE",
+      "repository": "dcc-mcp/dcc-asset-godot-store",
+      "commit": "2ecde453f731bb488226295c1c7120803c29d6d8",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-godot-store/blob/2ecde453f731bb488226295c1c7120803c29d6d8/LICENSE",
+      "git_blob": "6e787839d62a637ff7c41fb9c3149fd98976bc88",
+      "bytes": 1077,
+      "sha256": "1e336c929a185ded569ea848b23afff478aaba73452e73a9910b86d9923516ce"
+    },
+    {
+      "local_path": "notices/dcc-asset-google-scanned-objects/LICENSE",
+      "repository": "dcc-mcp/dcc-asset-google-scanned-objects",
+      "commit": "5a7feb43b721dcdc0913992160415cca74cd7a2b",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-google-scanned-objects/blob/5a7feb43b721dcdc0913992160415cca74cd7a2b/LICENSE",
+      "git_blob": "c696c8d99dabb46088c54f437097950a2b0bb273",
+      "bytes": 1064,
+      "sha256": "7de39fb50097c0b8e0a7aa4987fbddce4144c5900c5c28aede4f31af7d499440"
+    },
+    {
+      "local_path": "notices/dcc-asset-kenney/LICENSE",
+      "repository": "dcc-mcp/dcc-asset-kenney",
+      "commit": "45f84a1a7b039bfdfff77c9be7a0da31276d8c47",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-kenney/blob/45f84a1a7b039bfdfff77c9be7a0da31276d8c47/LICENSE",
+      "git_blob": "48d3db153ae3a2807a8b8e43dd5573f92c01d244",
+      "bytes": 1065,
+      "sha256": "4f432453f59ab4017efec6d740b47b2383234d8bcbf87ec06c3a7a83276e4c52"
+    },
+    {
+      "local_path": "notices/dcc-asset-nasa3d/LICENSE",
+      "repository": "dcc-mcp/dcc-asset-nasa3d",
+      "commit": "64273671d5002d4a31126ca6d56d277da76dc509",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-nasa3d/blob/64273671d5002d4a31126ca6d56d277da76dc509/LICENSE",
+      "git_blob": "48d3db153ae3a2807a8b8e43dd5573f92c01d244",
+      "bytes": 1065,
+      "sha256": "4f432453f59ab4017efec6d740b47b2383234d8bcbf87ec06c3a7a83276e4c52"
+    },
+    {
+      "local_path": "notices/dcc-asset-objaverse/LICENSE",
+      "repository": "dcc-mcp/dcc-asset-objaverse",
+      "commit": "ce00e08b3ec4ce174f5b6e944e521a32c3365303",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-objaverse/blob/ce00e08b3ec4ce174f5b6e944e521a32c3365303/LICENSE",
+      "git_blob": "c696c8d99dabb46088c54f437097950a2b0bb273",
+      "bytes": 1064,
+      "sha256": "7de39fb50097c0b8e0a7aa4987fbddce4144c5900c5c28aede4f31af7d499440"
+    },
+    {
+      "local_path": "notices/dcc-asset-polyhaven/LICENSE",
+      "repository": "dcc-mcp/dcc-asset-polyhaven",
+      "commit": "33e0f471041c370a5659a9091904dbc12d100914",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-polyhaven/blob/33e0f471041c370a5659a9091904dbc12d100914/LICENSE",
+      "git_blob": "48d3db153ae3a2807a8b8e43dd5573f92c01d244",
+      "bytes": 1065,
+      "sha256": "4f432453f59ab4017efec6d740b47b2383234d8bcbf87ec06c3a7a83276e4c52"
+    },
+    {
+      "local_path": "notices/dcc-asset-quaternius/LICENSE",
+      "repository": "dcc-mcp/dcc-asset-quaternius",
+      "commit": "963c7dbdff18a654aebde174855686a887b5721e",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-quaternius/blob/963c7dbdff18a654aebde174855686a887b5721e/LICENSE",
+      "git_blob": "48d3db153ae3a2807a8b8e43dd5573f92c01d244",
+      "bytes": 1065,
+      "sha256": "4f432453f59ab4017efec6d740b47b2383234d8bcbf87ec06c3a7a83276e4c52"
+    },
+    {
+      "local_path": "notices/dcc-asset-sketchfab/LICENSE",
+      "repository": "dcc-mcp/dcc-asset-sketchfab",
+      "commit": "93bc3f16e2b7c6746b8573d362dffc82ec42816e",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-sketchfab/blob/93bc3f16e2b7c6746b8573d362dffc82ec42816e/LICENSE",
+      "git_blob": "c696c8d99dabb46088c54f437097950a2b0bb273",
+      "bytes": 1064,
+      "sha256": "7de39fb50097c0b8e0a7aa4987fbddce4144c5900c5c28aede4f31af7d499440"
+    },
+    {
+      "local_path": "notices/dcc-asset-smithsonian3d/LICENSE",
+      "repository": "dcc-mcp/dcc-asset-smithsonian3d",
+      "commit": "bccc08a373103c766697c3e827ee36812e0bcd34",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-smithsonian3d/blob/bccc08a373103c766697c3e827ee36812e0bcd34/LICENSE",
+      "git_blob": "48d3db153ae3a2807a8b8e43dd5573f92c01d244",
+      "bytes": 1065,
+      "sha256": "4f432453f59ab4017efec6d740b47b2383234d8bcbf87ec06c3a7a83276e4c52"
+    },
+    {
+      "local_path": "notices/dcc-materialx/LICENSE",
+      "repository": "dcc-mcp/dcc-materialx",
+      "commit": "a2c458f40a293d15986b145b931df39dd65d907d",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-materialx/blob/a2c458f40a293d15986b145b931df39dd65d907d/LICENSE",
+      "git_blob": "4e770e1a7637caddf107d9e440f8383cc5b30db3",
+      "bytes": 1078,
+      "sha256": "55af291598cd2e8cdadeeb03f8c10dddaa4484c1a0529f18bb69de5ea49e54d8"
+    },
+    {
+      "local_path": "notices/dcc-mcp-cache-inspector/LICENSE",
+      "repository": "dcc-mcp/dcc-mcp-cache-inspector",
+      "commit": "d21d0e6f977b9f1f53add90e61430bd4407e49fa",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-cache-inspector/blob/d21d0e6f977b9f1f53add90e61430bd4407e49fa/LICENSE",
+      "git_blob": "dfbdab37d9ec0a29e374c4b893887c7f2631232a",
+      "bytes": 1065,
+      "sha256": "996ccdd37e61acff5617165b3b209bf9f6b5ff8736c9af6b9fe5d13ef4eb215e"
+    },
+    {
+      "local_path": "notices/dcc-mcp-krita/fc7aeac768c5/LICENSE",
+      "repository": "dcc-mcp/dcc-mcp-krita",
+      "commit": "fc7aeac768c5aff17c7c553a83449e7c962800c9",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-krita/blob/fc7aeac768c5aff17c7c553a83449e7c962800c9/LICENSE",
+      "git_blob": "f6ae922f0bdd4a56bb4fdf47debea75ff5f1dbbc",
+      "bytes": 1065,
+      "sha256": "93ba6635fa61cab17d5bfe130f02f74d30ae283011773ac21e68594f8c953228"
+    },
+    {
+      "local_path": "notices/dcc-mcp-material-maker/eb67a9536f17/LICENSE",
+      "repository": "dcc-mcp/dcc-mcp-material-maker",
+      "commit": "eb67a9536f171832535b2b10b906782362c919c3",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-material-maker/blob/eb67a9536f171832535b2b10b906782362c919c3/LICENSE",
+      "git_blob": "f6ae922f0bdd4a56bb4fdf47debea75ff5f1dbbc",
+      "bytes": 1065,
+      "sha256": "93ba6635fa61cab17d5bfe130f02f74d30ae283011773ac21e68594f8c953228"
+    },
+    {
+      "local_path": "notices/dcc-mcp-maya/LICENSE",
+      "repository": "dcc-mcp/dcc-mcp-maya",
+      "commit": "cd26d6d1b6e855a6fd24e3ed6872de629307a7ce",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-maya/blob/cd26d6d1b6e855a6fd24e3ed6872de629307a7ce/LICENSE",
+      "git_blob": "8f0f47b8b88a4810ea722046b7297e0be940c032",
+      "bytes": 1060,
+      "sha256": "b497f43f3f2affae408c4926dfcef62b5725e231a2976f2f24ee4aa3f2e152a7"
+    },
+    {
+      "local_path": "notices/dcc-mcp-tiled/fc4cb6b5cf82/LICENSE",
+      "repository": "dcc-mcp/dcc-mcp-tiled",
+      "commit": "fc4cb6b5cf82b19e700f5294d41c92328f52ee17",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-tiled/blob/fc4cb6b5cf82b19e700f5294d41c92328f52ee17/LICENSE",
+      "git_blob": "f6ae922f0bdd4a56bb4fdf47debea75ff5f1dbbc",
+      "bytes": 1065,
+      "sha256": "93ba6635fa61cab17d5bfe130f02f74d30ae283011773ac21e68594f8c953228"
+    },
+    {
+      "local_path": "notices/dcc-mcp-unreal/LICENSE",
+      "repository": "dcc-mcp/dcc-mcp-unreal",
+      "commit": "699c7d84641528539065f6de14a592bb463e6727",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-unreal/blob/699c7d84641528539065f6de14a592bb463e6727/LICENSE",
+      "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "local_path": "notices/dcc-mcp-unreal/NOTICE",
+      "repository": "dcc-mcp/dcc-mcp-unreal",
+      "commit": "699c7d84641528539065f6de14a592bb463e6727",
+      "source_path": "NOTICE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-unreal/blob/699c7d84641528539065f6de14a592bb463e6727/NOTICE",
+      "git_blob": "a372550ae6d1601c483e956b776c25d40718b092",
+      "bytes": 912,
+      "sha256": "9a269434be86e6e353a2ec6559afed966f40d0928153ec537d6c0827e0cdb885"
+    },
+    {
+      "local_path": "notices/dcc-mcp-unreal/TRADEMARKS.md",
+      "repository": "dcc-mcp/dcc-mcp-unreal",
+      "commit": "699c7d84641528539065f6de14a592bb463e6727",
+      "source_path": "TRADEMARKS.md",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-unreal/blob/699c7d84641528539065f6de14a592bb463e6727/TRADEMARKS.md",
+      "git_blob": "7d8874c51faabeb76330a255e6f9b5272660c3f8",
+      "bytes": 599,
+      "sha256": "dbcd014f22f47aade91b205fde41053a711dd36b4b6fa8a7ba5895309c8b5eb7"
+    },
+    {
+      "local_path": "notices/dcc-mcp-wwise/LICENSE",
+      "repository": "dcc-mcp/dcc-mcp-wwise",
+      "commit": "8624611adbc28fa23a8145c2f9173e3e5454564b",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-wwise/blob/8624611adbc28fa23a8145c2f9173e3e5454564b/LICENSE",
+      "git_blob": "f6ae922f0bdd4a56bb4fdf47debea75ff5f1dbbc",
+      "bytes": 1065,
+      "sha256": "93ba6635fa61cab17d5bfe130f02f74d30ae283011773ac21e68594f8c953228"
+    },
+    {
+      "local_path": "notices/dcc-texture-pipeline/LICENSE",
+      "repository": "dcc-mcp/dcc-texture-pipeline",
+      "commit": "ab6147f750d1cf96ff6a31a80e2b3b3d9394d0d8",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-texture-pipeline/blob/ab6147f750d1cf96ff6a31a80e2b3b3d9394d0d8/LICENSE",
+      "git_blob": "4e770e1a7637caddf107d9e440f8383cc5b30db3",
+      "bytes": 1078,
+      "sha256": "55af291598cd2e8cdadeeb03f8c10dddaa4484c1a0529f18bb69de5ea49e54d8"
+    },
+    {
+      "local_path": "notices/dcc-ui-qt-actions/LICENSE",
+      "repository": "dcc-mcp/dcc-ui-qt-actions",
+      "commit": "027b16393e48ed5c69af620f42f80bf11a15ada2",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-ui-qt-actions/blob/027b16393e48ed5c69af620f42f80bf11a15ada2/LICENSE",
+      "git_blob": "48d3db153ae3a2807a8b8e43dd5573f92c01d244",
+      "bytes": 1065,
+      "sha256": "4f432453f59ab4017efec6d740b47b2383234d8bcbf87ec06c3a7a83276e4c52"
+    },
+    {
+      "local_path": "notices/dcc-ui-qt-inspector/LICENSE",
+      "repository": "dcc-mcp/dcc-ui-qt-inspector",
+      "commit": "37a13bb01210d2db33c2458f1a0b18f606b2763a",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-ui-qt-inspector/blob/37a13bb01210d2db33c2458f1a0b18f606b2763a/LICENSE",
+      "git_blob": "48d3db153ae3a2807a8b8e43dd5573f92c01d244",
+      "bytes": 1065,
+      "sha256": "4f432453f59ab4017efec6d740b47b2383234d8bcbf87ec06c3a7a83276e4c52"
+    },
+    {
+      "local_path": "notices/dcc-ui-workflow-memory/LICENSE",
+      "repository": "dcc-mcp/dcc-ui-workflow-memory",
+      "commit": "bc9e4885257a7247a519a4795563b96c8b411512",
+      "source_path": "LICENSE",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-ui-workflow-memory/blob/bc9e4885257a7247a519a4795563b96c8b411512/LICENSE",
+      "git_blob": "48d3db153ae3a2807a8b8e43dd5573f92c01d244",
+      "bytes": 1065,
+      "sha256": "4f432453f59ab4017efec6d740b47b2383234d8bcbf87ec06c3a7a83276e4c52"
+    }
+  ],
+  "reference_only": [
+    {
+      "repository": "dcc-mcp/dcc-asset-blender-extensions",
+      "commit": "eb5e77813a65363d3bd2a0f7ba0f22e71c01b02f",
+      "source_path": "docs/assets/dcc-asset-blender-extensions.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-asset-blender-extensions/blob/eb5e77813a65363d3bd2a0f7ba0f22e71c01b02f/docs/assets/dcc-asset-blender-extensions.svg",
+      "git_blob": "7a7f8722b31c69bcaf228f8bc8664802ab70a2d8",
+      "bytes": 265730,
+      "at_head": true,
+      "sha256": "becb01a8ccc7fbf6ba07c52a385b0fbb586babd859a80c3147a9065fb1239b4f",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-3dsmax",
+      "commit": "0aebd3c86354ef8f79939f42d22c9f5e6804e3e6",
+      "source_path": "docs/assets/dcc-mcp-3dsmax.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-3dsmax/blob/0aebd3c86354ef8f79939f42d22c9f5e6804e3e6/docs/assets/dcc-mcp-3dsmax.svg",
+      "git_blob": "979d102a4065373cd533ccc1877ae21f8991c64f",
+      "bytes": 1450223,
+      "at_head": true,
+      "sha256": "aa8f5ce16c0913212b064d261247a571b08803a14fdcbae0479b66975b1c7141",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-aftereffects",
+      "commit": "f6be5407e4eb55d222b7ba0677490dce548e615d",
+      "source_path": "docs/assets/dcc-mcp-aftereffects.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-aftereffects/blob/f6be5407e4eb55d222b7ba0677490dce548e615d/docs/assets/dcc-mcp-aftereffects.svg",
+      "git_blob": "182e95f6d08ed21c13d0692931f85c3fc7e3c6ad",
+      "bytes": 1294573,
+      "at_head": true,
+      "sha256": "79d1e48e66e6a866021271e3c726dfa4d41fea21d09103f884e677c87e2b3444",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-blender",
+      "commit": "47e627e92fa3f8a6a2ea84e1a3b237059194eb4c",
+      "source_path": "docs/assets/dcc-mcp-blender.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-blender/blob/47e627e92fa3f8a6a2ea84e1a3b237059194eb4c/docs/assets/dcc-mcp-blender.svg",
+      "git_blob": "71086275a5b6170eb3f8b6d3692abc9b3644bc80",
+      "bytes": 1226231,
+      "at_head": true,
+      "sha256": "757fd73505c3c1e1c639aa7ef1124e8737aa5a007524056f5b486ef955f03a01",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-cinema4d",
+      "commit": "c67a20633d8e99f55643d69dabf2f9b662ace1fa",
+      "source_path": "docs/assets/dcc-mcp-cinema4d-dark.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-cinema4d/blob/c67a20633d8e99f55643d69dabf2f9b662ace1fa/docs/assets/dcc-mcp-cinema4d-dark.svg",
+      "git_blob": "8526e80c29e88fb4fc62389e15763c1a000ebb76",
+      "bytes": 246793,
+      "at_head": true,
+      "sha256": "1ff87607bfeb874d6a3bc6075d5d8aecb53b28931be19b95643762264455a4a1",
+      "reason": "The published file embeds a Cinema 4D host icon; it is not the mark-free referential variant. Maxon branding rights were not cleared for this archive.",
+      "rights_reference": "https://www.maxon.net/en/about-maxon/branding"
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-cinema4d",
+      "commit": "c67a20633d8e99f55643d69dabf2f9b662ace1fa",
+      "source_path": "docs/assets/dcc-mcp-cinema4d.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-cinema4d/blob/c67a20633d8e99f55643d69dabf2f9b662ace1fa/docs/assets/dcc-mcp-cinema4d.svg",
+      "git_blob": "641aa5be4fb79ded242837291fb51e67816f5eb0",
+      "bytes": 259033,
+      "at_head": true,
+      "sha256": "cc39c9e85b904384f86003a57f32c0971e336d4b0336672666d0ce826e8f0b9a",
+      "reason": "The published file embeds a Cinema 4D host icon; it is not the mark-free referential variant. Maxon branding rights were not cleared for this archive.",
+      "rights_reference": "https://www.maxon.net/en/about-maxon/branding"
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-comfyui",
+      "commit": "1d7e5af5973c8cd3df67415c52292a5b75012be7",
+      "source_path": "docs/assets/dcc-mcp-comfyui-dark.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-comfyui/blob/1d7e5af5973c8cd3df67415c52292a5b75012be7/docs/assets/dcc-mcp-comfyui-dark.svg",
+      "git_blob": "ac28651d01786055d71eb97103d35c8f24c8bbed",
+      "bytes": 274076,
+      "at_head": true,
+      "sha256": "388aa15d05d1567ba7a737afe36f79490b5d31631aaa568a55d6d7b185628816",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-comfyui",
+      "commit": "1d7e5af5973c8cd3df67415c52292a5b75012be7",
+      "source_path": "docs/assets/dcc-mcp-comfyui.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-comfyui/blob/1d7e5af5973c8cd3df67415c52292a5b75012be7/docs/assets/dcc-mcp-comfyui.svg",
+      "git_blob": "a548ee24ecc93135cc1f07e357331005aaa340ad",
+      "bytes": 286316,
+      "at_head": true,
+      "sha256": "36d204bf3f421c4d3cd5b2d9db26e1b60ec537900080ea29ae01f4ae8ad94bb1",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-fpt",
+      "commit": "669bd7c4a0e4bfe00af16e28f013556e42f82d68",
+      "source_path": "docs/assets/dcc-mcp-shotgrid.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-fpt/blob/669bd7c4a0e4bfe00af16e28f013556e42f82d68/docs/assets/dcc-mcp-shotgrid.svg",
+      "git_blob": "0d15f66688291fe3991acf4c6c6324ebc1688056",
+      "bytes": 1398292,
+      "at_head": true,
+      "sha256": "8f8c2dfc603ebd5a048deb4602f80b4bb2638b0155123f880cab7abfbd76c718",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-freecad",
+      "commit": "0929d3e033196496aebdc74cc68601502e74581e",
+      "source_path": "docs/assets/dcc-mcp-freecad-dark.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-freecad/blob/0929d3e033196496aebdc74cc68601502e74581e/docs/assets/dcc-mcp-freecad-dark.svg",
+      "git_blob": "42f8695d9b5979698fdc81add2c18e40bf15f613",
+      "bytes": 588909,
+      "at_head": true,
+      "sha256": "ccc1d3a5318a59d47710fa402a03f9ed78f985bf18ec9a290efed7c2202d29ec",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-freecad",
+      "commit": "0929d3e033196496aebdc74cc68601502e74581e",
+      "source_path": "docs/assets/dcc-mcp-freecad.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-freecad/blob/0929d3e033196496aebdc74cc68601502e74581e/docs/assets/dcc-mcp-freecad.svg",
+      "git_blob": "1ec57e54c42c3a53e8d84f9c1a23c920c07073d6",
+      "bytes": 601149,
+      "at_head": true,
+      "sha256": "5dea992aff3504e4d13762c0dcc1d7e1c327ed54e638e0b4cfb739acbbbaab91",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-gimp",
+      "commit": "e1cf71a8a70268fbf5aca149ca5ba550b696d7f1",
+      "source_path": "docs/assets/dcc-mcp-gimp-dark.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-gimp/blob/e1cf71a8a70268fbf5aca149ca5ba550b696d7f1/docs/assets/dcc-mcp-gimp-dark.svg",
+      "git_blob": "907dbc9e2601c3a5f56bed0cfb059c0a5c70f57d",
+      "bytes": 205477,
+      "at_head": true,
+      "sha256": "801c5257cd9433aa18a8a02e092e20c162deb117c8a71bbf8b5308c7c5172f3d",
+      "reason": "Includes official Wilber artwork by Aryeom Han (CC BY-SA 4.0). The adapter software license is not a license for the composite; no blanket license or trademark grant is asserted.",
+      "rights_reference": "https://www.gimp.org/news/2024/11/06/gimp-3-0-RC1-released/",
+      "component_license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-gimp",
+      "commit": "e1cf71a8a70268fbf5aca149ca5ba550b696d7f1",
+      "source_path": "docs/assets/dcc-mcp-gimp.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-gimp/blob/e1cf71a8a70268fbf5aca149ca5ba550b696d7f1/docs/assets/dcc-mcp-gimp.svg",
+      "git_blob": "ea63c8ef1f662371cedcdeda51f916b56516eb25",
+      "bytes": 217717,
+      "at_head": true,
+      "sha256": "683150ae66390a46bbc1635e41d08acb4b2a5915197f7b22d4e512c701f120bd",
+      "reason": "Includes official Wilber artwork by Aryeom Han (CC BY-SA 4.0). The adapter software license is not a license for the composite; no blanket license or trademark grant is asserted.",
+      "rights_reference": "https://www.gimp.org/news/2024/11/06/gimp-3-0-RC1-released/",
+      "component_license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-godot",
+      "commit": "e60b3a522ae6a4be68c3755eff923cf76e7b46cb",
+      "source_path": "docs/assets/dcc-mcp-godot.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-godot/blob/e60b3a522ae6a4be68c3755eff923cf76e7b46cb/docs/assets/dcc-mcp-godot.svg",
+      "git_blob": "8b01a64dca1b4dcc9166b462fcda0ee88b077d8b",
+      "bytes": 1299829,
+      "at_head": true,
+      "sha256": "13300e24d904d9f3e076fbcefd5c7af15e595f5646a66fffa9f469e21ba76d61",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-houdini",
+      "commit": "1a946bae1109cce7829f3fe7d2daf16462de4d16",
+      "source_path": "docs/assets/dcc-mcp-houdini.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-houdini/blob/1a946bae1109cce7829f3fe7d2daf16462de4d16/docs/assets/dcc-mcp-houdini.svg",
+      "git_blob": "a56c5454ed9c4ba38663ba0afb5584640b7f7f15",
+      "bytes": 1367443,
+      "at_head": true,
+      "sha256": "99b7e5a6639d355ad1ec1e5a74f2a341e5371642d896423a8d2de8d5aae14be8",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-illustrator",
+      "commit": "0948e3c956119120a1f09ea676e096ed2c4bc3f4",
+      "source_path": "docs/assets/dcc-mcp-illustrator.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-illustrator/blob/0948e3c956119120a1f09ea676e096ed2c4bc3f4/docs/assets/dcc-mcp-illustrator.svg",
+      "git_blob": "da91887e1438e9419d016ac64fb0816a7c7b7bbe",
+      "bytes": 207281,
+      "at_head": true,
+      "sha256": "6fb4328bdf356664d867bf29814f18ddafac3e5f700c11e0f6cf121b605920e9",
+      "reason": "The published file embeds a nested SVG rather than an allowlisted PNG/JPEG and incorporates Adobe identity. No rewritten substitute."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-katana",
+      "commit": "27ad0fb1fec6677db5ac1e9d9feb87f09d31d040",
+      "source_path": "docs/assets/dcc-mcp-katana-dark.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-katana/blob/27ad0fb1fec6677db5ac1e9d9feb87f09d31d040/docs/assets/dcc-mcp-katana-dark.svg",
+      "git_blob": "3cc7b0b7b51516fadf1e84832997f9e7b1d5d6ef",
+      "bytes": 207353,
+      "at_head": true,
+      "sha256": "659cac8256dce26300365e58fbac53d5b972716c2e68197b5c55257ac8e01a8f",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-katana",
+      "commit": "27ad0fb1fec6677db5ac1e9d9feb87f09d31d040",
+      "source_path": "docs/assets/dcc-mcp-katana.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-katana/blob/27ad0fb1fec6677db5ac1e9d9feb87f09d31d040/docs/assets/dcc-mcp-katana.svg",
+      "git_blob": "144442989a7205237a9574fcb2512e1303532e10",
+      "bytes": 219593,
+      "at_head": true,
+      "sha256": "6574c5be116bb60bef9cd3eb1aa71694d66dbe95dcf5f7b4cbddaf23ac226027",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-katana",
+      "commit": "738c846d3ecc63b892f0d837cef4f088c3ab65cb",
+      "source_path": "docs/assets/dcc-mcp-katana.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-katana/blob/738c846d3ecc63b892f0d837cef4f088c3ab65cb/docs/assets/dcc-mcp-katana.svg",
+      "git_blob": "96d8cb2d16de960dd31ab82b2c73feb6f000b7c0",
+      "bytes": 1312554,
+      "at_head": false,
+      "sha256": "ddd1c50083c1f22888d7a64743d9456b15b92d23fee0f563cab6d5408ef4156c",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-krita",
+      "commit": "05a4a464477447f964c127b9a7a199682c147d40",
+      "source_path": "docs/images/dcc-mcp-krita-dark.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-krita/blob/05a4a464477447f964c127b9a7a199682c147d40/docs/images/dcc-mcp-krita-dark.svg",
+      "git_blob": "0295c2485e7ab61a8f04bacc5bbf862d52f5538f",
+      "bytes": 205550,
+      "at_head": true,
+      "sha256": "e54eaf9c6fadeb26e0ab41a102393efaa3bdcf014e55043592436d758d388c89",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established.",
+      "rights_reference": "https://github.com/dcc-mcp/dcc-mcp-krita/blob/05a4a464477447f964c127b9a7a199682c147d40/assets/hosts/SOURCES.md"
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-krita",
+      "commit": "05a4a464477447f964c127b9a7a199682c147d40",
+      "source_path": "docs/images/dcc-mcp-krita.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-krita/blob/05a4a464477447f964c127b9a7a199682c147d40/docs/images/dcc-mcp-krita.svg",
+      "git_blob": "638915bf6b245bef26c7742d5d9d678fd1c15526",
+      "bytes": 217790,
+      "at_head": true,
+      "sha256": "bed3c921c411c9ec6e8dae4e2c4d30dfc8060c8999698e158ce313faf206866d",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established.",
+      "rights_reference": "https://github.com/dcc-mcp/dcc-mcp-krita/blob/05a4a464477447f964c127b9a7a199682c147d40/assets/hosts/SOURCES.md"
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-krita",
+      "commit": "0952d40c4d4e11d719144d8d972281d9d2b4c69a",
+      "source_path": "docs/images/dcc-mcp-krita.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-krita/blob/0952d40c4d4e11d719144d8d972281d9d2b4c69a/docs/images/dcc-mcp-krita.svg",
+      "git_blob": "c5672d67a16f34ee8f6df6d79058d8ef93727e3b",
+      "bytes": 268615,
+      "at_head": false,
+      "sha256": "2cc0ea24d0c56712915da804f641a002026587048d11f1e97739369c1e726326",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-marmoset",
+      "commit": "7b5bfcb6c8c90258eb1f23fdf9b5062a197dbeb8",
+      "source_path": "docs/assets/dcc-mcp-marmoset-source.png",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-marmoset/blob/7b5bfcb6c8c90258eb1f23fdf9b5062a197dbeb8/docs/assets/dcc-mcp-marmoset-source.png",
+      "git_blob": "fbe8cabe702ac5dab038d6305f87b2b23f55afd5",
+      "bytes": 1172747,
+      "at_head": true,
+      "sha256": "d8fb2133c63bd84e530e02efa880c1e80db7ae41f9fff863ef856037bec854ef",
+      "reason": "Vendor-integration raster composition or source; a separate archive grant for the incorporated product identity was not established.",
+      "rights_reference": "https://github.com/dcc-mcp/dcc-mcp-marmoset/blob/7b5bfcb6c8c90258eb1f23fdf9b5062a197dbeb8/docs/assets/SOURCES.md"
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-marmoset",
+      "commit": "7b5bfcb6c8c90258eb1f23fdf9b5062a197dbeb8",
+      "source_path": "docs/assets/dcc-mcp-marmoset.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-marmoset/blob/7b5bfcb6c8c90258eb1f23fdf9b5062a197dbeb8/docs/assets/dcc-mcp-marmoset.svg",
+      "git_blob": "d43584056b2a8c419473e890178b653b8421bbc0",
+      "bytes": 1564000,
+      "at_head": true,
+      "sha256": "b93da973c96c40b7d66b42346163b6bbb9ce59832375dc2c762371eb59c1485f",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established.",
+      "rights_reference": "https://github.com/dcc-mcp/dcc-mcp-marmoset/blob/7b5bfcb6c8c90258eb1f23fdf9b5062a197dbeb8/docs/assets/SOURCES.md"
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-material-maker",
+      "commit": "776fca83370edecd99ab0b2717058ce5baa306d6",
+      "source_path": "docs/images/dcc-mcp-material-maker-dark.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-material-maker/blob/776fca83370edecd99ab0b2717058ce5baa306d6/docs/images/dcc-mcp-material-maker-dark.svg",
+      "git_blob": "440aa63f04d6022dbfadc5c2e76348fe1c0f806c",
+      "bytes": 213738,
+      "at_head": true,
+      "sha256": "295ea7dda78966f4f6c9e87df94de4277de3e38b62217a604fa60c7ecf19b939",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established.",
+      "rights_reference": "https://github.com/dcc-mcp/dcc-mcp-material-maker/blob/776fca83370edecd99ab0b2717058ce5baa306d6/assets/hosts/SOURCES.md"
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-material-maker",
+      "commit": "776fca83370edecd99ab0b2717058ce5baa306d6",
+      "source_path": "docs/images/dcc-mcp-material-maker.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-material-maker/blob/776fca83370edecd99ab0b2717058ce5baa306d6/docs/images/dcc-mcp-material-maker.svg",
+      "git_blob": "8d60268b31a30caf66a650199c80e6d5fb9688d2",
+      "bytes": 225978,
+      "at_head": true,
+      "sha256": "ad8299070e3275a5616bff472bae2af2ef15af03c81806d596f31b7d5c6d8242",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established.",
+      "rights_reference": "https://github.com/dcc-mcp/dcc-mcp-material-maker/blob/776fca83370edecd99ab0b2717058ce5baa306d6/assets/hosts/SOURCES.md"
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-material-maker",
+      "commit": "8c6f06eeed0dd35cff0362a4b4f43161bf2e5ae1",
+      "source_path": "docs/images/dcc-mcp-material-maker.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-material-maker/blob/8c6f06eeed0dd35cff0362a4b4f43161bf2e5ae1/docs/images/dcc-mcp-material-maker.svg",
+      "git_blob": "844faff40a7140ab999dc6fd08bfe8dfa08134c5",
+      "bytes": 225923,
+      "at_head": false,
+      "sha256": "424e99341bbcc5609e5291f37d43c2131d36fdeae2081fe2cc7f578e47ecec26",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-maya-advancedskeleton",
+      "commit": "e034323fdcdb3e4d9c1f97002d68e2b5f2a5ee1d",
+      "source_path": "docs/assets/dcc-mcp-maya-advancedskeleton.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-maya-advancedskeleton/blob/e034323fdcdb3e4d9c1f97002d68e2b5f2a5ee1d/docs/assets/dcc-mcp-maya-advancedskeleton.svg",
+      "git_blob": "eb5012c9286d954dbbaf03613aa148caf9b48d8a",
+      "bytes": 254349,
+      "at_head": true,
+      "sha256": "8339cd6e9fd1fdd4da34f83937223eba188b1e6ed1531cca1026d4b4165cf722",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-maya-mgear",
+      "commit": "604a42d17d78881ff03a45d0bd83cb1b61abd349",
+      "source_path": "docs/assets/dcc-mcp-maya-mgear.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-maya-mgear/blob/604a42d17d78881ff03a45d0bd83cb1b61abd349/docs/assets/dcc-mcp-maya-mgear.svg",
+      "git_blob": "ee029b0b59f73bf81a19689c3b7e512f2d275999",
+      "bytes": 254327,
+      "at_head": true,
+      "sha256": "befe86ec02611f40e179df716a1829e6a325380e0c0e7e340869a1db57eb1e8f",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-maya-mgear",
+      "commit": "604a42d17d78881ff03a45d0bd83cb1b61abd349",
+      "source_path": "icon.png",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-maya-mgear/blob/604a42d17d78881ff03a45d0bd83cb1b61abd349/icon.png",
+      "git_blob": "4b3ab366bab09c91fe089930f583120db0532e7a",
+      "bytes": 2067,
+      "at_head": true,
+      "sha256": "f529da6b5a7d5f44d38d7031c91db94729872f795903082d180a5457ab77ba33",
+      "reason": "The README identifies this as the marketplace icon but does not establish independent authorship or clearance of underlying mGear artwork."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-maya-procedural-architecture",
+      "commit": "a84048a99e61151103a9e29fd8ced41e34f568d3",
+      "source_path": "docs/assets/dcc-mcp-maya-procedural-architecture.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-maya-procedural-architecture/blob/a84048a99e61151103a9e29fd8ced41e34f568d3/docs/assets/dcc-mcp-maya-procedural-architecture.svg",
+      "git_blob": "866e54c560dabdb98dc7ef4c7a8b1696c7c0f69c",
+      "bytes": 254363,
+      "at_head": true,
+      "sha256": "503ee42e2c959ae4cd98c91037bb213beed49fa622d855124da5b308d2b6e686",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-maya",
+      "commit": "cd26d6d1b6e855a6fd24e3ed6872de629307a7ce",
+      "source_path": "docs/assets/dcc-mcp-maya.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-maya/blob/cd26d6d1b6e855a6fd24e3ed6872de629307a7ce/docs/assets/dcc-mcp-maya.svg",
+      "git_blob": "f4cb16e0addce96805f5a7f211cf1c0340226cd3",
+      "bytes": 1514188,
+      "at_head": true,
+      "sha256": "ae477951dadf9fabc0d97e3d2450caa9e9a1110f7175a82dffdc386934649fc3",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-mobu",
+      "commit": "18c323ccbfebec05f3dfd39524e8a27111283a8e",
+      "source_path": "docs/assets/dcc-mcp-mobu.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-mobu/blob/18c323ccbfebec05f3dfd39524e8a27111283a8e/docs/assets/dcc-mcp-mobu.svg",
+      "git_blob": "de18baea857b69ed43c97dc41a9493ae99e042e3",
+      "bytes": 1502537,
+      "at_head": true,
+      "sha256": "ae4fa43c7de7507b6678b2905efc2fccb232e9acd121e0ceeb1c4af5d50e1c3f",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-nuke",
+      "commit": "8c47481a0d1e7c252714897be717891e791ce2da",
+      "source_path": "docs/assets/dcc-mcp-nuke.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-nuke/blob/8c47481a0d1e7c252714897be717891e791ce2da/docs/assets/dcc-mcp-nuke.svg",
+      "git_blob": "5ec28d40886793cc49e1c91571983539ad1be284",
+      "bytes": 1375268,
+      "at_head": true,
+      "sha256": "c643d27c235e4992ef5ebd5f446f12c5fa735ec1a7814ee670cead8df32041b6",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-openscad",
+      "commit": "cf7a7efdb1588a33e90c1a5aadcaeaa6c2d5adc2",
+      "source_path": "docs/assets/dcc-mcp-openscad-dark.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-openscad/blob/cf7a7efdb1588a33e90c1a5aadcaeaa6c2d5adc2/docs/assets/dcc-mcp-openscad-dark.svg",
+      "git_blob": "1c07bf10e277804b2a35dd2037a003f848a44352",
+      "bytes": 303497,
+      "at_head": true,
+      "sha256": "a5af9f8dfd3c9f7fc5b5c44f3aca5d218ac8fc7f92ada58ee53ce029b9067e3c",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-openscad",
+      "commit": "cf7a7efdb1588a33e90c1a5aadcaeaa6c2d5adc2",
+      "source_path": "docs/assets/dcc-mcp-openscad.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-openscad/blob/cf7a7efdb1588a33e90c1a5aadcaeaa6c2d5adc2/docs/assets/dcc-mcp-openscad.svg",
+      "git_blob": "6d753c34875390fbb2a30feba65d527738f13d84",
+      "bytes": 315737,
+      "at_head": true,
+      "sha256": "86a96191528909852654743850451bb7fe14baccfc3395d1720fc4ab7ce57d28",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-openusd",
+      "commit": "494b63865f0ef05145b09152ff87553c2004f842",
+      "source_path": "docs/assets/dcc-mcp-openusd.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-openusd/blob/494b63865f0ef05145b09152ff87553c2004f842/docs/assets/dcc-mcp-openusd.svg",
+      "git_blob": "6fe8e83bcc50b284a24151054a5db1f27734d548",
+      "bytes": 1438351,
+      "at_head": true,
+      "sha256": "fd4808c3902c37d1c1539f04ab5fd2e20d04795b3457076763771be7cbdbf50c",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-photoshop",
+      "commit": "bc607c8c7d7cb81939bd7396e1571d00c5850a35",
+      "source_path": "docs/assets/dcc-mcp-photoshop.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-photoshop/blob/bc607c8c7d7cb81939bd7396e1571d00c5850a35/docs/assets/dcc-mcp-photoshop.svg",
+      "git_blob": "e2162ab097ed78ecba6ec4d62df069d8ecebadfa",
+      "bytes": 1791973,
+      "at_head": true,
+      "sha256": "0cbccddd4d289474694a31b45cd89a5ef3a30078a4fa3f3596892f7946e78fd9",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-premiere",
+      "commit": "096c60dbbcd2098d4fb6260b1480d6676e352bc2",
+      "source_path": "docs/assets/dcc-mcp-premiere-dark.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-premiere/blob/096c60dbbcd2098d4fb6260b1480d6676e352bc2/docs/assets/dcc-mcp-premiere-dark.svg",
+      "git_blob": "440129822cea7545e90cdd2940bc8afae213cc28",
+      "bytes": 272224,
+      "at_head": true,
+      "sha256": "958e43a83d327996e96deab904f63af26e24395660b50026c5090b3c9b4b60b7",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-premiere",
+      "commit": "096c60dbbcd2098d4fb6260b1480d6676e352bc2",
+      "source_path": "docs/assets/dcc-mcp-premiere.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-premiere/blob/096c60dbbcd2098d4fb6260b1480d6676e352bc2/docs/assets/dcc-mcp-premiere.svg",
+      "git_blob": "5acc0a95231dd70288eda36816c4cb70f2a8eb22",
+      "bytes": 284464,
+      "at_head": true,
+      "sha256": "87151aad8547bb377d227b1d59cbe5703dd1405c78fc5742808d8ac10dac6dac",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-renderdoc",
+      "commit": "810b937fcac52310b4bc0266de0a2acc56f10415",
+      "source_path": "docs/assets/dcc-mcp-renderdoc.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-renderdoc/blob/810b937fcac52310b4bc0266de0a2acc56f10415/docs/assets/dcc-mcp-renderdoc.svg",
+      "git_blob": "89a7dbbb6d8e90507645e641f1f666d5165c9363",
+      "bytes": 1357233,
+      "at_head": true,
+      "sha256": "709eaf1f1b08d0746579db95b3da49fdcbb8625542f5f12dcd7eaf8f0c9e17c6",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-shogun",
+      "commit": "a4a47e55a91dcec4ec699cebcff5c02cf7064c39",
+      "source_path": "docs/assets/dcc-mcp-shogun.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-shogun/blob/a4a47e55a91dcec4ec699cebcff5c02cf7064c39/docs/assets/dcc-mcp-shogun.svg",
+      "git_blob": "374162020b1ae8fc94e9dec1dcb931de64300d32",
+      "bytes": 218841,
+      "at_head": true,
+      "sha256": "589a7cfde0682d550a342fab9bcdcda79ced7b90722419453cc587fd380c017f",
+      "reason": "The published lockup incorporates a host identity element. Vicon mark reuse in a separate archive has not been cleared; a static dashed stroke is not itself unsafe."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-sketchup",
+      "commit": "a065ce2fcc90533f9b10ea6d06d3b4de60d99964",
+      "source_path": "docs/assets/dcc-mcp-sketchup-dark.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-sketchup/blob/a065ce2fcc90533f9b10ea6d06d3b4de60d99964/docs/assets/dcc-mcp-sketchup-dark.svg",
+      "git_blob": "d6802c9e2d3272856db00f01b7ff8d331bc2fe55",
+      "bytes": 674147,
+      "at_head": true,
+      "sha256": "971d0cdfe995e20ca60e4b5e4e4758ee5d2362400e02a40cdfa153c8ea471731",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-sketchup",
+      "commit": "a065ce2fcc90533f9b10ea6d06d3b4de60d99964",
+      "source_path": "docs/assets/dcc-mcp-sketchup.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-sketchup/blob/a065ce2fcc90533f9b10ea6d06d3b4de60d99964/docs/assets/dcc-mcp-sketchup.svg",
+      "git_blob": "1b3f13d95220a203bd2a59c9f53302133de22af0",
+      "bytes": 686387,
+      "at_head": true,
+      "sha256": "a547efcc379a714fbc22aadb36abda7ce497af4c5ace481cd01a00ade2f3b02c",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-substance3d-designer",
+      "commit": "244187490ae14b1d73a4b2e9ba2a1e997f656520",
+      "source_path": "docs/assets/dcc-mcp-substance3d-designer.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-substance3d-designer/blob/244187490ae14b1d73a4b2e9ba2a1e997f656520/docs/assets/dcc-mcp-substance3d-designer.svg",
+      "git_blob": "3ba579beab78304403f9c2fb7c4dc448b5447575",
+      "bytes": 1330185,
+      "at_head": true,
+      "sha256": "952a457be3d89fd9ad4255015b537c7c607fc1a7750125fa5cf2a4a9e5d74b02",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-substance3d-painter",
+      "commit": "79455ea9f1937e460f847c5f0a30f3b07e2e7b98",
+      "source_path": "docs/assets/dcc-mcp-substance3d-painter.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-substance3d-painter/blob/79455ea9f1937e460f847c5f0a30f3b07e2e7b98/docs/assets/dcc-mcp-substance3d-painter.svg",
+      "git_blob": "f1679d5ca272491c81c137201fef34a7e14af02d",
+      "bytes": 1552580,
+      "at_head": true,
+      "sha256": "19eff0e74f70629ec671d503261f31395ab7208419072faac0f49592cd17ff05",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-tiled",
+      "commit": "52de74985ffbbd83ce0bc79cdafd70b0b585bf1d",
+      "source_path": "docs/images/dcc-mcp-tiled.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-tiled/blob/52de74985ffbbd83ce0bc79cdafd70b0b585bf1d/docs/images/dcc-mcp-tiled.svg",
+      "git_blob": "e5ea98b31c78bb99286fcefc84ff552e0f56dc21",
+      "bytes": 277110,
+      "at_head": false,
+      "sha256": "84b87e85270a16d2e8c3b1464177bb6f2373b714fdce79bba8ca175312e0c241",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-tiled",
+      "commit": "cc9ea34b7e3cf707fe3ef10f48a1db7855665729",
+      "source_path": "docs/images/dcc-mcp-tiled-dark.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-tiled/blob/cc9ea34b7e3cf707fe3ef10f48a1db7855665729/docs/images/dcc-mcp-tiled-dark.svg",
+      "git_blob": "8f42bd63ed74f418d9d28212368901a0c50ac930",
+      "bytes": 264925,
+      "at_head": true,
+      "sha256": "b0520890babbc68f8540181f2d2c04128e10864891e3e3a1e7aca24565cee012",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established.",
+      "rights_reference": "https://github.com/dcc-mcp/dcc-mcp-tiled/blob/cc9ea34b7e3cf707fe3ef10f48a1db7855665729/assets/hosts/SOURCES.md"
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-tiled",
+      "commit": "cc9ea34b7e3cf707fe3ef10f48a1db7855665729",
+      "source_path": "docs/images/dcc-mcp-tiled.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-tiled/blob/cc9ea34b7e3cf707fe3ef10f48a1db7855665729/docs/images/dcc-mcp-tiled.svg",
+      "git_blob": "99309f0f7a1618c0a937e9f5476e11a38a493149",
+      "bytes": 277165,
+      "at_head": true,
+      "sha256": "fb6c67689c62b3f1689b3df85fa4cab778e5253ee0b1eebbc6a927ea8b9f2a5e",
+      "reason": "Contains a host product mark in addition to project geometry; separate trademark or composite redistribution rights were not established.",
+      "rights_reference": "https://github.com/dcc-mcp/dcc-mcp-tiled/blob/cc9ea34b7e3cf707fe3ef10f48a1db7855665729/assets/hosts/SOURCES.md"
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-unity",
+      "commit": "842b4e6609886dacf049cbb9904445440178f958",
+      "source_path": "docs/assets/dcc-mcp-unity-imagegen-source.png",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-unity/blob/842b4e6609886dacf049cbb9904445440178f958/docs/assets/dcc-mcp-unity-imagegen-source.png",
+      "git_blob": "69ccfc6d3391e2f3e85f0f17c8a634fd9d0ce0df",
+      "bytes": 1047750,
+      "at_head": true,
+      "sha256": "9b4e08f555df077d8c50704466e181ff6446da38be5510eca475b9984a1da1ad",
+      "reason": "Vendor-integration raster composition or source; a separate archive grant for the incorporated product identity was not established.",
+      "rights_reference": "https://github.com/dcc-mcp/dcc-mcp-unity/blob/842b4e6609886dacf049cbb9904445440178f958/docs/assets/SOURCES.md"
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-unity",
+      "commit": "842b4e6609886dacf049cbb9904445440178f958",
+      "source_path": "docs/assets/dcc-mcp-unity.png",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-unity/blob/842b4e6609886dacf049cbb9904445440178f958/docs/assets/dcc-mcp-unity.png",
+      "git_blob": "68bd1c16778aa9247b756235dbd78f09efda8e8b",
+      "bytes": 460596,
+      "at_head": true,
+      "sha256": "765b477cb538638d9e9e420f850d19fa7f871331e093a115dc239076c67b0ce1",
+      "reason": "Vendor-integration raster composition or source; a separate archive grant for the incorporated product identity was not established.",
+      "rights_reference": "https://github.com/dcc-mcp/dcc-mcp-unity/blob/842b4e6609886dacf049cbb9904445440178f958/docs/assets/SOURCES.md"
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-unity",
+      "commit": "842b4e6609886dacf049cbb9904445440178f958",
+      "source_path": "docs/assets/dcc-mcp-unity.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-unity/blob/842b4e6609886dacf049cbb9904445440178f958/docs/assets/dcc-mcp-unity.svg",
+      "git_blob": "c496af2cf6f923af83562171baaeeed6f0d3e5b3",
+      "bytes": 692981,
+      "at_head": true,
+      "sha256": "7bf344d45fd06d9929688ddc77b4103a5fe2d25ecc879f110db592aebded2f8d",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established.",
+      "rights_reference": "https://github.com/dcc-mcp/dcc-mcp-unity/blob/842b4e6609886dacf049cbb9904445440178f958/docs/assets/SOURCES.md"
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-unreal",
+      "commit": "699c7d84641528539065f6de14a592bb463e6727",
+      "source_path": "docs/assets/dcc-mcp-unreal.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-unreal/blob/699c7d84641528539065f6de14a592bb463e6727/docs/assets/dcc-mcp-unreal.svg",
+      "git_blob": "c7933c39cc4c108b6b0a42d7dbbb5cc3df5821a2",
+      "bytes": 1359890,
+      "at_head": true,
+      "sha256": "902cd62f1e728113b36a586f2abef7784939ae72c7441a478bc1bd1850b5614e",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established."
+    },
+    {
+      "repository": "dcc-mcp/dcc-mcp-zbrush",
+      "commit": "851dfa3106095125179fe8900345637a57bdb5e4",
+      "source_path": "docs/assets/dcc-mcp-zbrush.svg",
+      "upstream_url": "https://github.com/dcc-mcp/dcc-mcp-zbrush/blob/851dfa3106095125179fe8900345637a57bdb5e4/docs/assets/dcc-mcp-zbrush.svg",
+      "git_blob": "375e2e72560216791cdfdd5d5906b536e4869f98",
+      "bytes": 1605398,
+      "at_head": true,
+      "sha256": "19184e89769812b31e53a2b4d22debffab41dc5fdc73d3347100376f10066164",
+      "reason": "An integrated raster design is not separable from the host identity using the unmodified Git bytes; archive rights for all components were not established."
+    }
+  ]
+}

@@ -1980,7 +1980,7 @@
       "status": "reference-only",
       "repository": "dcc-mcp/dcc-mcp.github.io",
       "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
-      "reason": "The source record identifies a fictional character-lookdev illustration for marketing, not a product mark, an agent role, or an image of an identified person. Reserved for character-art curation.",
+      "reason": "Fictional marketing character, not a product mark or a named agent. Reference-only in the platform collection; both verified upstream files are archived separately in collections/campaigns/explorer/.",
       "paths": [
         {
           "path": "docs/public/brand/character-lookdev-v3-source.png",
@@ -2294,7 +2294,7 @@
       "status": "reference-only",
       "repository": "dcc-mcp/dcc-mcp.github.io",
       "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
-      "reason": "Five reference-derived interface compositions use the Blender Manual and a Kdenlive screenshot; upstream specifies attribution and CC BY-SA 4.0. No UI reconstructions, screenshots, film frames or prompts copied.",
+      "reason": "Reference-only in the platform collection. The five illustrations are archived separately with their original attribution, reference chain and CC BY-SA 4.0 terms in collections/campaigns/workflow/. No source application screenshot or film is repackaged.",
       "paths": [
         {
           "path": "docs/public/brand/dcc-mcp-workflow-20260914-v3/README.md",

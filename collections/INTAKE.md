@@ -1,0 +1,10 @@
+# Adding an existing design family
+
+This archive preserves design files; it does not take over the software or transfer trademarks. Make a small, reviewable change per family.
+
+1. Identify the owner, public source repository, full commit SHA and the design's source path. Prefer an editable original or the original upstream distribution archive over screenshots and recompressed previews. If the only source is a private design account, request an explicitly approved export; do not mirror the account.
+2. Read the asset-specific terms, upstream credits and any font/vendor notices. Preserve the applicable notice bytes. If a design combines third-party artwork whose republication isn't established, record an immutable upstream link and why it was not copied. A project having a software license does not by itself clear a supplied reference image.
+3. Keep the original bytes. Record local path, original path, source URL/revision, file size, Git blob ID (when applicable) and SHA-256. Record equal-byte aliases. Mark a historical sketch, printed mockup, generated concept or animation loop as such; do not label it a published product logo.
+4. Review the actual media and metadata. Keep transcripts, personal profiles, dashboards, credentials, executable payloads and machine-specific configuration out of the archive. Do not activate, install or run a submitted persona or skin. If redaction is necessary, identify the redacted derivative separately or leave the original reference-only.
+5. Add navigation and a representative original to the collection README. Use `node tools/collections.mjs --write` only after checking the source digests; review the ledger diff. Then run `node tools/collections.mjs`, `node tools/export.mjs --check`, `node --test tools/export.test.mjs` and `sha256sum -c history/SHA256SUMS` from the repository root.
+6. Publish archive changes without deleting the source or switching product assets. Release a new official artwork version or change runtime pins in a separate owner-approved change.
