@@ -1,0 +1,18 @@
+{
+  "id": "line.asset",
+  "status": "draft",
+  "parent": {
+    "assetId": "dcc-mcp.fold.client",
+    "artRevision": "0.1.0-rc.1",
+    "geometry": "marks/client.svg",
+    "tokens": "palette.json",
+    "reusedElements": ["cut foot", "diagonal seam"]
+  },
+  "intendedSurfaces": [],
+  "source": {"owner": null, "originalUri": null, "editableFile": null, "sha256": null},
+  "rights": {"status": "review-required", "permittedUses": [], "evidence": null},
+  "changes": {"silhouette": null, "paletteOverrides": {}, "rationale": null},
+  "proofs": [],
+  "exports": [],
+  "approval": null
+}

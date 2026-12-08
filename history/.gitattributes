@@ -1,0 +1,5 @@
+# Preserve the exact bytes of the archived inputs, including SVG line endings.
+*.svg -text
+*.jpg binary
+*.png binary
+SHA256SUMS text eol=lf

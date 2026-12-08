@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="client-title">
+  <title id="client-title">DCC-MCP Client</title>
+  <path id="body" fill="#102544" d="M12 79V14h33c18 0 32 7 39 20L68 44c-5-8-11-12-22-12H31v28Z"/>
+  <path id="insert" fill="#0AABCE" d="M21 84l19-19h9c11 0 18-5 21-13l18-10c1 25-16 42-39 42Z"/>
+</svg>

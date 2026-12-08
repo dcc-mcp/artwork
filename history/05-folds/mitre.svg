@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">DCC-MCP — Mitre study</title>
+  <!-- The cut at the foot and the parallel gap between the two folds are intentional. -->
+  <path fill="#102544" d="M12 13H54L86 45l-13 13-27-27H31v30L12 80Z"/>
+  <path fill="#0AABCE" d="M22 84l23-23-9-9 12-12 24 24-20 20Z"/>
+</svg>

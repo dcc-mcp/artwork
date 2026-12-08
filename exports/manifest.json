@@ -1,0 +1,64 @@
+{
+  "version": "0.1.0-rc.1",
+  "status": "candidate",
+  "approval": "pending",
+  "roles": {
+    "server": {
+      "product": "dcc-mcp-server",
+      "design": "Mitre",
+      "source": "marks/server.svg"
+    },
+    "client": {
+      "product": "dcc-mcp-cli",
+      "design": "Return",
+      "source": "marks/client.svg"
+    }
+  },
+  "icoFrameSizes": [
+    16,
+    24,
+    32,
+    48,
+    64,
+    128,
+    256
+  ],
+  "sha256": {
+    "catalog.json": "d6842bc8fb1ab89b928c673a2f793d583ddcd21204f1e955da91138d13ac8ecc",
+    "exports/client/app-1024.png": "c5a3473fa4e23943087724cd67c21499c88806419af478e92d246daee818a512",
+    "exports/client/app-128.png": "cd3f710ca4376d5f34138571fd257ef7738e807da52ee65a08ad41e2e142cf68",
+    "exports/client/app-16.png": "f8abe98652ef7bc22a62218a316d60954c6af6735545138f3383d93f5d6048c5",
+    "exports/client/app-24.png": "c30bb50c4d737ba5d473eaf4ea5e6624ce52d85cfdc95ef6f7d00cbc68963c71",
+    "exports/client/app-256.png": "6ba0e08b0b0fe554311e50528b5ae054f99c0dd400505f96283eeee50738f023",
+    "exports/client/app-32.png": "545fabc85e8e8b5b06a8d08a70a517d2c8136ec2281eccf77df082de935be057",
+    "exports/client/app-48.png": "29cf3f19888d099bec8276f3ba129b8914b0556c68f8364350432e63e6625ce7",
+    "exports/client/app-512.png": "b34a0b2ed6b00224fbbc14f97a6c32aeb94908eb0ec89eff99fb9c2d4af56877",
+    "exports/client/app-64.png": "4b4a61be1cd4098d24d31b6ab8fa1ca0cdc68b1e913548c1a56d73d73c2dbb2a",
+    "exports/client/app.ico": "7a8cd06959e871bedbb3d27dfd343069098279699962965de08ac7641c6d5fa4",
+    "exports/client/app.svg": "629c3cb3c4ec442a9c94859c36333f4043c2d3e82b5dce8809b9f53c47cf0354",
+    "exports/client/avatar-800.png": "1038571e5345b6b29dbe33519cdec27c07b5bf4ac50e51ea05078b6c268e3c7b",
+    "exports/client/avatar.svg": "97ef3bfcb86b3804f9baf0a147df0afc92d9e59f760aa301fd0f9d9148dbe4a9",
+    "exports/client/mark-dark.svg": "f0acf1b0fe7a499a19a053f7fd0fb94768e0e201b113c94d3d3623bd3f8bd712",
+    "exports/client/mark-light.svg": "ef00816efe46c899014526be46a0cdc3fbd5915bd4ac7362f4090ec2d631c600",
+    "exports/client/mark-mono.svg": "4201e5e83de926a484daad40fed95f45a5e9dd3f0eea13b3cea4624a5b6de312",
+    "exports/server/app-1024.png": "86bbdde70b3dafb905b90b5d151223da5e01ec0bb22f39467fbd392442eed761",
+    "exports/server/app-128.png": "ff9ea89131af6b9e4eb1c81740f6ffb1a7be1e33d4300d2d117761c7a669d8de",
+    "exports/server/app-16.png": "498dfd22cdad4aa0c3e60bdb81ba7fc86b04684cc75a43a0b5cc307507b87f59",
+    "exports/server/app-24.png": "40af7ff3a0ff3ce09ad77518d8e0005d3c4a4fd3c5a9ecce1042944437c021c2",
+    "exports/server/app-256.png": "f83d61351a44a849999f0967470ec5a0930c2c6281af83d1ba9d12f23da3f442",
+    "exports/server/app-32.png": "ee94fa2070a5a9f565aedd0c061ae2c38aeb9c4d31f96ffeb4008e334bb65e8b",
+    "exports/server/app-48.png": "38805553c44573890a1fb8e26312e9b31be98491a6b85b9cea68fc5a205dde5e",
+    "exports/server/app-512.png": "4aa0aecd7a3f5aef83938b9a728ab391789aaef9d018c278885dcf1404ebb7c5",
+    "exports/server/app-64.png": "423dc93de2332a8c9e688c45bdc4281873deca8907759f182cb1d87124d2d4f6",
+    "exports/server/app.ico": "3427cc70aa9d708da8b04273bbfe3b323e19cd970ce2adb65c94b44fc9ee0a32",
+    "exports/server/app.svg": "b3e0d1176f10909e52403f4a038d8ecfc1f84cdab9bfbebf6bd3ee879eee92f7",
+    "exports/server/avatar-800.png": "a017d412f80e4c148e142105fc4127aa8c8b6434decaae44a61e02e2231eba56",
+    "exports/server/avatar.svg": "a81a62c036b24f0ddd27370c3ebc0f4f562d7d5183ffc786a1179b5b7cfc63d9",
+    "exports/server/mark-dark.svg": "aab659ef898e1c4a99d1f630e118f9f3bcfad6ba59b307a9fff2e72ee273f7f1",
+    "exports/server/mark-light.svg": "a1bc5cf7b3a042b482b8c94a05decdb5e1d31f96fabfc07398dcc93f2376ac73",
+    "exports/server/mark-mono.svg": "3e68f5f9ff7597d27dea6571eaf22807baa3b2aea7337ab59c402fa571dd2e46",
+    "marks/client.svg": "14ca96b5400eb08bdafd8d0fc37a9b916d73bb3d3531a8248a3108294ca2fdd6",
+    "marks/server.svg": "6bd1f61fd9685608c8bc886866d5ebe083cfedc6b32e59c40554da8a8fc320af",
+    "palette.json": "0d15cd72c80be38945f04db84cb86f7659d61f74d088871694d18b7dfe151b0f"
+  }
+}

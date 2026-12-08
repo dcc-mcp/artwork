@@ -1,0 +1,20 @@
+{
+  "version": "0.1.0-rc.1",
+  "space": "sRGB",
+  "colors": {
+    "ink": "#102544",
+    "process": "#0AABCE",
+    "signal": "#16B9E6",
+    "ice": "#EDF6F8",
+    "ground": "#101F3B",
+    "paper": "#FFFFFF",
+    "heritageNavy": "#0B1F45",
+    "heritageBlue": "#0A74DA",
+    "heritageTeal": "#149C9C"
+  },
+  "themes": {
+    "light": {"body": "ink", "insert": "process"},
+    "dark": {"body": "ice", "insert": "signal"},
+    "mono": {"body": "ink", "insert": "ink"}
+  }
+}

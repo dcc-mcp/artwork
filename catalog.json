@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "revision": "0.1.0-rc.1",
+  "status": "candidate",
+  "proposedRepository": "dcc-mcp/artwork",
+  "family": "dcc-mcp.fold",
+  "palette": "palette.json",
+  "roles": {
+    "server": {
+      "id": "dcc-mcp.fold.server",
+      "name": "Mitre / Socket",
+      "parent": "history/05-folds/mitre.svg",
+      "source": "marks/server.svg",
+      "exports": "exports/server/",
+      "designDelta": "A wider upright and a square-cut seat in the lower insert replace the study's diagonal inner notch. The cap remains faceted.",
+      "consumers": ["dcc-mcp-server"]
+    },
+    "client": {
+      "id": "dcc-mcp.fold.client",
+      "name": "Return / Sweep",
+      "parent": "history/05-folds/return.svg",
+      "source": "marks/client.svg",
+      "exports": "exports/client/",
+      "designDelta": "A lower upper shoulder and a raised outer tip open the diagonal joint in the bowl. The insert curves back into the shared cut foot.",
+      "consumers": ["dcc-mcp-cli"]
+    }
+  },
+  "adoption": "Only the two named binaries have a local integration. Desktop apps, public avatars, merchandise and other repositories require a separate handoff."
+}

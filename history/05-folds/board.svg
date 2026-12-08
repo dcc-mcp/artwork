@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="932" height="526" viewBox="0 0 932 526">
+  <rect width="932" height="526" fill="#ffffff"/>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="#102544">
+    <text x="36" y="54" font-size="28" letter-spacing="-.9" font-weight="bold">DCC-MCP</text>
+    <text x="183" y="53" font-size="14" fill="#506174">Symbol studies</text>
+    <text x="718" y="37" font-size="10" letter-spacing="1.05" fill="#647487">REFERENCE</text>
+    <text x="718" y="55" font-size="14">Channel avatar</text>
+    <path d="M36 82H896" stroke="#cdd8df"/>
+        <g transform="translate(36 0)">
+      <text x="0" y="120" font-size="12" fill="#586476" letter-spacing="1.2" font-weight="bold">01 / FACETED JOINT</text>
+      <text x="0" y="161" font-size="37" letter-spacing="-1.5" font-weight="bold">Mitre</text>
+      <rect x="0" y="183" width="420" height="197" fill="#101f3b"/>
+      <g transform="translate(136 206) scale(1.55)"><path d="M12 13H54L86 45l-13 13-27-27H31v30L12 80Z" fill="#edf6f8"/><path d="M22 84l23-23-9-9 12-12 24 24-20 20Z" fill="#16b9e6"/></g>
+      <text x="0" y="409" font-size="11" letter-spacing="1.0" fill="#637181">SINGLE INK</text>
+      <g transform="translate(4 425) scale(.65)" fill="#142943"><path d="M12 13H54L86 45l-13 13-27-27H31v30L12 80Z"/><path d="M22 84l23-23-9-9 12-12 24 24-20 20Z"/></g>
+      <path d="M102 398v92" stroke="#d0dce2"/>
+      <text x="127" y="409" font-size="11" letter-spacing="1.0" fill="#637181">APP ICON / NATIVE PIXELS</text>
+      <g font-family="Arial" font-size="10" fill="#637181"><text x="134" y="490">48 px</text><text x="206" y="490">32 px</text><text x="269" y="490">16 px</text></g>
+    </g>    <g transform="translate(476 0)">
+      <text x="0" y="120" font-size="12" fill="#586476" letter-spacing="1.2" font-weight="bold">02 / SPLIT BOWL</text>
+      <text x="0" y="161" font-size="37" letter-spacing="-1.5" font-weight="bold">Return</text>
+      <rect x="0" y="183" width="420" height="197" fill="#101f3b"/>
+      <g transform="translate(136 206) scale(1.55)"><path d="M12 80V13h35c18.8 0 32.6 9.1 38 23.6L67.5 44C64.1 35.5 57.2 31 47 31H31v30Z" fill="#edf6f8"/><path d="M22 84l19-19h7c10.3 0 16.9-4.5 20.1-12.2L87 45c1.1 22.8-15.7 39-37.9 39Z" fill="#16b9e6"/></g>
+      <text x="0" y="409" font-size="11" letter-spacing="1.0" fill="#637181">SINGLE INK</text>
+      <g transform="translate(4 425) scale(.65)" fill="#142943"><path d="M12 80V13h35c18.8 0 32.6 9.1 38 23.6L67.5 44C64.1 35.5 57.2 31 47 31H31v30Z"/><path d="M22 84l19-19h7c10.3 0 16.9-4.5 20.1-12.2L87 45c1.1 22.8-15.7 39-37.9 39Z"/></g>
+      <path d="M102 398v92" stroke="#d0dce2"/>
+      <text x="127" y="409" font-size="11" letter-spacing="1.0" fill="#637181">APP ICON / NATIVE PIXELS</text>
+      <g font-family="Arial" font-size="10" fill="#637181"><text x="134" y="490">48 px</text><text x="206" y="490">32 px</text><text x="269" y="490">16 px</text></g>
+    </g>
+  </g>
+</svg>

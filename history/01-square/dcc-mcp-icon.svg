@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title id="title">DCC-MCP</title>
+  <!--
+    DCC-MCP square app icon (master, >= 48 px).
+    Shared grammar with the horizontal DCC-MCP lockup:
+      - protocol hexagon  -> Model Context Protocol
+      - spline with nodes -> the DCC letter flow / content curve
+      - pixel squares     -> digital content
+    Palette: navy #0B1F45, blue #0A74DA, cyan #16B9E6, teal #149C9C.
+    Small sizes (16-32 px) use dcc-mcp-icon-small.svg.
+  -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#123A7A"/>
+      <stop offset="1" stop-color="#0B1F45"/>
+    </linearGradient>
+    <linearGradient id="hex" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#0A74DA"/>
+      <stop offset="1" stop-color="#16B9E6"/>
+    </linearGradient>
+    <linearGradient id="curve" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#9FE6FA"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#tile)"/>
+
+  <!-- digital content pixels -->
+  <rect x="26" y="94" width="16" height="16" rx="2" fill="#16B9E6"/>
+  <rect x="34" y="122" width="11" height="11" rx="2" fill="#0A74DA"/>
+  <rect x="22" y="144" width="9" height="9" rx="1.5" fill="#149C9C"/>
+
+  <!-- protocol hexagon -->
+  <polygon points="128,50 195.5,89 195.5,167 128,206 60.5,167 60.5,89"
+           fill="none" stroke="url(#hex)" stroke-width="14" stroke-linejoin="round"/>
+
+  <!-- DCC content spline -->
+  <path d="M84 150 C106 150 108 100 128 100 C148 100 150 150 172 150"
+        fill="none" stroke="url(#curve)" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- spline nodes -->
+  <circle cx="84" cy="150" r="10" fill="#0B1F45" stroke="#FFFFFF" stroke-width="5"/>
+  <circle cx="128" cy="100" r="11" fill="#16B9E6" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="172" cy="150" r="10" fill="#0B1F45" stroke="#9FE6FA" stroke-width="5"/>
+
+  <!-- protocol nodes on the hexagon -->
+  <circle cx="128" cy="50" r="13" fill="#FFFFFF" stroke="#16B9E6" stroke-width="6"/>
+  <circle cx="195.5" cy="167" r="13" fill="#FFFFFF" stroke="#0A74DA" stroke-width="6"/>
+</svg>
