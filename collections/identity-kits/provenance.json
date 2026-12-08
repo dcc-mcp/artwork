@@ -1,0 +1,1098 @@
+{
+  "schemaVersion": 1,
+  "pathsRelativeTo": "repository root",
+  "files": [
+    {
+      "group": "buddy",
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "LICENSE",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/LICENSE",
+      "gitBlob": "d282ef207f40b75028a1e87e6e79f892936792ff",
+      "archivePath": "collections/identity-kits/buddy/UPSTREAM-LICENSE.txt",
+      "storage": "copied",
+      "bytes": 1077,
+      "sha256": "4fcbf46d6c390c9439b10d7dfd6ce69a0708bc39514c59bd90cffa8cc86372bb"
+    },
+    {
+      "group": "buddy",
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/dcc-buddy-lockup-dark.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/dcc-buddy-lockup-dark.svg",
+      "gitBlob": "5190006479a7ed10763722e12e67a0ad73cbee82",
+      "archivePath": "collections/identity-kits/buddy/dcc-buddy-lockup-dark.svg",
+      "storage": "copied",
+      "bytes": 1787,
+      "sha256": "ddd0739b763ed423250899e2e3dcf42eb273453ad7f4b86984cca1ffee38c86b"
+    },
+    {
+      "group": "buddy",
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/dcc-buddy-lockup-light.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/dcc-buddy-lockup-light.svg",
+      "gitBlob": "cb4a4e24115ecd729e1dfad1e7f1591b1004111f",
+      "archivePath": "collections/identity-kits/buddy/dcc-buddy-lockup-light.svg",
+      "storage": "copied",
+      "bytes": 1731,
+      "sha256": "158f7c25ba85be72a3caa02549a0c87b3bea6ee3fc9dd93b6f852d4854d0488a"
+    },
+    {
+      "group": "buddy",
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/dcc-buddy-mark.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/dcc-buddy-mark.svg",
+      "gitBlob": "7342b4ad63dfd5bebcae228c1ec5c87528d8582d",
+      "archivePath": "collections/identity-kits/buddy/dcc-buddy-mark.svg",
+      "storage": "copied",
+      "bytes": 1272,
+      "sha256": "225db83a60d3b48d4c41ca072107d73acbede41b0fec99c5a337275b2e76c13b"
+    },
+    {
+      "group": "buddy",
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/png/dcc-buddy-lockup-dark.png",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-lockup-dark.png",
+      "gitBlob": "65ad398b612f6f28b64b2a8b9c0a11153ac18b58",
+      "archivePath": "collections/identity-kits/buddy/dcc-buddy-lockup-dark.png",
+      "storage": "copied",
+      "bytes": 29255,
+      "sha256": "664c349e90851f4adf11aef09643dc736a5faf860c2f66d699223df908f13341"
+    },
+    {
+      "group": "buddy",
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/png/dcc-buddy-lockup-light.png",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-lockup-light.png",
+      "gitBlob": "6bb62b1ae0b23beccdf1742f120e3464c34d67ca",
+      "archivePath": "collections/identity-kits/buddy/dcc-buddy-lockup-light.png",
+      "storage": "copied",
+      "bytes": 30475,
+      "sha256": "bb07d42cf65abffa2a0ffe4d8be1212ab97fd86d05557582bf435b16264790c2"
+    },
+    {
+      "group": "buddy",
+      "repository": "dcc-mcp/agent-buddy",
+      "commit": "64d925b7eeeae98a6e16405ce20948e47e1f8ece",
+      "sourcePath": "brand/png/dcc-buddy-mark-512.png",
+      "sourceUrl": "https://github.com/dcc-mcp/agent-buddy/blob/64d925b7eeeae98a6e16405ce20948e47e1f8ece/brand/png/dcc-buddy-mark-512.png",
+      "gitBlob": "55886c3b6ecee1382c1990187efc6080844f5802",
+      "archivePath": "collections/identity-kits/buddy/dcc-buddy-mark-512.png",
+      "storage": "copied",
+      "bytes": 9983,
+      "sha256": "2434b09a0aa2decf37f49ba99b38d7ea607809e6f09dd10bfb2433298f6ccad9"
+    },
+    {
+      "group": "desktop",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "LICENSE",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/LICENSE",
+      "gitBlob": "dfbdab37d9ec0a29e374c4b893887c7f2631232a",
+      "archivePath": "collections/identity-kits/desktop/UPSTREAM-LICENSE.txt",
+      "storage": "copied",
+      "bytes": 1065,
+      "sha256": "996ccdd37e61acff5617165b3b209bf9f6b5ff8736c9af6b9fe5d13ef4eb215e"
+    },
+    {
+      "group": "desktop",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "docs/assets/dcc-mcp-desktop-lockup-preview.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/docs/assets/dcc-mcp-desktop-lockup-preview.png",
+      "gitBlob": "daea5ad7b6fbd50b6eb2de96c2b1a8c61aec9883",
+      "archivePath": "collections/identity-kits/desktop/dcc-mcp-desktop-lockup-preview.png",
+      "storage": "copied",
+      "bytes": 22545,
+      "sha256": "61b3f2fed705da4b394e9e669e6ed0cb68d65962b4f28579791943940de41a95"
+    },
+    {
+      "group": "desktop",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "docs/assets/dcc-mcp-desktop-mark-preview.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/docs/assets/dcc-mcp-desktop-mark-preview.png",
+      "gitBlob": "76dd283018bda53a4d9bec3c35909c56ef5b6502",
+      "archivePath": "collections/identity-kits/desktop/dcc-mcp-desktop-mark-preview.png",
+      "storage": "copied",
+      "bytes": 3742,
+      "sha256": "c78b1903c4a73a679f3c56ff0d41ad655ff44c80b2429590478a9a3416dc8913"
+    },
+    {
+      "group": "desktop",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "docs/assets/dcc-mcp-desktop-preview.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/docs/assets/dcc-mcp-desktop-preview.png",
+      "gitBlob": "6f62120b1c71e0529082f199b9affedd0f1bbd73",
+      "archivePath": "collections/identity-kits/desktop/dcc-mcp-desktop-preview.png",
+      "storage": "copied",
+      "bytes": 29098,
+      "sha256": "fa109ec52a7f0b1f667476aa77b3b92f6f95a1c13f2dfa600f7a2cb3a6eaa4d5"
+    },
+    {
+      "group": "desktop",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "docs/assets/dcc-mcp-desktop-social-preview.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/docs/assets/dcc-mcp-desktop-social-preview.png",
+      "gitBlob": "a0d26159b751c69e18f67309e88a957a5cbdbc8b",
+      "archivePath": "collections/identity-kits/desktop/dcc-mcp-desktop-social-preview.png",
+      "storage": "copied",
+      "bytes": 32344,
+      "sha256": "d8df0b7868f4124265a27504ff56b37e096bae0ed226af73cc916ba86ee0d5e4"
+    },
+    {
+      "group": "desktop",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "docs/assets/dcc-mcp-desktop-social.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/docs/assets/dcc-mcp-desktop-social.svg",
+      "gitBlob": "435f2a8f5cea30ed483984c493cd346d65c59264",
+      "archivePath": "collections/identity-kits/desktop/dcc-mcp-desktop-social.svg",
+      "storage": "copied",
+      "bytes": 27355,
+      "sha256": "5854b2a02eae18afc89f9629748553e2f8a0768766d4db963447e8073ab8ddf7"
+    },
+    {
+      "group": "desktop",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "docs/assets/dcc-mcp-desktop.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/docs/assets/dcc-mcp-desktop.svg",
+      "gitBlob": "8986c2115d648b7a1d1e88e88c6bc03a5134ba03",
+      "archivePath": "collections/identity-kits/desktop/dcc-mcp-desktop.svg",
+      "storage": "copied",
+      "bytes": 26972,
+      "sha256": "655c5e6ebe868a42c67934993b3aca19d5a1e62af8d7d863b7d277f29e3ee49d"
+    },
+    {
+      "group": "desktop",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "docs/brand/dcc-mcp-desktop-brand-kit.zip",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/docs/brand/dcc-mcp-desktop-brand-kit.zip",
+      "gitBlob": "687ecd39b543b14faf1753b09950b1f451748ddd",
+      "archivePath": "collections/identity-kits/desktop/dcc-mcp-desktop-brand-kit.zip",
+      "storage": "copied",
+      "bytes": 299699,
+      "sha256": "666439709233b0b73fec4209276f68c10d026de9fb35d552473d91410789ed89",
+      "members": [
+        {
+          "member": "desktop/macos/icon.icns",
+          "bytes": 41921,
+          "sha256": "8881b3b827f73a261ce8677f73bb7c7ac425196489ec2044c1639a27bb4b1732"
+        },
+        {
+          "member": "desktop/png/icon-1024.png",
+          "bytes": 17495,
+          "sha256": "096dd927d49a1a4e2a8ee932a154d0af919be49b305fa439503fe90cf213f79e"
+        },
+        {
+          "member": "desktop/png/icon-128.png",
+          "bytes": 1872,
+          "sha256": "51b02a6af3d98bced1b1e3dccdcdf55a1b67a0bfcb315cf9edd9ac1f4c444d9a"
+        },
+        {
+          "member": "desktop/png/icon-16.png",
+          "bytes": 448,
+          "sha256": "fbbe0368f59f700c8d6c71ca86f762b674cc0639cc5605141f49f98912149907"
+        },
+        {
+          "member": "desktop/png/icon-20.png",
+          "bytes": 520,
+          "sha256": "25b1ccc7d6b20ba630af8c46a680d2564bef3d5f22d9c10b9e572a80d0644e93"
+        },
+        {
+          "member": "desktop/png/icon-24.png",
+          "bytes": 518,
+          "sha256": "460db9ba77fc0425e700a68b430b81fa8aaafd894cb7e7b53e1dd46bb3ff38f7"
+        },
+        {
+          "member": "desktop/png/icon-256.png",
+          "bytes": 3742,
+          "sha256": "c78b1903c4a73a679f3c56ff0d41ad655ff44c80b2429590478a9a3416dc8913"
+        },
+        {
+          "member": "desktop/png/icon-32.png",
+          "bytes": 691,
+          "sha256": "19d1d36efab1ee909080db6aab97ca8d78759bbb2299b9eb26845ae909b5046f"
+        },
+        {
+          "member": "desktop/png/icon-48.png",
+          "bytes": 831,
+          "sha256": "576792cfc4f01c6ef316d5089895be57ca3cd617e71ab12a43eae0f46d6553e8"
+        },
+        {
+          "member": "desktop/png/icon-512.png",
+          "bytes": 7603,
+          "sha256": "3539273578a0524db64ff94bb2b4f54751325ead21511baad6ade8552d2c52ba"
+        },
+        {
+          "member": "desktop/png/icon-64.png",
+          "bytes": 1065,
+          "sha256": "ca21e5ebe9caab99bd17cc43ac61796f459d9df28aab71e0aadd70f84440980d"
+        },
+        {
+          "member": "desktop/tray/black-16.png",
+          "bytes": 210,
+          "sha256": "a9919dc6f907018161081c799ffe4dea0af8e4fa75298944c6923af19d084706"
+        },
+        {
+          "member": "desktop/tray/black-22.png",
+          "bytes": 279,
+          "sha256": "42c3aa6308b00dec3d1ba02060849512930a8116361a77e65a4d4a6f4a830366"
+        },
+        {
+          "member": "desktop/tray/black-32.png",
+          "bytes": 311,
+          "sha256": "f433c2692d651a3f885a9714d01ba188961de9cf40f31415c89968350245fa19"
+        },
+        {
+          "member": "desktop/tray/white-16.png",
+          "bytes": 218,
+          "sha256": "203b240c17b9aa16b735dd88e72896d010cad26cfad201009c12b9a57e4f1d53"
+        },
+        {
+          "member": "desktop/tray/white-22.png",
+          "bytes": 294,
+          "sha256": "b266b4eecb85db5d65a1ae76fbf97a944996edc16c27c2b0f8a7b3ea6d0d57de"
+        },
+        {
+          "member": "desktop/tray/white-32.png",
+          "bytes": 324,
+          "sha256": "7c756abbc6a0b0ce4c5ebc115cd49061ded3597a3c5f0afea6b2ddf6c464ff8f"
+        },
+        {
+          "member": "desktop/windows/icon.ico",
+          "bytes": 9513,
+          "sha256": "6a47bbaee8e5ef93481eb81dd24750ae9c04f692f90ef5e53b47a776e43f6708"
+        },
+        {
+          "member": "mobile/android/res/drawable/brand_foreground.xml",
+          "bytes": 504,
+          "sha256": "6f88420d2cbdc0df2414964607d24b893dbd2c61d57a793f60a1908affb8cfc6"
+        },
+        {
+          "member": "mobile/android/res/drawable/brand_monochrome.xml",
+          "bytes": 504,
+          "sha256": "11475b8cb73248c6a7a1e6122eaafb4660f400ac5c139c8f864fd4620e61f757"
+        },
+        {
+          "member": "mobile/android/res/mipmap-anydpi-v26/brand_launcher.xml",
+          "bytes": 197,
+          "sha256": "b38c455b9821c38393d3a0a40e81032643174bcfdc0065adb8dd221817b033cb"
+        },
+        {
+          "member": "mobile/android/res/mipmap-anydpi-v33/brand_launcher.xml",
+          "bytes": 259,
+          "sha256": "48d24a9e4ecb84b8c49da49af91914a2894c3a878ce551bfc473ade69cb3e98a"
+        },
+        {
+          "member": "mobile/ios/app-icon-1024.png",
+          "bytes": 9715,
+          "sha256": "c6e2749b5552f5886fc5e85ab962f5c3bb2fd62a956357a1111900f741f333a4"
+        },
+        {
+          "member": "press/avatar-1024.png",
+          "bytes": 10325,
+          "sha256": "f4a482b6fe4f36a139e3ff3b5c13efdd0e9e3dc1c63cad247b4661b4718d95e0"
+        },
+        {
+          "member": "press/link-preview-en.png",
+          "bytes": 29098,
+          "sha256": "fa109ec52a7f0b1f667476aa77b3b92f6f95a1c13f2dfa600f7a2cb3a6eaa4d5"
+        },
+        {
+          "member": "press/link-preview-zh.png",
+          "bytes": 26591,
+          "sha256": "071ee242875d6b7f7bb429609110eee79c3d1304c720a24328501b501574f4bb"
+        },
+        {
+          "member": "press/lockup-dark.png",
+          "bytes": 23108,
+          "sha256": "aeda844351c10346159a2b2c514ba407a381e83149c98f364c8a0f2077f5d4ba"
+        },
+        {
+          "member": "press/lockup-light.png",
+          "bytes": 22545,
+          "sha256": "61b3f2fed705da4b394e9e669e6ed0cb68d65962b4f28579791943940de41a95"
+        },
+        {
+          "member": "press/lockup-mono.png",
+          "bytes": 17372,
+          "sha256": "e4f2f3bea9ddc1f51a992047a5cd8385dda4e48228f6cf81a80ceb0ebe4dfffc"
+        },
+        {
+          "member": "press/social-square-en.png",
+          "bytes": 32344,
+          "sha256": "d8df0b7868f4124265a27504ff56b37e096bae0ed226af73cc916ba86ee0d5e4"
+        },
+        {
+          "member": "press/social-square-zh.png",
+          "bytes": 29532,
+          "sha256": "8615048fa633ad6c7ebcb92b475c19ed305a04ad2852d5b549486834ba9211ee"
+        },
+        {
+          "member": "svg/app-icon-small.svg",
+          "bytes": 402,
+          "sha256": "cf77be22776bde175fb85c282ea2d20d53bb524eff948128d7d7d549186199b2"
+        },
+        {
+          "member": "svg/app-icon.svg",
+          "bytes": 429,
+          "sha256": "b2a9d65fffa5b2fd1e563249f6fc2399e459db7c218e07475d16350c851b681f"
+        },
+        {
+          "member": "svg/link-preview-en.svg",
+          "bytes": 26972,
+          "sha256": "655c5e6ebe868a42c67934993b3aca19d5a1e62af8d7d863b7d277f29e3ee49d"
+        },
+        {
+          "member": "svg/link-preview-zh.svg",
+          "bytes": 18865,
+          "sha256": "408312db184a894adb0cf3911181bff52d057de519df466c09fc8013522e2dec"
+        },
+        {
+          "member": "svg/lockup-dark.svg",
+          "bytes": 7192,
+          "sha256": "6e8d7afbc86388d6279279352939332e03388bd6127f34438026fa1543cb474f"
+        },
+        {
+          "member": "svg/lockup-light.svg",
+          "bytes": 7192,
+          "sha256": "2b32d367e76c7a9ddc3851a183bc2cd39d97a419285bf545b85d1e4d3ed9cac9"
+        },
+        {
+          "member": "svg/lockup-mono.svg",
+          "bytes": 7212,
+          "sha256": "bdd2bfeb3d578614347d1aadcd895c7600c6e2bb740f13c2f8d4ccf3b381c45f"
+        },
+        {
+          "member": "svg/mark-dark.svg",
+          "bytes": 303,
+          "sha256": "2a7b2ba40837344333087553d9a3169d376d293fcdb4ccfb202dfd3ab2507bc6"
+        },
+        {
+          "member": "svg/mark-light.svg",
+          "bytes": 303,
+          "sha256": "08a07d205df328af37a0437e2fe634d8c40a9bb640055627f6b23f22e72fab50"
+        },
+        {
+          "member": "svg/mark-mono.svg",
+          "bytes": 313,
+          "sha256": "3b6e93be5b5953ae602338cc7ec9545f9a3727382ef411dff7731c732e0173b2"
+        },
+        {
+          "member": "svg/social-square-en.svg",
+          "bytes": 27355,
+          "sha256": "5854b2a02eae18afc89f9629748553e2f8a0768766d4db963447e8073ab8ddf7"
+        },
+        {
+          "member": "svg/social-square-zh.svg",
+          "bytes": 19271,
+          "sha256": "5b239098fca9418b46e60e2b7098738e0d402b3fc8b77fa65d28a851153a187c"
+        },
+        {
+          "member": "web/apple-touch-icon.png",
+          "bytes": 1434,
+          "sha256": "880a77eb383754b6da1c5df6a51fc719c2d2f764369f9b2b5a1ce7e040f7c857"
+        },
+        {
+          "member": "web/favicon.ico",
+          "bytes": 1988,
+          "sha256": "db708a5422a0ed47e0c361c464604535cd2aa1644ca7981ba5a0a32ceace6f20"
+        },
+        {
+          "member": "web/favicon.svg",
+          "bytes": 402,
+          "sha256": "cf77be22776bde175fb85c282ea2d20d53bb524eff948128d7d7d549186199b2"
+        },
+        {
+          "member": "web/maskable-192.png",
+          "bytes": 1470,
+          "sha256": "740a52a9ba8345f9096c3d1cd3fb3f8f5e8ba5e30fa1cc68896ffceb491ee5e1"
+        },
+        {
+          "member": "web/maskable-512.png",
+          "bytes": 4064,
+          "sha256": "8934848f878f197e7f984552daafc1342e3e28fb7e97a7c2a65daf0da0fa59e6"
+        },
+        {
+          "member": "type-licenses/Instrument-Sans-OFL.txt",
+          "bytes": 4403,
+          "sha256": "9e27a72ed30eb49a08678f6a5d6ed98ec7ba5368f541637ee0683ec9134ef966"
+        },
+        {
+          "member": "type-licenses/Noto-Sans-SC-OFL.txt",
+          "bytes": 4388,
+          "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+        },
+        {
+          "member": "README.md",
+          "bytes": 737,
+          "sha256": "b0572d1d8eb15a2e1fa0962135df06bfa4d5bc82d988d020cd45e0b7040645e9"
+        }
+      ]
+    },
+    {
+      "group": "desktop",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "public/branding/dcc-buddy-app-icon.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/public/branding/dcc-buddy-app-icon.svg",
+      "gitBlob": "ff10349726fe0e5d06705b6b4e8dbd622d08deb2",
+      "archivePath": "collections/identity-kits/desktop/dcc-buddy-app-icon.svg",
+      "storage": "copied",
+      "bytes": 2205,
+      "sha256": "798a57470ad536e980dc217d0a10293f30c3c065cc9ff66a18d4286e73c63817"
+    },
+    {
+      "group": "desktop",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "public/branding/dcc-buddy-lockup-dark.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/public/branding/dcc-buddy-lockup-dark.svg",
+      "gitBlob": "5190006479a7ed10763722e12e67a0ad73cbee82",
+      "archivePath": "collections/identity-kits/buddy/dcc-buddy-lockup-dark.svg",
+      "storage": "byte-identical-alias",
+      "bytes": 1787,
+      "sha256": "ddd0739b763ed423250899e2e3dcf42eb273453ad7f4b86984cca1ffee38c86b"
+    },
+    {
+      "group": "desktop",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "public/branding/dcc-buddy-lockup-light.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/public/branding/dcc-buddy-lockup-light.svg",
+      "gitBlob": "cb4a4e24115ecd729e1dfad1e7f1591b1004111f",
+      "archivePath": "collections/identity-kits/buddy/dcc-buddy-lockup-light.svg",
+      "storage": "byte-identical-alias",
+      "bytes": 1731,
+      "sha256": "158f7c25ba85be72a3caa02549a0c87b3bea6ee3fc9dd93b6f852d4854d0488a"
+    },
+    {
+      "group": "desktop",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "public/branding/dcc-buddy-mark.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/public/branding/dcc-buddy-mark.svg",
+      "gitBlob": "7342b4ad63dfd5bebcae228c1ec5c87528d8582d",
+      "archivePath": "collections/identity-kits/buddy/dcc-buddy-mark.svg",
+      "storage": "byte-identical-alias",
+      "bytes": 1272,
+      "sha256": "225db83a60d3b48d4c41ca072107d73acbede41b0fec99c5a337275b2e76c13b"
+    },
+    {
+      "group": "desktop",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "public/branding/dcc-mcp-desktop-lockup-dark.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/public/branding/dcc-mcp-desktop-lockup-dark.svg",
+      "gitBlob": "5190006479a7ed10763722e12e67a0ad73cbee82",
+      "archivePath": "collections/identity-kits/buddy/dcc-buddy-lockup-dark.svg",
+      "storage": "byte-identical-alias",
+      "bytes": 1787,
+      "sha256": "ddd0739b763ed423250899e2e3dcf42eb273453ad7f4b86984cca1ffee38c86b"
+    },
+    {
+      "group": "desktop",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "public/branding/dcc-mcp-desktop-lockup.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/public/branding/dcc-mcp-desktop-lockup.svg",
+      "gitBlob": "cb4a4e24115ecd729e1dfad1e7f1591b1004111f",
+      "archivePath": "collections/identity-kits/buddy/dcc-buddy-lockup-light.svg",
+      "storage": "byte-identical-alias",
+      "bytes": 1731,
+      "sha256": "158f7c25ba85be72a3caa02549a0c87b3bea6ee3fc9dd93b6f852d4854d0488a"
+    },
+    {
+      "group": "desktop",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "public/branding/dcc-mcp-desktop-mark-transparent.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/public/branding/dcc-mcp-desktop-mark-transparent.svg",
+      "gitBlob": "7342b4ad63dfd5bebcae228c1ec5c87528d8582d",
+      "archivePath": "collections/identity-kits/buddy/dcc-buddy-mark.svg",
+      "storage": "byte-identical-alias",
+      "bytes": 1272,
+      "sha256": "225db83a60d3b48d4c41ca072107d73acbede41b0fec99c5a337275b2e76c13b"
+    },
+    {
+      "group": "desktop",
+      "repository": "dcc-mcp/dcc-mcp-desktop",
+      "commit": "a3c805ac4a601290f7b4b139649f580af0e069ef",
+      "sourcePath": "public/branding/dcc-mcp-desktop-mark.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp-desktop/blob/a3c805ac4a601290f7b4b139649f580af0e069ef/public/branding/dcc-mcp-desktop-mark.svg",
+      "gitBlob": "7342b4ad63dfd5bebcae228c1ec5c87528d8582d",
+      "archivePath": "collections/identity-kits/buddy/dcc-buddy-mark.svg",
+      "storage": "byte-identical-alias",
+      "bytes": 1272,
+      "sha256": "225db83a60d3b48d4c41ca072107d73acbede41b0fec99c5a337275b2e76c13b"
+    },
+    {
+      "group": "cuemesh",
+      "repository": "dcc-mcp/cuemesh",
+      "commit": "5fefeef42e48a043cc92930e5f31246239393cd6",
+      "sourcePath": "LICENSE",
+      "sourceUrl": "https://github.com/dcc-mcp/cuemesh/blob/5fefeef42e48a043cc92930e5f31246239393cd6/LICENSE",
+      "gitBlob": "2d87f3b5be751370d0ec2c3a9c12568f26cb0a9f",
+      "archivePath": "collections/identity-kits/cuemesh/UPSTREAM-LICENSE.txt",
+      "storage": "copied",
+      "bytes": 1077,
+      "sha256": "ee06a1e2275e5f7027b5eaae1bed6e7b2de5ec25e348d88588c37db3c91976bc"
+    },
+    {
+      "group": "cuemesh",
+      "repository": "dcc-mcp/cuemesh",
+      "commit": "5fefeef42e48a043cc92930e5f31246239393cd6",
+      "sourcePath": "docs/brand/cuemesh-brand-kit.zip",
+      "sourceUrl": "https://github.com/dcc-mcp/cuemesh/blob/5fefeef42e48a043cc92930e5f31246239393cd6/docs/brand/cuemesh-brand-kit.zip",
+      "gitBlob": "69587d404a59d0b0cfacfffb15962bacfc0f8bc5",
+      "archivePath": "collections/identity-kits/cuemesh/cuemesh-brand-kit.zip",
+      "storage": "copied",
+      "bytes": 392264,
+      "sha256": "b093e94d25449132d8ce11dd1d368cefd8d9db4fa64011d287e95dcf8abbf092",
+      "members": [
+        {
+          "member": "desktop/macos/icon.icns",
+          "bytes": 58413,
+          "sha256": "d4b348ff5593df08c1c99f9aff7a9989ecfd0f42c1746ae1aa3f3273006b9bc4"
+        },
+        {
+          "member": "desktop/png/icon-1024.png",
+          "bytes": 24407,
+          "sha256": "105ec4f7f4534a46e2769c02904e45f6c9f7865bde552d9aeb745d4e19149625"
+        },
+        {
+          "member": "desktop/png/icon-128.png",
+          "bytes": 2713,
+          "sha256": "1a6760d49d431292c107137d570bed6924d8f0cd0b7b98104cf3d61e8c33daa6"
+        },
+        {
+          "member": "desktop/png/icon-16.png",
+          "bytes": 481,
+          "sha256": "e875611a3e65afb50e19016503bb5ab3a331943ecf2012d72f22f9e3ab13c5af"
+        },
+        {
+          "member": "desktop/png/icon-20.png",
+          "bytes": 605,
+          "sha256": "f82b334b48c8d1490a1fe356de828d2b209650682dcc01bceca17fe0b8159b33"
+        },
+        {
+          "member": "desktop/png/icon-24.png",
+          "bytes": 660,
+          "sha256": "92c21d5855db41a3d1b6c726a7a68cce520c47f30410405e880c8d7bceefa480"
+        },
+        {
+          "member": "desktop/png/icon-256.png",
+          "bytes": 5485,
+          "sha256": "2b6bf02ecb3d2bdde5aeb39c7ba1cb51b42f7141bcabd1fa1346a100c527a08f"
+        },
+        {
+          "member": "desktop/png/icon-32.png",
+          "bytes": 885,
+          "sha256": "132b45597aa4128a1e0fafc36e333452da83c516730efb15493796381381481f"
+        },
+        {
+          "member": "desktop/png/icon-48.png",
+          "bytes": 1170,
+          "sha256": "a51aa4318f6aa44e42c7f0bec7065f4df9cfb59605a5002aba3971052e973bda"
+        },
+        {
+          "member": "desktop/png/icon-512.png",
+          "bytes": 11001,
+          "sha256": "9e872523804a9c2642d8f8e38349ef6648664d0507a0388154d98cc0cb443926"
+        },
+        {
+          "member": "desktop/png/icon-64.png",
+          "bytes": 1475,
+          "sha256": "d56d584a3e85347cd842409e05375495d37fb2ea1789ff63f82c2181df7f1d90"
+        },
+        {
+          "member": "desktop/tray/black-16.png",
+          "bytes": 272,
+          "sha256": "62dad786e5293dfc424d05d620acd6b8cb7f74a5694d24d8713fb95e06841e52"
+        },
+        {
+          "member": "desktop/tray/black-22.png",
+          "bytes": 362,
+          "sha256": "2c871f40cbca4658cb2124395f6e36e6209ed22de01a36abaa8a6c70a4100025"
+        },
+        {
+          "member": "desktop/tray/black-32.png",
+          "bytes": 474,
+          "sha256": "036a67cbb903596824d0efc0d492df9500065fd374b397ab658b5ef8d4309d12"
+        },
+        {
+          "member": "desktop/tray/white-16.png",
+          "bytes": 278,
+          "sha256": "3ffc6a7a73c307a2f884dbbb0043a9335f10d5dc99df2dc3d9170b43853873bb"
+        },
+        {
+          "member": "desktop/tray/white-22.png",
+          "bytes": 380,
+          "sha256": "f230c7a18be72180c5780aa87ac8f6e65b5f5f2d4e4e5a33b6056e7158e8e2ff"
+        },
+        {
+          "member": "desktop/tray/white-32.png",
+          "bytes": 480,
+          "sha256": "286818518ce1600314ffc1def90480db0130b3b22a9d71cce5134ef74b154bb7"
+        },
+        {
+          "member": "desktop/windows/icon.ico",
+          "bytes": 13396,
+          "sha256": "fd0a71e6150caa18b8b421cbc74c9a51ef136f9bc3f4face9cc8795c64b90c6d"
+        },
+        {
+          "member": "mobile/android/res/drawable/brand_foreground.xml",
+          "bytes": 610,
+          "sha256": "676c65af5bd5395095ce806b983c4ea98c3259fb193901560f9b1935be9c323e"
+        },
+        {
+          "member": "mobile/android/res/drawable/brand_monochrome.xml",
+          "bytes": 610,
+          "sha256": "100ca6f425a2079bbca4ca470031c8f926a8e4df024b217d2aab949482089de0"
+        },
+        {
+          "member": "mobile/android/res/mipmap-anydpi-v26/brand_launcher.xml",
+          "bytes": 197,
+          "sha256": "ada5dd935ea27c216e9608868580edc18bd59433619ce6cb7993ff8dfcc72933"
+        },
+        {
+          "member": "mobile/android/res/mipmap-anydpi-v33/brand_launcher.xml",
+          "bytes": 259,
+          "sha256": "6a1bdfd5ee5c7f2c199bd745fdce30f6a328a092f52e7f07701eb2e739ac02f8"
+        },
+        {
+          "member": "mobile/ios/app-icon-1024.png",
+          "bytes": 17007,
+          "sha256": "4de1e0c4643e81809cd092c92e8b4aaa7e93943227140d1754694390bf474a52"
+        },
+        {
+          "member": "press/avatar-1024.png",
+          "bytes": 16483,
+          "sha256": "c4df0a12aa6393255282e4a2efe8ee3f0c62a39dcd3237947aca7a1e642c3bb3"
+        },
+        {
+          "member": "press/link-preview-en.png",
+          "bytes": 30696,
+          "sha256": "8163466f4a0debef7cf09aeee554d07d40b70359c37174de2caefaf7637f0cb4"
+        },
+        {
+          "member": "press/link-preview-zh.png",
+          "bytes": 30986,
+          "sha256": "8b06eac7cd55f330f773a2daf0a1c637fca092597ec4ce2dedd160a66dbbdc75"
+        },
+        {
+          "member": "press/lockup-dark.png",
+          "bytes": 23619,
+          "sha256": "158d78f549ea86a654da101c8de20bc6c0b4f935215e8a5110652192975ea0eb"
+        },
+        {
+          "member": "press/lockup-light.png",
+          "bytes": 28400,
+          "sha256": "52802b4625e5f48d8f296b0215bb3484b2f86bb2c46d499c6bb8751841671c4f"
+        },
+        {
+          "member": "press/lockup-mono.png",
+          "bytes": 20860,
+          "sha256": "e11bf9d5c84c1853aa2aea9e0fd31ac6d9cc2b568111a801a2bdb1a046c51f0c"
+        },
+        {
+          "member": "press/social-square-en.png",
+          "bytes": 36405,
+          "sha256": "c8e9f387e27f5d55ef6c17c4dc0196489f6bdae2edb0807b1a6c9383313676a1"
+        },
+        {
+          "member": "press/social-square-zh.png",
+          "bytes": 36475,
+          "sha256": "2d67c15bc2a76c1f716feae00f79fabcb297f2d73ee0817194a7913223c85939"
+        },
+        {
+          "member": "svg/app-icon-small.svg",
+          "bytes": 478,
+          "sha256": "e1d19868a5d8154c798e523e37a515ed9ea1bf168fb9cd3908b7eda7557e20e4"
+        },
+        {
+          "member": "svg/app-icon.svg",
+          "bytes": 519,
+          "sha256": "d953aff4d53c8c97a77705b392a7503e1c1ef338b1534c1795f5d45be0d4a6ef"
+        },
+        {
+          "member": "svg/link-preview-en.svg",
+          "bytes": 21238,
+          "sha256": "ddf10c8c4d621d1d12dd42b5236f14d892bbfd54c767704771fdb6f0a598549c"
+        },
+        {
+          "member": "svg/link-preview-zh.svg",
+          "bytes": 22091,
+          "sha256": "99bb21fce305ccb03114ff1c0ba39026e32471867f508aa98c46ba520f73eb99"
+        },
+        {
+          "member": "svg/lockup-dark.svg",
+          "bytes": 4179,
+          "sha256": "0116f95272452f0496aa97a0ae0b56143e9f3fd2f669eb6d400287ad1abe6230"
+        },
+        {
+          "member": "svg/lockup-light.svg",
+          "bytes": 4179,
+          "sha256": "0d80bd73b155edfacc68f096947a1e1fd263935670c8cd1b1fffe7ed9b1bd449"
+        },
+        {
+          "member": "svg/lockup-mono.svg",
+          "bytes": 4194,
+          "sha256": "0f6f9e4356a6e0851af1559e5753487dab9fe96bae4ef75a2c7167ca05e895cd"
+        },
+        {
+          "member": "svg/mark-dark.svg",
+          "bytes": 395,
+          "sha256": "32cea3a50e8734ca8a164f205169ba401c6f2cbeaece53dfd761603f83346d6a"
+        },
+        {
+          "member": "svg/mark-light.svg",
+          "bytes": 395,
+          "sha256": "c6f1e20406451f161bba9a65b75d5f2a44deee95525eb8c8aef883e2709fdcf5"
+        },
+        {
+          "member": "svg/mark-mono.svg",
+          "bytes": 405,
+          "sha256": "60dc94fcc3ccdc8a22be51c88821ec60e380c9b0d4da240fa33e38315f9a4460"
+        },
+        {
+          "member": "svg/social-square-en.svg",
+          "bytes": 21628,
+          "sha256": "011bff33ed58f34fd45eac15124e9ae8f876a93ef24619547b114c1d9b9c2d61"
+        },
+        {
+          "member": "svg/social-square-zh.svg",
+          "bytes": 22539,
+          "sha256": "4d551f9fb28d6c18bec5b36ebba30765359ad3f90082ef536fb2dfa3a7affb65"
+        },
+        {
+          "member": "web/apple-touch-icon.png",
+          "bytes": 2760,
+          "sha256": "d6c90f45ae9d03e6f71e49fac76912c58d2f5365a71d9d0a127921fd57d702bb"
+        },
+        {
+          "member": "web/favicon.ico",
+          "bytes": 2554,
+          "sha256": "5903eba04ed71f83b8343840b9d5607dd6cc1b30ad96d33c5bb49f0eb27bb40e"
+        },
+        {
+          "member": "web/favicon.svg",
+          "bytes": 478,
+          "sha256": "e1d19868a5d8154c798e523e37a515ed9ea1bf168fb9cd3908b7eda7557e20e4"
+        },
+        {
+          "member": "web/maskable-192.png",
+          "bytes": 2670,
+          "sha256": "5abd4f306b9b1ebc4bcac9d02e737d319b117ef37908239c79558ddb00115793"
+        },
+        {
+          "member": "web/maskable-512.png",
+          "bytes": 7200,
+          "sha256": "f4f0ecc6940c5af1b777441a9e421b929a0e5c6dc486e1b30a04384fde317876"
+        },
+        {
+          "member": "type-licenses/Instrument-Sans-OFL.txt",
+          "bytes": 4403,
+          "sha256": "9e27a72ed30eb49a08678f6a5d6ed98ec7ba5368f541637ee0683ec9134ef966"
+        },
+        {
+          "member": "type-licenses/Noto-Sans-SC-OFL.txt",
+          "bytes": 4388,
+          "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+        },
+        {
+          "member": "README.md",
+          "bytes": 729,
+          "sha256": "60a8304f0d93117643203afc46ce44bb271f62419654bcf9c9d04140302d844b"
+        }
+      ]
+    },
+    {
+      "group": "cuemesh",
+      "repository": "dcc-mcp/cuemesh",
+      "commit": "5fefeef42e48a043cc92930e5f31246239393cd6",
+      "sourcePath": "docs/brand/lockup-dark.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/cuemesh/blob/5fefeef42e48a043cc92930e5f31246239393cd6/docs/brand/lockup-dark.svg",
+      "gitBlob": "981c4c2211fc9964a07af885f86efab6a9bded31",
+      "archivePath": "collections/identity-kits/cuemesh/lockup-dark.svg",
+      "storage": "copied",
+      "bytes": 4179,
+      "sha256": "0116f95272452f0496aa97a0ae0b56143e9f3fd2f669eb6d400287ad1abe6230"
+    },
+    {
+      "group": "cuemesh",
+      "repository": "dcc-mcp/cuemesh",
+      "commit": "5fefeef42e48a043cc92930e5f31246239393cd6",
+      "sourcePath": "docs/brand/lockup-light.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/cuemesh/blob/5fefeef42e48a043cc92930e5f31246239393cd6/docs/brand/lockup-light.svg",
+      "gitBlob": "69b7174ad36438cf7f009fa753e703d354c4aece",
+      "archivePath": "collections/identity-kits/cuemesh/lockup-light.svg",
+      "storage": "copied",
+      "bytes": 4179,
+      "sha256": "0d80bd73b155edfacc68f096947a1e1fd263935670c8cd1b1fffe7ed9b1bd449"
+    },
+    {
+      "group": "website",
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "LICENSE",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/LICENSE",
+      "gitBlob": "dfbdab37d9ec0a29e374c4b893887c7f2631232a",
+      "archivePath": "collections/identity-kits/website/UPSTREAM-LICENSE.txt",
+      "storage": "copied",
+      "bytes": 1065,
+      "sha256": "996ccdd37e61acff5617165b3b209bf9f6b5ff8736c9af6b9fe5d13ef4eb215e"
+    },
+    {
+      "group": "website",
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/brand/dcc-mcp-logo-admin-dark.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-logo-admin-dark.png",
+      "gitBlob": "3d34000a51e8ce8803571986997c6e3a03536f36",
+      "archivePath": "collections/identity-kits/website/dcc-mcp-logo-admin-dark.png",
+      "storage": "copied",
+      "bytes": 128585,
+      "sha256": "5e9232333318812548c4d3cc3a7f280ad2eb86b52e999bca860a1612f621b324"
+    },
+    {
+      "group": "website",
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/brand/dcc-mcp-logo-admin-light.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-logo-admin-light.png",
+      "gitBlob": "ff62fccef484dc180a3b1d6a295cfd6b6c2a940e",
+      "archivePath": "collections/identity-kits/website/dcc-mcp-logo-admin-light.png",
+      "storage": "copied",
+      "bytes": 145775,
+      "sha256": "ffb41ef554f22ce2b1872b87b77fef48b9cb285ccd728eff2fa3585b64cc2bde"
+    },
+    {
+      "group": "website",
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/brand/dcc-mcp-logo-dark-source.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-logo-dark-source.png",
+      "gitBlob": "3556c077c30276b40dfc84e454836e00a91f9e3b",
+      "archivePath": "collections/identity-kits/website/dcc-mcp-logo-dark-source.png",
+      "storage": "copied",
+      "bytes": 1091707,
+      "sha256": "a0282d65ac7b428d8512f3388db86db7d506a873195286405af4274253d89e19"
+    },
+    {
+      "group": "website",
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/brand/dcc-mcp-logo-dark-transparent.webp",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-logo-dark-transparent.webp",
+      "gitBlob": "e064c9dcb84a41a1df511fc56dfc6d74080ca1bf",
+      "archivePath": "collections/identity-kits/website/dcc-mcp-logo-dark-transparent.webp",
+      "storage": "copied",
+      "bytes": 339842,
+      "sha256": "f05625c13c8623447106d76d1f483e3242b84fd5cee86276eb4f7d83f31bbe9a"
+    },
+    {
+      "group": "website",
+      "repository": "dcc-mcp/dcc-mcp.github.io",
+      "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+      "sourcePath": "docs/public/brand/dcc-mcp-logo.png",
+      "sourceUrl": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/dcc-mcp-logo.png",
+      "gitBlob": "b541e3483b618429f3b6a5becaee2120b6bd03f2",
+      "archivePath": "history/00-repository/dcc-mcp-logo.png",
+      "storage": "byte-identical-alias",
+      "bytes": 354889,
+      "sha256": "60ff40ea31a8876b606e6dfdbaeb175aa9eb365d07a6defb8bb210bf461473ae"
+    },
+    {
+      "group": "showcase-core",
+      "repository": "dcc-mcp/showcase",
+      "commit": "e4501ce11f3c1ce45704d7194313559115a4eb4f",
+      "sourcePath": "docs/brands/brand-family-v2/assets/native/dcc-mcp-master-corrected.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/showcase/blob/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/brands/brand-family-v2/assets/native/dcc-mcp-master-corrected.svg",
+      "gitBlob": "c6b15b1d6c96f706df60db226a83d4e3be82a4c4",
+      "archivePath": "collections/identity-kits/showcase-core/assets/native/dcc-mcp-master-corrected.svg",
+      "storage": "copied",
+      "bytes": 7280,
+      "sha256": "40bfe7ee60c2b68b73c25740310697a1c996e595f7b4d22725326b054e339330",
+      "kind": "editable"
+    },
+    {
+      "group": "showcase-core",
+      "repository": "dcc-mcp/showcase",
+      "commit": "e4501ce11f3c1ce45704d7194313559115a4eb4f",
+      "sourcePath": "docs/brands/brand-family-v2/assets/native/dcc-mcp-wordmark-dark-corrected.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/showcase/blob/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/brands/brand-family-v2/assets/native/dcc-mcp-wordmark-dark-corrected.svg",
+      "gitBlob": "3b559aa0ef0a827ca9f8af5ec6c67050832b2e1e",
+      "archivePath": "collections/identity-kits/showcase-core/assets/native/dcc-mcp-wordmark-dark-corrected.svg",
+      "storage": "copied",
+      "bytes": 7054,
+      "sha256": "f4f873d6e5f3d8a3fe67204fccc8d47d6aa48a79e8ca03594d313843ec1bd74a",
+      "kind": "editable"
+    },
+    {
+      "group": "showcase-core",
+      "repository": "dcc-mcp/showcase",
+      "commit": "e4501ce11f3c1ce45704d7194313559115a4eb4f",
+      "sourcePath": "docs/brands/brand-family-v2/assets/svg/dcc-mcp-wordmark-light.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/showcase/blob/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/brands/brand-family-v2/assets/svg/dcc-mcp-wordmark-light.svg",
+      "gitBlob": "319b159647dd02d78a84cdb0b5c3dea1177c1da6",
+      "archivePath": "collections/identity-kits/showcase-core/assets/svg/dcc-mcp-wordmark-light.svg",
+      "storage": "copied",
+      "bytes": 7615,
+      "sha256": "dc32cc5ca9c904540159b6c721396f86cb46bccff02f214b9d8e5af059581211",
+      "kind": "release"
+    },
+    {
+      "group": "showcase-core",
+      "repository": "dcc-mcp/showcase",
+      "commit": "e4501ce11f3c1ce45704d7194313559115a4eb4f",
+      "sourcePath": "docs/brands/brand-family-v2/assets/svg/dcc-mcp-wordmark-dark.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/showcase/blob/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/brands/brand-family-v2/assets/svg/dcc-mcp-wordmark-dark.svg",
+      "gitBlob": "34af772e9b1d3e436af323d47643c095488a70ad",
+      "archivePath": "collections/identity-kits/showcase-core/assets/svg/dcc-mcp-wordmark-dark.svg",
+      "storage": "copied",
+      "bytes": 7389,
+      "sha256": "e10fdf1aed5b5f60c0c10719e72e3477fb129895becb4b95d07b6b3e63ab11bc",
+      "kind": "release"
+    },
+    {
+      "group": "showcase-core",
+      "repository": "dcc-mcp/showcase",
+      "commit": "e4501ce11f3c1ce45704d7194313559115a4eb4f",
+      "sourcePath": "docs/brands/brand-family-v2/evidence/cc-final-light-1024.png",
+      "sourceUrl": "https://github.com/dcc-mcp/showcase/blob/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/brands/brand-family-v2/evidence/cc-final-light-1024.png",
+      "gitBlob": "3f60d0df06276680666a0b2adc22d86f9360fcb4",
+      "archivePath": "collections/identity-kits/showcase-core/evidence/cc-final-light-1024.png",
+      "storage": "copied",
+      "bytes": 53269,
+      "sha256": "ff3349c67b493175ed341c3dca34a6dd6423e3369eaed25e836b3bbf601ff995",
+      "kind": "release"
+    },
+    {
+      "group": "showcase-core",
+      "repository": "dcc-mcp/showcase",
+      "commit": "e4501ce11f3c1ce45704d7194313559115a4eb4f",
+      "sourcePath": "docs/brands/brand-family-v2/evidence/cc-final-light-128.png",
+      "sourceUrl": "https://github.com/dcc-mcp/showcase/blob/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/brands/brand-family-v2/evidence/cc-final-light-128.png",
+      "gitBlob": "de1b767f891a181fc1951562ae61994668f594b3",
+      "archivePath": "collections/identity-kits/showcase-core/evidence/cc-final-light-128.png",
+      "storage": "copied",
+      "bytes": 4912,
+      "sha256": "000bbfc5fc78ea3d627b4d5ffa1047bb082c39207f46bf5a2a251192b1fd7e6b",
+      "kind": "release"
+    },
+    {
+      "group": "showcase-core",
+      "repository": "dcc-mcp/showcase",
+      "commit": "e4501ce11f3c1ce45704d7194313559115a4eb4f",
+      "sourcePath": "docs/brands/brand-family-v2/evidence/cc-final-dark-1024.png",
+      "sourceUrl": "https://github.com/dcc-mcp/showcase/blob/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/brands/brand-family-v2/evidence/cc-final-dark-1024.png",
+      "gitBlob": "c712ac5c7a898f0204886a50597e0663770c0a25",
+      "archivePath": "collections/identity-kits/showcase-core/evidence/cc-final-dark-1024.png",
+      "storage": "copied",
+      "bytes": 59457,
+      "sha256": "cf9ef5f7dbdae9e39365a4cb488d7c0ce850e5d43b769df5dc648ee2e3f543a8",
+      "kind": "release"
+    },
+    {
+      "group": "showcase-core",
+      "repository": "dcc-mcp/showcase",
+      "commit": "e4501ce11f3c1ce45704d7194313559115a4eb4f",
+      "sourcePath": "docs/brands/brand-family-v2/evidence/cc-final-dark-128.png",
+      "sourceUrl": "https://github.com/dcc-mcp/showcase/blob/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/brands/brand-family-v2/evidence/cc-final-dark-128.png",
+      "gitBlob": "0fec5e6e789cc21e54d9e3b0050fa830fe221d8c",
+      "archivePath": "collections/identity-kits/showcase-core/evidence/cc-final-dark-128.png",
+      "storage": "copied",
+      "bytes": 5063,
+      "sha256": "10dff2fb924e5aa1177544d85cb28f1f5a3491e196ccf6fcb67d04b562e6291d",
+      "kind": "release"
+    },
+    {
+      "group": "showcase-core",
+      "repository": "dcc-mcp/showcase",
+      "commit": "e4501ce11f3c1ce45704d7194313559115a4eb4f",
+      "sourcePath": "docs/brands/brand-family-v2/assets/native/dcc-mcp-currentcolor-corrected.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/showcase/blob/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/brands/brand-family-v2/assets/native/dcc-mcp-currentcolor-corrected.svg",
+      "gitBlob": "8fd7b101a60ec44826ff7de95a14a63f55cc926a",
+      "archivePath": "collections/identity-kits/showcase-core/assets/native/dcc-mcp-currentcolor-corrected.svg",
+      "storage": "copied",
+      "bytes": 4988,
+      "sha256": "7119299a3206aa44f9b4b3e1306b442a4f867f4c14a361196119f65efcbb8894",
+      "kind": "editable"
+    },
+    {
+      "group": "showcase-core",
+      "repository": "dcc-mcp/showcase",
+      "commit": "e4501ce11f3c1ce45704d7194313559115a4eb4f",
+      "sourcePath": "docs/brands/brand-family-v2/assets/native/dcc-mcp-currentcolor-outlined.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/showcase/blob/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/brands/brand-family-v2/assets/native/dcc-mcp-currentcolor-outlined.svg",
+      "gitBlob": "cd684e66ae79eff915fc40ca8b27c461ee244f81",
+      "archivePath": "collections/identity-kits/showcase-core/assets/native/dcc-mcp-currentcolor-outlined.svg",
+      "storage": "copied",
+      "bytes": 6121,
+      "sha256": "0ed36f16548b3519cc724eafd7334ebb91be732c9903e1f98f0eff79bcffad23",
+      "kind": "editable_outlined"
+    },
+    {
+      "group": "showcase-core",
+      "repository": "dcc-mcp/showcase",
+      "commit": "e4501ce11f3c1ce45704d7194313559115a4eb4f",
+      "sourcePath": "docs/brands/brand-family-v2/assets/svg/dcc-mcp-wordmark-currentcolor.svg",
+      "sourceUrl": "https://github.com/dcc-mcp/showcase/blob/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/brands/brand-family-v2/assets/svg/dcc-mcp-wordmark-currentcolor.svg",
+      "gitBlob": "6f0de8dfe3fba8f573f2025e3eb7ab24b0fd51fb",
+      "archivePath": "collections/identity-kits/showcase-core/assets/svg/dcc-mcp-wordmark-currentcolor.svg",
+      "storage": "copied",
+      "bytes": 5257,
+      "sha256": "b7dc9178ff2c39ed18ed8ad7e458fbcf543add18106d902d60cc6fbe7372ff24",
+      "kind": "release"
+    },
+    {
+      "group": "showcase-core",
+      "repository": "dcc-mcp/showcase",
+      "commit": "e4501ce11f3c1ce45704d7194313559115a4eb4f",
+      "sourcePath": "docs/brands/brand-family-v2/LICENSE",
+      "sourceUrl": "https://github.com/dcc-mcp/showcase/blob/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/brands/brand-family-v2/LICENSE",
+      "gitBlob": "424338c0588373f905e3296ab35c3031f98dfa96",
+      "archivePath": "collections/identity-kits/showcase-core/LICENSE",
+      "storage": "copied",
+      "bytes": 1524,
+      "sha256": "b7401089256c668d074a01ec9fd85a215eaf9b5f1561f486ae4195705792d47e",
+      "kind": "upstream notice"
+    },
+    {
+      "group": "showcase-core",
+      "repository": "dcc-mcp/showcase",
+      "commit": "e4501ce11f3c1ce45704d7194313559115a4eb4f",
+      "sourcePath": "docs/brands/brand-family-v2/THIRD_PARTY_NOTICES.md",
+      "sourceUrl": "https://github.com/dcc-mcp/showcase/blob/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/brands/brand-family-v2/THIRD_PARTY_NOTICES.md",
+      "gitBlob": "46430b507c4c6c810b8f9715f84925a9b64b4cb9",
+      "archivePath": "collections/identity-kits/showcase-core/THIRD_PARTY_NOTICES.md",
+      "storage": "copied",
+      "bytes": 1832,
+      "sha256": "1057c9886463eef22b341249d424b45dfaac3ee1f51c3fc2bdb76586ae8b35ca",
+      "kind": "upstream notice"
+    },
+    {
+      "group": "showcase-core",
+      "repository": "dcc-mcp/showcase",
+      "commit": "e4501ce11f3c1ce45704d7194313559115a4eb4f",
+      "sourcePath": "docs/brands/brand-family-v2/fonts/OFL.txt",
+      "sourceUrl": "https://github.com/dcc-mcp/showcase/blob/e4501ce11f3c1ce45704d7194313559115a4eb4f/docs/brands/brand-family-v2/fonts/OFL.txt",
+      "gitBlob": "fe576a2ee1f96353b05d030c0b7620d525cc53a8",
+      "archivePath": "collections/identity-kits/showcase-core/fonts/OFL.txt",
+      "storage": "copied",
+      "bytes": 4400,
+      "sha256": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e",
+      "kind": "upstream notice"
+    }
+  ]
+}

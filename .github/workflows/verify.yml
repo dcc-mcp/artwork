@@ -16,3 +16,4 @@ jobs:
       - run: node tools/export.mjs --check
       - run: node --test tools/export.test.mjs
       - run: sha256sum --check --quiet history/SHA256SUMS
+      - run: node tools/collections.mjs

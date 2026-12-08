@@ -1,0 +1,3 @@
+# The imports are exact upstream bytes; preserve even original text line endings.
+* -text
+SHA256SUMS text eol=lf

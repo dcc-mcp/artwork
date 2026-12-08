@@ -1,0 +1,167 @@
+{
+  "repository": "dcc-mcp/dcc-mcp.github.io",
+  "commit": "ede6b96757b24fe67949754b047c2ace9e8bd133",
+  "directory": "docs/public/brand/agent-crew",
+  "roles": [
+    "planner",
+    "maker",
+    "lookdev",
+    "reviewer",
+    "producer"
+  ],
+  "rights": "First-party geometry, sequence and packaged artwork: MIT per originals/LICENSE.txt. Renderer attribution: originals/open-bot-avatar-LICENSE.txt.",
+  "files": [
+    {
+      "file": "originals/LICENSE.txt",
+      "source": "docs/public/brand/agent-crew/LICENSE.txt",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/LICENSE.txt",
+      "gitBlob": "fa4ea7c0f67bba8fc9075b832a1a6abf95169140",
+      "sha256": "0be42c034ca84c44ad567312d5e4e256160b05f15b74a3c11e33d0644ea9e66c",
+      "bytes": 1077
+    },
+    {
+      "file": "originals/README.md",
+      "source": "docs/public/brand/agent-crew/README.md",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/README.md",
+      "gitBlob": "7ecd76c88607e2b786b2564d0662b2b82075fbce",
+      "sha256": "a61ad6a6eedf733c5759f1eddb482731a627cfd25e75e72774460c7780d4865e",
+      "bytes": 1691
+    },
+    {
+      "file": "originals/lookdev.gif",
+      "source": "docs/public/brand/agent-crew/lookdev.gif",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/lookdev.gif",
+      "gitBlob": "153d1a1c21bb21f103847e18b60a15d7324ff4e8",
+      "sha256": "b2edf7e59a3e565cbf60c7a03f780929742c749210e6365e475968d5c1bd6a6f",
+      "bytes": 59056
+    },
+    {
+      "file": "originals/lookdev.json",
+      "source": "docs/public/brand/agent-crew/lookdev.json",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/lookdev.json",
+      "gitBlob": "4e4ed499d599f6128f94ba9200dfc24e0ea67c5b",
+      "sha256": "501cb4cff0380eadae36cba1bdc0e753d5912bf0f75f80c66f40b858fb648956",
+      "bytes": 584
+    },
+    {
+      "file": "originals/lookdev.png",
+      "source": "docs/public/brand/agent-crew/lookdev.png",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/lookdev.png",
+      "gitBlob": "934f645742cc8aaf9e7b288dac9ace7d46b988f1",
+      "sha256": "fbd091eec77a694a2671f8065bb28b106518451f756ee5e2ad98dd01f87f2fce",
+      "bytes": 13187
+    },
+    {
+      "file": "originals/maker.gif",
+      "source": "docs/public/brand/agent-crew/maker.gif",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/maker.gif",
+      "gitBlob": "dd00bba0687efe436d40455befc625fefbf44f2d",
+      "sha256": "87910346bf06d30e8a0799ea2419caa49549458c3a406cc8caf899a7df1619d8",
+      "bytes": 70153
+    },
+    {
+      "file": "originals/maker.json",
+      "source": "docs/public/brand/agent-crew/maker.json",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/maker.json",
+      "gitBlob": "56fbb359894fc68c5de52cbd75dee91a54b861af",
+      "sha256": "502c257622365ff52ecd304319a523f798602bd8e16f38085359db7728afb489",
+      "bytes": 373
+    },
+    {
+      "file": "originals/maker.png",
+      "source": "docs/public/brand/agent-crew/maker.png",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/maker.png",
+      "gitBlob": "df624f87f14684c47ed0d77d8fc067d975734c30",
+      "sha256": "78812dbd515c2208d229705aef9661c8400a4662261ee3478ee164041ca52824",
+      "bytes": 15149
+    },
+    {
+      "file": "originals/open-bot-avatar-LICENSE.txt",
+      "source": "docs/public/brand/agent-crew/open-bot-avatar-LICENSE.txt",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/open-bot-avatar-LICENSE.txt",
+      "gitBlob": "4ef1195fa75986acca3d8516541e557d566bdf1d",
+      "sha256": "891ecc8c486c4067b259a326895c539296e0a6d62afb9e2d21b410938badde24",
+      "bytes": 1071
+    },
+    {
+      "file": "originals/planner.gif",
+      "source": "docs/public/brand/agent-crew/planner.gif",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/planner.gif",
+      "gitBlob": "c9194bb68b9e15d7f5f472d60701073d882c39e8",
+      "sha256": "ad85a9227b4c2a266142076337f900695f8a185ae3de7b90684af97d6eda4c9b",
+      "bytes": 57361
+    },
+    {
+      "file": "originals/planner.json",
+      "source": "docs/public/brand/agent-crew/planner.json",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/planner.json",
+      "gitBlob": "50e23c03b0752187d50cd12807d3597b7ef08606",
+      "sha256": "f8d819f61b5a4b7c48f5638d94e8e142a277e5bad4f1b4684bb1b23946a25afb",
+      "bytes": 349
+    },
+    {
+      "file": "originals/planner.png",
+      "source": "docs/public/brand/agent-crew/planner.png",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/planner.png",
+      "gitBlob": "aed5ad7c9ed4b388a594860dc5cea1b4f890ad34",
+      "sha256": "6bdc3df6bd4a7a1360bac95ce2c44c2649c00e66b1da7cd5e9ea78635d2ac8cf",
+      "bytes": 11581
+    },
+    {
+      "file": "originals/producer.gif",
+      "source": "docs/public/brand/agent-crew/producer.gif",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/producer.gif",
+      "gitBlob": "77012081574db39a7c6c4f235637a14248ad209f",
+      "sha256": "d667605b7c3c783fee6b58d39e7344456ec0ee8d81d0ac6d6c2954a453bf2f00",
+      "bytes": 55479
+    },
+    {
+      "file": "originals/producer.json",
+      "source": "docs/public/brand/agent-crew/producer.json",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/producer.json",
+      "gitBlob": "725281c5ec2f01fd2b75f5e53b9df47c1cc769e7",
+      "sha256": "e40b3f18488e4aec21b421f04b43f49c008a71cdd9b4f7f6a92785496e6d3722",
+      "bytes": 272
+    },
+    {
+      "file": "originals/producer.png",
+      "source": "docs/public/brand/agent-crew/producer.png",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/producer.png",
+      "gitBlob": "6e3d2696d17dd0965909f34881efaf38654fa69e",
+      "sha256": "b76bcad389b2cc8faf60f1a50d891a455107fa1a6e682c5a0703a0b0dd98a755",
+      "bytes": 12042
+    },
+    {
+      "file": "originals/reviewer.gif",
+      "source": "docs/public/brand/agent-crew/reviewer.gif",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/reviewer.gif",
+      "gitBlob": "91301b037fa93ca7f162bafb91962ffe71b0f6f6",
+      "sha256": "a4b8d52cdad8a87d8e956897c14e60c0d58729d86c5e7c6f9d2e3429bd620bcf",
+      "bytes": 53618
+    },
+    {
+      "file": "originals/reviewer.json",
+      "source": "docs/public/brand/agent-crew/reviewer.json",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/reviewer.json",
+      "gitBlob": "1880f59e8728f0bda1d8fdc2eeb6bc1663c8999d",
+      "sha256": "94793685bcffddf1115ebb0354e9125c2241d70552cf33a46d80ec8722837ff1",
+      "bytes": 282
+    },
+    {
+      "file": "originals/reviewer.png",
+      "source": "docs/public/brand/agent-crew/reviewer.png",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/reviewer.png",
+      "gitBlob": "7ac8ca6325d3e04bdee18cc8f5fa0abfca784c2a",
+      "sha256": "3cc9c456a5a8874868a80bc63ab9eaad5680f9753daf58aad243c0a65f2ab914",
+      "bytes": 10461
+    },
+    {
+      "file": "originals/source-manifest.json",
+      "source": "docs/public/brand/agent-crew/source-manifest.json",
+      "url": "https://github.com/dcc-mcp/dcc-mcp.github.io/blob/ede6b96757b24fe67949754b047c2ace9e8bd133/docs/public/brand/agent-crew/source-manifest.json",
+      "gitBlob": "00b22222d87d4218613f53b262f2bebb5b88e776",
+      "sha256": "af10bf57a5cb476e0862695851804f6ebb4855c6712c6f17c9ea4b824ad5d13c",
+      "bytes": 4520
+    }
+  ]
+}
