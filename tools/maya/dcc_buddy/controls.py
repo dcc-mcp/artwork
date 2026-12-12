@@ -372,6 +372,9 @@ def control_rig(actor):
         limb(actor, side, False, drivers)
         limb(actor, side, True, drivers)
     face(actor)
+    if actor.key == "C":
+        add(master, "bodyFit", 0.0, 1.0, 0.0, nice="Training fit")
+        connect(master + ".bodyFit", actor.name("BodyFit") + ".weight[0]")
     badge = {"L": "Crown", "X": "Tab", "C": "Headphones"}[actor.key]
     prop = {"L": "Keyboard", "X": "Pencil", "C": "Recorder"}[actor.key]
     for attr, label in [("accessory", badge), ("prop", prop)]:

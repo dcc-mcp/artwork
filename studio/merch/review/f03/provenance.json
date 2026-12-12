@@ -1,0 +1,54 @@
+{
+  "parent": "93d5f7b55ddb6877c1e3857d3e64252e6b17d667",
+  "version": "0.2.0-rc.1",
+  "scope": "F03 / chick / male / engineering sample; F03-Active variant, no BOM addition",
+  "units": "mm",
+  "prior_stl": "9e2e864e7090d02c1120685ec8332f729ac9955d58c17fbbc4313dbc7457f899",
+  "reference_sha256": {
+    "body": "a5d2e152c0ad08e5e741a2432a6e7f5bb24d062ff8401b3c88ec5d9a4f711cc4",
+    "direction": "ddb6a2df42d0b95e85d8f5ad5bf4793abb850df92125cf46d40d87965b321433"
+  },
+  "inputs": {
+    "studio/system.json": "2e05acf368d4796cd5634239f8fa2eb8bd52fec2d365671cc9982bfc02c20766",
+    "studio/merch/BOM.csv": "40c3f92aed7b823e625632e94215130c17e079b6cac868b5127905c95da96563",
+    "studio/merch/specification.pdf": "5db4c77c2d3b0bc7d053a4714d8e5d1a29797a755d6c0d7955552f5be85d74cb",
+    "studio/production/ORBIT.md": "5a61ff3c4dc331b624a870402c299d29ba4687a55620c1f97ed49984bec3cbdf",
+    "studio/merch/print/F03-chick.stl": "9e2e864e7090d02c1120685ec8332f729ac9955d58c17fbbc4313dbc7457f899",
+    "studio/merch/print/inspection.json": "212247dc9f0ba945c288a34a2d32dd6c5c80ce26596649786b72ed676d2cc949",
+    "studio/merch/review/after/audit.json": "2c50288e3041f87be9b4a5a1c0ed38f0f3d7ee5f830cc49c41538baff6e4e5dc",
+    "studio/production/review/orbits.json": "9dd60f917f603f832aa62a51dc0a138a831e636cbb54b5a4af40826226be9c22"
+  },
+  "locked": {
+    "tools/f03/hero.py": "ac7306447122ba131d41d653e9fc61429881c8b03f35e685408a74548b55856e",
+    "tools/f03/layers.py": "c8ebae0d8b6bd3746a1723536d2214be7094521c9c39604a2bf523bdce7e446d",
+    "tools/f03/metrology.py": "9f1fae2eb111bcad6c86efdfe7c4b19eb4cebd50350dcb62faaee0566ba95392",
+    "tools/f03/model.py": "5abd8dd199190e7416e2a155c2a1873bb60f9e0a0190c2137db6759685dbca9b",
+    "tools/f03/native_check.py": "bbd3b28d91d64b68db9ed4371debe20d4846ac2bb1883ae50852881fde06bbe5",
+    "tools/f03/orbit.py": "579b7e87042ff6802eb37796d56cdd879ec3383506d766069b70fd4d421238eb",
+    "tools/f03/plates.py": "3ea0b67cb266f5ec1540074ab1cb648c18ae54e90a504f8461d0717226006533",
+    "tools/f03/surface.cpp": "bf5a712fd43b4cb49267c7df4bb16ca90d633926f996170e07f14149879f0187",
+    "tools/f03/verify.py": "1c5fd8c1c669a541569f47e4364592f964579eae190046f047d7e1edfa2988e0",
+    "tools/figures.py": "db760ff8ee8e9fd9b12059da2df7075346688ec485c756f98d4e0d52d0259777",
+    "tools/orbit_evidence.mjs": "ed4e0a1f4437164ead8d3aba8fd3050d4f31a0c05fc2eee5399f889876691644",
+    "studio/merch/print/F03-chick.paint.json": "a84624bdea8daf784029ef6f4d64f2b8bd1d9fcac048521af0b5a0d4e15a9eca",
+    "studio/merch/print/F03-chick.stl": "4958cf03d926bf9b410763bfa1c352205640b789331da889bff1a1839c4cabe0",
+    "studio/merch/print/inspection.json": "9456a5ebf4ce49121a892ca0649fe0934bc98cb694036b579e924da5a10c834f",
+    "studio/merch/print/variants/F03-Active.paint.json": "5d285253a38e4821a53cae94686faffc35743de79b04b741b01ad84cad82364c",
+    "studio/merch/print/variants/F03-Active.stl": "ac7bd9b11ec8ae28be9599b5e89f501a356395133f9149f0a080a54391c55ad6",
+    "studio/merch/print/variants/inspection.json": "58bd122567ccac89c506b10bf3c6b438584dcd451462be40bddcecf1af08b75e"
+  },
+  "shoots": {
+    "legacy": "f602ab0992c3d72f21cf1a68477664841a8901efd0471f41f3e3663dedd662f4",
+    "trial/standard": "e9b168b278d3ae3c3c9c821a55e48a0f5410b7d90923252b882edcf69c372be1",
+    "trial/active": "f4821e2db1f909c2231c51ff93048e1fc48eb5501058184d23b1271a16c4f8c5",
+    "second/standard": "8ce58a777eaf0655f0637e40b15b0cd47e30cc6f816f5ded4b92522e739317fe",
+    "second/active": "36d64f00a4f1318f18ce03dbceccfa55472dbfd58d0c05f00182ca318bd0fd53",
+    "final/standard": "8180dad39590be22dc7e9e33ec1a6a2173fc9d912d9219bab3b367dafb84c5e6",
+    "final/active": "bd5cca49e0497bf036d922a6beede3db850e510d023592c05b2fdd44cfefc42a"
+  },
+  "hero": {
+    "sha256": "9bcef6b05442743ba6f2324356ab9673e1abdcc818f48476f7a4bd834fc948c6",
+    "engine": "Blender 5.1.1 Cycles CPU 24 samples, orthographic 130 mm field; PBR Neutral, painted suggestion"
+  },
+  "factory_approved": false
+}

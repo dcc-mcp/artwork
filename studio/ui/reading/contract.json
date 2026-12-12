@@ -1,0 +1,328 @@
+{
+  "product": "DCC Buddy",
+  "studio": "0.2.0-rc.1",
+  "evidenceDate": "2026-12-13",
+  "status": "review",
+  "policy": {
+    "readMeasure": "conversation content box in CSS pixels",
+    "measureBounds": [
+      260,
+      360,
+      540
+    ],
+    "minType": 14,
+    "maxType": 16,
+    "gutterRange": [
+      10,
+      24
+    ],
+    "textZoomPercent": [
+      90,
+      100,
+      110,
+      125,
+      150
+    ],
+    "thumbLimit": 12,
+    "visibleMedia": "only typed, public, scoped raster bytes",
+    "viewed": "One collapsible horizontal strip per viewing event. Height 66–84 CSS px, 4–5 px gap, contained raster, no labels below the strip. Image links refer to the same message only.",
+    "result": "contain, preserve aspect, name below",
+    "alwaysPreserve": [
+      "focus",
+      "draft",
+      "explicit approvals",
+      "stop",
+      "active selection",
+      "scrollback"
+    ],
+    "breakpointsApplyTo": "panel, never full monitor resolution",
+    "localReference": {
+      "first": "#image-1",
+      "last": "#image-12",
+      "source": "One-based visible image order within a single projected reply. Unknown references remain text."
+    }
+  },
+  "matrix": {
+    "source": "dcc-mcp/maya-assistant tests/test_dock_size.py --matrix",
+    "file": "layout-matrix.csv",
+    "sha256": "40c1f77a98904c00848620da24f310b4ebc27771d8f594b50f28bbf28819ceb0",
+    "cases": 128,
+    "kind": "simulated"
+  },
+  "capture": {
+    "provider": "dcc-cua",
+    "runtime": "1.26.0",
+    "systemDpi": 192,
+    "redaction": "Exact pixel crops excluding the editor title and workstation path.",
+    "maya": {
+      "host": "Autodesk Maya 2026.3.4",
+      "qt": "6.5.3",
+      "adapter": "dcc-mcp-maya 0.9.42",
+      "sdk": "Dedicated QA workspaceControl, QtWebEngine. The AuroraView deployment path is separate.",
+      "imageScale": 2,
+      "qtDpr": 1,
+      "qtLogicalDpi": 192,
+      "webVersion": "0.1.2",
+      "webSha256": "ba7e000c99a1e645f925b57261088d124ad85ba7a7571fc15700359ff92e748b",
+      "sceneSha256": "23d0d2c56403bceb5e1fc68a7cf62757f68a4fe4d78bebdf02a5120287c1905d"
+    },
+    "webview2": {
+      "host": "Standalone fixture using the application Web package",
+      "webVersion": "0.1.0",
+      "webSha256": "2efb958f28d2fb686be45a18f5afd3e96fc29909f5831eae1ae4fec58c8ce794"
+    },
+    "data": "Offline read-only fixture, real local artwork. No tool authorization or model response. Screens show the development revisions named here. Later refinements are tested separately.",
+    "mayaAuto": {
+      "host": "Autodesk Maya 2026.3.4",
+      "qt": "6.5.3",
+      "adapter": "dcc-mcp-maya 0.9.42",
+      "sdk": "Dedicated QA workspaceControl, QtWebEngine. The AuroraView deployment path is separate.",
+      "imageScale": 2,
+      "qtDpr": 1,
+      "qtLogicalDpi": 192,
+      "webVersion": "0.1.2",
+      "webSha256": "c76b70d74d892546e7288325e3de95747b52d2491a9a63511d3d39b145233dea",
+      "sceneSha256": "23d0d2c56403bceb5e1fc68a7cf62757f68a4fe4d78bebdf02a5120287c1905d",
+      "scope": "Original view zoom. Explicit Qt hint provided to the tested web mount at 192 logical DPI and Qt ratio 1."
+    },
+    "mayaLinks": {
+      "host": "Autodesk Maya 2026.3.4",
+      "qt": "6.5.3",
+      "adapter": "dcc-mcp-maya 0.9.42",
+      "sdk": "Dedicated QA workspaceControl, QtWebEngine. The AuroraView deployment path is separate.",
+      "imageScale": 2,
+      "qtDpr": 1,
+      "qtLogicalDpi": 192,
+      "webVersion": "0.1.2",
+      "webSha256": "0ce5ee3b164eb69e1a61c18999b84de009a7b4e38acb6452b66cae80d888c2e3",
+      "sceneSha256": "23d0d2c56403bceb5e1fc68a7cf62757f68a4fe4d78bebdf02a5120287c1905d",
+      "scope": "QtWebEngine test host applied a 2.0 zoom. This earlier build exercises the gallery interactions only."
+    }
+  },
+  "proofs": [
+    {
+      "name": "已查看的三张参考图",
+      "file": "dock-references.png",
+      "source": "maya",
+      "logicalWidth": 310,
+      "crop": [
+        1703,
+        295,
+        620,
+        994
+      ],
+      "imageSha256": "c78fc0b0e36d5d86e09619460744344d6044ccfeb4eba6262e36c61a9486fb50",
+      "captureSha256": "22598bce5a9a63107422bb0b60a717136dd50d9253bb5bb84aff1a0b49e7b97e"
+    },
+    {
+      "name": "单张作品与图名",
+      "file": "dock-result.png",
+      "source": "maya",
+      "logicalWidth": 310,
+      "crop": [
+        1703,
+        295,
+        620,
+        994
+      ],
+      "imageSha256": "d9b3f4d68b925a0baae43201a82bf6c856f57d44315bc2227e1e43725a2443b1",
+      "captureSha256": "3c87ed0bf990c694da5c354cf9510a0238cf6501038a0af0c2aa7e3bd23292a9"
+    },
+    {
+      "name": "Maya 视口和侧栏",
+      "file": "maya-scene.png",
+      "source": "maya",
+      "logicalWidth": 310,
+      "crop": [
+        0,
+        50,
+        2360,
+        1494
+      ],
+      "imageSha256": "c0301325d67e1ba7f2e347862c336b283839a2f1463035681530e11679fbe75e",
+      "captureSha256": "3c87ed0bf990c694da5c354cf9510a0238cf6501038a0af0c2aa7e3bd23292a9"
+    },
+    {
+      "name": "单图预览",
+      "file": "dock-preview.png",
+      "source": "maya",
+      "logicalWidth": 220.5,
+      "crop": [
+        1412,
+        308,
+        441,
+        730
+      ],
+      "imageSha256": "c963727cfac8cdc665fa852d843bc8e4630e8b2cb0dec4e2620cc0951e0e1806",
+      "captureSha256": "902905a9ac6d3490ad46a7079113844d2a48f1fb990c49110b036bc5aaa1a649"
+    },
+    {
+      "name": "Maya 窄面板",
+      "file": "maya-280.png",
+      "source": "webview2",
+      "logicalWidth": 280,
+      "crop": [
+        2,
+        114,
+        560,
+        1126
+      ],
+      "imageSha256": "122fe081d337c7d6f0db83158c94cc761b66f00b983d976be922ac0ae028df10",
+      "captureSha256": "fdf498930a111228957cf4529665426edbfbcecdf78e2ca38ead935b75d7f6ee"
+    },
+    {
+      "name": "Desktop 窄面板",
+      "file": "desktop-320.png",
+      "source": "webview2",
+      "logicalWidth": 320,
+      "crop": [
+        2,
+        114,
+        640,
+        1126
+      ],
+      "imageSha256": "f8776f5edcb85fbb3d37dbb03f81ac99bfb87d98ab387022c1c331c646df928b",
+      "captureSha256": "33e31862b238fd0c568983865f8b1dd066bee82055b2bf93f52fc37e3f596c73"
+    },
+    {
+      "name": "长句与连续回复",
+      "file": "stream-380.png",
+      "source": "webview2",
+      "logicalWidth": 380,
+      "crop": [
+        2,
+        114,
+        760,
+        1126
+      ],
+      "imageSha256": "de209452634e0d5c42f8f158f120f899a3a5fc5b8282757e86bdda69cb115e16",
+      "captureSha256": "aae3ba9d0ead43eb9717f692aee910a693e87ae19feccebb53d51c6629cf12da"
+    },
+    {
+      "name": "Blender 色板",
+      "file": "blender-380.png",
+      "source": "webview2",
+      "logicalWidth": 380,
+      "crop": [
+        2,
+        114,
+        760,
+        1126
+      ],
+      "imageSha256": "e2a257b910529ef95748c0e834f4a313a96e1284bda94bed758c26cf0195730b",
+      "captureSha256": "03c1eae5efa285fb92b23d706f1ad1e36fe3fb4208dcf3ab05a9d717d3e105e1"
+    },
+    {
+      "name": "浅色回退",
+      "file": "light-360.png",
+      "source": "webview2",
+      "logicalWidth": 360,
+      "crop": [
+        2,
+        114,
+        720,
+        1126
+      ],
+      "imageSha256": "c818845344db1ceadad68f5b063f33a5e13a3026e10cbf3310b59072968cb3a5",
+      "captureSha256": "1c5806bbf19501467e8dc37e5c3c1a600b274be7bbdd2a7b26cdde2d2c25569f"
+    },
+    {
+      "name": "8 张图共用一行，支持当前回复内的图片链接",
+      "file": "rail.png",
+      "source": "mayaAuto",
+      "logicalWidth": 374,
+      "crop": [
+        1105,
+        309,
+        748,
+        730
+      ],
+      "imageSha256": "1270675f997f5291a451593d12b9fdf906af207e34b70cfd25cd43ebabe7d5d5",
+      "captureSha256": "9fae90636efae72817f4ffd837ae7bbabfb0badb31f3873b54c35bb76abe2871"
+    },
+    {
+      "name": "收起缩略图，保留行内代码和图片入口",
+      "file": "collapsed.png",
+      "source": "mayaAuto",
+      "logicalWidth": 374,
+      "crop": [
+        1105,
+        309,
+        748,
+        730
+      ],
+      "imageSha256": "b56651f7ed389a749a565e7b69f9efe617a23b58d610b52d11667df947eda485",
+      "captureSha256": "63e97d2a3058ceeb55984dc57acd8847ab8baf2f7e55bdc32a54b3198f51ef95"
+    },
+    {
+      "name": "220 像素级侧栏的素材带与回复",
+      "file": "narrow.png",
+      "source": "mayaLinks",
+      "logicalWidth": 220.5,
+      "crop": [
+        1412,
+        309,
+        441,
+        730
+      ],
+      "imageSha256": "644f5a26d63d43789827f855d5d18da9980752dd6a6ee764860ee357657b7f0f",
+      "captureSha256": "9b59724deb3fb0a77fec6d87b0b264561fcbb5899e0166dda7da3324c035aaba"
+    },
+    {
+      "name": "点击正文定位第 3 张",
+      "file": "link.png",
+      "source": "mayaLinks",
+      "logicalWidth": 220.5,
+      "crop": [
+        1412,
+        309,
+        441,
+        730
+      ],
+      "imageSha256": "206333ebff02f85acdb428120796e2305c0ad62ed9d78e35061d16dbe8548d9a",
+      "captureSha256": "4295cfceeeffa26bee46a86617dbdabd3e486b456bf0acb0c39a8417a31fcb42"
+    },
+    {
+      "name": "翻到第 4 张",
+      "file": "next.png",
+      "source": "mayaLinks",
+      "logicalWidth": 220.5,
+      "crop": [
+        1412,
+        309,
+        441,
+        730
+      ],
+      "imageSha256": "eeda1a03ecb6938faad62f5435030f7d12f384d7eb54ece1be406e1f72b6f853",
+      "captureSha256": "5c26655ef60e8a709362cd9c7b3445ca4e7e15482b445b800278be6ade58d4c6"
+    },
+    {
+      "name": "关闭后返回同一段回复",
+      "file": "return.png",
+      "source": "mayaLinks",
+      "logicalWidth": 220.5,
+      "crop": [
+        1412,
+        309,
+        441,
+        730
+      ],
+      "imageSha256": "b4bf527650704d3814f0cdf35621140ace2d632fed9c28a66814e2d7048c69c0",
+      "captureSha256": "65971c13aec3a763ffefef6d010da073f161064e2ae8cbb8cb989d3b78ee306a"
+    },
+    {
+      "name": "Maya 2026.3.4 停靠区中的等高素材带",
+      "file": "maya.png",
+      "source": "mayaAuto",
+      "logicalWidth": 374,
+      "crop": [
+        0,
+        60,
+        1892,
+        1235
+      ],
+      "imageSha256": "ecc9183f91b07c183b12db4f610abb8597b35492f10e558d5324501e1e00afa6",
+      "captureSha256": "9fae90636efae72817f4ffd837ae7bbabfb0badb31f3873b54c35bb76abe2871"
+    }
+  ]
+}

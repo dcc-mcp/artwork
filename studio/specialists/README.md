@@ -28,7 +28,7 @@
 - [公共绘图入口](../../tools/pets.mjs) 的 `pet` 与 `petFragment` 共用 [R2 矢量绘制](../../tools/specialists/render.mjs)。128 方画布导出 256 方 sRGB RGBA。无外部引用和全局 SVG ID，片段可重复混排。工作态的工具动作以零相位为静态母版。下游按本地消费格式复制，守护进程使用同名 PNG 与皮肤 JSON，桌面端使用同名 SVG。
 - 本目录的同名角色子目录保留审阅时的 R2 对照件，不重复注册。[review.json](review.json) 保留当时的状态、代码和来源摘要。`sha256` 对应的 121 份审阅文件已冻结，其中 77 份与现用包逐字节一致。整合后的共享生成器与新印刷对照图不属于原审阅快照。
 - `studies/<role>/{front,side,back,tool}.svg` 依次为正面、角色左侧、背面及独立工具。三视图同一比例，工具单独放大。设定页保留可编辑 SVG 和同名 PNG。角色名超出 Buddy Ink 字表，中文标签用系统字体，角色键用等宽字体。
-- [微信副专辑](../wechat/crew/) 使用 Buddy Ink Display 原字幕。每张 240 × 240，10 帧循环，共 1.2 秒。白边用于深色对话底，外侧透明。[副专辑对照](../proofs/crew-stickers.png) 取各 GIF 解码后的第二帧。
+- [微信副专辑](../wechat/crew/) 使用 Buddy Ink Display 原字幕。每张 240 × 240，54 帧循环，共 1.8 秒。白边用于深色对话底，外侧透明。[副专辑对照](../proofs/crew-stickers.png) 用于复核字幕和轮廓，旧版 10 帧记录不适用于本轮。
 
 ## 商品与旧稿边界
 

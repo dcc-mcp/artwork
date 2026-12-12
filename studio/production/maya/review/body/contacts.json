@@ -1,0 +1,2074 @@
+{
+  "source": "DccBuddy_performance.mb",
+  "sourceSha256": "23d0d2c56403bceb5e1fc68a7cf62757f68a4fe4d78bebdf02a5120287c1905d",
+  "blender": "5.1.1",
+  "units": "cm",
+  "pose": "performance, bodyFit=0",
+  "method": "Evaluated Maya world meshes, BVH intersecting face pairs",
+  "bake": {
+    "scene.json": "bce50c3a642135f06a0e9e9656ec7b158145ff901426b06cfa996313a10d4d1b",
+    "moving.npy": "03d9fab4475a281b3b80d01004cce23529193e4a8dea43c83a652e6bb7f45b6a",
+    "visible.npy": "31abab273e3994194abd99f9c20cc549b8e3aaec5b4cfb2ff26f260c040db0ea",
+    "mesh.npz": "b5c8c9656ab8e75306cf33eac7d65bd45a40825c5c4495c3a3d32a8355d7afab"
+  },
+  "earInterfaces": {
+    "R": {
+      "cupPad": 108,
+      "bandPad": 66,
+      "arcCup": 218,
+      "upperCup": 28,
+      "lowerCup": 28
+    },
+    "L": {
+      "cupPad": 108,
+      "bandPad": 66,
+      "arcCup": 218,
+      "upperCup": 28,
+      "lowerCup": 28
+    }
+  },
+  "ranges": {
+    "grip": [
+      118,
+      118
+    ],
+    "otherHand": [
+      0,
+      0
+    ],
+    "head": [
+      0,
+      0
+    ],
+    "torso": [
+      0,
+      0
+    ],
+    "leftAnkle": [
+      128,
+      176
+    ],
+    "rightAnkle": [
+      128,
+      176
+    ]
+  },
+  "samples": [
+    {
+      "frame": 1,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 2,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 3,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 4,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 5,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 6,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 7,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 8,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 9,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 10,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 11,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 12,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 13,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 14,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 15,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 16,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 17,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 18,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 19,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 20,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 21,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 22,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 23,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 24,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 25,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 26,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 27,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 28,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 29,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 30,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 31,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 32,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 33,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 34,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 35,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 36,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 37,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 38,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 39,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 40,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 41,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 42,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 43,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 44,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        0.0001,
+        0.0001
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 45,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 46,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        1e-05,
+        1e-05
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 47,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 130,
+      "rightAnkle": 130,
+      "solesCm": [
+        5e-05,
+        5e-05
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 48,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 132,
+      "rightAnkle": 132,
+      "solesCm": [
+        0.00014,
+        0.00014
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 49,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 133,
+      "rightAnkle": 133,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 50,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 140,
+      "rightAnkle": 140,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 51,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 142,
+      "rightAnkle": 142,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 52,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 149,
+      "rightAnkle": 149,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 53,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 149,
+      "rightAnkle": 149,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 54,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 154,
+      "rightAnkle": 154,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 55,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 154,
+      "rightAnkle": 154,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 56,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 154,
+      "rightAnkle": 154,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 57,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 154,
+      "rightAnkle": 154,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 58,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 154,
+      "rightAnkle": 154,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 59,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 150,
+      "rightAnkle": 150,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 60,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 149,
+      "rightAnkle": 149,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 61,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 149,
+      "rightAnkle": 149,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 62,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 149,
+      "rightAnkle": 149,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 63,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 147,
+      "rightAnkle": 147,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 64,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 142,
+      "rightAnkle": 142,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 65,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 140,
+      "rightAnkle": 140,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 66,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 137,
+      "rightAnkle": 137,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 67,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 133,
+      "rightAnkle": 133,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 68,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 132,
+      "rightAnkle": 132,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 69,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 132,
+      "rightAnkle": 132,
+      "solesCm": [
+        0.00017,
+        0.00017
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 70,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 132,
+      "rightAnkle": 132,
+      "solesCm": [
+        0.00012,
+        0.00012
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 71,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 130,
+      "rightAnkle": 130,
+      "solesCm": [
+        8e-05,
+        8e-05
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 72,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 130,
+      "rightAnkle": 130,
+      "solesCm": [
+        4e-05,
+        4e-05
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 73,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 129,
+      "rightAnkle": 129,
+      "solesCm": [
+        2e-05,
+        2e-05
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 74,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        1e-05,
+        1e-05
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 75,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 76,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 77,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 78,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        1e-05,
+        1e-05
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 79,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        5e-05,
+        5e-05
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 80,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        0.00017,
+        0.00017
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 81,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        0.00011,
+        0.00011
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 82,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 83,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        0.00017,
+        0.00017
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 84,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 85,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        1e-05,
+        1e-05
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 86,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 130,
+      "rightAnkle": 130,
+      "solesCm": [
+        2e-05,
+        2e-05
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 87,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 130,
+      "rightAnkle": 130,
+      "solesCm": [
+        6e-05,
+        6e-05
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 88,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 132,
+      "rightAnkle": 132,
+      "solesCm": [
+        0.00013,
+        0.00013
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 89,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 132,
+      "rightAnkle": 132,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 90,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 133,
+      "rightAnkle": 133,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 91,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 141,
+      "rightAnkle": 141,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 92,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 148,
+      "rightAnkle": 148,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 93,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 149,
+      "rightAnkle": 149,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 94,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 152,
+      "rightAnkle": 152,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 95,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 153,
+      "rightAnkle": 153,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 96,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 157,
+      "rightAnkle": 157,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 97,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 161,
+      "rightAnkle": 161,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 98,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 164,
+      "rightAnkle": 164,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 99,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 164,
+      "rightAnkle": 164,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 100,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 168,
+      "rightAnkle": 168,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 101,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 172,
+      "rightAnkle": 172,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 102,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 172,
+      "rightAnkle": 172,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 103,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 173,
+      "rightAnkle": 173,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 104,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 174,
+      "rightAnkle": 174,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 105,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 174,
+      "rightAnkle": 174,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 106,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 174,
+      "rightAnkle": 174,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 107,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 176,
+      "rightAnkle": 176,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 108,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 176,
+      "rightAnkle": 176,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 109,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 174,
+      "rightAnkle": 174,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 110,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 174,
+      "rightAnkle": 174,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 111,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 172,
+      "rightAnkle": 172,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 112,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 164,
+      "rightAnkle": 164,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 113,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 154,
+      "rightAnkle": 154,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 114,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 132,
+      "rightAnkle": 132,
+      "solesCm": [
+        0.00016,
+        0.00016
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 115,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 129,
+      "rightAnkle": 129,
+      "solesCm": [
+        1e-05,
+        1e-05
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 116,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 170,
+      "rightAnkle": 170,
+      "solesCm": [
+        0.47514,
+        0.47514
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 117,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 170,
+      "rightAnkle": 170,
+      "solesCm": [
+        1.00419,
+        1.00419
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 118,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 170,
+      "rightAnkle": 170,
+      "solesCm": [
+        1.41273,
+        1.41273
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 119,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 170,
+      "rightAnkle": 170,
+      "solesCm": [
+        1.64895,
+        1.64895
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 120,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 170,
+      "rightAnkle": 170,
+      "solesCm": [
+        1.59362,
+        1.59362
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 121,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 170,
+      "rightAnkle": 170,
+      "solesCm": [
+        1.25058,
+        1.25058
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 122,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 170,
+      "rightAnkle": 170,
+      "solesCm": [
+        0.7527,
+        0.7527
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 123,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 170,
+      "rightAnkle": 170,
+      "solesCm": [
+        0.23278,
+        0.23278
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 124,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 125,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 126,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 127,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 128,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 129,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 130,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 131,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 132,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 133,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 134,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 135,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 136,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 137,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 138,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 139,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 140,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 141,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 142,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 143,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    },
+    {
+      "frame": 144,
+      "grip": 118,
+      "otherHand": 0,
+      "head": 0,
+      "torso": 0,
+      "leftAnkle": 128,
+      "rightAnkle": 128,
+      "solesCm": [
+        -0.0,
+        0.0
+      ],
+      "recorderVisible": true
+    }
+  ]
+}

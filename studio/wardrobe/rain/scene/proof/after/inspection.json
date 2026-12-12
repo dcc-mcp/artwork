@@ -1,0 +1,4132 @@
+{
+  "blender": "5.1.1",
+  "files": {
+    "Courier.glb": "6c4017490a9277d9ea458e74c7d54c05a62bab553486b7d5262b88c8b822d82a",
+    "RainPost.blend": "d271e5b04e33d63ef4dffe12e729f69b57f8ac818c251ad65daaddbebce23c36",
+    "RainPost.glb": "0de79f87a38774847c3379008ee84dabd67b6ad3af46899809583241b069b03f"
+  },
+  "coffee": {
+    "meshes": 285,
+    "triangles": 562546,
+    "extents_mm": [
+      129.2917022705078,
+      95.74839782714844,
+      144.6826934814453
+    ],
+    "minimum_mm": [
+      -72.03720092773438,
+      -47.547298431396484,
+      -6.525000095367432
+    ],
+    "maximum_mm": [
+      57.25450134277344,
+      48.20119857788086,
+      138.15769958496094
+    ],
+    "graph_components": [
+      285
+    ],
+    "detached_groups": [],
+    "surface_contacts": {
+      "Rice bun": [
+        "Porcelain sclera.R",
+        "Socket rim.R",
+        "Porcelain sclera.L",
+        "Socket rim.L",
+        "Peach.R",
+        "Peach.L",
+        "Surprised O",
+        "Tummy",
+        "Little sleeve.001",
+        "Pleated rain shell",
+        "Pressed pleat",
+        "Pressed pleat.001",
+        "Pressed pleat.002",
+        "Pressed pleat.003",
+        "Pressed pleat.004",
+        "Pressed pleat.005",
+        "Pressed pleat.006",
+        "Pressed pleat.007",
+        "Pressed pleat.008",
+        "Pressed pleat.009",
+        "Pressed pleat.010",
+        "Scalloped mantle",
+        "Hat stay"
+      ],
+      "Porcelain sclera.R": [
+        "Rice bun",
+        "Socket rim.R",
+        "Tea rim.R",
+        "Iris.R",
+        "Pupil.R",
+        "Pearl.R",
+        "Spark.R"
+      ],
+      "Socket rim.R": [
+        "Rice bun",
+        "Porcelain sclera.R"
+      ],
+      "Tea rim.R": [
+        "Porcelain sclera.R",
+        "Iris.R",
+        "Pupil.R",
+        "Pearl.R",
+        "Spark.R"
+      ],
+      "Iris.R": [
+        "Porcelain sclera.R",
+        "Tea rim.R",
+        "Pupil.R",
+        "Pearl.R",
+        "Spark.R"
+      ],
+      "Pupil.R": [
+        "Porcelain sclera.R",
+        "Tea rim.R",
+        "Iris.R",
+        "Pearl.R",
+        "Spark.R"
+      ],
+      "Pearl.R": [
+        "Porcelain sclera.R",
+        "Tea rim.R",
+        "Iris.R",
+        "Pupil.R"
+      ],
+      "Spark.R": [
+        "Porcelain sclera.R",
+        "Tea rim.R",
+        "Iris.R",
+        "Pupil.R"
+      ],
+      "Porcelain sclera.L": [
+        "Rice bun",
+        "Socket rim.L",
+        "Tea rim.L",
+        "Iris.L",
+        "Pupil.L",
+        "Pearl.L",
+        "Spark.L"
+      ],
+      "Socket rim.L": [
+        "Rice bun",
+        "Porcelain sclera.L"
+      ],
+      "Tea rim.L": [
+        "Porcelain sclera.L",
+        "Iris.L",
+        "Pupil.L",
+        "Pearl.L",
+        "Spark.L"
+      ],
+      "Iris.L": [
+        "Porcelain sclera.L",
+        "Tea rim.L",
+        "Pupil.L",
+        "Pearl.L",
+        "Spark.L"
+      ],
+      "Pupil.L": [
+        "Porcelain sclera.L",
+        "Tea rim.L",
+        "Iris.L",
+        "Pearl.L",
+        "Spark.L"
+      ],
+      "Pearl.L": [
+        "Porcelain sclera.L",
+        "Tea rim.L",
+        "Iris.L",
+        "Pupil.L"
+      ],
+      "Spark.L": [
+        "Porcelain sclera.L",
+        "Tea rim.L",
+        "Iris.L",
+        "Pupil.L"
+      ],
+      "Peach.R": [
+        "Rice bun",
+        "Blush.R",
+        "Blush.R.001"
+      ],
+      "Blush.R": [
+        "Peach.R"
+      ],
+      "Blush.R.001": [
+        "Peach.R"
+      ],
+      "Peach.L": [
+        "Rice bun",
+        "Blush.L",
+        "Blush.L.001"
+      ],
+      "Blush.L": [
+        "Peach.L"
+      ],
+      "Blush.L.001": [
+        "Peach.L"
+      ],
+      "Surprised O": [
+        "Rice bun",
+        "Little tongue"
+      ],
+      "Little tongue": [
+        "Surprised O"
+      ],
+      "Tummy": [
+        "Rice bun",
+        "Puff sock",
+        "Wellington",
+        "Boot rim",
+        "Puff sock.001",
+        "Wellington.001"
+      ],
+      "Little sleeve": [
+        "Mochi hand",
+        "Pleated rain shell",
+        "Scalloped mantle",
+        "Collar stitch",
+        "Mantle rolled lip",
+        "Hidden shoulder return",
+        "Bound edge.004",
+        "Bound edge.005"
+      ],
+      "Mochi hand": [
+        "Little sleeve",
+        "Cotton envelope"
+      ],
+      "Little sleeve.001": [
+        "Rice bun",
+        "Mochi hand.001",
+        "Pleated rain shell",
+        "Scalloped mantle",
+        "Collar stitch",
+        "Mantle rolled lip"
+      ],
+      "Mochi hand.001": [
+        "Little sleeve.001"
+      ],
+      "Pleated rain shell": [
+        "Rice bun",
+        "Little sleeve",
+        "Little sleeve.001",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Pressed pleat",
+        "Pressed pleat.001",
+        "Pressed pleat.002",
+        "Pressed pleat.003",
+        "Pressed pleat.004",
+        "Pressed pleat.005",
+        "Pressed pleat.006",
+        "Pressed pleat.007",
+        "Pressed pleat.008",
+        "Pressed pleat.009",
+        "Pressed pleat.010",
+        "Scalloped mantle",
+        "Rain on vinyl",
+        "Rain on vinyl.001",
+        "Rain on vinyl.002",
+        "Leather gusset",
+        "Hidden shoulder return",
+        "Bound edge.005"
+      ],
+      "Sea glass hem": [
+        "Pleated rain shell",
+        "Pressed pleat",
+        "Pressed pleat.001",
+        "Pressed pleat.002",
+        "Pressed pleat.003",
+        "Pressed pleat.004",
+        "Pressed pleat.005",
+        "Pressed pleat.006",
+        "Pressed pleat.007",
+        "Pressed pleat.008",
+        "Pressed pleat.009",
+        "Pressed pleat.010",
+        "Leather gusset"
+      ],
+      "Hem saddle stitch": [
+        "Pleated rain shell",
+        "Pressed pleat",
+        "Pressed pleat.001",
+        "Pressed pleat.002",
+        "Pressed pleat.003",
+        "Pressed pleat.004",
+        "Pressed pleat.005",
+        "Pressed pleat.006",
+        "Pressed pleat.007",
+        "Pressed pleat.008",
+        "Pressed pleat.009",
+        "Pressed pleat.010",
+        "Leather gusset"
+      ],
+      "Pressed pleat": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle",
+        "Back sling",
+        "Bound edge.003"
+      ],
+      "Pressed pleat.001": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle",
+        "Hidden shoulder return",
+        "Bound edge.005"
+      ],
+      "Pressed pleat.002": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle",
+        "Hidden shoulder return"
+      ],
+      "Pressed pleat.003": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle",
+        "Hidden shoulder return",
+        "Bound edge.005"
+      ],
+      "Pressed pleat.004": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle"
+      ],
+      "Pressed pleat.005": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle"
+      ],
+      "Pressed pleat.006": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle",
+        "Leather gusset"
+      ],
+      "Pressed pleat.007": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle"
+      ],
+      "Pressed pleat.008": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle"
+      ],
+      "Pressed pleat.009": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle",
+        "Back sling",
+        "Bound edge.003"
+      ],
+      "Pressed pleat.010": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle"
+      ],
+      "Scalloped mantle": [
+        "Rice bun",
+        "Little sleeve",
+        "Little sleeve.001",
+        "Pleated rain shell",
+        "Pressed pleat",
+        "Pressed pleat.001",
+        "Pressed pleat.002",
+        "Pressed pleat.003",
+        "Pressed pleat.004",
+        "Pressed pleat.005",
+        "Pressed pleat.006",
+        "Pressed pleat.007",
+        "Pressed pleat.008",
+        "Pressed pleat.009",
+        "Pressed pleat.010",
+        "Collar stitch",
+        "Mantle rolled lip",
+        "Clasp shank",
+        "Front sling",
+        "Bound edge",
+        "Bound edge.001",
+        "Back sling",
+        "Bound edge.002",
+        "Hidden shoulder return",
+        "Bound edge.004",
+        "Bound edge.005"
+      ],
+      "Collar stitch": [
+        "Little sleeve",
+        "Little sleeve.001",
+        "Scalloped mantle",
+        "Clasp shank",
+        "Front sling",
+        "Bound edge.001"
+      ],
+      "Mantle rolled lip": [
+        "Little sleeve",
+        "Little sleeve.001",
+        "Scalloped mantle",
+        "Clasp shank",
+        "Front sling",
+        "Bound edge",
+        "Back sling",
+        "Bound edge.002"
+      ],
+      "Clasp shank": [
+        "Scalloped mantle",
+        "Collar stitch",
+        "Mantle rolled lip",
+        "Rolled gold",
+        "Sun button",
+        "Front sling",
+        "Bound edge",
+        "Bound edge.001",
+        "Hidden shoulder return",
+        "Bound edge.004",
+        "Bound edge.005"
+      ],
+      "Rolled gold": [
+        "Clasp shank",
+        "Sun button"
+      ],
+      "Sun button": [
+        "Clasp shank",
+        "Rolled gold"
+      ],
+      "Rain on vinyl": [
+        "Pleated rain shell"
+      ],
+      "Rain on vinyl.001": [
+        "Pleated rain shell"
+      ],
+      "Rain on vinyl.002": [
+        "Pleated rain shell"
+      ],
+      "Cotton envelope": [
+        "Mochi hand",
+        "Paper seam",
+        "Paper seam.001",
+        "Folded flap"
+      ],
+      "Paper seam": [
+        "Cotton envelope",
+        "Folded flap"
+      ],
+      "Paper seam.001": [
+        "Cotton envelope",
+        "Folded flap"
+      ],
+      "Folded flap": [
+        "Cotton envelope",
+        "Paper seam",
+        "Paper seam.001",
+        "Setting"
+      ],
+      "Setting": [
+        "Folded flap",
+        "Faceted stamp"
+      ],
+      "Faceted stamp": [
+        "Setting"
+      ],
+      "Leather gusset": [
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Pressed pleat.006",
+        "Pocket",
+        "Pocket panel",
+        "Post flap",
+        "Keeper",
+        "Keeper.001",
+        "Front sling",
+        "Bound edge.001",
+        "Back sling",
+        "Bound edge.003"
+      ],
+      "Pocket": [
+        "Leather gusset",
+        "Pocket panel",
+        "Post flap",
+        "Pocket rivet",
+        "Pocket rivet.001"
+      ],
+      "Pocket panel": [
+        "Leather gusset",
+        "Pocket",
+        "Post flap",
+        "Pocket stitch",
+        "Pocket rivet",
+        "Pocket rivet.001"
+      ],
+      "Post flap": [
+        "Leather gusset",
+        "Pocket",
+        "Pocket panel",
+        "Pocket stitch",
+        "Setting.001",
+        "Front sling",
+        "Bound edge.001"
+      ],
+      "Pocket stitch": [
+        "Pocket panel",
+        "Post flap",
+        "Pocket rivet",
+        "Pocket rivet.001"
+      ],
+      "Setting.001": [
+        "Post flap",
+        "Faceted stamp.001"
+      ],
+      "Faceted stamp.001": [
+        "Setting.001"
+      ],
+      "Pocket rivet": [
+        "Pocket",
+        "Pocket panel",
+        "Pocket stitch"
+      ],
+      "Pocket rivet.001": [
+        "Pocket",
+        "Pocket panel",
+        "Pocket stitch"
+      ],
+      "Keeper": [
+        "Leather gusset",
+        "Front sling",
+        "Bound edge"
+      ],
+      "Keeper.001": [
+        "Leather gusset",
+        "Back sling",
+        "Bound edge.002",
+        "Bound edge.003"
+      ],
+      "Front sling": [
+        "Scalloped mantle",
+        "Collar stitch",
+        "Mantle rolled lip",
+        "Clasp shank",
+        "Leather gusset",
+        "Post flap",
+        "Keeper",
+        "Bound edge",
+        "Bound edge.001"
+      ],
+      "Bound edge": [
+        "Scalloped mantle",
+        "Mantle rolled lip",
+        "Clasp shank",
+        "Keeper",
+        "Front sling"
+      ],
+      "Bound edge.001": [
+        "Scalloped mantle",
+        "Collar stitch",
+        "Clasp shank",
+        "Leather gusset",
+        "Post flap",
+        "Front sling"
+      ],
+      "Back sling": [
+        "Pressed pleat",
+        "Pressed pleat.009",
+        "Scalloped mantle",
+        "Mantle rolled lip",
+        "Leather gusset",
+        "Keeper.001",
+        "Bound edge.002",
+        "Bound edge.003",
+        "Hidden shoulder return",
+        "Bound edge.004",
+        "Bound edge.005"
+      ],
+      "Bound edge.002": [
+        "Scalloped mantle",
+        "Mantle rolled lip",
+        "Keeper.001",
+        "Back sling",
+        "Bound edge.005"
+      ],
+      "Bound edge.003": [
+        "Pressed pleat",
+        "Pressed pleat.009",
+        "Leather gusset",
+        "Keeper.001",
+        "Back sling",
+        "Hidden shoulder return",
+        "Bound edge.004",
+        "Bound edge.005"
+      ],
+      "Hidden shoulder return": [
+        "Little sleeve",
+        "Pleated rain shell",
+        "Pressed pleat.001",
+        "Pressed pleat.002",
+        "Pressed pleat.003",
+        "Scalloped mantle",
+        "Clasp shank",
+        "Back sling",
+        "Bound edge.003",
+        "Bound edge.004",
+        "Bound edge.005"
+      ],
+      "Bound edge.004": [
+        "Little sleeve",
+        "Scalloped mantle",
+        "Clasp shank",
+        "Back sling",
+        "Bound edge.003",
+        "Hidden shoulder return"
+      ],
+      "Bound edge.005": [
+        "Little sleeve",
+        "Pleated rain shell",
+        "Pressed pleat.001",
+        "Pressed pleat.003",
+        "Scalloped mantle",
+        "Clasp shank",
+        "Back sling",
+        "Bound edge.002",
+        "Bound edge.003",
+        "Hidden shoulder return"
+      ],
+      "Puff sock": [
+        "Tummy",
+        "Wellington",
+        "Boot rim"
+      ],
+      "Wellington": [
+        "Tummy",
+        "Puff sock",
+        "Boot rim",
+        "Welt",
+        "Grippy sole"
+      ],
+      "Boot rim": [
+        "Tummy",
+        "Puff sock",
+        "Wellington"
+      ],
+      "Welt": [
+        "Wellington",
+        "Grippy sole",
+        "Sole seat",
+        "Capillary ring",
+        "Capillary ring.001"
+      ],
+      "Grippy sole": [
+        "Wellington",
+        "Welt",
+        "Sole seat",
+        "Blue glass pool",
+        "Capillary ring",
+        "Capillary ring.001"
+      ],
+      "Sole seat": [
+        "Welt",
+        "Grippy sole",
+        "Blue glass pool"
+      ],
+      "Puff sock.001": [
+        "Tummy",
+        "Wellington.001",
+        "Boot rim.001"
+      ],
+      "Wellington.001": [
+        "Tummy",
+        "Puff sock.001",
+        "Boot rim.001",
+        "Welt.001",
+        "Grippy sole.001",
+        "Load bearing crest"
+      ],
+      "Boot rim.001": [
+        "Puff sock.001",
+        "Wellington.001"
+      ],
+      "Welt.001": [
+        "Wellington.001",
+        "Grippy sole.001",
+        "Chevron tread",
+        "Chevron tread.001",
+        "Chevron tread.002",
+        "Chevron tread.003",
+        "Chevron tread.004",
+        "Load bearing crest"
+      ],
+      "Grippy sole.001": [
+        "Wellington.001",
+        "Welt.001",
+        "Chevron tread",
+        "Chevron tread.001",
+        "Chevron tread.002",
+        "Chevron tread.003",
+        "Chevron tread.004",
+        "Load bearing crest"
+      ],
+      "Chevron tread": [
+        "Welt.001",
+        "Grippy sole.001"
+      ],
+      "Chevron tread.001": [
+        "Welt.001",
+        "Grippy sole.001"
+      ],
+      "Chevron tread.002": [
+        "Welt.001",
+        "Grippy sole.001"
+      ],
+      "Chevron tread.003": [
+        "Welt.001",
+        "Grippy sole.001"
+      ],
+      "Chevron tread.004": [
+        "Welt.001",
+        "Grippy sole.001",
+        "Load bearing crest"
+      ],
+      "Undulating leaf": [
+        "Hat stay",
+        "Rolled lamina",
+        "Midrib 00",
+        "Leaf veins",
+        "Fine vein",
+        "Fine vein.001",
+        "Leaf veins.001",
+        "Fine vein.002",
+        "Fine vein.003",
+        "Leaf veins.002",
+        "Fine vein.004",
+        "Fine vein.005",
+        "Leaf veins.003",
+        "Fine vein.006",
+        "Fine vein.007",
+        "Midrib 01",
+        "Leaf veins.004",
+        "Fine vein.008",
+        "Fine vein.009",
+        "Leaf veins.005",
+        "Fine vein.010",
+        "Fine vein.011",
+        "Leaf veins.006",
+        "Fine vein.012",
+        "Fine vein.013",
+        "Leaf veins.007",
+        "Fine vein.014",
+        "Fine vein.015",
+        "Midrib 02",
+        "Leaf veins.008",
+        "Fine vein.016",
+        "Fine vein.017",
+        "Leaf veins.009",
+        "Fine vein.018",
+        "Fine vein.019",
+        "Leaf veins.010",
+        "Fine vein.020",
+        "Fine vein.021",
+        "Leaf veins.011",
+        "Fine vein.022",
+        "Fine vein.023",
+        "Midrib 03",
+        "Leaf veins.012",
+        "Fine vein.024",
+        "Fine vein.025",
+        "Leaf veins.013",
+        "Fine vein.026",
+        "Fine vein.027",
+        "Leaf veins.014",
+        "Fine vein.028",
+        "Fine vein.029",
+        "Leaf veins.015",
+        "Fine vein.030",
+        "Fine vein.031",
+        "Midrib 04",
+        "Leaf veins.016",
+        "Fine vein.032",
+        "Fine vein.033",
+        "Leaf veins.017",
+        "Fine vein.034",
+        "Fine vein.035",
+        "Leaf veins.018",
+        "Fine vein.036",
+        "Fine vein.037",
+        "Leaf veins.019",
+        "Fine vein.038",
+        "Fine vein.039",
+        "Midrib 05",
+        "Leaf veins.020",
+        "Fine vein.040",
+        "Fine vein.041",
+        "Leaf veins.021",
+        "Fine vein.042",
+        "Fine vein.043",
+        "Leaf veins.022",
+        "Fine vein.044",
+        "Fine vein.045",
+        "Leaf veins.023",
+        "Fine vein.046",
+        "Fine vein.047",
+        "Midrib 06",
+        "Leaf veins.024",
+        "Fine vein.048",
+        "Fine vein.049",
+        "Leaf veins.025",
+        "Fine vein.050",
+        "Fine vein.051",
+        "Leaf veins.026",
+        "Fine vein.052",
+        "Fine vein.053",
+        "Leaf veins.027",
+        "Fine vein.054",
+        "Fine vein.055",
+        "Midrib 07",
+        "Leaf veins.028",
+        "Fine vein.056",
+        "Fine vein.057",
+        "Leaf veins.029",
+        "Fine vein.058",
+        "Fine vein.059",
+        "Leaf veins.030",
+        "Fine vein.060",
+        "Fine vein.061",
+        "Leaf veins.031",
+        "Fine vein.062",
+        "Midrib 08",
+        "Leaf veins.032",
+        "Fine vein.064",
+        "Fine vein.065",
+        "Leaf veins.033",
+        "Fine vein.066",
+        "Fine vein.067",
+        "Leaf veins.034",
+        "Fine vein.068",
+        "Fine vein.069",
+        "Leaf veins.035",
+        "Fine vein.070",
+        "Fine vein.071",
+        "Midrib 09",
+        "Leaf veins.036",
+        "Fine vein.072",
+        "Fine vein.073",
+        "Leaf veins.037",
+        "Fine vein.074",
+        "Fine vein.075",
+        "Leaf veins.038",
+        "Fine vein.076",
+        "Fine vein.077",
+        "Leaf veins.039",
+        "Fine vein.078",
+        "Midrib 10",
+        "Leaf veins.040",
+        "Fine vein.080",
+        "Fine vein.081",
+        "Leaf veins.041",
+        "Fine vein.082",
+        "Fine vein.083",
+        "Leaf veins.042",
+        "Fine vein.084",
+        "Fine vein.085",
+        "Leaf veins.043",
+        "Fine vein.086",
+        "Fine vein.087",
+        "Fiddlehead",
+        "Leaf dew",
+        "Leaf dew.001",
+        "Leaf dew.002",
+        "Leaf dew.003",
+        "Leaf dew.004",
+        "Leaf dew.005",
+        "Leaf dew.006",
+        "Leaf dew.007",
+        "Leaf dew.008",
+        "Lagoon fold",
+        "Swallowtail",
+        "Ribbon keeper"
+      ],
+      "Hat stay": [
+        "Rice bun",
+        "Undulating leaf"
+      ],
+      "Rolled lamina": [
+        "Undulating leaf",
+        "Midrib 00",
+        "Last raindrop",
+        "Swallowtail"
+      ],
+      "Midrib 00": [
+        "Undulating leaf",
+        "Rolled lamina",
+        "Leaf veins",
+        "Leaf veins.001",
+        "Leaf veins.002",
+        "Leaf veins.003",
+        "Midrib 01",
+        "Midrib 09",
+        "Midrib 10",
+        "Fiddlehead"
+      ],
+      "Leaf veins": [
+        "Undulating leaf",
+        "Midrib 00",
+        "Fine vein",
+        "Fine vein.001"
+      ],
+      "Fine vein": [
+        "Undulating leaf",
+        "Leaf veins",
+        "Fine vein.001"
+      ],
+      "Fine vein.001": [
+        "Undulating leaf",
+        "Leaf veins",
+        "Fine vein"
+      ],
+      "Leaf veins.001": [
+        "Undulating leaf",
+        "Midrib 00",
+        "Fine vein.002",
+        "Fine vein.003"
+      ],
+      "Fine vein.002": [
+        "Undulating leaf",
+        "Leaf veins.001",
+        "Fine vein.003"
+      ],
+      "Fine vein.003": [
+        "Undulating leaf",
+        "Leaf veins.001",
+        "Fine vein.002"
+      ],
+      "Leaf veins.002": [
+        "Undulating leaf",
+        "Midrib 00",
+        "Fine vein.004",
+        "Fine vein.005"
+      ],
+      "Fine vein.004": [
+        "Undulating leaf",
+        "Leaf veins.002",
+        "Fine vein.005"
+      ],
+      "Fine vein.005": [
+        "Undulating leaf",
+        "Leaf veins.002",
+        "Fine vein.004"
+      ],
+      "Leaf veins.003": [
+        "Undulating leaf",
+        "Midrib 00",
+        "Fine vein.006",
+        "Fine vein.007"
+      ],
+      "Fine vein.006": [
+        "Undulating leaf",
+        "Leaf veins.003",
+        "Fine vein.007"
+      ],
+      "Fine vein.007": [
+        "Undulating leaf",
+        "Leaf veins.003",
+        "Fine vein.006"
+      ],
+      "Midrib 01": [
+        "Undulating leaf",
+        "Midrib 00",
+        "Leaf veins.004",
+        "Leaf veins.005",
+        "Leaf veins.006",
+        "Leaf veins.007",
+        "Midrib 02",
+        "Midrib 03",
+        "Midrib 10",
+        "Fiddlehead",
+        "Lagoon fold",
+        "Swallowtail",
+        "Ribbon keeper"
+      ],
+      "Leaf veins.004": [
+        "Undulating leaf",
+        "Midrib 01",
+        "Fine vein.008",
+        "Fine vein.009"
+      ],
+      "Fine vein.008": [
+        "Undulating leaf",
+        "Leaf veins.004",
+        "Fine vein.009"
+      ],
+      "Fine vein.009": [
+        "Undulating leaf",
+        "Leaf veins.004",
+        "Fine vein.008"
+      ],
+      "Leaf veins.005": [
+        "Undulating leaf",
+        "Midrib 01",
+        "Fine vein.010",
+        "Fine vein.011",
+        "Lagoon fold",
+        "Ribbon keeper"
+      ],
+      "Fine vein.010": [
+        "Undulating leaf",
+        "Leaf veins.005",
+        "Fine vein.011",
+        "Lagoon fold"
+      ],
+      "Fine vein.011": [
+        "Undulating leaf",
+        "Leaf veins.005",
+        "Fine vein.010",
+        "Lagoon fold",
+        "Ribbon keeper"
+      ],
+      "Leaf veins.006": [
+        "Undulating leaf",
+        "Midrib 01",
+        "Fine vein.012",
+        "Fine vein.013"
+      ],
+      "Fine vein.012": [
+        "Undulating leaf",
+        "Leaf veins.006",
+        "Fine vein.013"
+      ],
+      "Fine vein.013": [
+        "Undulating leaf",
+        "Leaf veins.006",
+        "Fine vein.012"
+      ],
+      "Leaf veins.007": [
+        "Undulating leaf",
+        "Midrib 01",
+        "Fine vein.014",
+        "Fine vein.015",
+        "Lagoon fold",
+        "Swallowtail",
+        "Ribbon keeper"
+      ],
+      "Fine vein.014": [
+        "Undulating leaf",
+        "Leaf veins.007",
+        "Fine vein.015",
+        "Lagoon fold",
+        "Ribbon keeper"
+      ],
+      "Fine vein.015": [
+        "Undulating leaf",
+        "Leaf veins.007",
+        "Fine vein.014",
+        "Swallowtail",
+        "Ribbon keeper"
+      ],
+      "Midrib 02": [
+        "Undulating leaf",
+        "Midrib 01",
+        "Leaf veins.008",
+        "Leaf veins.009",
+        "Leaf veins.010",
+        "Leaf veins.011",
+        "Midrib 03",
+        "Midrib 04",
+        "Fiddlehead"
+      ],
+      "Leaf veins.008": [
+        "Undulating leaf",
+        "Midrib 02",
+        "Fine vein.016",
+        "Fine vein.017"
+      ],
+      "Fine vein.016": [
+        "Undulating leaf",
+        "Leaf veins.008",
+        "Fine vein.017"
+      ],
+      "Fine vein.017": [
+        "Undulating leaf",
+        "Leaf veins.008",
+        "Fine vein.016"
+      ],
+      "Leaf veins.009": [
+        "Undulating leaf",
+        "Midrib 02",
+        "Fine vein.018",
+        "Fine vein.019"
+      ],
+      "Fine vein.018": [
+        "Undulating leaf",
+        "Leaf veins.009",
+        "Fine vein.019",
+        "Leaf dew.004"
+      ],
+      "Fine vein.019": [
+        "Undulating leaf",
+        "Leaf veins.009",
+        "Fine vein.018"
+      ],
+      "Leaf veins.010": [
+        "Undulating leaf",
+        "Midrib 02",
+        "Fine vein.020",
+        "Fine vein.021"
+      ],
+      "Fine vein.020": [
+        "Undulating leaf",
+        "Leaf veins.010",
+        "Fine vein.021"
+      ],
+      "Fine vein.021": [
+        "Undulating leaf",
+        "Leaf veins.010",
+        "Fine vein.020"
+      ],
+      "Leaf veins.011": [
+        "Undulating leaf",
+        "Midrib 02",
+        "Fine vein.022",
+        "Fine vein.023"
+      ],
+      "Fine vein.022": [
+        "Undulating leaf",
+        "Leaf veins.011",
+        "Fine vein.023"
+      ],
+      "Fine vein.023": [
+        "Undulating leaf",
+        "Leaf veins.011",
+        "Fine vein.022"
+      ],
+      "Midrib 03": [
+        "Undulating leaf",
+        "Midrib 01",
+        "Midrib 02",
+        "Leaf veins.012",
+        "Leaf veins.013",
+        "Leaf veins.014",
+        "Leaf veins.015",
+        "Midrib 04",
+        "Midrib 05",
+        "Fiddlehead"
+      ],
+      "Leaf veins.012": [
+        "Undulating leaf",
+        "Midrib 03",
+        "Fine vein.024",
+        "Fine vein.025"
+      ],
+      "Fine vein.024": [
+        "Undulating leaf",
+        "Leaf veins.012",
+        "Fine vein.025"
+      ],
+      "Fine vein.025": [
+        "Undulating leaf",
+        "Leaf veins.012",
+        "Fine vein.024"
+      ],
+      "Leaf veins.013": [
+        "Undulating leaf",
+        "Midrib 03",
+        "Fine vein.026",
+        "Fine vein.027"
+      ],
+      "Fine vein.026": [
+        "Undulating leaf",
+        "Leaf veins.013",
+        "Fine vein.027"
+      ],
+      "Fine vein.027": [
+        "Undulating leaf",
+        "Leaf veins.013",
+        "Fine vein.026"
+      ],
+      "Leaf veins.014": [
+        "Undulating leaf",
+        "Midrib 03",
+        "Fine vein.028",
+        "Fine vein.029"
+      ],
+      "Fine vein.028": [
+        "Undulating leaf",
+        "Leaf veins.014",
+        "Fine vein.029"
+      ],
+      "Fine vein.029": [
+        "Undulating leaf",
+        "Leaf veins.014",
+        "Fine vein.028"
+      ],
+      "Leaf veins.015": [
+        "Undulating leaf",
+        "Midrib 03",
+        "Fine vein.030",
+        "Fine vein.031"
+      ],
+      "Fine vein.030": [
+        "Undulating leaf",
+        "Leaf veins.015",
+        "Fine vein.031"
+      ],
+      "Fine vein.031": [
+        "Undulating leaf",
+        "Leaf veins.015",
+        "Fine vein.030"
+      ],
+      "Midrib 04": [
+        "Undulating leaf",
+        "Midrib 02",
+        "Midrib 03",
+        "Leaf veins.016",
+        "Leaf veins.017",
+        "Leaf veins.018",
+        "Leaf veins.019",
+        "Midrib 05",
+        "Midrib 06",
+        "Fiddlehead",
+        "Leaf dew.005"
+      ],
+      "Leaf veins.016": [
+        "Undulating leaf",
+        "Midrib 04",
+        "Fine vein.032",
+        "Fine vein.033"
+      ],
+      "Fine vein.032": [
+        "Undulating leaf",
+        "Leaf veins.016",
+        "Fine vein.033"
+      ],
+      "Fine vein.033": [
+        "Undulating leaf",
+        "Leaf veins.016",
+        "Fine vein.032"
+      ],
+      "Leaf veins.017": [
+        "Undulating leaf",
+        "Midrib 04",
+        "Fine vein.034",
+        "Fine vein.035"
+      ],
+      "Fine vein.034": [
+        "Undulating leaf",
+        "Leaf veins.017",
+        "Fine vein.035"
+      ],
+      "Fine vein.035": [
+        "Undulating leaf",
+        "Leaf veins.017",
+        "Fine vein.034"
+      ],
+      "Leaf veins.018": [
+        "Undulating leaf",
+        "Midrib 04",
+        "Fine vein.036",
+        "Fine vein.037",
+        "Leaf dew.005"
+      ],
+      "Fine vein.036": [
+        "Undulating leaf",
+        "Leaf veins.018",
+        "Fine vein.037",
+        "Leaf dew.005"
+      ],
+      "Fine vein.037": [
+        "Undulating leaf",
+        "Leaf veins.018",
+        "Fine vein.036"
+      ],
+      "Leaf veins.019": [
+        "Undulating leaf",
+        "Midrib 04",
+        "Fine vein.038",
+        "Fine vein.039",
+        "Leaf dew.005"
+      ],
+      "Fine vein.038": [
+        "Undulating leaf",
+        "Leaf veins.019",
+        "Fine vein.039"
+      ],
+      "Fine vein.039": [
+        "Undulating leaf",
+        "Leaf veins.019",
+        "Fine vein.038"
+      ],
+      "Midrib 05": [
+        "Undulating leaf",
+        "Midrib 03",
+        "Midrib 04",
+        "Leaf veins.020",
+        "Leaf veins.021",
+        "Leaf veins.022",
+        "Leaf veins.023",
+        "Midrib 06",
+        "Midrib 07",
+        "Fiddlehead"
+      ],
+      "Leaf veins.020": [
+        "Undulating leaf",
+        "Midrib 05",
+        "Fine vein.040",
+        "Fine vein.041"
+      ],
+      "Fine vein.040": [
+        "Undulating leaf",
+        "Leaf veins.020",
+        "Fine vein.041"
+      ],
+      "Fine vein.041": [
+        "Undulating leaf",
+        "Leaf veins.020",
+        "Fine vein.040"
+      ],
+      "Leaf veins.021": [
+        "Undulating leaf",
+        "Midrib 05",
+        "Fine vein.042",
+        "Fine vein.043"
+      ],
+      "Fine vein.042": [
+        "Undulating leaf",
+        "Leaf veins.021",
+        "Fine vein.043"
+      ],
+      "Fine vein.043": [
+        "Undulating leaf",
+        "Leaf veins.021",
+        "Fine vein.042"
+      ],
+      "Leaf veins.022": [
+        "Undulating leaf",
+        "Midrib 05",
+        "Fine vein.044",
+        "Fine vein.045"
+      ],
+      "Fine vein.044": [
+        "Undulating leaf",
+        "Leaf veins.022",
+        "Fine vein.045"
+      ],
+      "Fine vein.045": [
+        "Undulating leaf",
+        "Leaf veins.022",
+        "Fine vein.044"
+      ],
+      "Leaf veins.023": [
+        "Undulating leaf",
+        "Midrib 05",
+        "Fine vein.046",
+        "Fine vein.047"
+      ],
+      "Fine vein.046": [
+        "Undulating leaf",
+        "Leaf veins.023",
+        "Fine vein.047"
+      ],
+      "Fine vein.047": [
+        "Undulating leaf",
+        "Leaf veins.023",
+        "Fine vein.046"
+      ],
+      "Midrib 06": [
+        "Undulating leaf",
+        "Midrib 04",
+        "Midrib 05",
+        "Leaf veins.024",
+        "Leaf veins.025",
+        "Leaf veins.026",
+        "Leaf veins.027",
+        "Midrib 07",
+        "Midrib 08",
+        "Fiddlehead"
+      ],
+      "Leaf veins.024": [
+        "Undulating leaf",
+        "Midrib 06",
+        "Fine vein.048",
+        "Fine vein.049"
+      ],
+      "Fine vein.048": [
+        "Undulating leaf",
+        "Leaf veins.024",
+        "Fine vein.049"
+      ],
+      "Fine vein.049": [
+        "Undulating leaf",
+        "Leaf veins.024",
+        "Fine vein.048"
+      ],
+      "Leaf veins.025": [
+        "Undulating leaf",
+        "Midrib 06",
+        "Fine vein.050",
+        "Fine vein.051"
+      ],
+      "Fine vein.050": [
+        "Undulating leaf",
+        "Leaf veins.025",
+        "Fine vein.051"
+      ],
+      "Fine vein.051": [
+        "Undulating leaf",
+        "Leaf veins.025",
+        "Fine vein.050"
+      ],
+      "Leaf veins.026": [
+        "Undulating leaf",
+        "Midrib 06",
+        "Fine vein.052",
+        "Fine vein.053"
+      ],
+      "Fine vein.052": [
+        "Undulating leaf",
+        "Leaf veins.026",
+        "Fine vein.053"
+      ],
+      "Fine vein.053": [
+        "Undulating leaf",
+        "Leaf veins.026",
+        "Fine vein.052"
+      ],
+      "Leaf veins.027": [
+        "Undulating leaf",
+        "Midrib 06",
+        "Fine vein.054",
+        "Fine vein.055"
+      ],
+      "Fine vein.054": [
+        "Undulating leaf",
+        "Leaf veins.027",
+        "Fine vein.055"
+      ],
+      "Fine vein.055": [
+        "Undulating leaf",
+        "Leaf veins.027",
+        "Fine vein.054"
+      ],
+      "Midrib 07": [
+        "Undulating leaf",
+        "Midrib 05",
+        "Midrib 06",
+        "Leaf veins.028",
+        "Leaf veins.029",
+        "Leaf veins.030",
+        "Leaf veins.031",
+        "Midrib 08",
+        "Midrib 09",
+        "Fiddlehead"
+      ],
+      "Leaf veins.028": [
+        "Undulating leaf",
+        "Midrib 07",
+        "Fine vein.056",
+        "Fine vein.057",
+        "Leaf dew.007"
+      ],
+      "Fine vein.056": [
+        "Undulating leaf",
+        "Leaf veins.028",
+        "Fine vein.057",
+        "Leaf dew.007"
+      ],
+      "Fine vein.057": [
+        "Undulating leaf",
+        "Leaf veins.028",
+        "Fine vein.056",
+        "Leaf dew.007"
+      ],
+      "Leaf veins.029": [
+        "Undulating leaf",
+        "Midrib 07",
+        "Fine vein.058",
+        "Fine vein.059"
+      ],
+      "Fine vein.058": [
+        "Undulating leaf",
+        "Leaf veins.029",
+        "Fine vein.059"
+      ],
+      "Fine vein.059": [
+        "Undulating leaf",
+        "Leaf veins.029",
+        "Fine vein.058"
+      ],
+      "Leaf veins.030": [
+        "Undulating leaf",
+        "Midrib 07",
+        "Fine vein.060",
+        "Fine vein.061"
+      ],
+      "Fine vein.060": [
+        "Undulating leaf",
+        "Leaf veins.030",
+        "Fine vein.061"
+      ],
+      "Fine vein.061": [
+        "Undulating leaf",
+        "Leaf veins.030",
+        "Fine vein.060"
+      ],
+      "Leaf veins.031": [
+        "Undulating leaf",
+        "Midrib 07",
+        "Fine vein.062",
+        "Fine vein.063"
+      ],
+      "Fine vein.062": [
+        "Undulating leaf",
+        "Leaf veins.031",
+        "Fine vein.063"
+      ],
+      "Fine vein.063": [
+        "Leaf veins.031",
+        "Fine vein.062"
+      ],
+      "Midrib 08": [
+        "Undulating leaf",
+        "Midrib 06",
+        "Midrib 07",
+        "Leaf veins.032",
+        "Leaf veins.033",
+        "Leaf veins.034",
+        "Leaf veins.035",
+        "Midrib 09",
+        "Midrib 10",
+        "Fiddlehead"
+      ],
+      "Leaf veins.032": [
+        "Undulating leaf",
+        "Midrib 08",
+        "Fine vein.064",
+        "Fine vein.065"
+      ],
+      "Fine vein.064": [
+        "Undulating leaf",
+        "Leaf veins.032",
+        "Fine vein.065"
+      ],
+      "Fine vein.065": [
+        "Undulating leaf",
+        "Leaf veins.032",
+        "Fine vein.064"
+      ],
+      "Leaf veins.033": [
+        "Undulating leaf",
+        "Midrib 08",
+        "Fine vein.066",
+        "Fine vein.067"
+      ],
+      "Fine vein.066": [
+        "Undulating leaf",
+        "Leaf veins.033",
+        "Fine vein.067"
+      ],
+      "Fine vein.067": [
+        "Undulating leaf",
+        "Leaf veins.033",
+        "Fine vein.066"
+      ],
+      "Leaf veins.034": [
+        "Undulating leaf",
+        "Midrib 08",
+        "Fine vein.068",
+        "Fine vein.069"
+      ],
+      "Fine vein.068": [
+        "Undulating leaf",
+        "Leaf veins.034",
+        "Fine vein.069"
+      ],
+      "Fine vein.069": [
+        "Undulating leaf",
+        "Leaf veins.034",
+        "Fine vein.068"
+      ],
+      "Leaf veins.035": [
+        "Undulating leaf",
+        "Midrib 08",
+        "Fine vein.070",
+        "Fine vein.071"
+      ],
+      "Fine vein.070": [
+        "Undulating leaf",
+        "Leaf veins.035",
+        "Fine vein.071"
+      ],
+      "Fine vein.071": [
+        "Undulating leaf",
+        "Leaf veins.035",
+        "Fine vein.070"
+      ],
+      "Midrib 09": [
+        "Undulating leaf",
+        "Midrib 00",
+        "Midrib 07",
+        "Midrib 08",
+        "Leaf veins.036",
+        "Leaf veins.037",
+        "Leaf veins.038",
+        "Leaf veins.039",
+        "Midrib 10",
+        "Fiddlehead"
+      ],
+      "Leaf veins.036": [
+        "Undulating leaf",
+        "Midrib 09",
+        "Fine vein.072",
+        "Fine vein.073"
+      ],
+      "Fine vein.072": [
+        "Undulating leaf",
+        "Leaf veins.036",
+        "Fine vein.073"
+      ],
+      "Fine vein.073": [
+        "Undulating leaf",
+        "Leaf veins.036",
+        "Fine vein.072"
+      ],
+      "Leaf veins.037": [
+        "Undulating leaf",
+        "Midrib 09",
+        "Fine vein.074",
+        "Fine vein.075"
+      ],
+      "Fine vein.074": [
+        "Undulating leaf",
+        "Leaf veins.037",
+        "Fine vein.075"
+      ],
+      "Fine vein.075": [
+        "Undulating leaf",
+        "Leaf veins.037",
+        "Fine vein.074"
+      ],
+      "Leaf veins.038": [
+        "Undulating leaf",
+        "Midrib 09",
+        "Fine vein.076",
+        "Fine vein.077"
+      ],
+      "Fine vein.076": [
+        "Undulating leaf",
+        "Leaf veins.038",
+        "Fine vein.077"
+      ],
+      "Fine vein.077": [
+        "Undulating leaf",
+        "Leaf veins.038",
+        "Fine vein.076"
+      ],
+      "Leaf veins.039": [
+        "Undulating leaf",
+        "Midrib 09",
+        "Fine vein.078",
+        "Fine vein.079"
+      ],
+      "Fine vein.078": [
+        "Undulating leaf",
+        "Leaf veins.039",
+        "Fine vein.079"
+      ],
+      "Fine vein.079": [
+        "Leaf veins.039",
+        "Fine vein.078"
+      ],
+      "Midrib 10": [
+        "Undulating leaf",
+        "Midrib 00",
+        "Midrib 01",
+        "Midrib 08",
+        "Midrib 09",
+        "Leaf veins.040",
+        "Leaf veins.041",
+        "Leaf veins.042",
+        "Leaf veins.043",
+        "Fiddlehead"
+      ],
+      "Leaf veins.040": [
+        "Undulating leaf",
+        "Midrib 10",
+        "Fine vein.080",
+        "Fine vein.081"
+      ],
+      "Fine vein.080": [
+        "Undulating leaf",
+        "Leaf veins.040",
+        "Fine vein.081"
+      ],
+      "Fine vein.081": [
+        "Undulating leaf",
+        "Leaf veins.040",
+        "Fine vein.080"
+      ],
+      "Leaf veins.041": [
+        "Undulating leaf",
+        "Midrib 10",
+        "Fine vein.082",
+        "Fine vein.083",
+        "Leaf dew"
+      ],
+      "Fine vein.082": [
+        "Undulating leaf",
+        "Leaf veins.041",
+        "Fine vein.083"
+      ],
+      "Fine vein.083": [
+        "Undulating leaf",
+        "Leaf veins.041",
+        "Fine vein.082"
+      ],
+      "Leaf veins.042": [
+        "Undulating leaf",
+        "Midrib 10",
+        "Fine vein.084",
+        "Fine vein.085"
+      ],
+      "Fine vein.084": [
+        "Undulating leaf",
+        "Leaf veins.042",
+        "Fine vein.085"
+      ],
+      "Fine vein.085": [
+        "Undulating leaf",
+        "Leaf veins.042",
+        "Fine vein.084"
+      ],
+      "Leaf veins.043": [
+        "Undulating leaf",
+        "Midrib 10",
+        "Fine vein.086",
+        "Fine vein.087",
+        "Leaf dew"
+      ],
+      "Fine vein.086": [
+        "Undulating leaf",
+        "Leaf veins.043",
+        "Fine vein.087",
+        "Leaf dew"
+      ],
+      "Fine vein.087": [
+        "Undulating leaf",
+        "Leaf veins.043",
+        "Fine vein.086",
+        "Leaf dew"
+      ],
+      "Fiddlehead": [
+        "Undulating leaf",
+        "Midrib 00",
+        "Midrib 01",
+        "Midrib 02",
+        "Midrib 03",
+        "Midrib 04",
+        "Midrib 05",
+        "Midrib 06",
+        "Midrib 07",
+        "Midrib 08",
+        "Midrib 09",
+        "Midrib 10",
+        "Fiddlehead tip"
+      ],
+      "Fiddlehead tip": [
+        "Fiddlehead"
+      ],
+      "Leaf dew": [
+        "Undulating leaf",
+        "Leaf veins.041",
+        "Leaf veins.043",
+        "Fine vein.086",
+        "Fine vein.087"
+      ],
+      "Leaf dew.001": [
+        "Undulating leaf"
+      ],
+      "Leaf dew.002": [
+        "Undulating leaf"
+      ],
+      "Leaf dew.003": [
+        "Undulating leaf"
+      ],
+      "Leaf dew.004": [
+        "Undulating leaf",
+        "Fine vein.018"
+      ],
+      "Leaf dew.005": [
+        "Undulating leaf",
+        "Midrib 04",
+        "Leaf veins.018",
+        "Fine vein.036",
+        "Leaf veins.019"
+      ],
+      "Leaf dew.006": [
+        "Undulating leaf"
+      ],
+      "Leaf dew.007": [
+        "Undulating leaf",
+        "Leaf veins.028",
+        "Fine vein.056",
+        "Fine vein.057"
+      ],
+      "Leaf dew.008": [
+        "Undulating leaf"
+      ],
+      "Last raindrop": [
+        "Rolled lamina"
+      ],
+      "Lagoon fold": [
+        "Undulating leaf",
+        "Midrib 01",
+        "Leaf veins.005",
+        "Fine vein.010",
+        "Fine vein.011",
+        "Leaf veins.007",
+        "Fine vein.014",
+        "Ribbon keeper",
+        "Setting.002"
+      ],
+      "Swallowtail": [
+        "Undulating leaf",
+        "Rolled lamina",
+        "Midrib 01",
+        "Leaf veins.007",
+        "Fine vein.015",
+        "Swallowtail.001",
+        "Ribbon keeper"
+      ],
+      "Swallowtail.001": [
+        "Swallowtail",
+        "Ribbon keeper"
+      ],
+      "Ribbon keeper": [
+        "Undulating leaf",
+        "Midrib 01",
+        "Leaf veins.005",
+        "Fine vein.011",
+        "Leaf veins.007",
+        "Fine vein.014",
+        "Fine vein.015",
+        "Lagoon fold",
+        "Swallowtail",
+        "Swallowtail.001"
+      ],
+      "Setting.002": [
+        "Lagoon fold",
+        "Faceted stamp.002"
+      ],
+      "Faceted stamp.002": [
+        "Setting.002"
+      ],
+      "Blue glass pool": [
+        "Grippy sole",
+        "Sole seat",
+        "Lens edge",
+        "Capillary ring",
+        "Capillary ring.001",
+        "Capillary ring.002",
+        "Capillary ring.003",
+        "Capillary ring.004",
+        "Capillary ring.005",
+        "Load bearing crest",
+        "Splash tip",
+        "Splash tip.001",
+        "Splash tip.002",
+        "Splash tip.003",
+        "Splash tip.004",
+        "Splash tip.005",
+        "Rain pearl",
+        "Rain pearl.001",
+        "Rain pearl.002",
+        "Rain pearl.003",
+        "Rain pearl.004",
+        "Rain pearl.005",
+        "Arrow leaf",
+        "Petiole",
+        "Arrow leaf.001",
+        "Petiole.001",
+        "Arrow leaf.002",
+        "Petiole.002",
+        "Sprout foot"
+      ],
+      "Lens edge": [
+        "Blue glass pool"
+      ],
+      "Capillary ring": [
+        "Welt",
+        "Grippy sole",
+        "Blue glass pool"
+      ],
+      "Capillary ring.001": [
+        "Welt",
+        "Grippy sole",
+        "Blue glass pool"
+      ],
+      "Capillary ring.002": [
+        "Blue glass pool",
+        "Capillary ring.005",
+        "Rain pearl.001"
+      ],
+      "Capillary ring.003": [
+        "Blue glass pool",
+        "Load bearing crest"
+      ],
+      "Capillary ring.004": [
+        "Blue glass pool"
+      ],
+      "Capillary ring.005": [
+        "Blue glass pool",
+        "Capillary ring.002",
+        "Splash tip.002"
+      ],
+      "Load bearing crest": [
+        "Wellington.001",
+        "Welt.001",
+        "Grippy sole.001",
+        "Chevron tread.004",
+        "Blue glass pool",
+        "Capillary ring.003"
+      ],
+      "Splash tip": [
+        "Blue glass pool"
+      ],
+      "Splash tip.001": [
+        "Blue glass pool"
+      ],
+      "Splash tip.002": [
+        "Blue glass pool",
+        "Capillary ring.005"
+      ],
+      "Splash tip.003": [
+        "Blue glass pool",
+        "Arrow leaf.002"
+      ],
+      "Splash tip.004": [
+        "Blue glass pool"
+      ],
+      "Splash tip.005": [
+        "Blue glass pool"
+      ],
+      "Rain pearl": [
+        "Blue glass pool"
+      ],
+      "Rain pearl.001": [
+        "Blue glass pool",
+        "Capillary ring.002"
+      ],
+      "Rain pearl.002": [
+        "Blue glass pool"
+      ],
+      "Rain pearl.003": [
+        "Blue glass pool"
+      ],
+      "Rain pearl.004": [
+        "Blue glass pool"
+      ],
+      "Rain pearl.005": [
+        "Blue glass pool"
+      ],
+      "Arrow leaf": [
+        "Blue glass pool",
+        "Petiole",
+        "Arrow leaf.001",
+        "Petiole.001",
+        "Petiole.002",
+        "Sprout foot"
+      ],
+      "Petiole": [
+        "Blue glass pool",
+        "Arrow leaf",
+        "Arrow leaf.001",
+        "Petiole.001",
+        "Arrow leaf.002",
+        "Petiole.002",
+        "Sprout foot"
+      ],
+      "Arrow leaf.001": [
+        "Blue glass pool",
+        "Arrow leaf",
+        "Petiole",
+        "Petiole.001",
+        "Arrow leaf.002",
+        "Petiole.002",
+        "Sprout foot"
+      ],
+      "Petiole.001": [
+        "Blue glass pool",
+        "Arrow leaf",
+        "Petiole",
+        "Arrow leaf.001",
+        "Arrow leaf.002",
+        "Petiole.002",
+        "Sprout foot"
+      ],
+      "Arrow leaf.002": [
+        "Blue glass pool",
+        "Splash tip.003",
+        "Petiole",
+        "Arrow leaf.001",
+        "Petiole.001",
+        "Petiole.002",
+        "Sprout foot"
+      ],
+      "Petiole.002": [
+        "Blue glass pool",
+        "Arrow leaf",
+        "Petiole",
+        "Arrow leaf.001",
+        "Petiole.001",
+        "Arrow leaf.002",
+        "Sprout foot"
+      ],
+      "Sprout foot": [
+        "Blue glass pool",
+        "Arrow leaf",
+        "Petiole",
+        "Arrow leaf.001",
+        "Petiole.001",
+        "Arrow leaf.002",
+        "Petiole.002"
+      ]
+    }
+  },
+  "daydream": {
+    "meshes": 285,
+    "triangles": 562546,
+    "extents_mm": [
+      129.2917022705078,
+      95.74839782714844,
+      144.6826934814453
+    ],
+    "minimum_mm": [
+      -72.03720092773438,
+      -47.547298431396484,
+      -6.525000095367432
+    ],
+    "maximum_mm": [
+      57.25450134277344,
+      48.20119857788086,
+      138.15769958496094
+    ],
+    "graph_components": [
+      285
+    ],
+    "detached_groups": [],
+    "surface_contacts": {
+      "Rice bun": [
+        "Porcelain sclera.R",
+        "Socket rim.R",
+        "Porcelain sclera.L",
+        "Socket rim.L",
+        "Peach.R",
+        "Peach.L",
+        "Surprised O",
+        "Tummy",
+        "Little sleeve.001",
+        "Pleated rain shell",
+        "Pressed pleat",
+        "Pressed pleat.001",
+        "Pressed pleat.002",
+        "Pressed pleat.003",
+        "Pressed pleat.004",
+        "Pressed pleat.005",
+        "Pressed pleat.006",
+        "Pressed pleat.007",
+        "Pressed pleat.008",
+        "Pressed pleat.009",
+        "Pressed pleat.010",
+        "Scalloped mantle",
+        "Hat stay"
+      ],
+      "Porcelain sclera.R": [
+        "Rice bun",
+        "Socket rim.R",
+        "Tea rim.R",
+        "Iris.R",
+        "Pupil.R",
+        "Pearl.R",
+        "Spark.R"
+      ],
+      "Socket rim.R": [
+        "Rice bun",
+        "Porcelain sclera.R"
+      ],
+      "Tea rim.R": [
+        "Porcelain sclera.R",
+        "Iris.R",
+        "Pupil.R",
+        "Pearl.R",
+        "Spark.R"
+      ],
+      "Iris.R": [
+        "Porcelain sclera.R",
+        "Tea rim.R",
+        "Pupil.R",
+        "Pearl.R",
+        "Spark.R"
+      ],
+      "Pupil.R": [
+        "Porcelain sclera.R",
+        "Tea rim.R",
+        "Iris.R",
+        "Pearl.R",
+        "Spark.R"
+      ],
+      "Pearl.R": [
+        "Porcelain sclera.R",
+        "Tea rim.R",
+        "Iris.R",
+        "Pupil.R"
+      ],
+      "Spark.R": [
+        "Porcelain sclera.R",
+        "Tea rim.R",
+        "Iris.R",
+        "Pupil.R"
+      ],
+      "Porcelain sclera.L": [
+        "Rice bun",
+        "Socket rim.L",
+        "Tea rim.L",
+        "Iris.L",
+        "Pupil.L",
+        "Pearl.L",
+        "Spark.L"
+      ],
+      "Socket rim.L": [
+        "Rice bun",
+        "Porcelain sclera.L"
+      ],
+      "Tea rim.L": [
+        "Porcelain sclera.L",
+        "Iris.L",
+        "Pupil.L",
+        "Pearl.L",
+        "Spark.L"
+      ],
+      "Iris.L": [
+        "Porcelain sclera.L",
+        "Tea rim.L",
+        "Pupil.L",
+        "Pearl.L",
+        "Spark.L"
+      ],
+      "Pupil.L": [
+        "Porcelain sclera.L",
+        "Tea rim.L",
+        "Iris.L",
+        "Pearl.L",
+        "Spark.L"
+      ],
+      "Pearl.L": [
+        "Porcelain sclera.L",
+        "Tea rim.L",
+        "Iris.L",
+        "Pupil.L"
+      ],
+      "Spark.L": [
+        "Porcelain sclera.L",
+        "Tea rim.L",
+        "Iris.L",
+        "Pupil.L"
+      ],
+      "Peach.R": [
+        "Rice bun",
+        "Blush.R",
+        "Blush.R.001"
+      ],
+      "Blush.R": [
+        "Peach.R"
+      ],
+      "Blush.R.001": [
+        "Peach.R"
+      ],
+      "Peach.L": [
+        "Rice bun",
+        "Blush.L",
+        "Blush.L.001"
+      ],
+      "Blush.L": [
+        "Peach.L"
+      ],
+      "Blush.L.001": [
+        "Peach.L"
+      ],
+      "Surprised O": [
+        "Rice bun",
+        "Little tongue"
+      ],
+      "Little tongue": [
+        "Surprised O"
+      ],
+      "Tummy": [
+        "Rice bun",
+        "Puff sock",
+        "Wellington",
+        "Boot rim",
+        "Puff sock.001",
+        "Wellington.001"
+      ],
+      "Little sleeve": [
+        "Mochi hand",
+        "Pleated rain shell",
+        "Scalloped mantle",
+        "Collar stitch",
+        "Mantle rolled lip",
+        "Hidden shoulder return",
+        "Bound edge.004",
+        "Bound edge.005"
+      ],
+      "Mochi hand": [
+        "Little sleeve",
+        "Cotton envelope"
+      ],
+      "Little sleeve.001": [
+        "Rice bun",
+        "Mochi hand.001",
+        "Pleated rain shell",
+        "Scalloped mantle",
+        "Collar stitch",
+        "Mantle rolled lip"
+      ],
+      "Mochi hand.001": [
+        "Little sleeve.001"
+      ],
+      "Pleated rain shell": [
+        "Rice bun",
+        "Little sleeve",
+        "Little sleeve.001",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Pressed pleat",
+        "Pressed pleat.001",
+        "Pressed pleat.002",
+        "Pressed pleat.003",
+        "Pressed pleat.004",
+        "Pressed pleat.005",
+        "Pressed pleat.006",
+        "Pressed pleat.007",
+        "Pressed pleat.008",
+        "Pressed pleat.009",
+        "Pressed pleat.010",
+        "Scalloped mantle",
+        "Rain on vinyl",
+        "Rain on vinyl.001",
+        "Rain on vinyl.002",
+        "Leather gusset",
+        "Hidden shoulder return",
+        "Bound edge.005"
+      ],
+      "Sea glass hem": [
+        "Pleated rain shell",
+        "Pressed pleat",
+        "Pressed pleat.001",
+        "Pressed pleat.002",
+        "Pressed pleat.003",
+        "Pressed pleat.004",
+        "Pressed pleat.005",
+        "Pressed pleat.006",
+        "Pressed pleat.007",
+        "Pressed pleat.008",
+        "Pressed pleat.009",
+        "Pressed pleat.010",
+        "Leather gusset"
+      ],
+      "Hem saddle stitch": [
+        "Pleated rain shell",
+        "Pressed pleat",
+        "Pressed pleat.001",
+        "Pressed pleat.002",
+        "Pressed pleat.003",
+        "Pressed pleat.004",
+        "Pressed pleat.005",
+        "Pressed pleat.006",
+        "Pressed pleat.007",
+        "Pressed pleat.008",
+        "Pressed pleat.009",
+        "Pressed pleat.010",
+        "Leather gusset"
+      ],
+      "Pressed pleat": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle",
+        "Back sling",
+        "Bound edge.003"
+      ],
+      "Pressed pleat.001": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle",
+        "Hidden shoulder return",
+        "Bound edge.005"
+      ],
+      "Pressed pleat.002": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle",
+        "Hidden shoulder return"
+      ],
+      "Pressed pleat.003": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle",
+        "Hidden shoulder return",
+        "Bound edge.005"
+      ],
+      "Pressed pleat.004": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle"
+      ],
+      "Pressed pleat.005": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle"
+      ],
+      "Pressed pleat.006": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle",
+        "Leather gusset"
+      ],
+      "Pressed pleat.007": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle"
+      ],
+      "Pressed pleat.008": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle"
+      ],
+      "Pressed pleat.009": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle",
+        "Back sling",
+        "Bound edge.003"
+      ],
+      "Pressed pleat.010": [
+        "Rice bun",
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Scalloped mantle"
+      ],
+      "Scalloped mantle": [
+        "Rice bun",
+        "Little sleeve",
+        "Little sleeve.001",
+        "Pleated rain shell",
+        "Pressed pleat",
+        "Pressed pleat.001",
+        "Pressed pleat.002",
+        "Pressed pleat.003",
+        "Pressed pleat.004",
+        "Pressed pleat.005",
+        "Pressed pleat.006",
+        "Pressed pleat.007",
+        "Pressed pleat.008",
+        "Pressed pleat.009",
+        "Pressed pleat.010",
+        "Collar stitch",
+        "Mantle rolled lip",
+        "Clasp shank",
+        "Front sling",
+        "Bound edge",
+        "Bound edge.001",
+        "Back sling",
+        "Bound edge.002",
+        "Hidden shoulder return",
+        "Bound edge.004",
+        "Bound edge.005"
+      ],
+      "Collar stitch": [
+        "Little sleeve",
+        "Little sleeve.001",
+        "Scalloped mantle",
+        "Clasp shank",
+        "Front sling",
+        "Bound edge.001"
+      ],
+      "Mantle rolled lip": [
+        "Little sleeve",
+        "Little sleeve.001",
+        "Scalloped mantle",
+        "Clasp shank",
+        "Front sling",
+        "Bound edge",
+        "Back sling",
+        "Bound edge.002"
+      ],
+      "Clasp shank": [
+        "Scalloped mantle",
+        "Collar stitch",
+        "Mantle rolled lip",
+        "Rolled gold",
+        "Sun button",
+        "Front sling",
+        "Bound edge",
+        "Bound edge.001",
+        "Hidden shoulder return",
+        "Bound edge.004",
+        "Bound edge.005"
+      ],
+      "Rolled gold": [
+        "Clasp shank",
+        "Sun button"
+      ],
+      "Sun button": [
+        "Clasp shank",
+        "Rolled gold"
+      ],
+      "Rain on vinyl": [
+        "Pleated rain shell"
+      ],
+      "Rain on vinyl.001": [
+        "Pleated rain shell"
+      ],
+      "Rain on vinyl.002": [
+        "Pleated rain shell"
+      ],
+      "Cotton envelope": [
+        "Mochi hand",
+        "Paper seam",
+        "Paper seam.001",
+        "Folded flap"
+      ],
+      "Paper seam": [
+        "Cotton envelope",
+        "Folded flap"
+      ],
+      "Paper seam.001": [
+        "Cotton envelope",
+        "Folded flap"
+      ],
+      "Folded flap": [
+        "Cotton envelope",
+        "Paper seam",
+        "Paper seam.001",
+        "Setting"
+      ],
+      "Setting": [
+        "Folded flap",
+        "Faceted stamp"
+      ],
+      "Faceted stamp": [
+        "Setting"
+      ],
+      "Leather gusset": [
+        "Pleated rain shell",
+        "Sea glass hem",
+        "Hem saddle stitch",
+        "Pressed pleat.006",
+        "Pocket",
+        "Pocket panel",
+        "Post flap",
+        "Keeper",
+        "Keeper.001",
+        "Front sling",
+        "Bound edge.001",
+        "Back sling",
+        "Bound edge.003"
+      ],
+      "Pocket": [
+        "Leather gusset",
+        "Pocket panel",
+        "Post flap",
+        "Pocket rivet",
+        "Pocket rivet.001"
+      ],
+      "Pocket panel": [
+        "Leather gusset",
+        "Pocket",
+        "Post flap",
+        "Pocket stitch",
+        "Pocket rivet",
+        "Pocket rivet.001"
+      ],
+      "Post flap": [
+        "Leather gusset",
+        "Pocket",
+        "Pocket panel",
+        "Pocket stitch",
+        "Setting.001",
+        "Front sling",
+        "Bound edge.001"
+      ],
+      "Pocket stitch": [
+        "Pocket panel",
+        "Post flap",
+        "Pocket rivet",
+        "Pocket rivet.001"
+      ],
+      "Setting.001": [
+        "Post flap",
+        "Faceted stamp.001"
+      ],
+      "Faceted stamp.001": [
+        "Setting.001"
+      ],
+      "Pocket rivet": [
+        "Pocket",
+        "Pocket panel",
+        "Pocket stitch"
+      ],
+      "Pocket rivet.001": [
+        "Pocket",
+        "Pocket panel",
+        "Pocket stitch"
+      ],
+      "Keeper": [
+        "Leather gusset",
+        "Front sling",
+        "Bound edge"
+      ],
+      "Keeper.001": [
+        "Leather gusset",
+        "Back sling",
+        "Bound edge.002",
+        "Bound edge.003"
+      ],
+      "Front sling": [
+        "Scalloped mantle",
+        "Collar stitch",
+        "Mantle rolled lip",
+        "Clasp shank",
+        "Leather gusset",
+        "Post flap",
+        "Keeper",
+        "Bound edge",
+        "Bound edge.001"
+      ],
+      "Bound edge": [
+        "Scalloped mantle",
+        "Mantle rolled lip",
+        "Clasp shank",
+        "Keeper",
+        "Front sling"
+      ],
+      "Bound edge.001": [
+        "Scalloped mantle",
+        "Collar stitch",
+        "Clasp shank",
+        "Leather gusset",
+        "Post flap",
+        "Front sling"
+      ],
+      "Back sling": [
+        "Pressed pleat",
+        "Pressed pleat.009",
+        "Scalloped mantle",
+        "Mantle rolled lip",
+        "Leather gusset",
+        "Keeper.001",
+        "Bound edge.002",
+        "Bound edge.003",
+        "Hidden shoulder return",
+        "Bound edge.004",
+        "Bound edge.005"
+      ],
+      "Bound edge.002": [
+        "Scalloped mantle",
+        "Mantle rolled lip",
+        "Keeper.001",
+        "Back sling",
+        "Bound edge.005"
+      ],
+      "Bound edge.003": [
+        "Pressed pleat",
+        "Pressed pleat.009",
+        "Leather gusset",
+        "Keeper.001",
+        "Back sling",
+        "Hidden shoulder return",
+        "Bound edge.004",
+        "Bound edge.005"
+      ],
+      "Hidden shoulder return": [
+        "Little sleeve",
+        "Pleated rain shell",
+        "Pressed pleat.001",
+        "Pressed pleat.002",
+        "Pressed pleat.003",
+        "Scalloped mantle",
+        "Clasp shank",
+        "Back sling",
+        "Bound edge.003",
+        "Bound edge.004",
+        "Bound edge.005"
+      ],
+      "Bound edge.004": [
+        "Little sleeve",
+        "Scalloped mantle",
+        "Clasp shank",
+        "Back sling",
+        "Bound edge.003",
+        "Hidden shoulder return"
+      ],
+      "Bound edge.005": [
+        "Little sleeve",
+        "Pleated rain shell",
+        "Pressed pleat.001",
+        "Pressed pleat.003",
+        "Scalloped mantle",
+        "Clasp shank",
+        "Back sling",
+        "Bound edge.002",
+        "Bound edge.003",
+        "Hidden shoulder return"
+      ],
+      "Puff sock": [
+        "Tummy",
+        "Wellington",
+        "Boot rim"
+      ],
+      "Wellington": [
+        "Tummy",
+        "Puff sock",
+        "Boot rim",
+        "Welt",
+        "Grippy sole"
+      ],
+      "Boot rim": [
+        "Tummy",
+        "Puff sock",
+        "Wellington"
+      ],
+      "Welt": [
+        "Wellington",
+        "Grippy sole",
+        "Sole seat",
+        "Capillary ring",
+        "Capillary ring.001"
+      ],
+      "Grippy sole": [
+        "Wellington",
+        "Welt",
+        "Sole seat",
+        "Blue glass pool",
+        "Capillary ring",
+        "Capillary ring.001"
+      ],
+      "Sole seat": [
+        "Welt",
+        "Grippy sole",
+        "Blue glass pool"
+      ],
+      "Puff sock.001": [
+        "Tummy",
+        "Wellington.001",
+        "Boot rim.001"
+      ],
+      "Wellington.001": [
+        "Tummy",
+        "Puff sock.001",
+        "Boot rim.001",
+        "Welt.001",
+        "Grippy sole.001",
+        "Load bearing crest"
+      ],
+      "Boot rim.001": [
+        "Puff sock.001",
+        "Wellington.001"
+      ],
+      "Welt.001": [
+        "Wellington.001",
+        "Grippy sole.001",
+        "Chevron tread",
+        "Chevron tread.001",
+        "Chevron tread.002",
+        "Chevron tread.003",
+        "Chevron tread.004",
+        "Load bearing crest"
+      ],
+      "Grippy sole.001": [
+        "Wellington.001",
+        "Welt.001",
+        "Chevron tread",
+        "Chevron tread.001",
+        "Chevron tread.002",
+        "Chevron tread.003",
+        "Chevron tread.004",
+        "Load bearing crest"
+      ],
+      "Chevron tread": [
+        "Welt.001",
+        "Grippy sole.001"
+      ],
+      "Chevron tread.001": [
+        "Welt.001",
+        "Grippy sole.001"
+      ],
+      "Chevron tread.002": [
+        "Welt.001",
+        "Grippy sole.001"
+      ],
+      "Chevron tread.003": [
+        "Welt.001",
+        "Grippy sole.001"
+      ],
+      "Chevron tread.004": [
+        "Welt.001",
+        "Grippy sole.001",
+        "Load bearing crest"
+      ],
+      "Undulating leaf": [
+        "Hat stay",
+        "Rolled lamina",
+        "Midrib 00",
+        "Leaf veins",
+        "Fine vein",
+        "Fine vein.001",
+        "Leaf veins.001",
+        "Fine vein.002",
+        "Fine vein.003",
+        "Leaf veins.002",
+        "Fine vein.004",
+        "Fine vein.005",
+        "Leaf veins.003",
+        "Fine vein.006",
+        "Fine vein.007",
+        "Midrib 01",
+        "Leaf veins.004",
+        "Fine vein.008",
+        "Fine vein.009",
+        "Leaf veins.005",
+        "Fine vein.010",
+        "Fine vein.011",
+        "Leaf veins.006",
+        "Fine vein.012",
+        "Fine vein.013",
+        "Leaf veins.007",
+        "Fine vein.014",
+        "Fine vein.015",
+        "Midrib 02",
+        "Leaf veins.008",
+        "Fine vein.016",
+        "Fine vein.017",
+        "Leaf veins.009",
+        "Fine vein.018",
+        "Fine vein.019",
+        "Leaf veins.010",
+        "Fine vein.020",
+        "Fine vein.021",
+        "Leaf veins.011",
+        "Fine vein.022",
+        "Fine vein.023",
+        "Midrib 03",
+        "Leaf veins.012",
+        "Fine vein.024",
+        "Fine vein.025",
+        "Leaf veins.013",
+        "Fine vein.026",
+        "Fine vein.027",
+        "Leaf veins.014",
+        "Fine vein.028",
+        "Fine vein.029",
+        "Leaf veins.015",
+        "Fine vein.030",
+        "Fine vein.031",
+        "Midrib 04",
+        "Leaf veins.016",
+        "Fine vein.032",
+        "Fine vein.033",
+        "Leaf veins.017",
+        "Fine vein.034",
+        "Fine vein.035",
+        "Leaf veins.018",
+        "Fine vein.036",
+        "Fine vein.037",
+        "Leaf veins.019",
+        "Fine vein.038",
+        "Fine vein.039",
+        "Midrib 05",
+        "Leaf veins.020",
+        "Fine vein.040",
+        "Fine vein.041",
+        "Leaf veins.021",
+        "Fine vein.042",
+        "Fine vein.043",
+        "Leaf veins.022",
+        "Fine vein.044",
+        "Fine vein.045",
+        "Leaf veins.023",
+        "Fine vein.046",
+        "Fine vein.047",
+        "Midrib 06",
+        "Leaf veins.024",
+        "Fine vein.048",
+        "Fine vein.049",
+        "Leaf veins.025",
+        "Fine vein.050",
+        "Fine vein.051",
+        "Leaf veins.026",
+        "Fine vein.052",
+        "Fine vein.053",
+        "Leaf veins.027",
+        "Fine vein.054",
+        "Fine vein.055",
+        "Midrib 07",
+        "Leaf veins.028",
+        "Fine vein.056",
+        "Fine vein.057",
+        "Leaf veins.029",
+        "Fine vein.058",
+        "Fine vein.059",
+        "Leaf veins.030",
+        "Fine vein.060",
+        "Fine vein.061",
+        "Leaf veins.031",
+        "Fine vein.062",
+        "Midrib 08",
+        "Leaf veins.032",
+        "Fine vein.064",
+        "Fine vein.065",
+        "Leaf veins.033",
+        "Fine vein.066",
+        "Fine vein.067",
+        "Leaf veins.034",
+        "Fine vein.068",
+        "Fine vein.069",
+        "Leaf veins.035",
+        "Fine vein.070",
+        "Fine vein.071",
+        "Midrib 09",
+        "Leaf veins.036",
+        "Fine vein.072",
+        "Fine vein.073",
+        "Leaf veins.037",
+        "Fine vein.074",
+        "Fine vein.075",
+        "Leaf veins.038",
+        "Fine vein.076",
+        "Fine vein.077",
+        "Leaf veins.039",
+        "Fine vein.078",
+        "Midrib 10",
+        "Leaf veins.040",
+        "Fine vein.080",
+        "Fine vein.081",
+        "Leaf veins.041",
+        "Fine vein.082",
+        "Fine vein.083",
+        "Leaf veins.042",
+        "Fine vein.084",
+        "Fine vein.085",
+        "Leaf veins.043",
+        "Fine vein.086",
+        "Fine vein.087",
+        "Fiddlehead",
+        "Leaf dew",
+        "Leaf dew.001",
+        "Leaf dew.002",
+        "Leaf dew.003",
+        "Leaf dew.004",
+        "Leaf dew.005",
+        "Leaf dew.006",
+        "Leaf dew.007",
+        "Leaf dew.008",
+        "Lagoon fold",
+        "Swallowtail",
+        "Ribbon keeper"
+      ],
+      "Hat stay": [
+        "Rice bun",
+        "Undulating leaf"
+      ],
+      "Rolled lamina": [
+        "Undulating leaf",
+        "Midrib 00",
+        "Last raindrop",
+        "Swallowtail"
+      ],
+      "Midrib 00": [
+        "Undulating leaf",
+        "Rolled lamina",
+        "Leaf veins",
+        "Leaf veins.001",
+        "Leaf veins.002",
+        "Leaf veins.003",
+        "Midrib 01",
+        "Midrib 09",
+        "Midrib 10",
+        "Fiddlehead"
+      ],
+      "Leaf veins": [
+        "Undulating leaf",
+        "Midrib 00",
+        "Fine vein",
+        "Fine vein.001"
+      ],
+      "Fine vein": [
+        "Undulating leaf",
+        "Leaf veins",
+        "Fine vein.001"
+      ],
+      "Fine vein.001": [
+        "Undulating leaf",
+        "Leaf veins",
+        "Fine vein"
+      ],
+      "Leaf veins.001": [
+        "Undulating leaf",
+        "Midrib 00",
+        "Fine vein.002",
+        "Fine vein.003"
+      ],
+      "Fine vein.002": [
+        "Undulating leaf",
+        "Leaf veins.001",
+        "Fine vein.003"
+      ],
+      "Fine vein.003": [
+        "Undulating leaf",
+        "Leaf veins.001",
+        "Fine vein.002"
+      ],
+      "Leaf veins.002": [
+        "Undulating leaf",
+        "Midrib 00",
+        "Fine vein.004",
+        "Fine vein.005"
+      ],
+      "Fine vein.004": [
+        "Undulating leaf",
+        "Leaf veins.002",
+        "Fine vein.005"
+      ],
+      "Fine vein.005": [
+        "Undulating leaf",
+        "Leaf veins.002",
+        "Fine vein.004"
+      ],
+      "Leaf veins.003": [
+        "Undulating leaf",
+        "Midrib 00",
+        "Fine vein.006",
+        "Fine vein.007"
+      ],
+      "Fine vein.006": [
+        "Undulating leaf",
+        "Leaf veins.003",
+        "Fine vein.007"
+      ],
+      "Fine vein.007": [
+        "Undulating leaf",
+        "Leaf veins.003",
+        "Fine vein.006"
+      ],
+      "Midrib 01": [
+        "Undulating leaf",
+        "Midrib 00",
+        "Leaf veins.004",
+        "Leaf veins.005",
+        "Leaf veins.006",
+        "Leaf veins.007",
+        "Midrib 02",
+        "Midrib 03",
+        "Midrib 10",
+        "Fiddlehead",
+        "Lagoon fold",
+        "Swallowtail",
+        "Ribbon keeper"
+      ],
+      "Leaf veins.004": [
+        "Undulating leaf",
+        "Midrib 01",
+        "Fine vein.008",
+        "Fine vein.009"
+      ],
+      "Fine vein.008": [
+        "Undulating leaf",
+        "Leaf veins.004",
+        "Fine vein.009"
+      ],
+      "Fine vein.009": [
+        "Undulating leaf",
+        "Leaf veins.004",
+        "Fine vein.008"
+      ],
+      "Leaf veins.005": [
+        "Undulating leaf",
+        "Midrib 01",
+        "Fine vein.010",
+        "Fine vein.011",
+        "Lagoon fold",
+        "Ribbon keeper"
+      ],
+      "Fine vein.010": [
+        "Undulating leaf",
+        "Leaf veins.005",
+        "Fine vein.011",
+        "Lagoon fold"
+      ],
+      "Fine vein.011": [
+        "Undulating leaf",
+        "Leaf veins.005",
+        "Fine vein.010",
+        "Lagoon fold",
+        "Ribbon keeper"
+      ],
+      "Leaf veins.006": [
+        "Undulating leaf",
+        "Midrib 01",
+        "Fine vein.012",
+        "Fine vein.013"
+      ],
+      "Fine vein.012": [
+        "Undulating leaf",
+        "Leaf veins.006",
+        "Fine vein.013"
+      ],
+      "Fine vein.013": [
+        "Undulating leaf",
+        "Leaf veins.006",
+        "Fine vein.012"
+      ],
+      "Leaf veins.007": [
+        "Undulating leaf",
+        "Midrib 01",
+        "Fine vein.014",
+        "Fine vein.015",
+        "Lagoon fold",
+        "Swallowtail",
+        "Ribbon keeper"
+      ],
+      "Fine vein.014": [
+        "Undulating leaf",
+        "Leaf veins.007",
+        "Fine vein.015",
+        "Lagoon fold",
+        "Ribbon keeper"
+      ],
+      "Fine vein.015": [
+        "Undulating leaf",
+        "Leaf veins.007",
+        "Fine vein.014",
+        "Swallowtail",
+        "Ribbon keeper"
+      ],
+      "Midrib 02": [
+        "Undulating leaf",
+        "Midrib 01",
+        "Leaf veins.008",
+        "Leaf veins.009",
+        "Leaf veins.010",
+        "Leaf veins.011",
+        "Midrib 03",
+        "Midrib 04",
+        "Fiddlehead"
+      ],
+      "Leaf veins.008": [
+        "Undulating leaf",
+        "Midrib 02",
+        "Fine vein.016",
+        "Fine vein.017"
+      ],
+      "Fine vein.016": [
+        "Undulating leaf",
+        "Leaf veins.008",
+        "Fine vein.017"
+      ],
+      "Fine vein.017": [
+        "Undulating leaf",
+        "Leaf veins.008",
+        "Fine vein.016"
+      ],
+      "Leaf veins.009": [
+        "Undulating leaf",
+        "Midrib 02",
+        "Fine vein.018",
+        "Fine vein.019"
+      ],
+      "Fine vein.018": [
+        "Undulating leaf",
+        "Leaf veins.009",
+        "Fine vein.019",
+        "Leaf dew.004"
+      ],
+      "Fine vein.019": [
+        "Undulating leaf",
+        "Leaf veins.009",
+        "Fine vein.018"
+      ],
+      "Leaf veins.010": [
+        "Undulating leaf",
+        "Midrib 02",
+        "Fine vein.020",
+        "Fine vein.021"
+      ],
+      "Fine vein.020": [
+        "Undulating leaf",
+        "Leaf veins.010",
+        "Fine vein.021"
+      ],
+      "Fine vein.021": [
+        "Undulating leaf",
+        "Leaf veins.010",
+        "Fine vein.020"
+      ],
+      "Leaf veins.011": [
+        "Undulating leaf",
+        "Midrib 02",
+        "Fine vein.022",
+        "Fine vein.023"
+      ],
+      "Fine vein.022": [
+        "Undulating leaf",
+        "Leaf veins.011",
+        "Fine vein.023"
+      ],
+      "Fine vein.023": [
+        "Undulating leaf",
+        "Leaf veins.011",
+        "Fine vein.022"
+      ],
+      "Midrib 03": [
+        "Undulating leaf",
+        "Midrib 01",
+        "Midrib 02",
+        "Leaf veins.012",
+        "Leaf veins.013",
+        "Leaf veins.014",
+        "Leaf veins.015",
+        "Midrib 04",
+        "Midrib 05",
+        "Fiddlehead"
+      ],
+      "Leaf veins.012": [
+        "Undulating leaf",
+        "Midrib 03",
+        "Fine vein.024",
+        "Fine vein.025"
+      ],
+      "Fine vein.024": [
+        "Undulating leaf",
+        "Leaf veins.012",
+        "Fine vein.025"
+      ],
+      "Fine vein.025": [
+        "Undulating leaf",
+        "Leaf veins.012",
+        "Fine vein.024"
+      ],
+      "Leaf veins.013": [
+        "Undulating leaf",
+        "Midrib 03",
+        "Fine vein.026",
+        "Fine vein.027"
+      ],
+      "Fine vein.026": [
+        "Undulating leaf",
+        "Leaf veins.013",
+        "Fine vein.027"
+      ],
+      "Fine vein.027": [
+        "Undulating leaf",
+        "Leaf veins.013",
+        "Fine vein.026"
+      ],
+      "Leaf veins.014": [
+        "Undulating leaf",
+        "Midrib 03",
+        "Fine vein.028",
+        "Fine vein.029"
+      ],
+      "Fine vein.028": [
+        "Undulating leaf",
+        "Leaf veins.014",
+        "Fine vein.029"
+      ],
+      "Fine vein.029": [
+        "Undulating leaf",
+        "Leaf veins.014",
+        "Fine vein.028"
+      ],
+      "Leaf veins.015": [
+        "Undulating leaf",
+        "Midrib 03",
+        "Fine vein.030",
+        "Fine vein.031"
+      ],
+      "Fine vein.030": [
+        "Undulating leaf",
+        "Leaf veins.015",
+        "Fine vein.031"
+      ],
+      "Fine vein.031": [
+        "Undulating leaf",
+        "Leaf veins.015",
+        "Fine vein.030"
+      ],
+      "Midrib 04": [
+        "Undulating leaf",
+        "Midrib 02",
+        "Midrib 03",
+        "Leaf veins.016",
+        "Leaf veins.017",
+        "Leaf veins.018",
+        "Leaf veins.019",
+        "Midrib 05",
+        "Midrib 06",
+        "Fiddlehead",
+        "Leaf dew.005"
+      ],
+      "Leaf veins.016": [
+        "Undulating leaf",
+        "Midrib 04",
+        "Fine vein.032",
+        "Fine vein.033"
+      ],
+      "Fine vein.032": [
+        "Undulating leaf",
+        "Leaf veins.016",
+        "Fine vein.033"
+      ],
+      "Fine vein.033": [
+        "Undulating leaf",
+        "Leaf veins.016",
+        "Fine vein.032"
+      ],
+      "Leaf veins.017": [
+        "Undulating leaf",
+        "Midrib 04",
+        "Fine vein.034",
+        "Fine vein.035"
+      ],
+      "Fine vein.034": [
+        "Undulating leaf",
+        "Leaf veins.017",
+        "Fine vein.035"
+      ],
+      "Fine vein.035": [
+        "Undulating leaf",
+        "Leaf veins.017",
+        "Fine vein.034"
+      ],
+      "Leaf veins.018": [
+        "Undulating leaf",
+        "Midrib 04",
+        "Fine vein.036",
+        "Fine vein.037",
+        "Leaf dew.005"
+      ],
+      "Fine vein.036": [
+        "Undulating leaf",
+        "Leaf veins.018",
+        "Fine vein.037",
+        "Leaf dew.005"
+      ],
+      "Fine vein.037": [
+        "Undulating leaf",
+        "Leaf veins.018",
+        "Fine vein.036"
+      ],
+      "Leaf veins.019": [
+        "Undulating leaf",
+        "Midrib 04",
+        "Fine vein.038",
+        "Fine vein.039",
+        "Leaf dew.005"
+      ],
+      "Fine vein.038": [
+        "Undulating leaf",
+        "Leaf veins.019",
+        "Fine vein.039"
+      ],
+      "Fine vein.039": [
+        "Undulating leaf",
+        "Leaf veins.019",
+        "Fine vein.038"
+      ],
+      "Midrib 05": [
+        "Undulating leaf",
+        "Midrib 03",
+        "Midrib 04",
+        "Leaf veins.020",
+        "Leaf veins.021",
+        "Leaf veins.022",
+        "Leaf veins.023",
+        "Midrib 06",
+        "Midrib 07",
+        "Fiddlehead"
+      ],
+      "Leaf veins.020": [
+        "Undulating leaf",
+        "Midrib 05",
+        "Fine vein.040",
+        "Fine vein.041"
+      ],
+      "Fine vein.040": [
+        "Undulating leaf",
+        "Leaf veins.020",
+        "Fine vein.041"
+      ],
+      "Fine vein.041": [
+        "Undulating leaf",
+        "Leaf veins.020",
+        "Fine vein.040"
+      ],
+      "Leaf veins.021": [
+        "Undulating leaf",
+        "Midrib 05",
+        "Fine vein.042",
+        "Fine vein.043"
+      ],
+      "Fine vein.042": [
+        "Undulating leaf",
+        "Leaf veins.021",
+        "Fine vein.043"
+      ],
+      "Fine vein.043": [
+        "Undulating leaf",
+        "Leaf veins.021",
+        "Fine vein.042"
+      ],
+      "Leaf veins.022": [
+        "Undulating leaf",
+        "Midrib 05",
+        "Fine vein.044",
+        "Fine vein.045"
+      ],
+      "Fine vein.044": [
+        "Undulating leaf",
+        "Leaf veins.022",
+        "Fine vein.045"
+      ],
+      "Fine vein.045": [
+        "Undulating leaf",
+        "Leaf veins.022",
+        "Fine vein.044"
+      ],
+      "Leaf veins.023": [
+        "Undulating leaf",
+        "Midrib 05",
+        "Fine vein.046",
+        "Fine vein.047"
+      ],
+      "Fine vein.046": [
+        "Undulating leaf",
+        "Leaf veins.023",
+        "Fine vein.047"
+      ],
+      "Fine vein.047": [
+        "Undulating leaf",
+        "Leaf veins.023",
+        "Fine vein.046"
+      ],
+      "Midrib 06": [
+        "Undulating leaf",
+        "Midrib 04",
+        "Midrib 05",
+        "Leaf veins.024",
+        "Leaf veins.025",
+        "Leaf veins.026",
+        "Leaf veins.027",
+        "Midrib 07",
+        "Midrib 08",
+        "Fiddlehead"
+      ],
+      "Leaf veins.024": [
+        "Undulating leaf",
+        "Midrib 06",
+        "Fine vein.048",
+        "Fine vein.049"
+      ],
+      "Fine vein.048": [
+        "Undulating leaf",
+        "Leaf veins.024",
+        "Fine vein.049"
+      ],
+      "Fine vein.049": [
+        "Undulating leaf",
+        "Leaf veins.024",
+        "Fine vein.048"
+      ],
+      "Leaf veins.025": [
+        "Undulating leaf",
+        "Midrib 06",
+        "Fine vein.050",
+        "Fine vein.051"
+      ],
+      "Fine vein.050": [
+        "Undulating leaf",
+        "Leaf veins.025",
+        "Fine vein.051"
+      ],
+      "Fine vein.051": [
+        "Undulating leaf",
+        "Leaf veins.025",
+        "Fine vein.050"
+      ],
+      "Leaf veins.026": [
+        "Undulating leaf",
+        "Midrib 06",
+        "Fine vein.052",
+        "Fine vein.053"
+      ],
+      "Fine vein.052": [
+        "Undulating leaf",
+        "Leaf veins.026",
+        "Fine vein.053"
+      ],
+      "Fine vein.053": [
+        "Undulating leaf",
+        "Leaf veins.026",
+        "Fine vein.052"
+      ],
+      "Leaf veins.027": [
+        "Undulating leaf",
+        "Midrib 06",
+        "Fine vein.054",
+        "Fine vein.055"
+      ],
+      "Fine vein.054": [
+        "Undulating leaf",
+        "Leaf veins.027",
+        "Fine vein.055"
+      ],
+      "Fine vein.055": [
+        "Undulating leaf",
+        "Leaf veins.027",
+        "Fine vein.054"
+      ],
+      "Midrib 07": [
+        "Undulating leaf",
+        "Midrib 05",
+        "Midrib 06",
+        "Leaf veins.028",
+        "Leaf veins.029",
+        "Leaf veins.030",
+        "Leaf veins.031",
+        "Midrib 08",
+        "Midrib 09",
+        "Fiddlehead"
+      ],
+      "Leaf veins.028": [
+        "Undulating leaf",
+        "Midrib 07",
+        "Fine vein.056",
+        "Fine vein.057",
+        "Leaf dew.007"
+      ],
+      "Fine vein.056": [
+        "Undulating leaf",
+        "Leaf veins.028",
+        "Fine vein.057",
+        "Leaf dew.007"
+      ],
+      "Fine vein.057": [
+        "Undulating leaf",
+        "Leaf veins.028",
+        "Fine vein.056",
+        "Leaf dew.007"
+      ],
+      "Leaf veins.029": [
+        "Undulating leaf",
+        "Midrib 07",
+        "Fine vein.058",
+        "Fine vein.059"
+      ],
+      "Fine vein.058": [
+        "Undulating leaf",
+        "Leaf veins.029",
+        "Fine vein.059"
+      ],
+      "Fine vein.059": [
+        "Undulating leaf",
+        "Leaf veins.029",
+        "Fine vein.058"
+      ],
+      "Leaf veins.030": [
+        "Undulating leaf",
+        "Midrib 07",
+        "Fine vein.060",
+        "Fine vein.061"
+      ],
+      "Fine vein.060": [
+        "Undulating leaf",
+        "Leaf veins.030",
+        "Fine vein.061"
+      ],
+      "Fine vein.061": [
+        "Undulating leaf",
+        "Leaf veins.030",
+        "Fine vein.060"
+      ],
+      "Leaf veins.031": [
+        "Undulating leaf",
+        "Midrib 07",
+        "Fine vein.062",
+        "Fine vein.063"
+      ],
+      "Fine vein.062": [
+        "Undulating leaf",
+        "Leaf veins.031",
+        "Fine vein.063"
+      ],
+      "Fine vein.063": [
+        "Leaf veins.031",
+        "Fine vein.062"
+      ],
+      "Midrib 08": [
+        "Undulating leaf",
+        "Midrib 06",
+        "Midrib 07",
+        "Leaf veins.032",
+        "Leaf veins.033",
+        "Leaf veins.034",
+        "Leaf veins.035",
+        "Midrib 09",
+        "Midrib 10",
+        "Fiddlehead"
+      ],
+      "Leaf veins.032": [
+        "Undulating leaf",
+        "Midrib 08",
+        "Fine vein.064",
+        "Fine vein.065"
+      ],
+      "Fine vein.064": [
+        "Undulating leaf",
+        "Leaf veins.032",
+        "Fine vein.065"
+      ],
+      "Fine vein.065": [
+        "Undulating leaf",
+        "Leaf veins.032",
+        "Fine vein.064"
+      ],
+      "Leaf veins.033": [
+        "Undulating leaf",
+        "Midrib 08",
+        "Fine vein.066",
+        "Fine vein.067"
+      ],
+      "Fine vein.066": [
+        "Undulating leaf",
+        "Leaf veins.033",
+        "Fine vein.067"
+      ],
+      "Fine vein.067": [
+        "Undulating leaf",
+        "Leaf veins.033",
+        "Fine vein.066"
+      ],
+      "Leaf veins.034": [
+        "Undulating leaf",
+        "Midrib 08",
+        "Fine vein.068",
+        "Fine vein.069"
+      ],
+      "Fine vein.068": [
+        "Undulating leaf",
+        "Leaf veins.034",
+        "Fine vein.069"
+      ],
+      "Fine vein.069": [
+        "Undulating leaf",
+        "Leaf veins.034",
+        "Fine vein.068"
+      ],
+      "Leaf veins.035": [
+        "Undulating leaf",
+        "Midrib 08",
+        "Fine vein.070",
+        "Fine vein.071"
+      ],
+      "Fine vein.070": [
+        "Undulating leaf",
+        "Leaf veins.035",
+        "Fine vein.071"
+      ],
+      "Fine vein.071": [
+        "Undulating leaf",
+        "Leaf veins.035",
+        "Fine vein.070"
+      ],
+      "Midrib 09": [
+        "Undulating leaf",
+        "Midrib 00",
+        "Midrib 07",
+        "Midrib 08",
+        "Leaf veins.036",
+        "Leaf veins.037",
+        "Leaf veins.038",
+        "Leaf veins.039",
+        "Midrib 10",
+        "Fiddlehead"
+      ],
+      "Leaf veins.036": [
+        "Undulating leaf",
+        "Midrib 09",
+        "Fine vein.072",
+        "Fine vein.073"
+      ],
+      "Fine vein.072": [
+        "Undulating leaf",
+        "Leaf veins.036",
+        "Fine vein.073"
+      ],
+      "Fine vein.073": [
+        "Undulating leaf",
+        "Leaf veins.036",
+        "Fine vein.072"
+      ],
+      "Leaf veins.037": [
+        "Undulating leaf",
+        "Midrib 09",
+        "Fine vein.074",
+        "Fine vein.075"
+      ],
+      "Fine vein.074": [
+        "Undulating leaf",
+        "Leaf veins.037",
+        "Fine vein.075"
+      ],
+      "Fine vein.075": [
+        "Undulating leaf",
+        "Leaf veins.037",
+        "Fine vein.074"
+      ],
+      "Leaf veins.038": [
+        "Undulating leaf",
+        "Midrib 09",
+        "Fine vein.076",
+        "Fine vein.077"
+      ],
+      "Fine vein.076": [
+        "Undulating leaf",
+        "Leaf veins.038",
+        "Fine vein.077"
+      ],
+      "Fine vein.077": [
+        "Undulating leaf",
+        "Leaf veins.038",
+        "Fine vein.076"
+      ],
+      "Leaf veins.039": [
+        "Undulating leaf",
+        "Midrib 09",
+        "Fine vein.078",
+        "Fine vein.079"
+      ],
+      "Fine vein.078": [
+        "Undulating leaf",
+        "Leaf veins.039",
+        "Fine vein.079"
+      ],
+      "Fine vein.079": [
+        "Leaf veins.039",
+        "Fine vein.078"
+      ],
+      "Midrib 10": [
+        "Undulating leaf",
+        "Midrib 00",
+        "Midrib 01",
+        "Midrib 08",
+        "Midrib 09",
+        "Leaf veins.040",
+        "Leaf veins.041",
+        "Leaf veins.042",
+        "Leaf veins.043",
+        "Fiddlehead"
+      ],
+      "Leaf veins.040": [
+        "Undulating leaf",
+        "Midrib 10",
+        "Fine vein.080",
+        "Fine vein.081"
+      ],
+      "Fine vein.080": [
+        "Undulating leaf",
+        "Leaf veins.040",
+        "Fine vein.081"
+      ],
+      "Fine vein.081": [
+        "Undulating leaf",
+        "Leaf veins.040",
+        "Fine vein.080"
+      ],
+      "Leaf veins.041": [
+        "Undulating leaf",
+        "Midrib 10",
+        "Fine vein.082",
+        "Fine vein.083",
+        "Leaf dew"
+      ],
+      "Fine vein.082": [
+        "Undulating leaf",
+        "Leaf veins.041",
+        "Fine vein.083"
+      ],
+      "Fine vein.083": [
+        "Undulating leaf",
+        "Leaf veins.041",
+        "Fine vein.082"
+      ],
+      "Leaf veins.042": [
+        "Undulating leaf",
+        "Midrib 10",
+        "Fine vein.084",
+        "Fine vein.085"
+      ],
+      "Fine vein.084": [
+        "Undulating leaf",
+        "Leaf veins.042",
+        "Fine vein.085"
+      ],
+      "Fine vein.085": [
+        "Undulating leaf",
+        "Leaf veins.042",
+        "Fine vein.084"
+      ],
+      "Leaf veins.043": [
+        "Undulating leaf",
+        "Midrib 10",
+        "Fine vein.086",
+        "Fine vein.087",
+        "Leaf dew"
+      ],
+      "Fine vein.086": [
+        "Undulating leaf",
+        "Leaf veins.043",
+        "Fine vein.087",
+        "Leaf dew"
+      ],
+      "Fine vein.087": [
+        "Undulating leaf",
+        "Leaf veins.043",
+        "Fine vein.086",
+        "Leaf dew"
+      ],
+      "Fiddlehead": [
+        "Undulating leaf",
+        "Midrib 00",
+        "Midrib 01",
+        "Midrib 02",
+        "Midrib 03",
+        "Midrib 04",
+        "Midrib 05",
+        "Midrib 06",
+        "Midrib 07",
+        "Midrib 08",
+        "Midrib 09",
+        "Midrib 10",
+        "Fiddlehead tip"
+      ],
+      "Fiddlehead tip": [
+        "Fiddlehead"
+      ],
+      "Leaf dew": [
+        "Undulating leaf",
+        "Leaf veins.041",
+        "Leaf veins.043",
+        "Fine vein.086",
+        "Fine vein.087"
+      ],
+      "Leaf dew.001": [
+        "Undulating leaf"
+      ],
+      "Leaf dew.002": [
+        "Undulating leaf"
+      ],
+      "Leaf dew.003": [
+        "Undulating leaf"
+      ],
+      "Leaf dew.004": [
+        "Undulating leaf",
+        "Fine vein.018"
+      ],
+      "Leaf dew.005": [
+        "Undulating leaf",
+        "Midrib 04",
+        "Leaf veins.018",
+        "Fine vein.036",
+        "Leaf veins.019"
+      ],
+      "Leaf dew.006": [
+        "Undulating leaf"
+      ],
+      "Leaf dew.007": [
+        "Undulating leaf",
+        "Leaf veins.028",
+        "Fine vein.056",
+        "Fine vein.057"
+      ],
+      "Leaf dew.008": [
+        "Undulating leaf"
+      ],
+      "Last raindrop": [
+        "Rolled lamina"
+      ],
+      "Lagoon fold": [
+        "Undulating leaf",
+        "Midrib 01",
+        "Leaf veins.005",
+        "Fine vein.010",
+        "Fine vein.011",
+        "Leaf veins.007",
+        "Fine vein.014",
+        "Ribbon keeper",
+        "Setting.002"
+      ],
+      "Swallowtail": [
+        "Undulating leaf",
+        "Rolled lamina",
+        "Midrib 01",
+        "Leaf veins.007",
+        "Fine vein.015",
+        "Swallowtail.001",
+        "Ribbon keeper"
+      ],
+      "Swallowtail.001": [
+        "Swallowtail",
+        "Ribbon keeper"
+      ],
+      "Ribbon keeper": [
+        "Undulating leaf",
+        "Midrib 01",
+        "Leaf veins.005",
+        "Fine vein.011",
+        "Leaf veins.007",
+        "Fine vein.014",
+        "Fine vein.015",
+        "Lagoon fold",
+        "Swallowtail",
+        "Swallowtail.001"
+      ],
+      "Setting.002": [
+        "Lagoon fold",
+        "Faceted stamp.002"
+      ],
+      "Faceted stamp.002": [
+        "Setting.002"
+      ],
+      "Blue glass pool": [
+        "Grippy sole",
+        "Sole seat",
+        "Lens edge",
+        "Capillary ring",
+        "Capillary ring.001",
+        "Capillary ring.002",
+        "Capillary ring.003",
+        "Capillary ring.004",
+        "Capillary ring.005",
+        "Load bearing crest",
+        "Splash tip",
+        "Splash tip.001",
+        "Splash tip.002",
+        "Splash tip.003",
+        "Splash tip.004",
+        "Splash tip.005",
+        "Rain pearl",
+        "Rain pearl.001",
+        "Rain pearl.002",
+        "Rain pearl.003",
+        "Rain pearl.004",
+        "Rain pearl.005",
+        "Arrow leaf",
+        "Petiole",
+        "Arrow leaf.001",
+        "Petiole.001",
+        "Arrow leaf.002",
+        "Petiole.002",
+        "Sprout foot"
+      ],
+      "Lens edge": [
+        "Blue glass pool"
+      ],
+      "Capillary ring": [
+        "Welt",
+        "Grippy sole",
+        "Blue glass pool"
+      ],
+      "Capillary ring.001": [
+        "Welt",
+        "Grippy sole",
+        "Blue glass pool"
+      ],
+      "Capillary ring.002": [
+        "Blue glass pool",
+        "Capillary ring.005",
+        "Rain pearl.001"
+      ],
+      "Capillary ring.003": [
+        "Blue glass pool",
+        "Load bearing crest"
+      ],
+      "Capillary ring.004": [
+        "Blue glass pool"
+      ],
+      "Capillary ring.005": [
+        "Blue glass pool",
+        "Capillary ring.002",
+        "Splash tip.002"
+      ],
+      "Load bearing crest": [
+        "Wellington.001",
+        "Welt.001",
+        "Grippy sole.001",
+        "Chevron tread.004",
+        "Blue glass pool",
+        "Capillary ring.003"
+      ],
+      "Splash tip": [
+        "Blue glass pool"
+      ],
+      "Splash tip.001": [
+        "Blue glass pool"
+      ],
+      "Splash tip.002": [
+        "Blue glass pool",
+        "Capillary ring.005"
+      ],
+      "Splash tip.003": [
+        "Blue glass pool",
+        "Arrow leaf.002"
+      ],
+      "Splash tip.004": [
+        "Blue glass pool"
+      ],
+      "Splash tip.005": [
+        "Blue glass pool"
+      ],
+      "Rain pearl": [
+        "Blue glass pool"
+      ],
+      "Rain pearl.001": [
+        "Blue glass pool",
+        "Capillary ring.002"
+      ],
+      "Rain pearl.002": [
+        "Blue glass pool"
+      ],
+      "Rain pearl.003": [
+        "Blue glass pool"
+      ],
+      "Rain pearl.004": [
+        "Blue glass pool"
+      ],
+      "Rain pearl.005": [
+        "Blue glass pool"
+      ],
+      "Arrow leaf": [
+        "Blue glass pool",
+        "Petiole",
+        "Arrow leaf.001",
+        "Petiole.001",
+        "Petiole.002",
+        "Sprout foot"
+      ],
+      "Petiole": [
+        "Blue glass pool",
+        "Arrow leaf",
+        "Arrow leaf.001",
+        "Petiole.001",
+        "Arrow leaf.002",
+        "Petiole.002",
+        "Sprout foot"
+      ],
+      "Arrow leaf.001": [
+        "Blue glass pool",
+        "Arrow leaf",
+        "Petiole",
+        "Petiole.001",
+        "Arrow leaf.002",
+        "Petiole.002",
+        "Sprout foot"
+      ],
+      "Petiole.001": [
+        "Blue glass pool",
+        "Arrow leaf",
+        "Petiole",
+        "Arrow leaf.001",
+        "Arrow leaf.002",
+        "Petiole.002",
+        "Sprout foot"
+      ],
+      "Arrow leaf.002": [
+        "Blue glass pool",
+        "Splash tip.003",
+        "Petiole",
+        "Arrow leaf.001",
+        "Petiole.001",
+        "Petiole.002",
+        "Sprout foot"
+      ],
+      "Petiole.002": [
+        "Blue glass pool",
+        "Arrow leaf",
+        "Petiole",
+        "Arrow leaf.001",
+        "Petiole.001",
+        "Arrow leaf.002",
+        "Sprout foot"
+      ],
+      "Sprout foot": [
+        "Blue glass pool",
+        "Arrow leaf",
+        "Petiole",
+        "Arrow leaf.001",
+        "Petiole.001",
+        "Arrow leaf.002",
+        "Petiole.002"
+      ]
+    }
+  },
+  "controls": [
+    "CTRL.Belly",
+    "CTRL.Bookmark",
+    "CTRL.Boot.L",
+    "CTRL.Boot.R",
+    "CTRL.Cape",
+    "CTRL.Clasp",
+    "CTRL.Courier",
+    "CTRL.Eye.L",
+    "CTRL.Eye.R",
+    "CTRL.Letter",
+    "CTRL.Look.L",
+    "CTRL.Look.R",
+    "CTRL.Lotus",
+    "CTRL.Mitten.L",
+    "CTRL.Mitten.R",
+    "CTRL.Mochi",
+    "CTRL.Pouch",
+    "CTRL.Puddle",
+    "CTRL.Satchel",
+    "CTRL.Seedling",
+    "CTRL.Splash"
+  ],
+  "Courier": {
+    "meshes": 257,
+    "triangles": 464198,
+    "extents_mm": [
+      121.0457992553711,
+      95.74839782714844,
+      138.19520568847656
+    ],
+    "minimum_mm": [
+      -63.79140090942383,
+      -47.547298431396484,
+      -0.03750000149011612
+    ],
+    "maximum_mm": [
+      57.25450134277344,
+      48.20119857788086,
+      138.15769958496094
+    ],
+    "controls": [
+      "CTRL.Belly",
+      "CTRL.Bookmark",
+      "CTRL.Boot.L",
+      "CTRL.Boot.R",
+      "CTRL.Cape",
+      "CTRL.Clasp",
+      "CTRL.Courier",
+      "CTRL.Eye.L",
+      "CTRL.Eye.R",
+      "CTRL.Letter",
+      "CTRL.Look.L",
+      "CTRL.Look.R",
+      "CTRL.Lotus",
+      "CTRL.Mitten.L",
+      "CTRL.Mitten.R",
+      "CTRL.Mochi",
+      "CTRL.Pouch",
+      "CTRL.Satchel"
+    ],
+    "morph_count": 10,
+    "max_bound_delta_mm": 0.0,
+    "matching_nodes": true
+  },
+  "RainPost": {
+    "meshes": 285,
+    "triangles": 562546,
+    "extents_mm": [
+      129.2917022705078,
+      95.74839782714844,
+      144.6826934814453
+    ],
+    "minimum_mm": [
+      -72.03720092773438,
+      -47.547298431396484,
+      -6.525000095367432
+    ],
+    "maximum_mm": [
+      57.25450134277344,
+      48.20119857788086,
+      138.15769958496094
+    ],
+    "controls": [
+      "CTRL.Belly",
+      "CTRL.Bookmark",
+      "CTRL.Boot.L",
+      "CTRL.Boot.R",
+      "CTRL.Cape",
+      "CTRL.Clasp",
+      "CTRL.Courier",
+      "CTRL.Eye.L",
+      "CTRL.Eye.R",
+      "CTRL.Letter",
+      "CTRL.Look.L",
+      "CTRL.Look.R",
+      "CTRL.Lotus",
+      "CTRL.Mitten.L",
+      "CTRL.Mitten.R",
+      "CTRL.Mochi",
+      "CTRL.Pouch",
+      "CTRL.Puddle",
+      "CTRL.Satchel",
+      "CTRL.Seedling",
+      "CTRL.Splash"
+    ],
+    "morph_count": 10,
+    "max_bound_delta_mm": 0.0,
+    "matching_nodes": true
+  }
+}

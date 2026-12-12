@@ -8,6 +8,8 @@ import {actors} from './promo/story.mjs';
 
 const source=resolve(process.argv[2]);
 const option=process.argv[3]||'build';
+const profile=process.argv[4];
+if(profile && (!actors.some(a=>a.id===profile) || option!=='build')) throw Error('Select a known actor with build');
 const out=join(base,'portraits/motion');
 const size=128,columns=12,rows=10,frames=columns*rows;
 const width=size*columns,height=size*rows;
@@ -115,7 +117,7 @@ let cursor=0;
 async function work(){
   while(cursor<order.length){
     const {id,state}=order[cursor++];
-    if(!['verify','ledger'].includes(option))await build(id,state);
+    if(!['verify','ledger'].includes(option) && (!profile||id===profile))await build(id,state);
     const file=join(out,id,state+'.webp');
     if(!existsSync(file))throw Error('Missing '+file);
     const audit=await readback(file,manifest.oneShot.includes(state));

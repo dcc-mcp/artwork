@@ -4,7 +4,7 @@
 # ///
 """Build deterministic review kits offline. No recursive filesystem discovery.
 
-Default: 01–06. Add --showcase CHECKOUT --sanitized DIRECTORY to also build
+Default: 01–06 plus DCC-Buddy-40-GIF.zip. Add --showcase CHECKOUT --sanitized DIRECTORY to also build
 07, 08 and the combined archive. --only-theatre builds 08 independently.
 For a Git-free export, --ledger expects a reviewed repository-relative SHA256SUMS
 including the selected Studio entries, tools, notices and any extra documents.
@@ -20,7 +20,7 @@ import os
 import posixpath
 import re
 import subprocess
-from collections.abc import Iterable
+from collections.abc import Callable, Iterable
 from hashlib import sha1, sha256
 from io import BytesIO, StringIO
 from pathlib import Path, PurePosixPath
@@ -38,12 +38,14 @@ OUT = ROOT / "output/kits"
 CASE = "docs/showcase/voxy-crane-theatre"
 THEATRE = "08-Paper-Theatre.zip"
 REEL = "07-360-Review.mp4"
+LEGACY_REEL_SHA = "0a229e8d1fd94c3f45808ea27da0bb587915031bcaa17c1cebefa5547b3b576a"
 ALL = "DCC-MCP-Studio-All.zip"
 MAYA = "09-Maya-Studio.zip"
 CAMPAIGN = "10-DCC-Buddy-Film.zip"
 # The upstream manifest enumerates every tracked case file except the manifest
 # itself. Update these pins only after reviewing a new case and its native master.
 CASE_MANIFEST = "7eff800d0b8ae299e98b53f37b07f2ff79357f5def1f894f469c29778b088c1e"
+R4_CASE_MANIFEST = "bd4ba91cb973fce02d6fc593e6751652532e00a4e691a4066850e5873556b058"
 CASE_LICENSE = "7caceaa6a2c6958f6e3ad82d91d126f68735e565d52799cb128b89d67dfcba9c"
 NOTICES = (
     "NOTICES.md",
@@ -57,6 +59,7 @@ KITS = {
         "studio/wechat/",
         "studio/proofs/wechat.png",
         "studio/proofs/crew-stickers.png",
+        "studio/proofs/code-stickers.png",
     ),
     "02-Factory-P1.zip": ("studio/merch/",),
     "03-Buddy-Ink.zip": (
@@ -64,6 +67,7 @@ KITS = {
         "studio/system.json",
         "studio/wechat/pm/meanings.csv",
         "studio/wechat/crew/meanings.csv",
+        "studio/wechat/code/meanings.csv",
         *(f"tools/font/{p}.py" for p in ("build", "display", "han", "latin", "proof", "run", "test_font")),
     ),
     "04-Product.zip": (
@@ -88,6 +92,8 @@ KITS = {
     ),
     "05-Animation.zip": (
         "studio/production/",
+        "tools/houdini/",
+        "tools/rain/",
         "studio/font/BuddyInkDisplay.ttf",
         "studio/system.json",
         "tools/models/README.md",
@@ -100,10 +106,16 @@ KITS = {
     ),
     "06-Cast.zip": ("studio/art/", "studio/pets/", "studio/system.json", "studio/proofs/crew.png"),
 }
-# Older checked ledgers predate these sets. Include each when inventoried.
+# The R4 handoff needs the motion, cast and costume sources together.
 ADDITIONS = {
-    "04-Product.zip": ("studio/adapters/", "studio/portraits/", "studio/specialists/"),
-    "06-Cast.zip": ("studio/portraits/", "studio/specialists/"),
+    "04-Product.zip": ("studio/adapters/", "studio/portraits/", "studio/specialists/", "studio/wardrobe/"),
+    "05-Animation.zip": ("studio/portraits/", "studio/wardrobe/"),
+    "06-Cast.zip": ("studio/portraits/", "studio/specialists/", "studio/wardrobe/"),
+}
+# Keep compound file formats restricted to their reviewed, inventoried locations.
+REVIEWED_PATHS = {
+    "studio/font/charset.txt",
+    "studio/production/houdini/models/voxy_classic_model.bgeo.sc",
 }
 EXTENSIONS = {
     ".blend",
@@ -253,7 +265,7 @@ class Sources:
                     parts = PurePosixPath(name).parts
                     if (
                         any(p.startswith((".", "~")) or p == "__pycache__" for p in parts)
-                        or PurePosixPath(name).suffix not in EXTENSIONS
+                        or (PurePosixPath(name).suffix not in EXTENSIONS and name not in REVIEWED_PATHS)
                         or re.search(r"(?i)(?:^|[._/-])(?:temp|tmp|bak|draft-copy)(?:[._/-]|$)", name)
                     ):
                         raise ValueError(f"Unexpected Studio member: {name}")
@@ -261,41 +273,104 @@ class Sources:
         return items
 
 
-def verify(stickers: dict[str, bytes], patterns: dict[str, bytes]) -> None:
+ALBUMS = {"code": ("程序员日常", 16), "pm": ("团团催进度", 16), "crew": ("小C和伙伴", 8)}
+GIF_KIT = "DCC-Buddy-40-GIF.zip"
+
+
+def check_images(stickers: dict[str, bytes]) -> list[dict]:
+    """Decode composited frames, including GIF disposal, rather than trusting metadata."""
     from PIL import Image
+
+    records = []
+    for slug, (title, count) in ALBUMS.items():
+        base = f"studio/wechat/{slug}/"
+        words = list(csv.DictReader(StringIO(stickers[base + "meanings.csv"].decode("utf-8-sig"))))
+        if [r["编号"] for r in words] != [f"{i:02}" for i in range(1, count + 1)]:
+            raise ValueError(f"Unexpected {slug} caption order")
+        for kind in (("gif", "png") if slug == "pm" else ("gif",)):
+            expected = {f"{base}{kind}/{i:02}.{kind}" for i in range(1, count + 1)}
+            if {p for p in stickers if p.startswith(f"{base}{kind}/")} != expected:
+                raise ValueError(f"Unexpected {slug} {kind} set")
+            for row in words:
+                number = row["编号"]
+                name = f"{base}{kind}/{number}.{kind}"
+                blob = stickers[name]
+                with Image.open(BytesIO(blob)) as image:
+                    if image.format != kind.upper() or image.size != (240, 240) or len(blob) > 500000:
+                        raise ValueError(name)
+                    if kind == "png":
+                        if image.n_frames != 1 or image.convert("RGBA").getpixel((0, 0))[3]:
+                            raise ValueError(name)
+                        continue
+                    counts = (48, 51, 54, 57) if slug == "pm" else (54,)
+                    if image.n_frames not in counts or image.info.get("loop") != 0:
+                        raise ValueError(name)
+                    frames, delays, margin = set(), [], 240
+                    for index in range(image.n_frames):
+                        image.seek(index)
+                        frame = image.convert("RGBA")
+                        alpha = frame.getchannel("A")
+                        if alpha.getextrema() != (0, 255) or alpha.getpixel((0, 0)):
+                            raise ValueError(name)
+                        x, y, right, bottom = alpha.getbbox()
+                        margin = min(margin, x, y, 240 - right, 240 - bottom)
+                        frames.add(digest(frame.tobytes()))
+                        delays.append(image.info.get("duration"))
+                    cadence = [30, 40, 30] if slug == "code" else [30, 30, 40]
+                    if delays != cadence * (image.n_frames // 3) or len(frames) != image.n_frames:
+                        raise ValueError(f"Unexpected timing or duplicate frames: {name}")
+                    records.append(dict(album=title, id=number, caption=row["画面文案"],
+                                        meaning=row["含义词"], gif=f"{slug}/{number}.gif",
+                                        sha256=digest(blob), size=len(blob), frames=image.n_frames,
+                                        distinctFrames=len(frames), durationMs=sum(delays),
+                                        fps=30.0, margin=margin))
+        for stem, size in (("icon", (50, 50)), ("cover", (240, 240)), ("banner", (750, 400))):
+            with Image.open(BytesIO(stickers[base + stem + ".png"])) as image:
+                alpha = image.convert("RGBA").getchannel("A")
+                if image.size != size or alpha.getpixel((0, 0)) != (255 if stem == "banner" else 0):
+                    raise ValueError(base + stem)
+    if {k for k in stickers if k.endswith(".gif")} != {
+        "studio/wechat/" + r["gif"].replace("/", "/gif/") for r in records
+    }:
+        raise ValueError("Unexpected GIF outside the three albums")
+    return records
+
+
+def check_motion(items: dict[str, bytes]) -> None:
+    from PIL import Image
+
+    base = "studio/portraits/motion/"
+    meta = json.loads(items[base + "manifest.json"])
+    states = {"idle", "thinking", "searching", "executing", "waiting",
+              "speaking", "success", "failed", "mcp", "cua"}
+    if (meta["columns"], meta["rows"], meta["cell"], meta["frames"], meta["fps"],
+            meta["durationMs"], meta["layout"], meta["format"]) != (12, 10, 128, 120, 60, 2000, "row-major", "webp"):
+        raise ValueError("Unexpected motion grid")
+    if (set(meta["actors"]) != {"classic", "fold", "chick"} or
+            set(meta["dispatch"]) != {"mcp", "cua"} or set(meta["oneShot"]) != {"success", "failed"}):
+        raise ValueError("Unexpected motion contract")
+    expected = set()
+    for actor, clips in meta["actors"].items():
+        if set(clips) != states:
+            raise ValueError(actor)
+        for state, record in clips.items():
+            name = f"{base}{actor}/{state}.webp"
+            expected.add(name)
+            blob = items[name]
+            if (digest(blob), len(blob)) != (record["sha256"], record["bytes"]):
+                raise ValueError(name)
+            with Image.open(BytesIO(blob)) as sheet:
+                if sheet.format != "WEBP" or sheet.size != (1536, 1280) or sheet.mode != "RGBA":
+                    raise ValueError(name)
+                sheet.load()
+    if {p for p in items if p.startswith(base) and p.endswith(".webp")} != expected:
+        raise ValueError("Unexpected motion sheet")
+
+
+def verify(stickers: dict[str, bytes], patterns: dict[str, bytes]) -> list[dict]:
     from pypdf import PdfReader
 
-    for slug, kind, count in (("pm", "png", 16), ("crew", "gif", 8)):
-        base = f"studio/wechat/{slug}/"
-        expected = {f"{base}{kind}/{i:02d}.{kind}" for i in range(1, count + 1)}
-        if {p for p in stickers if p.startswith(f"{base}{kind}/")} != expected:
-            raise ValueError(f"Unexpected {slug} sticker set")
-        for name in sorted(expected):
-            with Image.open(BytesIO(stickers[name])) as image:
-                if (
-                    image.size != (240, 240)
-                    or len(stickers[name]) > 500000
-                    or image.n_frames != (10 if kind == "gif" else 1)
-                    or (kind == "gif" and image.info.get("loop") != 0)
-                ):
-                    raise ValueError(name)
-                frames = set()
-                for idx in range(image.n_frames):
-                    image.seek(idx)
-                    frame = image.convert("RGBA")
-                    if (
-                        frame.getpixel((0, 0))[3]
-                        or frame.getchannel("A").getextrema() != (0, 255)
-                        or (kind == "gif" and image.info.get("duration") != 120)
-                    ):
-                        raise ValueError(name)
-                    frames.add(digest(frame.tobytes()))
-                if len(frames) < (5 if kind == "gif" else 1):
-                    raise ValueError(name)
-        for stem in ("icon", "cover", "banner"):
-            with Image.open(BytesIO(stickers[base + stem + ".png"])) as image:
-                if image.convert("RGBA").getpixel((0, 0))[3] != (255 if stem == "banner" else 0):
-                    raise ValueError(stem)
+    records = check_images(stickers)
     for sku in range(1, 11):
         name = f"studio/merch/plush/P{sku:02d}-pattern.pdf"
         box = PdfReader(BytesIO(patterns[name])).pages[0].mediabox
@@ -304,6 +379,39 @@ def verify(stickers: dict[str, bytes], patterns: dict[str, bytes]) -> None:
             for size, mm in zip((box.width, box.height), (420, 297))
         ):
             raise ValueError(f"Expected A3 landscape: {name}")
+    check_f03(patterns)
+    return records
+
+
+def check_f03(patterns: dict[str, bytes]) -> None:
+    """Require the two engineering samples and their evidence as one set."""
+    base = "studio/merch/print/"
+    review = "studio/merch/review/f03/"
+    proof = json.loads(patterns[review + "provenance.json"])
+    if proof["factory_approved"] is not False or not patterns[review + "FACTORY.md"]:
+        raise ValueError("Expected unsigned F03 trial instructions")
+    if digest(patterns[review + "pair.png"]) != proof["hero"]["sha256"]:
+        raise ValueError("Mismatched F03 reference")
+    variant = json.loads(patterns[base + "variants/inspection.json"])
+    if variant["parent"] != "F03" or variant["sku_count_delta"] != 0:
+        raise ValueError("F03-Active is a separate fit check, not a new order line")
+    for kind, stem in (("standard", "F03-chick"), ("active", "variants/F03-Active")):
+        folder = review + "final/" + kind + "/"
+        audit = json.loads(patterns[folder + "audit.json"])
+        stl = digest(patterns[base + stem + ".stl"])
+        paint = patterns[base + stem + ".paint.json"]
+        movie = digest(patterns[folder + "orbit.mp4"])
+        if not (stl == json.loads(paint)["stl"] == audit["stl_sha256"]
+                and digest(paint) == audit["paint_sha256"]
+                and movie == proof["shoots"]["final/" + kind] == audit["mp4_sha256"]):
+            raise ValueError(f"Mismatched F03 model or orbit: {kind}")
+        if [r["degree"] for r in audit["angles"]] != list(range(0, 360, 30)):
+            raise ValueError(f"Incomplete F03 orbit: {kind}")
+        for row in audit["angles"]:
+            frame = folder + f"{row['degree']:03}.png"
+            if digest(patterns[frame]) != row["sha256"]:
+                raise ValueError(f"Mismatched F03 review frame: {frame}")
+
 
 
 def local_link(doc: str, link: str) -> str | None:
@@ -420,7 +528,19 @@ def theatre_files(checkout: Path, sanitized: Path) -> tuple[dict[str, bytes], st
             raise ValueError(f"Showcase hash mismatch: {name}")
         return data
 
-    manifest = member(CASE + "/manifest.json", CASE_MANIFEST)
+    return checked_theatre(member, sanitized), revision
+
+
+def checked_theatre(member: Callable[[str, str], bytes], sanitized: Path) -> dict[str, bytes]:
+    """Require a matching pair of reviewed case and reopened editable master."""
+    clean = checked_bytes(sanitized, "theatre.blend")
+    receipt = checked_bytes(sanitized, "theatre.sanitization.json")
+    record = json.loads(receipt)
+    original = record.get("original_sha256")
+    theatre.validate_clean(clean, record, original)
+    r4 = original == theatre.R4_SOURCE_SHA
+    expected = R4_CASE_MANIFEST if r4 else CASE_MANIFEST
+    manifest = member(CASE + "/manifest.json", expected)
     items = {"manifest.json": manifest, "LICENSE": member("LICENSE", CASE_LICENSE)}
     for row in json.loads(manifest)["files"]:
         name = safe_name(row["path"])
@@ -430,16 +550,13 @@ def theatre_files(checkout: Path, sanitized: Path) -> tuple[dict[str, bytes], st
         if len(items[name]) != row["bytes"]:
             raise ValueError(f"Showcase size mismatch: {name}")
     counts = json.loads(items["validation.json"])["blender"]["supplemental_counts"]
-    if counts["master_sha256"] != theatre.SOURCE_SHA or any(
-        counts[k] != v for k, v in theatre.COUNTS.items()
+    if counts["master_sha256"] != original or any(
+        counts[k] != record[k] for k in theatre.COUNTS
     ):
         raise ValueError("Showcase evidence does not describe the audited master")
-    clean = checked_bytes(sanitized, "theatre.blend")
-    receipt = checked_bytes(sanitized, "theatre.sanitization.json")
-    theatre.validate_clean(clean, json.loads(receipt))
     items["build/theatre.blend"] = clean
     items["build/theatre.sanitization.json"] = receipt
-    return items, revision
+    return items
 
 
 def bill(system: dict, inspection: bytes) -> bytes:
@@ -488,13 +605,37 @@ def bill(system: dict, inspection: bytes) -> bytes:
     return out.getvalue().encode("utf-8-sig")
 
 
+def gif_kit(directory: Path, stickers: dict[str, bytes], records: list[dict],
+            notices: dict[str, bytes], source: str) -> None:
+    """Retain the existing small, phone-friendly folder structure."""
+    items = dict(notices)
+    guide = ["# DCC Buddy · 40 张动态表情", "",
+             "程序员日常 16 张、团团催进度 16 张、小C和伙伴 8 张。"
+             "投稿配图另计。仅供审稿，未投稿或上架。授权与使用范围见 [声明](NOTICES.md)。",
+             "", "| 动图 | 专辑 | 文案 |", "| --- | --- | --- |"]
+    for slug in ALBUMS:
+        base = f"studio/wechat/{slug}/"
+        items[f"{slug}/含义词.csv"] = stickers[base + "meanings.csv"]
+        for name in ("cover.png", "banner.png", "icon.png"):
+            items[f"{slug}/投稿配图/{name}"] = stickers[base + name]
+    for row in records:
+        name = row["gif"]
+        items[name] = stickers["studio/wechat/" + name.replace("/", "/gif/")]
+        guide.append(f"| [{row['id']}]({name}) | {row['album']} | {row['caption']} |")
+    items["README.md"] = ("\n".join(guide) + "\n").encode()
+    items["motion.json"] = (json.dumps(records, indent=2, ensure_ascii=False) + "\n").encode()
+    archive(directory / GIF_KIT, items, source_docs=set(notices), source=source,
+            start="[40 GIF](README.md) · [Motion and hashes](motion.json)")
+
+
 def pack_studio(sources: Sources, directory: Path, rebuild_bill: bool) -> str:
     system = json.loads(sources.get("studio/system.json"))
     source = f"Source `dcc-mcp/artwork` · Studio {system['version']} · {system['status']}."
     notices = sources.select(NOTICES)
     stickers = sources.select(KITS["01-WeChat.zip"])
     patterns = sources.select(KITS["02-Factory-P1.zip"])
-    verify(stickers, patterns)
+    records = verify(stickers, patterns)
+    gif_kit(directory, stickers, records, notices, source)
     if rebuild_bill:
         blank = bill(system, patterns["studio/merch/print/inspection.json"])
         if blank != patterns["studio/merch/BOM.csv"]:
@@ -502,9 +643,16 @@ def pack_studio(sources: Sources, directory: Path, rebuild_bill: bool) -> str:
     validated = {"01-WeChat.zip": stickers, "02-Factory-P1.zip": patterns}
     for name, paths in KITS.items():
         items = validated[name] if name in validated else sources.select(paths)
-        for prefix in ADDITIONS.get(name, ()):
-            if any(k.startswith(prefix) for k in sources.names):
-                items.update(sources.select([prefix]))
+        items.update(sources.select(ADDITIONS.get(name, ())))
+        if name == "04-Product.zip":
+            check_motion(items)
+        if name == "05-Animation.zip":
+            items.update(sources.select(("tools/atlas.mjs", "tools/art.mjs",
+                                         "tools/promo/story.mjs", "studio/ui/hosts/profiles.json")))
+            for module in ("actor", "build", "check", "env", "face", "hair", "hands", "ink",
+                           "pets", "preview", "proof", "timing"):
+                script = f"tools/cel/{module}.mjs"
+                items[script] = sources.get(script)
         items.update(notices)
         guides = [p for p in sorted(items) if p.startswith("studio/") and p.endswith("/README.md")]
         start = " · ".join(f"[{p[7:-10]}]({p})" for p in guides)
@@ -556,9 +704,10 @@ def maya_kit(sources: Sources, directory: Path, project: Path, source: str) -> N
     for name in sorted(sources.names):
         if name.startswith("tools/maya/") and name.endswith((".py", ".mjs", ".md")):
             items[name] = sources.get(name)
-    # The theatre and the GLB release are separate kits.
+    # The production index lives in kit 05. Avoid redirecting newer assets to a historical PR.
     ref = root + "README.md"
-    items[ref] = items[ref].replace(b"](../README.md)", b"](https://github.com/dcc-mcp/showcase/pull/66)")
+    items[ref] = items[ref].replace("[剧场与游戏资产](../README.md)".encode(),
+                                   "剧场与游戏资产（见 05-Animation.zip 内的 `studio/production/README.md`）".encode())
     archive(directory / MAYA, items, source_docs=set(items), source=source,
             start="[Maya project](studio/production/maya/README.md) · [Rebuild](tools/maya/README.md)")
 
@@ -600,8 +749,11 @@ def film_kit(sources: Sources, directory: Path, audio_root: Path, source: str) -
 def combine(sources: Sources, directory: Path, source: str, extras: tuple[str, ...] = ()) -> None:
     movie = sources.get("studio/production/review/comparison.mp4")
     (directory / REEL).write_bytes(movie)
-    names = [*KITS, REEL, THEATRE, *extras]
+    names = [*KITS, REEL, THEATRE, *extras, GIF_KIT]
     items = {name: (directory / name).read_bytes() for name in names}
+    with ZipFile(BytesIO(items[THEATRE])) as case:
+        if digest(case.read("manifest.json")) != R4_CASE_MANIFEST:
+            raise ValueError("R4 needs the dual-ear theatre. Use --only-theatre for a historical case.")
     items.update(sources.select((*NOTICES, "ROLLOUT.md")))
     items["DCC-MCP-Studio.pdf"] = sources.get("output/pdf/DCC-MCP-Studio.pdf")
     orbit = "studio/production/ORBIT.md"
@@ -610,6 +762,7 @@ def combine(sources: Sources, directory: Path, source: str, extras: tuple[str, .
         sources.get(orbit)
         .replace(b"](review/README.md)", b"](05-Animation.zip) (`studio/production/review/README.md`)")
         .replace(b"](maya/review/README.md)", b"](05-Animation.zip) (`studio/production/maya/review/README.md`)")
+        .replace(b"](houdini/review/README.md)", b"](05-Animation.zip) (`studio/production/houdini/review/README.md`)")
         .replace(b"](../merch/review/README.md)", b"](02-Factory-P1.zip) (`studio/merch/review/README.md`)")
     )
     # Original file hashes, before packaging-only Markdown edits. This allowlist
@@ -620,6 +773,9 @@ def combine(sources: Sources, directory: Path, source: str, extras: tuple[str, .
     start = "[Manual](DCC-MCP-Studio.pdf) · [3D review](ORBIT.md) · [Rollout](ROLLOUT.md)\n\n" + "\n".join(
         f"- [{name}]({name})" for name in names
     )
+    if digest(movie) == LEGACY_REEL_SHA:
+        start += ("\n\n07 为历史对比片。小C双耳、轻盈体型及新版剧场请按 02、08 和随附的 Maya "
+                  "资料分别核对，旧片不能替代本轮逐角记录或签样。")
     source += (
         " [Artwork input hashes](ARTWORK-SOURCES.sha256) describe the source tree before "
         "offline link edits. Use that ledger with --ledger on a copy of those originals. "
@@ -657,6 +813,7 @@ def build(
         if not only_theatre:
             source = pack_studio(sources, directory, rebuild_bill)
             outputs.extend(KITS)
+            outputs.append(GIF_KIT)
         if showcase is not None:
             pack_theatre(sources, directory, showcase, sanitized)
             outputs.append(THEATRE)

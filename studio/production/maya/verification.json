@@ -1,6 +1,6 @@
 {
   "DccBuddy_model.mb": {
-    "sha256": "27e170cc8871050d3bf9bd067784082a053fe084eed39213fe5c74c062d77203",
+    "sha256": "b4b6712a6c01e27f875eefaccefa293b4d99cb8c20a860f2da7788d092a6f3fe",
     "actors": {
       "L": {
         "parts": 21,
@@ -14,13 +14,13 @@
       },
       "C": {
         "parts": 21,
-        "vertices": 59154,
-        "faces": 55040
+        "vertices": 61778,
+        "faces": 57606
       }
     }
   },
   "DccBuddy_rig.mb": {
-    "sha256": "b329c0e6ca422738b6733d93654464f3ae832477602d772a5e2c40f2c858ce6e",
+    "sha256": "f2565f74473f3020bf656e5bdc611214d4e4d806008b4f9d0cc8cbb634af68d2",
     "actors": {
       "L": {
         "parts": 21,
@@ -102,8 +102,8 @@
       },
       "C": {
         "parts": 21,
-        "vertices": 59154,
-        "faces": 55040,
+        "vertices": 61778,
+        "faces": 57606,
         "joints": 29,
         "controllers": 35,
         "skinClusters": 21,
@@ -142,7 +142,7 @@
     }
   },
   "DccBuddy_performance.mb": {
-    "sha256": "39f738f1259210f6fb8314ed720481613feb78446a738190e0ba81bea4238211",
+    "sha256": "23d0d2c56403bceb5e1fc68a7cf62757f68a4fe4d78bebdf02a5120287c1905d",
     "actors": {
       "L": {
         "parts": 21,
@@ -192,8 +192,8 @@
       },
       "C": {
         "parts": 21,
-        "vertices": 59154,
-        "faces": 55040,
+        "vertices": 61778,
+        "faces": 57606,
         "joints": 29,
         "controllers": 35,
         "skinClusters": 21,
@@ -380,22 +380,22 @@
     }
   },
   "XiaoC_model.mb": {
-    "sha256": "a1fa8bf267479aff1b7a3596cd293face0e305c0069a9dcae01d4825363b124b",
+    "sha256": "da08406fe84f02af072e4c45410171bbd43e9a0ce9c3e72f32e9d7ee7d5d05ab",
     "actors": {
       "C": {
         "parts": 21,
-        "vertices": 59154,
-        "faces": 55040
+        "vertices": 61778,
+        "faces": 57606
       }
     }
   },
   "XiaoC_rig.mb": {
-    "sha256": "b9dc45d3d93c13aaec1acc268aa794a5ffdc6bcb85d40754ce4ed1f1083898cc",
+    "sha256": "b10ad3345d86f5436920f40699fadfbcfb005343832fc4c8ea81814af789543d",
     "actors": {
       "C": {
         "parts": 21,
-        "vertices": 59154,
-        "faces": 55040,
+        "vertices": 61778,
+        "faces": 57606,
         "joints": 29,
         "controllers": 35,
         "skinClusters": 21,
@@ -434,12 +434,12 @@
     }
   },
   "XiaoC_performance.mb": {
-    "sha256": "463dc3146871019bc2e79d9a313178f2a9315aee30eaffb78f13ee6b9f4d9e16",
+    "sha256": "f03e17aeba7467ce289279f929220678bfd5fba4820077c75cbcd0647f031d34",
     "actors": {
       "C": {
         "parts": 21,
-        "vertices": 59154,
-        "faces": 55040,
+        "vertices": 61778,
+        "faces": 57606,
         "joints": 29,
         "controllers": 35,
         "skinClusters": 21,

@@ -1,0 +1,1184 @@
+{
+  "XiaoC_rig.mb": {
+    "sha256": "b10ad3345d86f5436920f40699fadfbcfb005343832fc4c8ea81814af789543d",
+    "node": "XiaoC_Master_CTRL.bodyFit",
+    "sampledFrame": 1,
+    "bandYcm": [
+      49,
+      70
+    ],
+    "bandVertices": 1152,
+    "samples": [
+      {
+        "bodyFit": 0.0,
+        "bandSizeCm": [
+          66.0,
+          20.174809,
+          52.151144
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 0.0,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 0.25,
+        "bandSizeCm": [
+          63.525002,
+          20.174809,
+          50.847364
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 1.237515,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 0.5,
+        "bandSizeCm": [
+          61.049999,
+          20.174809,
+          49.543587
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 2.475032,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 0.75,
+        "bandSizeCm": [
+          58.574997,
+          20.174809,
+          48.239809
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 3.712549,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 1.0,
+        "bandSizeCm": [
+          56.099998,
+          20.174809,
+          46.936029
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 4.950064,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 0.0,
+        "bandSizeCm": [
+          66.0,
+          20.174809,
+          52.151144
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 0.0,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          -0.0,
+          -0.0
+        ]
+      }
+    ],
+    "ears": {
+      "R": {
+        "cupCenterCm": [
+          -58.5,
+          141.5,
+          16.5
+        ],
+        "openingXYZ": [
+          0.681998,
+          0.0,
+          0.731354
+        ],
+        "rimCenterInsetCm": [
+          0.724999,
+          0.725001
+        ],
+        "capToRailEndCm": 1e-06
+      },
+      "L": {
+        "cupCenterCm": [
+          58.5,
+          141.5,
+          16.5
+        ],
+        "openingXYZ": [
+          -0.681998,
+          0.0,
+          0.731354
+        ],
+        "rimCenterInsetCm": [
+          0.724999,
+          0.725001
+        ],
+        "capToRailEndCm": 1e-06
+      },
+      "mirrorMaxCm": 0.0,
+      "symmetryPlaneXcm": 0.0
+    },
+    "recorder": {
+      "minSignedCm": 0.639492,
+      "nearestAbsCm": 0.639492,
+      "insideSamples": 0,
+      "sampledVertices": 1552
+    }
+  },
+  "XiaoC_performance.mb": {
+    "sha256": "f03e17aeba7467ce289279f929220678bfd5fba4820077c75cbcd0647f031d34",
+    "node": "XiaoC_Master_CTRL.bodyFit",
+    "sampledFrame": 1,
+    "bandYcm": [
+      49,
+      70
+    ],
+    "bandVertices": 1152,
+    "samples": [
+      {
+        "bodyFit": 0.0,
+        "bandSizeCm": [
+          66.0,
+          20.174809,
+          52.151144
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 0.0,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 0.25,
+        "bandSizeCm": [
+          63.525002,
+          20.174809,
+          50.847364
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 1.237515,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 0.5,
+        "bandSizeCm": [
+          61.049999,
+          20.174809,
+          49.543587
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 2.475032,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 0.75,
+        "bandSizeCm": [
+          58.574997,
+          20.174809,
+          48.239809
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 3.712549,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 1.0,
+        "bandSizeCm": [
+          56.099998,
+          20.174809,
+          46.936029
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 4.950064,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          -0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 0.0,
+        "bandSizeCm": [
+          66.0,
+          20.174809,
+          52.151144
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 0.0,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          -0.0,
+          -0.0
+        ]
+      }
+    ],
+    "ears": {
+      "R": {
+        "cupCenterCm": [
+          -58.5,
+          141.5,
+          16.5
+        ],
+        "openingXYZ": [
+          0.681998,
+          0.0,
+          0.731354
+        ],
+        "rimCenterInsetCm": [
+          0.724999,
+          0.725001
+        ],
+        "capToRailEndCm": 1e-06
+      },
+      "L": {
+        "cupCenterCm": [
+          58.5,
+          141.5,
+          16.5
+        ],
+        "openingXYZ": [
+          -0.681998,
+          0.0,
+          0.731354
+        ],
+        "rimCenterInsetCm": [
+          0.724999,
+          0.725001
+        ],
+        "capToRailEndCm": 1e-06
+      },
+      "mirrorMaxCm": 0.0,
+      "symmetryPlaneXcm": 0.0
+    },
+    "recorder": {
+      "minSignedCm": 0.639492,
+      "nearestAbsCm": 0.639492,
+      "insideSamples": 0,
+      "sampledVertices": 1552
+    },
+    "performance": [
+      {
+        "frame": 1,
+        "grip": {
+          "minSignedCm": 0.639492,
+          "nearestAbsCm": 0.639492,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          -0.0,
+          -0.0
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.950064
+      },
+      {
+        "frame": 5,
+        "grip": {
+          "minSignedCm": 0.639495,
+          "nearestAbsCm": 0.639495,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          -0.0,
+          -0.0
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.950064
+      },
+      {
+        "frame": 14,
+        "grip": {
+          "minSignedCm": 0.639493,
+          "nearestAbsCm": 0.639493,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          -0.0,
+          -0.0
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.950064
+      },
+      {
+        "frame": 34,
+        "grip": {
+          "minSignedCm": 0.639493,
+          "nearestAbsCm": 0.639493,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          -0.0,
+          -0.0
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.950064
+      },
+      {
+        "frame": 50,
+        "grip": {
+          "minSignedCm": 0.639493,
+          "nearestAbsCm": 0.639493,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          0.0,
+          0.0
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.950064
+      },
+      {
+        "frame": 70,
+        "grip": {
+          "minSignedCm": 0.639493,
+          "nearestAbsCm": 0.639493,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          0.000119,
+          0.000119
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.950064
+      },
+      {
+        "frame": 92,
+        "grip": {
+          "minSignedCm": 0.639496,
+          "nearestAbsCm": 0.639496,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          0.0,
+          0.0
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.950064
+      },
+      {
+        "frame": 105,
+        "grip": {
+          "minSignedCm": 0.639494,
+          "nearestAbsCm": 0.639494,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          0.0,
+          0.0
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.950064
+      },
+      {
+        "frame": 117,
+        "grip": {
+          "minSignedCm": 0.639495,
+          "nearestAbsCm": 0.639495,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          1.004187,
+          1.004187
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.950064
+      },
+      {
+        "frame": 131,
+        "grip": {
+          "minSignedCm": 0.63949,
+          "nearestAbsCm": 0.63949,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          -0.0,
+          -0.0
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.950064
+      },
+      {
+        "frame": 144,
+        "grip": {
+          "minSignedCm": 0.639492,
+          "nearestAbsCm": 0.639492,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          -0.0,
+          -0.0
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.950064
+      }
+    ]
+  },
+  "DccBuddy_rig.mb": {
+    "sha256": "f2565f74473f3020bf656e5bdc611214d4e4d806008b4f9d0cc8cbb634af68d2",
+    "node": "XiaoC_Master_CTRL.bodyFit",
+    "sampledFrame": 1,
+    "bandYcm": [
+      49,
+      70
+    ],
+    "bandVertices": 1152,
+    "samples": [
+      {
+        "bodyFit": 0.0,
+        "bandSizeCm": [
+          66.0,
+          20.174809,
+          52.151144
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 0.0,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 0.25,
+        "bandSizeCm": [
+          63.524994,
+          20.174809,
+          50.847364
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 1.237519,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 0.5,
+        "bandSizeCm": [
+          61.049995,
+          20.174809,
+          49.543587
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 2.475038,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 0.75,
+        "bandSizeCm": [
+          58.575012,
+          20.174809,
+          48.239809
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 3.712541,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 1.0,
+        "bandSizeCm": [
+          56.100006,
+          20.174809,
+          46.936029
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 4.95006,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 0.0,
+        "bandSizeCm": [
+          66.0,
+          20.174809,
+          52.151144
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 0.0,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          0.0,
+          -0.0
+        ]
+      }
+    ],
+    "ears": {
+      "R": {
+        "cupCenterCm": [
+          85.5,
+          141.5,
+          16.5
+        ],
+        "openingXYZ": [
+          0.681998,
+          0.0,
+          0.731354
+        ],
+        "rimCenterInsetCm": [
+          0.724999,
+          0.725001
+        ],
+        "capToRailEndCm": 1e-06
+      },
+      "L": {
+        "cupCenterCm": [
+          202.5,
+          141.5,
+          16.5
+        ],
+        "openingXYZ": [
+          -0.681998,
+          0.0,
+          0.731354
+        ],
+        "rimCenterInsetCm": [
+          0.724998,
+          0.725002
+        ],
+        "capToRailEndCm": 2e-06
+      },
+      "mirrorMaxCm": 2e-06,
+      "symmetryPlaneXcm": 144.0
+    },
+    "recorder": {
+      "minSignedCm": 0.6395,
+      "nearestAbsCm": 0.6395,
+      "insideSamples": 0,
+      "sampledVertices": 1552
+    }
+  },
+  "DccBuddy_performance.mb": {
+    "sha256": "23d0d2c56403bceb5e1fc68a7cf62757f68a4fe4d78bebdf02a5120287c1905d",
+    "node": "XiaoC_Master_CTRL.bodyFit",
+    "sampledFrame": 1,
+    "bandYcm": [
+      49,
+      70
+    ],
+    "bandVertices": 1152,
+    "samples": [
+      {
+        "bodyFit": 0.0,
+        "bandSizeCm": [
+          66.0,
+          20.174809,
+          52.151144
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 0.0,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 0.25,
+        "bandSizeCm": [
+          63.524994,
+          20.174809,
+          50.847364
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 1.237519,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 0.5,
+        "bandSizeCm": [
+          61.049995,
+          20.174809,
+          49.543587
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 2.475038,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 0.75,
+        "bandSizeCm": [
+          58.575012,
+          20.174809,
+          48.239809
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 3.712541,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 1.0,
+        "bandSizeCm": [
+          56.100006,
+          20.174809,
+          46.936029
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 4.95006,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          0.0,
+          -0.0
+        ]
+      },
+      {
+        "bodyFit": 0.0,
+        "bandSizeCm": [
+          66.0,
+          20.174809,
+          52.151144
+        ],
+        "maxDisplacementCm": {
+          "Tunic": 0.0,
+          "Head": 0.0,
+          "Headphones": 0.0,
+          "Recorder": 0.0,
+          "Hand_R": 0.0,
+          "Hand_L": 0.0,
+          "Boot_R": 0.0,
+          "Boot_L": 0.0,
+          "Shin_R": 0.0,
+          "Shin_L": 0.0,
+          "Eyes": 0.0,
+          "Forelock": 0.0
+        },
+        "bootFloorCm": [
+          0.0,
+          -0.0
+        ]
+      }
+    ],
+    "ears": {
+      "R": {
+        "cupCenterCm": [
+          85.5,
+          141.5,
+          16.5
+        ],
+        "openingXYZ": [
+          0.681998,
+          0.0,
+          0.731354
+        ],
+        "rimCenterInsetCm": [
+          0.724999,
+          0.725001
+        ],
+        "capToRailEndCm": 1e-06
+      },
+      "L": {
+        "cupCenterCm": [
+          202.5,
+          141.5,
+          16.5
+        ],
+        "openingXYZ": [
+          -0.681998,
+          0.0,
+          0.731354
+        ],
+        "rimCenterInsetCm": [
+          0.724998,
+          0.725002
+        ],
+        "capToRailEndCm": 2e-06
+      },
+      "mirrorMaxCm": 2e-06,
+      "symmetryPlaneXcm": 144.0
+    },
+    "recorder": {
+      "minSignedCm": 0.6395,
+      "nearestAbsCm": 0.6395,
+      "insideSamples": 0,
+      "sampledVertices": 1552
+    },
+    "performance": [
+      {
+        "frame": 1,
+        "grip": {
+          "minSignedCm": 0.6395,
+          "nearestAbsCm": 0.6395,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          0.0,
+          -0.0
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.95006
+      },
+      {
+        "frame": 5,
+        "grip": {
+          "minSignedCm": 0.639499,
+          "nearestAbsCm": 0.639499,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          0.0,
+          -0.0
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.95006
+      },
+      {
+        "frame": 14,
+        "grip": {
+          "minSignedCm": 0.639501,
+          "nearestAbsCm": 0.639501,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          0.0,
+          -0.0
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.95006
+      },
+      {
+        "frame": 34,
+        "grip": {
+          "minSignedCm": 0.639503,
+          "nearestAbsCm": 0.639503,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          0.0,
+          -0.0
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.95006
+      },
+      {
+        "frame": 50,
+        "grip": {
+          "minSignedCm": 0.639495,
+          "nearestAbsCm": 0.639495,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          0.0,
+          0.0
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.95006
+      },
+      {
+        "frame": 70,
+        "grip": {
+          "minSignedCm": 0.639498,
+          "nearestAbsCm": 0.639498,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          0.000119,
+          0.000119
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.95006
+      },
+      {
+        "frame": 92,
+        "grip": {
+          "minSignedCm": 0.639498,
+          "nearestAbsCm": 0.639498,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          0.0,
+          0.0
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.95006
+      },
+      {
+        "frame": 105,
+        "grip": {
+          "minSignedCm": 0.639498,
+          "nearestAbsCm": 0.639498,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          0.0,
+          0.0
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.95006
+      },
+      {
+        "frame": 117,
+        "grip": {
+          "minSignedCm": 0.639495,
+          "nearestAbsCm": 0.639495,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          1.004187,
+          1.004187
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.95006
+      },
+      {
+        "frame": 131,
+        "grip": {
+          "minSignedCm": 0.639489,
+          "nearestAbsCm": 0.639489,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          0.0,
+          -0.0
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.95006
+      },
+      {
+        "frame": 144,
+        "grip": {
+          "minSignedCm": 0.6395,
+          "nearestAbsCm": 0.6395,
+          "insideSamples": 0,
+          "sampledVertices": 1552
+        },
+        "minBootYcm": [
+          0.0,
+          -0.0
+        ],
+        "nonTunicMaxCm": 0.0,
+        "tunicMaxCm": 4.95006
+      }
+    ]
+  }
+}

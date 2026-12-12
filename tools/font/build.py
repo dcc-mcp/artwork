@@ -16,7 +16,7 @@ from latin import LATIN, WIDE
 STUDIO = Path(__file__).resolve().parents[2] / "studio"
 OUTPUT = STUDIO / "font"
 FAMILY = "Buddy Ink"
-VERSION = "0.100"
+VERSION = "0.110"
 DESIGNS = {" ": (), **LATIN, **HAN, **WIDE}
 MISSING = (6, "13 13 13 87 87 87 87 13 Z|32 32 68 68|68 32 32 68")
 
@@ -60,6 +60,11 @@ def glyph(char, design, display=False):
     return shape, (advance, shape.xMin)
 
 
+def write_charset():
+    groups = ("".join(map(chr, range(32, 127))), "".join(HAN), "".join(WIDE))
+    (OUTPUT / "charset.txt").write_text("\n".join(groups) + "\n", encoding="utf-8", newline="\n")
+
+
 def build(display=False):
     family = FAMILY + (" Display" if display else "")
     stem = family.replace(" ", "")
@@ -101,3 +106,4 @@ def build(display=False):
 if __name__ == "__main__":
     build()
     build(display=True)
+    write_charset()

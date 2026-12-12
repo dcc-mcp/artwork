@@ -1,0 +1,18 @@
+{
+  "version": "5.1.1",
+  "sha256": "12151696d864f6d4fdf49a82a346f8974aecf9078dd1ba10ad496301e0e1c8c7",
+  "facets": 94384,
+  "expected_facets": 94384,
+  "dimensions_mm": [
+    54.0,
+    46.39,
+    57.2
+  ],
+  "volume_mm3": 41749.9793,
+  "open_or_nonmanifold_edges": 0,
+  "bad_vertices": 0,
+  "inconsistent_edges": 0,
+  "degenerate_faces": 0,
+  "nonadjacent_bvh_overlaps": 0,
+  "samples": []
+}

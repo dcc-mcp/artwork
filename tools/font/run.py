@@ -13,8 +13,8 @@ import argparse
 import sys
 import unittest
 
-from build import build
-from proof import atlas, print_proof, proof
+from build import build, write_charset
+from proof import atlas, code_proof, print_proof, proof
 import test_font
 
 
@@ -25,9 +25,11 @@ def main():
     if not args.test_only:
         build()
         build(display=True)
+        write_charset()
         proof()
         atlas()
         print_proof()
+        code_proof()
     suite = unittest.defaultTestLoader.loadTestsFromModule(test_font)
     result = unittest.TextTestRunner(verbosity=2).run(suite)
     return 0 if result.wasSuccessful() else 1

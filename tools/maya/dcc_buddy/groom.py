@@ -377,16 +377,20 @@ def phones():
         (115 * sin(a), -18, 291 + 106 * cos(a), 9) for a in np.linspace(-1.64, 1.64, 20)
     ]
     f.sweep("slate", path, depth=1.6, steps=3, n=18)
+    # R/L are built in proper rotations. The opening follows local -Y (front)
+    # on each ear, producing opposing curves in the front view.
     for s in (-1, 1):
-        f.oval("midnight", (105 * s, -19, 283), (22, 32, 37), e=0.74, n=36)
-        f.oval("indigo", (114 * s, -27, 283), (18, 30, 34), e=0.76, n=32)
-    arc = [
-        (-110 + 20 * cos(t), -55, 284 + 24 * sin(t), 6.8)
-        for t in np.linspace(0.84, 5.55, 14)
-    ]
-    f.sweep("tab", arc, n=16)
-    for pt in [arc[0], arc[-1]]:
-        f.oval("tab", pt[:3], (6.8, 6.8, 6.8), n=16)
+        f.oval("midnight", (105 * s, -19, 283), (22, 31, 34), e=0.74, n=36)
+        f.place((117 * s, -33, 283), angles=(0, 0, -43 * s))
+        f.oval("indigo", (0, 0, 0), (12, 26, 29), e=0.57, n=40)
+        arc = [
+            (s * 10.55, -17.8 * cos(t), 19.7 * sin(t), 2.35)
+            for t in np.linspace(0.82, 2 * pi - 0.82, 21)
+        ]
+        f.sweep("sage", arc, axis=(s, 0, 0), n=16)
+        for pt in (arc[0], arc[-1]):
+            f.oval("sage", pt[:3], (2.35, 2.35, 2.35), n=16)
+        f.place()
     return f
 
 

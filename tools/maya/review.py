@@ -24,6 +24,7 @@ parser.add_argument(
 )
 parser.add_argument("--frames", type=int, default=72)
 parser.add_argument("--resolution", default="1536x864")
+parser.add_argument("--fit", type=float, choices=(0.0, 1.0), default=0.0)
 opts = parser.parse_args()
 src = opts.scene.resolve()
 dst = opts.output.resolve()
@@ -146,6 +147,12 @@ def build():
     cmds.setAttr("defaultResolution.deviceAspectRatio", width / height)
     cmds.select(clear=True)
     cmds.currentTime(1)
+    fit_attr = "XiaoC_Master_CTRL.bodyFit"
+    if cmds.objExists(fit_attr):
+        cmds.setAttr(fit_attr, opts.fit)
+        assert cmds.getAttr(fit_attr) == opts.fit
+    elif opts.fit:
+        raise ValueError("The selected scene has no XiaoC bodyFit control")
     separate = opts.take == "figures"
     if separate:
         spins = []
@@ -233,6 +240,7 @@ def build():
     record.update(
         engine="Maya Hardware 2.0",
         version=cmds.about(version=True),
+        bodyFit=opts.fit,
         source=src.name,
         sourceSha256=digest(src),
         cast=actors,

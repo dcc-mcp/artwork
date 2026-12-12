@@ -1,0 +1,18 @@
+{
+  "parent": "F03",
+  "sku_count_delta": 0,
+  "variant": {
+    "file": "F03-Active.stl",
+    "xyz_mm": [
+      54.0,
+      46.39,
+      57.2
+    ],
+    "triangles": 94288,
+    "volume_cm3": 38.05,
+    "watertight": true,
+    "shells": 1,
+    "euler": 2,
+    "base_z_mm": 0
+  }
+}

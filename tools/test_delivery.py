@@ -47,6 +47,20 @@ class DeliveryTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "not tracked"):
                 sources.get("studio/art/secret.png")
 
+    def test_only_the_reviewed_houdini_model_is_admitted(self):
+        model = "studio/production/houdini/models/voxy_classic_model.bgeo.sc"
+        other = "studio/production/houdini/models/unchecked.bgeo.sc"
+        for name in (model, other):
+            self.put(name, b"geometry")
+        manifest = kits.checksums({model: b"geometry", other: b"geometry"})
+        sources = kits.Sources(self.root, self.put("review.sha256", manifest))
+        self.assertEqual(sources.select([model]), {model: b"geometry"})
+        with self.assertRaisesRegex(ValueError, "Unexpected Studio member"):
+            sources.select([other])
+        self.put(model, b"changed")
+        with self.assertRaisesRegex(ValueError, "mismatch"):
+            sources.select([model])
+
     def test_git_supplements_the_studio_ledger_without_importing_untracked_neighbors(self):
         self.put("studio.sha256", kits.checksums({"art/hero.png": b"one"}))
         self.put("studio/art/other.png", b"other")
@@ -218,7 +232,15 @@ class DeliveryTests(unittest.TestCase):
                 "build/theatre.sanitization.json",
             },
         )
-        self.assertEqual(kits.digest(members["build/theatre.blend"]), theatre.CLEAN_SHA)
+        # The ignored local .blend can belong to a different project revision.
+        manifest = kits.digest(members["manifest.json"])
+        self.assertIn(manifest, (kits.R4_CASE_MANIFEST, kits.CASE_MANIFEST))
+        expected = (
+            theatre.R4_CLEAN_SHA
+            if manifest == kits.R4_CASE_MANIFEST
+            else theatre.CLEAN_SHA
+        )
+        self.assertEqual(kits.digest(members["build/theatre.blend"]), expected)
         self.assertTrue(all(".godot" not in Path(name).parts for name in members))
         self.assertEqual(kits.portable_docs(members, source_docs=set()), [])
         with patch.object(kits, "git", wraps=kits.git) as local:

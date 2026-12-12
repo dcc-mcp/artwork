@@ -627,7 +627,8 @@
       "files": {
         "F01-classic.stl": "bf6d95cebadc47fe9c8d380ce4bdebe6655e7899710192361ffeacd8b5c95daf",
         "F02-fold.stl": "72848351748fd1f0830d8a96d434ac6e4f9d43d007bbb69bb943e493a3514e38",
-        "F03-chick.stl": "9e2e864e7090d02c1120685ec8332f729ac9955d58c17fbbc4313dbc7457f899"
+        "F03-chick.stl": "4958cf03d926bf9b410763bfa1c352205640b789331da889bff1a1839c4cabe0",
+        "variants/F03-Active.stl": "ac7bd9b11ec8ae28be9599b5e89f501a356395133f9149f0a080a54391c55ad6"
       },
       "captures": [
         {
@@ -704,7 +705,7 @@
         {
           "stage": "after",
           "path": "merch/review/after/figures.mp4",
-          "sha256": "3919fb258ca13c434f9d615f80ecc1a618a83acb896f655115cffacce6fffd7d",
+          "sha256": "57efc45fa202af808000f7c77fe89353c735d78ac16d0da295f6ca3edbc024de",
           "width": 1536,
           "height": 608,
           "duration": "4.000000",
@@ -713,66 +714,76 @@
             {
               "degree": 0,
               "frame": 0,
-              "sampleSha256": "f097c0f5cab3d0e142d687b93a0ebaa0fd46afb5616d2fc18dc0311cbd5e2863"
+              "sampleSha256": "c2a99ab16848fb241da03a5031c8ad3163aebc2f17091995c59d45e9f1657aaf"
             },
             {
               "degree": 30,
               "frame": 8,
-              "sampleSha256": "3fd74881d6f44ae147d45d808c9dddb022d84e4933650ad7c06378d12eaf0d72"
+              "sampleSha256": "baf9f5ede021a311aafd26b3d7d2df45db73712d209e9c1ab8171f93b60778ad"
             },
             {
               "degree": 60,
               "frame": 16,
-              "sampleSha256": "d9796499cee2a9b63e80ab9308ef07cb0ac55d62279d6d6925fae2a72b2583ab"
+              "sampleSha256": "bae75160cfd7d9cd56b781403460ecec2255e4661a9da1d87863d632ff26c097"
             },
             {
               "degree": 90,
               "frame": 24,
-              "sampleSha256": "3c707f526b3a253bf61e8d008a7f69ae04c2c5358c2dda804bd6227381be817b"
+              "sampleSha256": "9a647989ce4c93652031a392f0df17814b236d39b98015d37461860500a352cc"
             },
             {
               "degree": 120,
               "frame": 32,
-              "sampleSha256": "8cd4549dc2d942cca156a82361829a8ea25e7a7d8feb914be21b40432afa30ea"
+              "sampleSha256": "586b3680fd295954b69439ee6507068402c59d51b91dcbb77dedff44a70699ad"
             },
             {
               "degree": 150,
               "frame": 40,
-              "sampleSha256": "e920b71235b2b76cff68a74f189e3b195181209eddff19881f609751b22c5551"
+              "sampleSha256": "6411a6f934f73e46d3da7e3efe863f6f05f2917d4e8df5e5c091a6489651bc31"
             },
             {
               "degree": 180,
               "frame": 48,
-              "sampleSha256": "492fd839aa92b49b552c6e5fd5f8bdae5f4fcfecd342be3e5cd385c42699fd0f"
+              "sampleSha256": "ab0b8e7a5bcaf2f216e7481255ecfcae4174aa2f731e65dafbd74614a4afea28"
             },
             {
               "degree": 210,
               "frame": 56,
-              "sampleSha256": "11a4992eb4de3eb96193eec233ba7d82cc9ca8c366a5c1f20f3aee7c30f3780b"
+              "sampleSha256": "3912e887d964968d025824e5d3c4ad7a9075ea2b5b27c372aeecebabea0fc77e"
             },
             {
               "degree": 240,
               "frame": 64,
-              "sampleSha256": "878fd954d305c849728bd33905dab084cff4948e482ad27362a7568de6e89327"
+              "sampleSha256": "d7928978c15827028c93ae04204e6f28bbf15809bc4eab8621952988934dc9cf"
             },
             {
               "degree": 270,
               "frame": 72,
-              "sampleSha256": "0f5556304498455ceb2cf18967cdf73c1f38a9d46f2c82f6bf1d0aaacef70b67"
+              "sampleSha256": "82e4939db3aac20becb2112ada5236cb9cdf54135cdb0ad70f901c72e64e14b1"
             },
             {
               "degree": 300,
               "frame": 80,
-              "sampleSha256": "5fcac09ee53fafc828f4ebcedaaea10a928d6c00f76c3b6e36e625182e93892e"
+              "sampleSha256": "c29418a0107fba60500c4b8541f413c16def1cb1b44f1e9d67421f771867f99e"
             },
             {
               "degree": 330,
               "frame": 88,
-              "sampleSha256": "85a95755839a4b5e7f6e1fe343f3bdfc412098aa87cf18c1d64f6dae4f468ca6"
+              "sampleSha256": "a17fee3cefea2655667802cb8555453943a3bdca678249c57d8ad9d082d37d98"
             }
           ]
         }
-      ]
+      ],
+      "f03": {
+        "F03-chick.stl": {
+          "audit": "merch/review/f03/final/standard/audit.json",
+          "sha256": "8180dad39590be22dc7e9e33ec1a6a2173fc9d912d9219bab3b367dafb84c5e6"
+        },
+        "variants/F03-Active.stl": {
+          "audit": "merch/review/f03/final/active/audit.json",
+          "sha256": "bd5cca49e0497bf036d922a6beede3db850e510d023592c05b2fdd44cfefc42a"
+        }
+      }
     },
     {
       "name": "medals",

@@ -1,0 +1,131 @@
+{
+  "source": "F03-chick.stl",
+  "stl_sha256": "9e2e864e7090d02c1120685ec8332f729ac9955d58c17fbbc4313dbc7457f899",
+  "paint_sha256": null,
+  "renderer": "F03 CPU raster, 1.5x + Lanczos. No geometry smoothing. Normals below 0.89 dot use face.",
+  "pivot_mm": [
+    0,
+    0,
+    28.6
+  ],
+  "up": "+Z",
+  "front": "-Y",
+  "pose": "static",
+  "axis": "+Z",
+  "rotation_step": 3.75,
+  "projection": "orthographic",
+  "view_down_deg": 6,
+  "px_per_mm": 14.25,
+  "samples_per_mm": 21.375,
+  "lighting": "fixed screen key (-.53,.68,.505), right rim, 24-tap depth AO; exposure 1",
+  "panels": [
+    "unpainted"
+  ],
+  "video": {
+    "codec_name": "h264",
+    "width": 960,
+    "height": 960,
+    "avg_frame_rate": "24/1",
+    "duration": "4.000000",
+    "nb_read_frames": "96"
+  },
+  "mp4_sha256": "f602ab0992c3d72f21cf1a68477664841a8901efd0471f41f3e3663dedd662f4",
+  "angles": [
+    {
+      "degree": 0,
+      "frame": 0,
+      "sha256": "738fc3eb216b9a7946beeedc27682812ae029504fa3db4881ab9d520263d414a",
+      "visible_samples": {
+        "raw": 1013100
+      }
+    },
+    {
+      "degree": 30,
+      "frame": 8,
+      "sha256": "680dda92af134a6dc5f0291b8cd02907e2df91eb7b4986acc17186578e528fc8",
+      "visible_samples": {
+        "raw": 965812
+      }
+    },
+    {
+      "degree": 60,
+      "frame": 16,
+      "sha256": "cd27e8b0cb0304a4cf381638dd3d907484800a6343c42662e42b63985426f615",
+      "visible_samples": {
+        "raw": 908996
+      }
+    },
+    {
+      "degree": 90,
+      "frame": 24,
+      "sha256": "ab4336eacbea85515110ab7e74af70aea7191a5fff1ac914aa04232e3b409032",
+      "visible_samples": {
+        "raw": 865510
+      }
+    },
+    {
+      "degree": 120,
+      "frame": 32,
+      "sha256": "083ff28f2bf63967bd5065b0c5c3f663b020f98b0b0a99c6b7b17620f68a5edc",
+      "visible_samples": {
+        "raw": 931181
+      }
+    },
+    {
+      "degree": 150,
+      "frame": 40,
+      "sha256": "4f737ea24c643ad904f155a8c9655e50884e73a8e238b98a70be86f34881073a",
+      "visible_samples": {
+        "raw": 1012728
+      }
+    },
+    {
+      "degree": 180,
+      "frame": 48,
+      "sha256": "a076d34b2ef6cb2a07b9a9daa456925a06e6f83106e239190dbbea9575d3fc6e",
+      "visible_samples": {
+        "raw": 1036008
+      }
+    },
+    {
+      "degree": 210,
+      "frame": 56,
+      "sha256": "a07793a9febf36bb7e4cd5c02e2abf42258736bddff0e22223876a34c813ef38",
+      "visible_samples": {
+        "raw": 974026
+      }
+    },
+    {
+      "degree": 240,
+      "frame": 64,
+      "sha256": "d25e8d8e8017db9b8ee9006b21334cafd36df157ec10fc417a9ee751b64915ba",
+      "visible_samples": {
+        "raw": 910960
+      }
+    },
+    {
+      "degree": 270,
+      "frame": 72,
+      "sha256": "7695d63a1473cd4c6f554785edc53c7d85fa3f21c07cd9652bf2e3127006a2c0",
+      "visible_samples": {
+        "raw": 864463
+      }
+    },
+    {
+      "degree": 300,
+      "frame": 80,
+      "sha256": "86db7b2267c7bcdc2f1ce9f7083ff00beb1a0a77e396768c5f7d8a75277c89c8",
+      "visible_samples": {
+        "raw": 930962
+      }
+    },
+    {
+      "degree": 330,
+      "frame": 88,
+      "sha256": "d3c9cf7cc83b8bdcb6e4668ead86962299ba260339482798cb5c443c548976aa",
+      "visible_samples": {
+        "raw": 1002535
+      }
+    }
+  ]
+}

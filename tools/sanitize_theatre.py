@@ -32,6 +32,13 @@ COUNTS = {
     "vertices": 160188,
     "faces": 163136,
 }
+# R4 is already uncompressed. Pin the entire file, its one default browser
+# field and the resulting bytes separately from the legacy compressed case.
+R4_SOURCE_SHA = "e2ca48ed33ed263706c2b37b2341b14bf1f7e78b29892fdfe9fcc4cf8a707788"
+R4_CLEAN_SHA = "7925d8e0c8431a973ebd8ff4350be1f296ff106af817f529545a1f7f927ec83b"
+R4_COUNTS = {**COUNTS, "vertices": 171847, "faces": 175091}
+R4_DIRECTORY = 238852 + 32 + 96
+
 # Only valid for the exact decoded digest above. Blender 5.1 BHead (32 bytes),
 # SDNA 837 FileSelectParams, title[96], dir[1282]. Never search/replace scene data.
 DIRECTORY = 239052 + 32 + 96
@@ -53,6 +60,14 @@ def private_counts(raw: bytes, owner: bytes = b"") -> dict:
 
 
 def scrub(raw: bytes) -> bytes:
+    if sha256(raw).hexdigest() == R4_SOURCE_SHA:
+        start = R4_DIRECTORY
+        if raw[start-128:start-120] != b"DATA\x45\x03\0\0" or raw[start:start+7] != b"/home/\0":
+            raise ValueError("Unexpected R4 FileSelectParams.dir field")
+        clean = raw[:start] + bytes(1282) + raw[start+1282:]
+        if sha256(clean).hexdigest() != R4_CLEAN_SHA or any(private_counts(clean).values()):
+            raise ValueError("R4 sanitization drift")
+        return clean
     if sha256(raw).hexdigest() != DECODED_SHA:
         raise ValueError("Unknown master. Audit its file-browser field before use.")
     field = DOCUMENTS.match(raw, DIRECTORY)
@@ -81,7 +96,7 @@ def inspect_scene(path: Path) -> dict:
         "vertices": sum(len(mesh.vertices) for mesh in meshes),
         "faces": sum(len(mesh.polygons) for mesh in meshes),
     }
-    if counts != COUNTS:
+    if counts not in (COUNTS, R4_COUNTS):
         raise ValueError("Reopened scene differs from the audited Showcase inventory")
     return counts
 
@@ -95,7 +110,7 @@ def worker(args: list[str]) -> None:
         with Path(args[2]).open("xb") as stream:
             stream.write(clean)
     else:
-        if sha256(raw).hexdigest() != CLEAN_SHA:
+        if sha256(raw).hexdigest() not in (CLEAN_SHA, R4_CLEAN_SHA):
             raise ValueError("Reopen the sanitized bytes only")
         inventory = inspect_scene(source)
     receipt.write_text(json.dumps(inventory), encoding="utf-8")
@@ -138,25 +153,29 @@ def run_worker(blender: Path, directory: Path, source: Path, dest: Path | None =
     return json.loads(receipt.read_bytes())
 
 
-def expected_receipt() -> dict:
+def expected_receipt(original: str = SOURCE_SHA) -> dict:
+    if original not in (SOURCE_SHA, R4_SOURCE_SHA):
+        raise ValueError("Unknown master digest")
+    r4 = original == R4_SOURCE_SHA
     return {
         "blender": VERSION,
         "background": True,
-        "original_sha256": SOURCE_SHA,
-        "decoded_sha256": DECODED_SHA,
-        "sanitized_sha256": CLEAN_SHA,
+        "original_sha256": original,
+        "decoded_sha256": R4_SOURCE_SHA if r4 else DECODED_SHA,
+        "sanitized_sha256": R4_CLEAN_SHA if r4 else CLEAN_SHA,
         "change": "Zeroed only the default FileSelectParams.dir string. No scene edits.",
         "private_paths": 0,
         "owner_identifiers": 0,
         "reopened": True,
-        **COUNTS,
+        **(R4_COUNTS if r4 else COUNTS),
     }
 
 
-def validate_clean(data: bytes, receipt: dict) -> None:
+def validate_clean(data: bytes, receipt: dict, original: str = SOURCE_SHA) -> None:
+    expected = expected_receipt(original)
     if (
-        sha256(data).hexdigest() != CLEAN_SHA
-        or receipt != expected_receipt()
+        sha256(data).hexdigest() != expected["sanitized_sha256"]
+        or receipt != expected
         or not data.startswith(b"BLENDER")
         or any(private_counts(data).values())
     ):
@@ -164,17 +183,23 @@ def validate_clean(data: bytes, receipt: dict) -> None:
 
 
 def sanitize(source: Path, output: Path, blender: Path) -> None:
-    from compression import zstd
-
     compressed = source.read_bytes()
-    if sha256(compressed).hexdigest() != SOURCE_SHA:
+    original_sha = sha256(compressed).hexdigest()
+    if original_sha not in (SOURCE_SHA, R4_SOURCE_SHA):
         raise ValueError("Input master differs from the original reviewed Showcase hash")
     if output.exists() or output.is_symlink():
         raise FileExistsError("Choose a new output directory outside the source tree")
     if output.resolve().is_relative_to(source.resolve().parent):
         raise ValueError("Do not write inside the source master directory")
     output.parent.mkdir(parents=True, exist_ok=True)
-    raw = zstd.decompress(compressed)
+    if original_sha == R4_SOURCE_SHA:
+        raw = compressed
+        counts = R4_COUNTS
+    else:
+        from compression import zstd
+
+        raw = zstd.decompress(compressed)
+        counts = COUNTS
     with TemporaryDirectory(prefix="theatre-", dir=output.parent) as tmp:
         directory = Path(tmp).resolve()
         original = directory / "input.blend"
@@ -184,12 +209,12 @@ def sanitize(source: Path, output: Path, blender: Path) -> None:
         clean = result / "theatre.blend"
         before = run_worker(blender, directory, original, clean)
         after = run_worker(blender, directory, clean)
-        if before != after or after != COUNTS or clean.read_bytes() != scrub(raw):
+        if before != after or after != counts or clean.read_bytes() != scrub(raw):
             raise ValueError("The reopened copy does not match the source inventory")
-        if sha256(source.read_bytes()).hexdigest() != SOURCE_SHA:
+        if sha256(source.read_bytes()).hexdigest() != original_sha:
             raise ValueError("Source changed during the audit")
-        receipt = expected_receipt()
-        validate_clean(clean.read_bytes(), receipt)
+        receipt = expected_receipt(original_sha)
+        validate_clean(clean.read_bytes(), receipt, original_sha)
         (result / "theatre.sanitization.json").write_bytes(
             (json.dumps(receipt, indent=2, sort_keys=True) + "\n").encode()
         )

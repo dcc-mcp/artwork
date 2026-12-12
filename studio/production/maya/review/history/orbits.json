@@ -1,0 +1,578 @@
+{
+  "version": 1,
+  "files": {
+    "DccBuddy_rig.mb": "b329c0e6ca422738b6733d93654464f3ae832477602d772a5e2c40f2c858ce6e",
+    "DccBuddy_performance.mb": "39f738f1259210f6fb8314ed720481613feb78446a738190e0ba81bea4238211",
+    "XiaoL_rig.mb": "f9246a967a9b0e7d9739c40406707b81100656a78c8633867ef954dc5db4c116",
+    "XiaoX_rig.mb": "6338ad8eec1bed10d8c498230a1c59e610d671fe837c4cd3037fc09e7c91df26",
+    "XiaoC_rig.mb": "b9dc45d3d93c13aaec1acc268aa794a5ffdc6bcb85d40754ce4ed1f1083898cc"
+  },
+  "groups": [
+    {
+      "take": "figures",
+      "captures": [
+        {
+          "probe": {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 1080,
+            "duration": "6.000000",
+            "nb_read_frames": "180"
+          },
+          "sha256": "9b9a1d754440a02fede43a8eca5e4a1de060336820f979fe37cb6490c92b8fbe",
+          "samples": [
+            {
+              "frame": 0,
+              "degree": 0,
+              "sha256": "d62ae9c2d53aff5f2a8fe91c32793f3dcffc97458c735544a60525c0227707ed"
+            },
+            {
+              "frame": 15,
+              "degree": 30,
+              "sha256": "beeff52bf925dcd5825f9134ee16ca3fe478b30b8cbc06309f141c32896d4a13"
+            },
+            {
+              "frame": 30,
+              "degree": 60,
+              "sha256": "b66b1ae1f4f4adde0d2cd6eb0a3cec3fd564ad2fe3ed72b1f57e1b60b4e79c17"
+            },
+            {
+              "frame": 45,
+              "degree": 90,
+              "sha256": "7d8362a1243fa95984b93a48a27432a19875f7a1967431901ff64b9c4da4f513"
+            },
+            {
+              "frame": 60,
+              "degree": 120,
+              "sha256": "5a2f9712888b403e64077b12582ca25702cf2c8664c0cff53db71c2378b19629"
+            },
+            {
+              "frame": 75,
+              "degree": 150,
+              "sha256": "1ecd849f7abc26392c2d92909f7b4ce5f6bd841a891d112ef89a4ff944b2063a"
+            },
+            {
+              "frame": 90,
+              "degree": 180,
+              "sha256": "7f67cd3b188ee0f3781c9c34d352011eb4648fc2c4a13b293c77417393176685"
+            },
+            {
+              "frame": 105,
+              "degree": 210,
+              "sha256": "bcd527b9624cc182d9c43334a6875c5f9c9c2df6edcb4b85daa1f6201399a355"
+            },
+            {
+              "frame": 120,
+              "degree": 240,
+              "sha256": "a1394aac8bf195d094382fe2dfbf7d2b53f140d0e95bb17f9d394032d0c6deed"
+            },
+            {
+              "frame": 135,
+              "degree": 270,
+              "sha256": "7d8937e3b608f95ef84ccabc81b99c3e647404100a299a6c826aa2d1558f6282"
+            },
+            {
+              "frame": 150,
+              "degree": 300,
+              "sha256": "db26589c55f3c18ae40782e1ff22f4f138e18879162c47b6e9b586693f93b7a7"
+            },
+            {
+              "frame": 165,
+              "degree": 330,
+              "sha256": "517434213b006f866d06e26ee49ab1f25f4a6aa2adc4135a12c430950a0504bc"
+            }
+          ],
+          "engine": "Maya Hardware 2.0",
+          "version": "2026",
+          "source": "DccBuddy_rig.mb",
+          "sourceSha256": "b329c0e6ca422738b6733d93654464f3ae832477602d772a5e2c40f2c858ce6e",
+          "cast": [
+            "XiaoL",
+            "XiaoX",
+            "XiaoC"
+          ],
+          "take": "figures",
+          "fps": 30,
+          "camera": "orthographic",
+          "units": "cm",
+          "pose": "frame 1",
+          "normalizedParts": false,
+          "lighting": "scene lights",
+          "background": "Studio gradient, sRGB",
+          "stage": "after",
+          "video": "figures-after.mp4",
+          "proof": "figures-after.jpg",
+          "proofSha256": "9540ccbfdbf61794aa55ca802abdf1afd58fd54cf8e4d019be6f3f0e3539311e",
+          "elevation": 3,
+          "widthCm": 495
+        }
+      ]
+    },
+    {
+      "take": "props",
+      "captures": [
+        {
+          "probe": {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 1080,
+            "duration": "6.000000",
+            "nb_read_frames": "180"
+          },
+          "sha256": "97a905d3ebceaec58dc5b75acbaa1a51051fec88a102be0f2eb10424bc81051f",
+          "samples": [
+            {
+              "frame": 0,
+              "degree": 0,
+              "sha256": "67dad63816606d449be24d42840344c22ae92ad828868a4fadfebfad67d23267"
+            },
+            {
+              "frame": 15,
+              "degree": 30,
+              "sha256": "feb47ebe121311b1eab3456b55b31234a79c70d2ce753d49ea2362b08b565e36"
+            },
+            {
+              "frame": 30,
+              "degree": 60,
+              "sha256": "76e620bdcc324e6de4a3497379a96581f261a2a9947a854792697eadc7e488ea"
+            },
+            {
+              "frame": 45,
+              "degree": 90,
+              "sha256": "afee10d11388799d54ddcee30b84dbd36e9375f4dfcf0fd22a60020e1e8e4b7b"
+            },
+            {
+              "frame": 60,
+              "degree": 120,
+              "sha256": "fcc4c2b15aa6aef3df05b24cf538e48b60029f07fea87f0f64a8f4466b5af256"
+            },
+            {
+              "frame": 75,
+              "degree": 150,
+              "sha256": "87c07738656477c358758d2a31856c022d9bc14fb8ae41021e5a96abfed7a15c"
+            },
+            {
+              "frame": 90,
+              "degree": 180,
+              "sha256": "68672104cc43854b762d647760b06a9bdfc365b63f0425738e6c02385f85e4a4"
+            },
+            {
+              "frame": 105,
+              "degree": 210,
+              "sha256": "434a84b35f3d54044326c219b14f448b069a7a1edc2a35bd6167ea2651d2afb9"
+            },
+            {
+              "frame": 120,
+              "degree": 240,
+              "sha256": "b5416d1b5a44d41bdca683de0ef26171060dc26bbbdead504ac733896e7d2eff"
+            },
+            {
+              "frame": 135,
+              "degree": 270,
+              "sha256": "964bc9f184bed70de53020f2207b51bad65b359e12a7dbe1fb8c479c48975422"
+            },
+            {
+              "frame": 150,
+              "degree": 300,
+              "sha256": "ba0a81cb4e113728681573eeee69575fc0ae049f1b428f85e5635f9b29649798"
+            },
+            {
+              "frame": 165,
+              "degree": 330,
+              "sha256": "0ffd11c3c80cff15e58e6c6e1640ec23a757bf1e54ea7b7ccc9da3c021f61759"
+            }
+          ],
+          "engine": "Maya Hardware 2.0",
+          "version": "2026",
+          "source": "DccBuddy_rig.mb",
+          "sourceSha256": "b329c0e6ca422738b6733d93654464f3ae832477602d772a5e2c40f2c858ce6e",
+          "cast": [
+            "XiaoL",
+            "XiaoX",
+            "XiaoC"
+          ],
+          "take": "props",
+          "fps": 30,
+          "camera": "orthographic",
+          "units": "cm",
+          "pose": "frame 1",
+          "normalizedParts": true,
+          "lighting": "scene lights",
+          "background": "Studio gradient, sRGB",
+          "stage": "after",
+          "video": "props-after.mp4",
+          "proof": "props-after.jpg",
+          "proofSha256": "66f9a6ad39aa4e96af4848fd2fc08d9ce1140b4326e3aa21935ceeb091ffa802",
+          "elevation": 7,
+          "widthCm": 510
+        }
+      ]
+    },
+    {
+      "take": "ensemble",
+      "captures": [
+        {
+          "probe": {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 1080,
+            "duration": "6.000000",
+            "nb_read_frames": "180"
+          },
+          "sha256": "b98b406b1ffd6aa8162582f88dc41d11977f22b1eebffed12690ebce73f0efee",
+          "samples": [
+            {
+              "frame": 0,
+              "degree": 0,
+              "sha256": "bf93d38c4cd8c56ac0bbfa2549810163f1198760267255f827a9945dbb61eb59"
+            },
+            {
+              "frame": 15,
+              "degree": 30,
+              "sha256": "20f292840554db850cda621d7e2e30012a8fec4753797abc7815c200e564afaf"
+            },
+            {
+              "frame": 30,
+              "degree": 60,
+              "sha256": "165dfef62e1044ef372a09e8c77d249d790e295bdc2813eafd9e8548fd4c55b5"
+            },
+            {
+              "frame": 45,
+              "degree": 90,
+              "sha256": "9af6b445f09ac571490ca6441078a65fc9f33e8a7b1a0428a19c7ff1862584f8"
+            },
+            {
+              "frame": 60,
+              "degree": 120,
+              "sha256": "df338585f42aa48b3bb576bc2134f02bee1b8ad0d45510a1cf9af519aa6e1e19"
+            },
+            {
+              "frame": 75,
+              "degree": 150,
+              "sha256": "f15441a60915793e2ae836bcb249d86d9c2b576692b6c70c1babacf70ce8a530"
+            },
+            {
+              "frame": 90,
+              "degree": 180,
+              "sha256": "f0d6e070355a1dfd1d0d587feaa2ef56d986f2f5ae737a4a0c237fc5bc0476b4"
+            },
+            {
+              "frame": 105,
+              "degree": 210,
+              "sha256": "68924affcece1ac1a2bf38454e27ea8c468639c9274f46bbec78b8f5b260f0f1"
+            },
+            {
+              "frame": 120,
+              "degree": 240,
+              "sha256": "526e78008478cc4555d3b307ce7604763752a69ea41ef48fe15778b4793a4ede"
+            },
+            {
+              "frame": 135,
+              "degree": 270,
+              "sha256": "44cf860aac661c75a679366322d853e57c8cac938fa54fb0d58f6003caa79b93"
+            },
+            {
+              "frame": 150,
+              "degree": 300,
+              "sha256": "3d12dbe44eccf91b33aa10b18e7a31c577087dd2b68514db3324a1c1f817b4cd"
+            },
+            {
+              "frame": 165,
+              "degree": 330,
+              "sha256": "dbf3b77db2e34849f0f4bfab135c69a096fc8fe4b313760a2d9b1f8fc019116a"
+            }
+          ],
+          "engine": "Maya Hardware 2.0",
+          "version": "2026",
+          "source": "DccBuddy_rig.mb",
+          "sourceSha256": "b329c0e6ca422738b6733d93654464f3ae832477602d772a5e2c40f2c858ce6e",
+          "cast": [
+            "XiaoL",
+            "XiaoX",
+            "XiaoC"
+          ],
+          "take": "ensemble",
+          "fps": 30,
+          "camera": "orthographic",
+          "units": "cm",
+          "pose": "frame 1",
+          "normalizedParts": false,
+          "lighting": "scene lights",
+          "background": "Studio gradient, sRGB",
+          "stage": "after",
+          "video": "ensemble-after.mp4",
+          "proof": "ensemble-after.jpg",
+          "proofSha256": "3ca3d72f243309b0e8879ca13f66c6a40a5d22ef2f194d47566935d96f1b2b60",
+          "elevation": 12,
+          "widthCm": 510
+        }
+      ]
+    },
+    {
+      "take": "cycles",
+      "captures": [
+        {
+          "source": "DccBuddy_performance.mb",
+          "sourceSha256": "39f738f1259210f6fb8314ed720481613feb78446a738190e0ba81bea4238211",
+          "engine": "Blender Cycles",
+          "take": "studio",
+          "pose": "frame 1",
+          "fps": 30,
+          "camera": "orthographic",
+          "units": "m",
+          "probe": {
+            "codec_name": "h264",
+            "width": 1280,
+            "height": 720,
+            "duration": "4.000000",
+            "nb_read_frames": "120"
+          },
+          "sha256": "bbacd90ec4ef701c29cf952a75814440b0eeec7ab6162ed458edfe0473ac8c0a",
+          "samples": [
+            {
+              "frame": 0,
+              "degree": 0,
+              "sha256": "55fcd58054baf2e98a15ec4af072bbec0b2b80af5b9d02db3d892344e48f7f1b"
+            },
+            {
+              "frame": 10,
+              "degree": 30,
+              "sha256": "c9c1038f16c01790aec7b7f413c2636ff11addd8829c59f472b92c0754a060cb"
+            },
+            {
+              "frame": 20,
+              "degree": 60,
+              "sha256": "b2806e306a835823008e9ff7e7ddd5f2fe539050b2abefbe2481f6a16ed28a5d"
+            },
+            {
+              "frame": 30,
+              "degree": 90,
+              "sha256": "2f8e03fee0af01f33999f728bb2e22fa12b306f14fd4e4ad447c32396ddf50a7"
+            },
+            {
+              "frame": 40,
+              "degree": 120,
+              "sha256": "9caaab112bdb31cc127dfba18f13928b1bf37bc28a52640f283e7bc159f2c710"
+            },
+            {
+              "frame": 50,
+              "degree": 150,
+              "sha256": "807bc4ddccfdc5e112b96e06ed9a45b02771e9406915549656eac63adfddc7bb"
+            },
+            {
+              "frame": 60,
+              "degree": 180,
+              "sha256": "f47adef6afea9cc5e727ce4c6c82e16e2e12faa7b75fb43ab4408eb7f5303874"
+            },
+            {
+              "frame": 70,
+              "degree": 210,
+              "sha256": "6e6d0483a5caf4b9084aaf85d1ed1f4ce37de620ee21e23b3f73e04ddb25b98e"
+            },
+            {
+              "frame": 80,
+              "degree": 240,
+              "sha256": "359cc8d41f55941bf5975048557db043543d08a05e8f834a61049400bce17432"
+            },
+            {
+              "frame": 90,
+              "degree": 270,
+              "sha256": "abaff2888f19efa3054607bb1a5c0f9c7f66f16f18900007fcc471e079e52e34"
+            },
+            {
+              "frame": 100,
+              "degree": 300,
+              "sha256": "74559859ee1e0de21087a66b19eab302cd800adf6f95e9ad570b41cf9cc19927"
+            },
+            {
+              "frame": 110,
+              "degree": 330,
+              "sha256": "90f7e9a7e22c54989eca95713802fe37180f21f422b4bc6e0f90a3d5c909d85b"
+            }
+          ],
+          "stage": "before",
+          "video": "cycles-before.mp4",
+          "proof": "cycles-before.jpg",
+          "proofSha256": "83255c1e7085b6315169b4ca5c1adb55cb588d3f9a2ef677eb6bf24f13906742",
+          "lighting": "Studio cyclorama, four softboxes, AgX",
+          "elevation": 9,
+          "widthMetres": 5.2
+        },
+        {
+          "source": "DccBuddy_performance.mb",
+          "sourceSha256": "39f738f1259210f6fb8314ed720481613feb78446a738190e0ba81bea4238211",
+          "engine": "Blender Cycles",
+          "take": "studio",
+          "pose": "frame 1",
+          "fps": 30,
+          "camera": "orthographic",
+          "units": "m",
+          "probe": {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 1080,
+            "duration": "4.000000",
+            "nb_read_frames": "120"
+          },
+          "sha256": "60c713e2f6e3d51be228605efff8159c565f1e06ed175d5a9d53972e0c22b42b",
+          "samples": [
+            {
+              "frame": 0,
+              "degree": 0,
+              "sha256": "4d69339c899c761a91e40587c450b67a6c9c2dfc2be1054f1264909f5cd4a3c0"
+            },
+            {
+              "frame": 10,
+              "degree": 30,
+              "sha256": "f53e95c23acb7d8f686378d5ef74584e906b1ffe1a908211545220d03ddcb467"
+            },
+            {
+              "frame": 20,
+              "degree": 60,
+              "sha256": "8b26c34ebf306674510e23253b087f8789624fb804c54b8e2fef08a9a0f4f78b"
+            },
+            {
+              "frame": 30,
+              "degree": 90,
+              "sha256": "31e9d5a4349ba1dee975e130ac266370903bcb29b9337fb73b490c3a910f8328"
+            },
+            {
+              "frame": 40,
+              "degree": 120,
+              "sha256": "d568f245d123102ff5878773159f151e51598c75dcdc987ab6eed1fea463cbd9"
+            },
+            {
+              "frame": 50,
+              "degree": 150,
+              "sha256": "693916efdc56da770ca712a1b95e5b047c9701c93555fe7b79acb083f89689e2"
+            },
+            {
+              "frame": 60,
+              "degree": 180,
+              "sha256": "99615b7bb21e0d9300e11b4f8e6ed13ea348ce52241e09d2c94b1ffa82a846fa"
+            },
+            {
+              "frame": 70,
+              "degree": 210,
+              "sha256": "101c6b18783ab9e5c667b4f65a3da36008f1c715773c1e6dbe52f5193cee1509"
+            },
+            {
+              "frame": 80,
+              "degree": 240,
+              "sha256": "5804168904f672cd93112a5ef911f9c8dd0ff94f79d6968b5487715bd58015e3"
+            },
+            {
+              "frame": 90,
+              "degree": 270,
+              "sha256": "accadb32106033f77baa38ae30792ecc3b4f1604cd5575e0b8aa1f80d0ebf553"
+            },
+            {
+              "frame": 100,
+              "degree": 300,
+              "sha256": "58a3794bcd83da42d658dcf6661ead318238e8389f704afe7c881074b9cf2068"
+            },
+            {
+              "frame": 110,
+              "degree": 330,
+              "sha256": "7497c09d143e7f8c855ea8c580c73174ff69e52ce12e89e79aab95d10a73d75b"
+            }
+          ],
+          "stage": "interim",
+          "video": "cycles-interim.mp4",
+          "proof": "cycles-interim.jpg",
+          "proofSha256": "de94c6211a118e36474baed99e76ba3d091e6b39089236f0a12d6806edffa683",
+          "lighting": "Studio cyclorama, four softboxes, AgX",
+          "elevation": 7,
+          "widthMetres": 5.4
+        },
+        {
+          "source": "DccBuddy_performance.mb",
+          "sourceSha256": "39f738f1259210f6fb8314ed720481613feb78446a738190e0ba81bea4238211",
+          "engine": "Blender Cycles",
+          "take": "studio",
+          "pose": "frame 1",
+          "fps": 30,
+          "camera": "orthographic",
+          "units": "m",
+          "probe": {
+            "codec_name": "h264",
+            "width": 1920,
+            "height": 1080,
+            "duration": "4.000000",
+            "nb_read_frames": "120"
+          },
+          "sha256": "5edb98f07e703c602912ad49519ba25a695eda373fa69c59179459bd1738542b",
+          "samples": [
+            {
+              "frame": 0,
+              "degree": 0,
+              "sha256": "a0a03b7bb7fb333a9421af867efc1d96af56f1788edcca70f5ab8ea3e4166c95"
+            },
+            {
+              "frame": 10,
+              "degree": 30,
+              "sha256": "5a9eb804a90bc54a624c143cf64f7f75f5a250ddecc28526d4f4d224b030208d"
+            },
+            {
+              "frame": 20,
+              "degree": 60,
+              "sha256": "3e545aafffdec0edffd80619fdb1081369fc6014cbf3add4dd5ff8267069c4ed"
+            },
+            {
+              "frame": 30,
+              "degree": 90,
+              "sha256": "8896e95b09cc54250861ddccc3e6a0a1479f9bd168232f6935b12e8759d3e44b"
+            },
+            {
+              "frame": 40,
+              "degree": 120,
+              "sha256": "d1463fa0d606b9e15e5d25226c9e99bfc4643191b347f6879ba0f3fb33d087ab"
+            },
+            {
+              "frame": 50,
+              "degree": 150,
+              "sha256": "8f417026f3a0b9a0acd6c35235afa9e3898de71527fce82c1e5c86b2ceb183c2"
+            },
+            {
+              "frame": 60,
+              "degree": 180,
+              "sha256": "d134706ab9313801b06d93c13b42d1ac73f64422dc19019d132ff37047af4c8a"
+            },
+            {
+              "frame": 70,
+              "degree": 210,
+              "sha256": "00c5b5132a2a18b458719dabffe4657dd45a5e5a64d059cd4047e3922571ad0e"
+            },
+            {
+              "frame": 80,
+              "degree": 240,
+              "sha256": "b9a62f6cbb243b1435a5df31cdeaa52111ad034a208b5be07775b743b867a560"
+            },
+            {
+              "frame": 90,
+              "degree": 270,
+              "sha256": "703909b9329214a7460306bb7d44b920c9e01c0cf85aa273a4afe539fe3c4996"
+            },
+            {
+              "frame": 100,
+              "degree": 300,
+              "sha256": "b86063d0e37effd23b0f8bb2f86dacb5ee4dbeaee40c73a4469f67c75f12e386"
+            },
+            {
+              "frame": 110,
+              "degree": 330,
+              "sha256": "ae161170d2f8723f1ab6c562ee990bf9c4d40e216406b36a43ad33409ef7a0eb"
+            }
+          ],
+          "stage": "after",
+          "video": "cycles-after.mp4",
+          "proof": "cycles-after.jpg",
+          "proofSha256": "82f01f503ba57fd255c12dd7d612bed11c3a0c2a98866f06bd57709057c7e444",
+          "lighting": "Studio cyclorama, four softboxes, AgX",
+          "elevation": 10.4,
+          "widthMetres": 5.4
+        }
+      ]
+    }
+  ]
+}

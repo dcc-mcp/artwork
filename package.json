@@ -7,7 +7,7 @@
     "test": "node --test tools/studio.test.mjs tools/motion.test.mjs tools/hosts/hosts.test.mjs tools/adapters/adapters.test.mjs",
     "motion:check": "node tools/atlas.mjs . verify",
     "proofs": "node tools/proofs.mjs",
-    "stickers": "node tools/pm.mjs && node tools/stickers.mjs",
+    "stickers": "node tools/pm.mjs && node tools/loops/pm-render.mjs && node tools/loops/crew-render.mjs && node tools/loops/code-render.mjs",
     "factory": "node tools/factory.mjs && uv run --python 3.12 tools/figures.py",
     "delivery": "uv run --python 3.12 tools/delivery.py",
     "check": "npm test && uv run tools/font/run.py --test-only"
