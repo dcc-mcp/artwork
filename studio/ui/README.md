@@ -1,6 +1,6 @@
 # 交互与产品界面
 
-[深色审片](../proofs/desktop-dark.png) · [浅色管理](../proofs/desktop-light.png) · [小面板](../proofs/panels.png) · [主题变量](tokens.css) · [设计数据](../system.json)
+[双端对话与图库](../proofs/conversation.png) · [深色审片](../proofs/desktop-dark.png) · [浅色管理](../proofs/desktop-light.png) · [小面板](../proofs/panels.png) · [主题变量](tokens.css) · [设计数据](../system.json)
 
 ## 对话
 

@@ -173,3 +173,39 @@ function ensemble(){
   proof('crew',1440,980,out);
 }
 ensemble();
+
+function conversation(){
+  let art=rect(0,0,1440,990,0,'#E3EBF2')+tiny(44,47,'DCC-MCP    /    SHARED CONVERSATION     05',color.ink)
+    +text(44,105,'同一段对话，两个工作空间',36,color.ink,true)+text(1064,98,'组件设计稿    /    示例内容',17,color.ink);
+  for(const [i,x] of [44,943].entries()){
+    const compact=i===1,t=compact?theme.light:theme.dark,w=compact?453:875;
+    const a=compact?22:68,inner=w-2*a;
+    const label=(left,top,string,size=15,c=t.text,b=false)=>text(x+left,top,string,size,c,b);
+    const stroke=(d)=>path(d,'none',t.secondary,2);
+    const title=compact?'DCC Assistant':'DCC Buddy';
+    art+=rect(x,143,w,806,16,t.canvas)+group(x+23,165,symbol(compact?'buddy':'desktop',compact?'light':'dark'),.36)
+      +label(70,188,title,17,t.text,true)+label(w-145,188,'纸鹤剧场   /   01',14,t.secondary)
+      +rule(x+1,216,x+w-1,216,t.line)
+      +rect(x+w-a-305,249,305,53,14,t.inset)
+      +label(w-a-285,282,'对比一下这两版，哪一版更适合开场？',15)
+      +petAt('fold','idle',x+a-3,337,37)+label(a+46,361,'折角团',16,t.text,true)
+      +label(a+119,361,'已对比 2 张图',13,t.secondary)
+      +label(a,410,'建议用第一版开场。',20,t.text,true)
+      +label(a,445,'先让观众看清小L与小X如何修好翅膀，再让纸鹤飞起来。',15);
+    const cell=(inner-12)/2,ph=cell*9/16;
+    for(const [j,id] of ['rig','fx'].entries()){
+      const left=a+j*(cell+12);
+      const name=j?'02  星灯与粒子':'01  纸鹤与控制环';
+      art+=img('art/sources/'+id+'.png',x+left,472,cell,ph)+label(left,500+ph,name,13,t.secondary);
+      if(!compact)art+=label(left+cell-87,500+ph,'1672 × 941',13,t.secondary);
+    }
+    art+=group(x+a,527+ph,rect(0,4,12,14,2,'none',t.secondary,1.5)+rect(5,0,12,14,2,t.canvas,t.secondary,1.5))
+      +label(a+26,542+ph,'复制',13,t.secondary);
+    if(compact)art+=label(a,716,'预览时用方向键切换图片，按 Esc 返回。',14,t.secondary);
+    art+=rect(x+a,799,inner,117,15,t.panel,t.line,1.2)+label(a+20,835,'继续调整这个镜头…',16,t.secondary)
+      +group(x+a+20,865,stroke('M0 10H20M10 0V20'))+label(a+57,883,'添加参考',13,t.secondary)
+      +oval(x+w-a-35,877,21,21,t.action)+group(x+w-a-35,877,path('M0 9V-9M-8 -1L0 -9L8 -1','none',t.onAction,2.5));
+  }
+  proof('conversation',1440,990,art);
+}
+conversation();
