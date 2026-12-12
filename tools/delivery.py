@@ -92,6 +92,8 @@ KITS = {
     ),
     "05-Animation.zip": (
         "studio/production/",
+        "tools/houdini/",
+        "tools/rain/",
         "studio/font/BuddyInkDisplay.ttf",
         "studio/system.json",
         "tools/models/README.md",
@@ -109,6 +111,11 @@ ADDITIONS = {
     "04-Product.zip": ("studio/adapters/", "studio/portraits/", "studio/specialists/", "studio/wardrobe/"),
     "05-Animation.zip": ("studio/portraits/", "studio/wardrobe/"),
     "06-Cast.zip": ("studio/portraits/", "studio/specialists/", "studio/wardrobe/"),
+}
+# Keep compound file formats restricted to their reviewed, inventoried locations.
+REVIEWED_PATHS = {
+    "studio/font/charset.txt",
+    "studio/production/houdini/models/voxy_classic_model.bgeo.sc",
 }
 EXTENSIONS = {
     ".blend",
@@ -258,7 +265,7 @@ class Sources:
                     parts = PurePosixPath(name).parts
                     if (
                         any(p.startswith((".", "~")) or p == "__pycache__" for p in parts)
-                        or (PurePosixPath(name).suffix not in EXTENSIONS and name != "studio/font/charset.txt")
+                        or (PurePosixPath(name).suffix not in EXTENSIONS and name not in REVIEWED_PATHS)
                         or re.search(r"(?i)(?:^|[._/-])(?:temp|tmp|bak|draft-copy)(?:[._/-]|$)", name)
                     ):
                         raise ValueError(f"Unexpected Studio member: {name}")
@@ -755,6 +762,7 @@ def combine(sources: Sources, directory: Path, source: str, extras: tuple[str, .
         sources.get(orbit)
         .replace(b"](review/README.md)", b"](05-Animation.zip) (`studio/production/review/README.md`)")
         .replace(b"](maya/review/README.md)", b"](05-Animation.zip) (`studio/production/maya/review/README.md`)")
+        .replace(b"](houdini/review/README.md)", b"](05-Animation.zip) (`studio/production/houdini/review/README.md`)")
         .replace(b"](../merch/review/README.md)", b"](02-Factory-P1.zip) (`studio/merch/review/README.md`)")
     )
     # Original file hashes, before packaging-only Markdown edits. This allowlist
