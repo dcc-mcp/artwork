@@ -1,5 +1,10 @@
 import { rect, path, group, oval, save, png, system } from './art.mjs';
-import { pet } from './pets.mjs';
+import { petFragment } from './pets.mjs';
+import { roles } from './specialists/index.mjs';
+
+const args=process.argv.slice(2);
+if(args.length>1 || (args.length && args[0]!=='--specialists')) throw new Error('Usage: node tools/factory.mjs [--specialists]');
+const specialistsOnly=args[0]==='--specialists';
 
 const {plum,ink,blush,ivory,amber,coral}=system.color;
 const millimetres=(w,h,art)=>`<svg xmlns="http://www.w3.org/2000/svg" width="${w}mm" height="${h}mm" viewBox="0 0 ${w} ${h}" stroke-linejoin="round" stroke-linecap="round">
@@ -11,13 +16,16 @@ const edge=(d,c=cut,w=.2)=>path(d,'none',c,w);
 const product = (id,desc,key=false)=>{
   const file='merch/flat/'+desc+'-';
   const w=key?54:62,h=key?62:62,x=w/2,y=h/2;
-  const design=pet(id,'idle').split('</title>')[1].split('</svg>')[0];
-  const field=key?oval(x,34,22,22,'#B7E6E2'):rect(0,0,w,h,0,'#B7E6E2');
+  const design=petFragment(id,'idle');
+  const ground=roles.includes(id)?system.color.paper:'#B7E6E2';
+  const field=key?oval(x,34,22,22,ground):rect(0,0,w,h,0,ground);
   const art=field+group(key?9.5:8,key?16.5:8,design,key?35/128:46/128);
   const knives=oval(x,y,x-2,y-2,'none',cut,.1)+(key?oval(x,7,1.75,1.75,'none',cut,.1):'');
   save(file+'print.svg',millimetres(w,h,layer('PRINT',art)));
-  save(file+'cut.svg',millimetres(w,h,layer('CutContour',knives)));
-  if(key) save(file+'white.svg',millimetres(w,h,layer('WhiteInk',oval(x,34,21.8,21.8,'#000000'))));
+  if(!specialistsOnly) {
+    save(file+'cut.svg',millimetres(w,h,layer('CutContour',knives)));
+    if(key) save(file+'white.svg',millimetres(w,h,layer('WhiteInk',oval(x,34,21.8,21.8,'#000000'))));
+  }
   save(file+'proof.png',png(millimetres(w,h,art+knives),w*16));
 };
 const note=(x,y,t)=>`<text x="${x}" y="${y}" font-family="Arial" font-size="3.7" fill="${ink}">${t}</text>`;
@@ -64,7 +72,7 @@ function plush(id,code){
 }
 // A common two-panel, printed mini cushion for the supporting cast.
 function cushion(id,code){
-  const character=pet(id,'idle').split('</title>')[1].split('</svg>')[0];
+  const character=petFragment(id,'idle');
   const field=id==='chick'?'#D2F2F2':'#FFF6E5';
   const artwork=rect(0,0,152,152,0,field)+group(19,19,character,114/128);
   const circle=oval(0,0,75,75,'none',cut,.23)+oval(0,0,69,69,'none',stitch,.23);
@@ -79,6 +87,7 @@ function cushion(id,code){
   save('merch/plush/'+code+'-print.svg',millimetres(152,152,artwork));
 }
 for(const [p,{sku}] of Object.entries(system.profiles)){
+  if(specialistsOnly && !roles.includes(p)) continue;
   product(p,'M'+sku); product(p,'K'+sku,true);
   if(p==='classic'||p==='fold') plush(p,'P'+sku);
   else cushion(p,'P'+sku);

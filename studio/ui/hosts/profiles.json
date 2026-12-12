@@ -1,0 +1,2575 @@
+{
+  "version": "0.2.0-rc.1",
+  "catalogRevision": "1a95e9a66992461d235d5cc67cee1f1cc52fd00a",
+  "aliasIds": {
+    "roblox": "roblox-studio"
+  },
+  "hosts": [
+    {
+      "id": "maya",
+      "name": "Maya",
+      "aliases": [
+        "Autodesk Maya",
+        "dcc-mcp-maya"
+      ],
+      "surface": "channels",
+      "input": "viewport",
+      "density": "compact",
+      "font": "Segoe UI",
+      "uiSize": 13,
+      "radius": 4,
+      "dock": "right",
+      "width": 344,
+      "compactBelow": 864,
+      "submitMode": "enter",
+      "focus": "viewport",
+      "reserve": [
+        "Space",
+        "Alt+LMB",
+        "Q",
+        "W",
+        "E",
+        "R"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#2B2B2B",
+        "panel": "#373737",
+        "inset": "#1E1E1E",
+        "accent": "#5285A6"
+      },
+      "light": {
+        "canvas": "#E1E2E3",
+        "panel": "#F0F0F0",
+        "inset": "#CDD0D1",
+        "accent": "#2D668A"
+      },
+      "panel": "通道盒",
+      "example": "翼尖控制器",
+      "design": "保留视口热盒，右侧通道列对齐数值。"
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "aliases": [
+        "Blender Foundation",
+        "dcc-mcp-blender"
+      ],
+      "surface": "properties",
+      "input": "viewport",
+      "density": "compact",
+      "font": "Inter",
+      "uiSize": 13,
+      "radius": 6,
+      "dock": "right",
+      "width": 324,
+      "compactBelow": 812,
+      "submitMode": "enter",
+      "focus": "viewport",
+      "reserve": [
+        "N",
+        "T",
+        "G",
+        "R",
+        "S",
+        "Space"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#282828",
+        "panel": "#383838",
+        "inset": "#1D1D1D",
+        "accent": "#4772B3"
+      },
+      "light": {
+        "canvas": "#B3B3B3",
+        "panel": "#CCCCCC",
+        "inset": "#DDDDDD",
+        "accent": "#3064A7"
+      },
+      "panel": "属性侧栏",
+      "example": "镜像与细分",
+      "design": "沿用折叠属性分组，侧栏不接管视图导航。"
+    },
+    {
+      "id": "3dsmax",
+      "name": "3ds Max",
+      "aliases": [
+        "3ds Max",
+        "Max",
+        "3ds",
+        "Autodesk 3ds Max",
+        "3dsmax.exe",
+        "dcc-mcp-3dsmax"
+      ],
+      "surface": "rollout",
+      "input": "viewport",
+      "density": "compact",
+      "font": "Segoe UI",
+      "uiSize": 12,
+      "radius": 3,
+      "dock": "right",
+      "width": 306,
+      "compactBelow": 884,
+      "submitMode": "enter",
+      "focus": "viewport",
+      "reserve": [
+        "W",
+        "E",
+        "R",
+        "F3",
+        "F4",
+        "Alt+W"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#444444",
+        "panel": "#515151",
+        "inset": "#383838",
+        "accent": "#5F8AC1"
+      },
+      "light": {
+        "canvas": "#C8C8C8",
+        "panel": "#DEDEDE",
+        "inset": "#BEBEBE",
+        "accent": "#527EB1"
+      },
+      "panel": "修改器堆栈",
+      "example": "倒角与扭曲",
+      "design": "卷展栏分隔层级，窄面板保留修改器顺序。"
+    },
+    {
+      "id": "houdini",
+      "name": "Houdini",
+      "aliases": [
+        "SideFX Houdini",
+        "HoudiniFX",
+        "Houdini FX",
+        "dcc-mcp-houdini"
+      ],
+      "surface": "parameters",
+      "input": "node",
+      "density": "compact",
+      "font": "Open Sans",
+      "uiSize": 13,
+      "radius": 3,
+      "dock": "right",
+      "width": 396,
+      "compactBelow": 924,
+      "submitMode": "ctrlEnter",
+      "focus": "network",
+      "reserve": [
+        "Tab",
+        "Space",
+        "H",
+        "P"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#2B2B2B",
+        "panel": "#393939",
+        "inset": "#202020",
+        "accent": "#F29A37"
+      },
+      "light": {
+        "canvas": "#D5D3D0",
+        "panel": "#E8E6E3",
+        "inset": "#C9C7C4",
+        "accent": "#AE5510"
+      },
+      "panel": "节点参数",
+      "example": "粒子发射器",
+      "design": "网络路径与参数并列，长表达式用多行输入。"
+    },
+    {
+      "id": "nuke",
+      "name": "Nuke",
+      "aliases": [
+        "Foundry Nuke",
+        "NukeX",
+        "Nuke Studio",
+        "dcc-mcp-nuke"
+      ],
+      "surface": "graph",
+      "input": "node",
+      "density": "compact",
+      "font": "Arial",
+      "uiSize": 12,
+      "radius": 2,
+      "dock": "right",
+      "width": 362,
+      "compactBelow": 902,
+      "submitMode": "ctrlEnter",
+      "focus": "nodeGraph",
+      "reserve": [
+        "Tab",
+        "Space",
+        "F",
+        "D"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#262626",
+        "panel": "#353535",
+        "inset": "#181818",
+        "accent": "#E8AF49"
+      },
+      "light": {
+        "canvas": "#D8D6D1",
+        "panel": "#EAE9E5",
+        "inset": "#C8C5BD",
+        "accent": "#905A0E"
+      },
+      "panel": "节点属性",
+      "example": "遮罩合并",
+      "design": "压低界面对比干扰，节点图和查看器保留原键位。"
+    },
+    {
+      "id": "c4d",
+      "name": "Cinema 4D",
+      "aliases": [
+        "Cinema4D",
+        "Cinema",
+        "Maxon Cinema 4D",
+        "dcc-mcp-cinema4d"
+      ],
+      "surface": "attributes",
+      "input": "viewport",
+      "density": "compact",
+      "font": "Segoe UI",
+      "uiSize": 13,
+      "radius": 4,
+      "dock": "right",
+      "width": 378,
+      "compactBelow": 872,
+      "submitMode": "enter",
+      "focus": "objectManager",
+      "reserve": [
+        "1",
+        "2",
+        "3",
+        "Shift+C"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#28292C",
+        "panel": "#36383D",
+        "inset": "#1C1D20",
+        "accent": "#719BE7"
+      },
+      "light": {
+        "canvas": "#D8DCE3",
+        "panel": "#EFF1F4",
+        "inset": "#C8CCDA",
+        "accent": "#345DA1"
+      },
+      "panel": "属性管理器",
+      "example": "克隆偏移",
+      "design": "分栏标签贴近对象列表，拖动和搜索交还管理器。"
+    },
+    {
+      "id": "unreal",
+      "name": "Unreal Engine",
+      "aliases": [
+        "Unreal Editor",
+        "UnrealEditor",
+        "UE",
+        "UE4",
+        "UE5",
+        "dcc-mcp-unreal"
+      ],
+      "surface": "details",
+      "input": "viewport",
+      "density": "compact",
+      "font": "Roboto",
+      "uiSize": 13,
+      "radius": 3,
+      "dock": "right",
+      "width": 416,
+      "compactBelow": 936,
+      "submitMode": "enter",
+      "focus": "levelViewport",
+      "reserve": [
+        "Ctrl+Space",
+        "W",
+        "E",
+        "R",
+        "F"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#151515",
+        "panel": "#242424",
+        "inset": "#101010",
+        "accent": "#3689DA"
+      },
+      "light": {
+        "canvas": "#DFE2E6",
+        "panel": "#F6F7F9",
+        "inset": "#D0D4DA",
+        "accent": "#1367BD"
+      },
+      "panel": "细节面板",
+      "example": "摄影机关键帧",
+      "design": "把详情与筛选放在同一侧，内容抽屉快捷键留给编辑器。"
+    },
+    {
+      "id": "unity",
+      "name": "Unity Editor",
+      "aliases": [
+        "Unity",
+        "dcc-mcp-unity"
+      ],
+      "surface": "inspector",
+      "input": "viewport",
+      "density": "compact",
+      "font": "Inter",
+      "uiSize": 13,
+      "radius": 3,
+      "dock": "right",
+      "width": 354,
+      "compactBelow": 846,
+      "submitMode": "enter",
+      "focus": "sceneView",
+      "reserve": [
+        "Q",
+        "W",
+        "E",
+        "R",
+        "F",
+        "Ctrl+P"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#383838",
+        "panel": "#414141",
+        "inset": "#2A2A2A",
+        "accent": "#4579B5"
+      },
+      "light": {
+        "canvas": "#C8C8C8",
+        "panel": "#DDDDDD",
+        "inset": "#B9B9B9",
+        "accent": "#34689F"
+      },
+      "panel": "检视器",
+      "example": "预制体实例",
+      "design": "沿用检视器标题行，场景和播放控制不随对话抢焦点。"
+    },
+    {
+      "id": "godot",
+      "name": "Godot Engine",
+      "aliases": [
+        "Godot",
+        "dcc-mcp-godot"
+      ],
+      "surface": "inspector",
+      "input": "viewport",
+      "density": "regular",
+      "font": "Noto Sans",
+      "uiSize": 14,
+      "radius": 5,
+      "dock": "right",
+      "width": 384,
+      "compactBelow": 828,
+      "submitMode": "enter",
+      "focus": "sceneTree",
+      "reserve": [
+        "F5",
+        "F6",
+        "F8",
+        "Q",
+        "W",
+        "E"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#222934",
+        "panel": "#303B4A",
+        "inset": "#19202B",
+        "accent": "#75B9F2"
+      },
+      "light": {
+        "canvas": "#DFE6F0",
+        "panel": "#F0F5FA",
+        "inset": "#CBD7E6",
+        "accent": "#326EAA"
+      },
+      "panel": "场景树",
+      "example": "节点层级",
+      "design": "树形缩进呼应父子节点，运行与停止留给编辑器。"
+    },
+    {
+      "id": "zbrush",
+      "name": "ZBrush",
+      "aliases": [
+        "ZBrush-CUA",
+        "Maxon ZBrush",
+        "Pixologic ZBrush",
+        "dcc-mcp-zbrush"
+      ],
+      "surface": "shelf",
+      "input": "pen",
+      "density": "regular",
+      "font": "Arial",
+      "uiSize": 13,
+      "radius": 6,
+      "dock": "left",
+      "width": 336,
+      "compactBelow": 948,
+      "submitMode": "enter",
+      "focus": "canvas",
+      "reserve": [
+        "Space",
+        "Tab",
+        "B",
+        "S",
+        "Ctrl+Z"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#222221",
+        "panel": "#363432",
+        "inset": "#151515",
+        "accent": "#E78938"
+      },
+      "light": {
+        "canvas": "#D8D2CC",
+        "panel": "#EFEAE4",
+        "inset": "#C6BFB7",
+        "accent": "#99470C"
+      },
+      "panel": "雕刻工具架",
+      "example": "黏土笔刷",
+      "design": "大触点贴近侧架，笔尖移出后不擅自切换焦点。"
+    },
+    {
+      "id": "photoshop",
+      "name": "Photoshop",
+      "aliases": [
+        "PS",
+        "Adobe Photoshop",
+        "dcc-mcp-photoshop"
+      ],
+      "surface": "layers",
+      "input": "pen",
+      "density": "compact",
+      "font": "Segoe UI",
+      "uiSize": 13,
+      "radius": 4,
+      "dock": "right",
+      "width": 320,
+      "compactBelow": 856,
+      "submitMode": "enter",
+      "focus": "canvas",
+      "reserve": [
+        "Space",
+        "Tab",
+        "B",
+        "V",
+        "Ctrl+T"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#323232",
+        "panel": "#424242",
+        "inset": "#252525",
+        "accent": "#4B9BFA"
+      },
+      "light": {
+        "canvas": "#D6D6D6",
+        "panel": "#F0F0F0",
+        "inset": "#C6C6C6",
+        "accent": "#1667B4"
+      },
+      "panel": "图层面板",
+      "example": "图层蒙版",
+      "design": "灰阶贴近画布，保留图层窄栏和画笔快捷键。"
+    },
+    {
+      "id": "aftereffects",
+      "name": "After Effects",
+      "aliases": [
+        "AE",
+        "Adobe After Effects",
+        "After-Effects",
+        "AfterFX",
+        "dcc-mcp-aftereffects"
+      ],
+      "surface": "timeline",
+      "input": "transport",
+      "density": "compact",
+      "font": "Segoe UI",
+      "uiSize": 12,
+      "radius": 3,
+      "dock": "bottom",
+      "width": 570,
+      "compactBelow": 1000,
+      "submitMode": "ctrlEnter",
+      "focus": "timeline",
+      "reserve": [
+        "Space",
+        "0",
+        "U",
+        "J",
+        "K"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#232323",
+        "panel": "#303030",
+        "inset": "#181818",
+        "accent": "#66B5F8"
+      },
+      "light": {
+        "canvas": "#D7D6DF",
+        "panel": "#EEEEF4",
+        "inset": "#C3C2CC",
+        "accent": "#3454AE"
+      },
+      "panel": "合成时间线",
+      "example": "缓动曲线",
+      "design": "时间码使用等宽数字，预览控制始终交由合成面板。"
+    },
+    {
+      "id": "davinci",
+      "name": "DaVinci Resolve",
+      "aliases": [
+        "Resolve",
+        "DaVinci Resolve Studio",
+        "Blackmagic Design DaVinci Resolve"
+      ],
+      "surface": "grading",
+      "input": "transport",
+      "density": "compact",
+      "font": "Open Sans",
+      "uiSize": 13,
+      "radius": 4,
+      "dock": "bottom",
+      "width": 624,
+      "compactBelow": 1024,
+      "submitMode": "ctrlEnter",
+      "focus": "timeline",
+      "reserve": [
+        "J",
+        "K",
+        "L",
+        "Space",
+        "I",
+        "O"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#18191A",
+        "panel": "#242526",
+        "inset": "#101113",
+        "accent": "#EE9A50"
+      },
+      "light": {
+        "canvas": "#DADADA",
+        "panel": "#EAEAEA",
+        "inset": "#C8C8C8",
+        "accent": "#985B1B"
+      },
+      "panel": "剪辑检查器",
+      "example": "剪辑点对照",
+      "design": "保持中性灰与低饱和分隔线，避免色彩干扰审片。"
+    },
+    {
+      "id": "krita",
+      "name": "Krita",
+      "aliases": [
+        "dcc-mcp-krita"
+      ],
+      "surface": "docker",
+      "input": "pen",
+      "density": "regular",
+      "font": "Noto Sans",
+      "uiSize": 14,
+      "radius": 5,
+      "dock": "right",
+      "width": 356,
+      "compactBelow": 890,
+      "submitMode": "enter",
+      "focus": "canvas",
+      "reserve": [
+        "Tab",
+        "Space",
+        "B",
+        "E",
+        "RightClick"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#31363B",
+        "panel": "#40464D",
+        "inset": "#252A30",
+        "accent": "#58A4DF"
+      },
+      "light": {
+        "canvas": "#E1E6EB",
+        "panel": "#F2F5F8",
+        "inset": "#D0D7DE",
+        "accent": "#286CA2"
+      },
+      "panel": "画笔工具坞",
+      "example": "压感笔触",
+      "design": "保留画布专注模式和弹出调色板，操作不依赖悬停。"
+    },
+    {
+      "id": "mobu",
+      "name": "MotionBuilder",
+      "aliases": [
+        "Autodesk MotionBuilder",
+        "Motion Builder",
+        "dcc-mcp-mobu"
+      ],
+      "surface": "transport",
+      "input": "transport",
+      "density": "compact",
+      "font": "Segoe UI",
+      "uiSize": 12,
+      "radius": 2,
+      "dock": "bottom",
+      "width": 542,
+      "compactBelow": 928,
+      "submitMode": "ctrlEnter",
+      "focus": "transport",
+      "reserve": [
+        "Space",
+        "J",
+        "K",
+        "L"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#353737",
+        "panel": "#474B4C",
+        "inset": "#242728",
+        "accent": "#76B4CB"
+      },
+      "light": {
+        "canvas": "#D8DBDB",
+        "panel": "#E8ECEC",
+        "inset": "#C0CACA",
+        "accent": "#306F83"
+      },
+      "panel": "传输控制",
+      "example": "动作重定向",
+      "design": "让出播放条，按时间分组呈现动作检查。"
+    },
+    {
+      "id": "shogun",
+      "name": "Shogun Post",
+      "aliases": [
+        "Vicon Shogun",
+        "ShogunPost",
+        "dcc-mcp-shogun"
+      ],
+      "surface": "transport",
+      "input": "transport",
+      "density": "compact",
+      "font": "Segoe UI",
+      "uiSize": 13,
+      "radius": 3,
+      "dock": "bottom",
+      "width": 596,
+      "compactBelow": 962,
+      "submitMode": "ctrlEnter",
+      "focus": "timeline",
+      "reserve": [
+        "Space",
+        "Left",
+        "Right"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#202C34",
+        "panel": "#2D3C46",
+        "inset": "#152129",
+        "accent": "#50BED5"
+      },
+      "light": {
+        "canvas": "#DAE7EB",
+        "panel": "#F2F7F9",
+        "inset": "#C8DCE2",
+        "accent": "#147288"
+      },
+      "panel": "标记轨迹",
+      "example": "补齐丢失标记",
+      "design": "紧邻轨迹区排列时段，逐帧按键留在时间线。"
+    },
+    {
+      "id": "openusd",
+      "name": "OpenUSD",
+      "aliases": [
+        "USD",
+        "usdview",
+        "Open USD",
+        "dcc-mcp-openusd"
+      ],
+      "surface": "tree",
+      "input": "review",
+      "density": "compact",
+      "font": "Noto Sans",
+      "uiSize": 13,
+      "radius": 3,
+      "dock": "left",
+      "width": 358,
+      "compactBelow": 860,
+      "submitMode": "ctrlEnter",
+      "focus": "stageTree",
+      "reserve": [
+        "F",
+        "Up",
+        "Down"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#2A2E34",
+        "panel": "#353B43",
+        "inset": "#1D2227",
+        "accent": "#78A3D9"
+      },
+      "light": {
+        "canvas": "#DDE2E9",
+        "panel": "#F2F5F8",
+        "inset": "#CBD3DE",
+        "accent": "#3B648E"
+      },
+      "panel": "场景层级",
+      "example": "图层组合",
+      "design": "分开层路径和对象路径，树形结构优先。"
+    },
+    {
+      "id": "sketchup",
+      "name": "SketchUp",
+      "aliases": [
+        "Trimble SketchUp",
+        "dcc-mcp-sketchup"
+      ],
+      "surface": "tray",
+      "input": "viewport",
+      "density": "regular",
+      "font": "Segoe UI",
+      "uiSize": 14,
+      "radius": 4,
+      "dock": "right",
+      "width": 340,
+      "compactBelow": 840,
+      "submitMode": "enter",
+      "focus": "viewport",
+      "reserve": [
+        "Space",
+        "P",
+        "L",
+        "M"
+      ],
+      "defaultTheme": "light",
+      "dark": {
+        "canvas": "#30363E",
+        "panel": "#404954",
+        "inset": "#242A33",
+        "accent": "#66B1EE"
+      },
+      "light": {
+        "canvas": "#E7E9ED",
+        "panel": "#F9FAFB",
+        "inset": "#D9DEE5",
+        "accent": "#226CA8"
+      },
+      "panel": "默认托盘",
+      "example": "推拉面",
+      "design": "浅底托盘分组，绘制和推拉键留在模型窗口。"
+    },
+    {
+      "id": "autocad",
+      "name": "AutoCAD",
+      "aliases": [
+        "Autodesk AutoCAD",
+        "dcc-mcp-autocad"
+      ],
+      "surface": "command",
+      "input": "command",
+      "density": "compact",
+      "font": "Segoe UI",
+      "uiSize": 13,
+      "radius": 2,
+      "dock": "bottom",
+      "width": 612,
+      "compactBelow": 968,
+      "submitMode": "ctrlEnter",
+      "focus": "commandLine",
+      "reserve": [
+        "Ctrl+9",
+        "F3",
+        "F8",
+        "Enter",
+        "Space"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#212C39",
+        "panel": "#323F4F",
+        "inset": "#182230",
+        "accent": "#65ADF2"
+      },
+      "light": {
+        "canvas": "#DCE1E8",
+        "panel": "#F5F7FA",
+        "inset": "#CAD2DC",
+        "accent": "#235E9A"
+      },
+      "panel": "命令行",
+      "example": "尺寸标注",
+      "design": "底部横向输入，回车换行以免与绘图命令确认混淆。"
+    },
+    {
+      "id": "freecad",
+      "name": "FreeCAD",
+      "aliases": [
+        "Free CAD",
+        "dcc-mcp-freecad"
+      ],
+      "surface": "tree",
+      "input": "viewport",
+      "density": "regular",
+      "font": "Noto Sans",
+      "uiSize": 14,
+      "radius": 4,
+      "dock": "left",
+      "width": 342,
+      "compactBelow": 842,
+      "submitMode": "enter",
+      "focus": "modelTree",
+      "reserve": [
+        "Space",
+        "0",
+        "1",
+        "2"
+      ],
+      "defaultTheme": "light",
+      "dark": {
+        "canvas": "#30343B",
+        "panel": "#3F4650",
+        "inset": "#252930",
+        "accent": "#789DD2"
+      },
+      "light": {
+        "canvas": "#E7E9EA",
+        "panel": "#F8F9FA",
+        "inset": "#D5DADF",
+        "accent": "#345E96"
+      },
+      "panel": "组合视图",
+      "example": "草图拉伸",
+      "design": "模型树与任务页并存，保留选中项的可见性快捷键。"
+    },
+    {
+      "id": "openscad",
+      "name": "OpenSCAD",
+      "aliases": [
+        "Open SCAD",
+        "dcc-mcp-openscad"
+      ],
+      "surface": "editor",
+      "input": "command",
+      "density": "compact",
+      "font": "Consolas",
+      "uiSize": 13,
+      "radius": 2,
+      "dock": "left",
+      "width": 416,
+      "compactBelow": 880,
+      "submitMode": "ctrlEnter",
+      "focus": "editor",
+      "reserve": [
+        "F5",
+        "F6",
+        "Ctrl+S"
+      ],
+      "defaultTheme": "light",
+      "dark": {
+        "canvas": "#262934",
+        "panel": "#333747",
+        "inset": "#1B1E27",
+        "accent": "#E2BE61"
+      },
+      "light": {
+        "canvas": "#EEEDE4",
+        "panel": "#FFFEF6",
+        "inset": "#E2DFCF",
+        "accent": "#865D0F"
+      },
+      "panel": "代码编辑器",
+      "example": "圆孔布尔差",
+      "design": "保留多行脚本排版和预览键，自动对齐参数。"
+    },
+    {
+      "id": "gaea",
+      "name": "Gaea",
+      "aliases": [
+        "Gaeaea",
+        "QuadSpinner Gaea",
+        "dcc-mcp-gaea"
+      ],
+      "surface": "graph",
+      "input": "node",
+      "density": "compact",
+      "font": "Segoe UI",
+      "uiSize": 13,
+      "radius": 4,
+      "dock": "right",
+      "width": 390,
+      "compactBelow": 902,
+      "submitMode": "ctrlEnter",
+      "focus": "graph",
+      "reserve": [
+        "Space",
+        "Tab",
+        "F"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#21282C",
+        "panel": "#303A40",
+        "inset": "#172024",
+        "accent": "#C9A365"
+      },
+      "light": {
+        "canvas": "#E6E4DC",
+        "panel": "#F6F5EF",
+        "inset": "#D6D0C4",
+        "accent": "#83632B"
+      },
+      "panel": "地形节点",
+      "example": "高度图侵蚀",
+      "design": "沿地形图表组织结果，保留节点菜单。"
+    },
+    {
+      "id": "liquigen",
+      "name": "LiquiGen",
+      "aliases": [
+        "JangaFX LiquiGen",
+        "dcc-mcp-liquigen"
+      ],
+      "surface": "simulation",
+      "input": "node",
+      "density": "compact",
+      "font": "Inter",
+      "uiSize": 13,
+      "radius": 5,
+      "dock": "bottom",
+      "width": 558,
+      "compactBelow": 988,
+      "submitMode": "ctrlEnter",
+      "focus": "simulation",
+      "reserve": [
+        "Space",
+        "Tab",
+        "F"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#17242E",
+        "panel": "#263745",
+        "inset": "#101923",
+        "accent": "#5CD0D7"
+      },
+      "light": {
+        "canvas": "#DAE9EF",
+        "panel": "#F0FAFC",
+        "inset": "#C3DEE4",
+        "accent": "#146E77"
+      },
+      "panel": "模拟图",
+      "example": "液体飞溅",
+      "design": "把时间和参数分层，模拟控制始终留在宿主。"
+    },
+    {
+      "id": "speedtree",
+      "name": "SpeedTree",
+      "aliases": [
+        "SpeedTree Modeler",
+        "dcc-mcp-speedtree"
+      ],
+      "surface": "properties",
+      "input": "viewport",
+      "density": "compact",
+      "font": "Segoe UI",
+      "uiSize": 13,
+      "radius": 3,
+      "dock": "left",
+      "width": 360,
+      "compactBelow": 872,
+      "submitMode": "enter",
+      "focus": "generator",
+      "reserve": [
+        "Space",
+        "F",
+        "G"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#29312C",
+        "panel": "#39423C",
+        "inset": "#1C241F",
+        "accent": "#9BC679"
+      },
+      "light": {
+        "canvas": "#E3E9E0",
+        "panel": "#F5F8F2",
+        "inset": "#D2DECF",
+        "accent": "#486C2C"
+      },
+      "panel": "生长参数",
+      "example": "枝条分叉",
+      "design": "生成器层级紧邻属性，保留枝干选择。"
+    },
+    {
+      "id": "marmoset",
+      "name": "Marmoset Toolbag",
+      "aliases": [
+        "Toolbag",
+        "Marmoset",
+        "dcc-mcp-marmoset"
+      ],
+      "surface": "tray",
+      "input": "viewport",
+      "density": "compact",
+      "font": "Open Sans",
+      "uiSize": 13,
+      "radius": 4,
+      "dock": "right",
+      "width": 372,
+      "compactBelow": 876,
+      "submitMode": "enter",
+      "focus": "viewport",
+      "reserve": [
+        "Space",
+        "F",
+        "Alt+LMB"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#272A2D",
+        "panel": "#363A3E",
+        "inset": "#1B1F23",
+        "accent": "#D5A66C"
+      },
+      "light": {
+        "canvas": "#E3E4E5",
+        "panel": "#F5F5F5",
+        "inset": "#D2D4D5",
+        "accent": "#855621"
+      },
+      "panel": "烘焙设置",
+      "example": "法线贴图",
+      "design": "按烘焙组呈现输出，保留视口材质判断。"
+    },
+    {
+      "id": "mari",
+      "name": "Mari",
+      "aliases": [
+        "Foundry Mari",
+        "dcc-mcp-mari"
+      ],
+      "surface": "layers",
+      "input": "pen",
+      "density": "compact",
+      "font": "Arial",
+      "uiSize": 13,
+      "radius": 4,
+      "dock": "right",
+      "width": 366,
+      "compactBelow": 900,
+      "submitMode": "enter",
+      "focus": "canvas",
+      "reserve": [
+        "Space",
+        "B",
+        "Tab"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#28282A",
+        "panel": "#39383B",
+        "inset": "#18181A",
+        "accent": "#DDAD58"
+      },
+      "light": {
+        "canvas": "#E2DFDB",
+        "panel": "#F4F1EE",
+        "inset": "#D2CEC7",
+        "accent": "#885D17"
+      },
+      "panel": "通道与图层",
+      "example": "跨象限绘制",
+      "design": "按通道排列图层，留出画笔和投射空间。"
+    },
+    {
+      "id": "material-maker",
+      "name": "Material Maker",
+      "aliases": [
+        "MaterialMaker",
+        "dcc-mcp-material-maker"
+      ],
+      "surface": "graph",
+      "input": "node",
+      "density": "regular",
+      "font": "Noto Sans",
+      "uiSize": 14,
+      "radius": 6,
+      "dock": "right",
+      "width": 400,
+      "compactBelow": 870,
+      "submitMode": "ctrlEnter",
+      "focus": "graph",
+      "reserve": [
+        "Space",
+        "Ctrl+S"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#252836",
+        "panel": "#35394C",
+        "inset": "#181B25",
+        "accent": "#B3A3FA"
+      },
+      "light": {
+        "canvas": "#E5E4EE",
+        "panel": "#F5F4FB",
+        "inset": "#D2D1E1",
+        "accent": "#6547A4"
+      },
+      "panel": "材质图",
+      "example": "重复图案",
+      "design": "把预览与节点图分开，纹理参数多行对齐。"
+    },
+    {
+      "id": "substance3d_designer",
+      "name": "Substance 3D Designer",
+      "aliases": [
+        "Adobe Substance 3D Designer",
+        "Substance Designer",
+        "Substance-Designer",
+        "dcc-mcp-substance3d-designer"
+      ],
+      "surface": "graph",
+      "input": "node",
+      "density": "compact",
+      "font": "Segoe UI",
+      "uiSize": 13,
+      "radius": 3,
+      "dock": "right",
+      "width": 382,
+      "compactBelow": 900,
+      "submitMode": "ctrlEnter",
+      "focus": "graph",
+      "reserve": [
+        "Space",
+        "Tab",
+        "F"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#242628",
+        "panel": "#323537",
+        "inset": "#181A1B",
+        "accent": "#87BA6C"
+      },
+      "light": {
+        "canvas": "#DCE4DC",
+        "panel": "#EFF4F0",
+        "inset": "#CBD7CA",
+        "accent": "#416E2A"
+      },
+      "panel": "材质节点图",
+      "example": "混合两张贴图",
+      "design": "输出口和参数分组，保留节点选择菜单。"
+    },
+    {
+      "id": "substance3d_painter",
+      "name": "Substance 3D Painter",
+      "aliases": [
+        "Adobe Substance 3D Painter",
+        "Substance Painter",
+        "Substance-Painter",
+        "Substance",
+        "Painter",
+        "dcc-mcp-substance3d-painter"
+      ],
+      "surface": "layers",
+      "input": "pen",
+      "density": "regular",
+      "font": "Segoe UI",
+      "uiSize": 14,
+      "radius": 5,
+      "dock": "right",
+      "width": 374,
+      "compactBelow": 916,
+      "submitMode": "enter",
+      "focus": "canvas",
+      "reserve": [
+        "Space",
+        "B",
+        "F",
+        "Alt+LMB"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#2A2B2D",
+        "panel": "#373A3E",
+        "inset": "#1A1D21",
+        "accent": "#89CB75"
+      },
+      "light": {
+        "canvas": "#DFE4DD",
+        "panel": "#F4F8F3",
+        "inset": "#CDD9CB",
+        "accent": "#396E32"
+      },
+      "panel": "纹理集",
+      "example": "边缘磨损",
+      "design": "让画笔区域保持安静，按纹理集汇总图层。"
+    },
+    {
+      "id": "katana",
+      "name": "Katana",
+      "aliases": [
+        "Foundry Katana",
+        "dcc-mcp-katana"
+      ],
+      "surface": "parameters",
+      "input": "node",
+      "density": "compact",
+      "font": "Arial",
+      "uiSize": 12,
+      "radius": 2,
+      "dock": "right",
+      "width": 400,
+      "compactBelow": 928,
+      "submitMode": "ctrlEnter",
+      "focus": "nodeGraph",
+      "reserve": [
+        "Tab",
+        "Space",
+        "F"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#24282D",
+        "panel": "#353C43",
+        "inset": "#191D21",
+        "accent": "#E9B758"
+      },
+      "light": {
+        "canvas": "#DFE2E5",
+        "panel": "#F0F3F6",
+        "inset": "#CCD1D5",
+        "accent": "#875B1D"
+      },
+      "panel": "场景参数",
+      "example": "布光检查",
+      "design": "场景图与节点图分层，保留灯光参数输入。"
+    },
+    {
+      "id": "premiere",
+      "name": "Premiere Pro",
+      "aliases": [
+        "Adobe Premiere",
+        "Adobe Premiere Pro",
+        "PR",
+        "dcc-mcp-premiere"
+      ],
+      "surface": "timeline",
+      "input": "transport",
+      "density": "compact",
+      "font": "Segoe UI",
+      "uiSize": 13,
+      "radius": 3,
+      "dock": "bottom",
+      "width": 592,
+      "compactBelow": 976,
+      "submitMode": "ctrlEnter",
+      "focus": "timeline",
+      "reserve": [
+        "J",
+        "K",
+        "L",
+        "I",
+        "O",
+        "Space"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#212121",
+        "panel": "#303030",
+        "inset": "#161616",
+        "accent": "#5DABFF"
+      },
+      "light": {
+        "canvas": "#DDDFE3",
+        "panel": "#F0F1F4",
+        "inset": "#C8CCD3",
+        "accent": "#2266AF"
+      },
+      "panel": "剪辑序列",
+      "example": "入点与出点",
+      "design": "标记与轨道紧邻，预留播放和出入点按键。"
+    },
+    {
+      "id": "kdenlive",
+      "name": "Kdenlive",
+      "aliases": [
+        "dcc-mcp-kdenlive"
+      ],
+      "surface": "timeline",
+      "input": "transport",
+      "density": "regular",
+      "font": "Noto Sans",
+      "uiSize": 14,
+      "radius": 5,
+      "dock": "bottom",
+      "width": 560,
+      "compactBelow": 924,
+      "submitMode": "ctrlEnter",
+      "focus": "timeline",
+      "reserve": [
+        "Space",
+        "J",
+        "K",
+        "L"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#252B31",
+        "panel": "#353D46",
+        "inset": "#192027",
+        "accent": "#58ABE4"
+      },
+      "light": {
+        "canvas": "#E1E7EC",
+        "panel": "#F3F6F9",
+        "inset": "#CDD9E1",
+        "accent": "#236BA0"
+      },
+      "panel": "项目素材箱",
+      "example": "交叉淡化",
+      "design": "监视器与轨道并置，以行距区分剪辑段。"
+    },
+    {
+      "id": "capcut",
+      "name": "CapCut",
+      "aliases": [
+        "剪映",
+        "CapCut Desktop",
+        "dcc-mcp-capcut"
+      ],
+      "surface": "timeline",
+      "input": "transport",
+      "density": "regular",
+      "font": "Inter",
+      "uiSize": 14,
+      "radius": 8,
+      "dock": "bottom",
+      "width": 532,
+      "compactBelow": 878,
+      "submitMode": "enter",
+      "focus": "timeline",
+      "reserve": [
+        "Space",
+        "Ctrl+B",
+        "Left",
+        "Right"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#181A1C",
+        "panel": "#24272A",
+        "inset": "#0D1013",
+        "accent": "#46DADB"
+      },
+      "light": {
+        "canvas": "#E5ECEC",
+        "panel": "#F7FBFB",
+        "inset": "#D4E1E3",
+        "accent": "#0C7378"
+      },
+      "panel": "字幕轨道",
+      "example": "字幕节奏",
+      "design": "短字幕按片段分组，空间留给时间轨。"
+    },
+    {
+      "id": "obs",
+      "name": "OBS Studio",
+      "aliases": [
+        "OBS",
+        "dcc-mcp-obs"
+      ],
+      "surface": "mixer",
+      "input": "transport",
+      "density": "regular",
+      "font": "Open Sans",
+      "uiSize": 14,
+      "radius": 6,
+      "dock": "bottom",
+      "width": 520,
+      "compactBelow": 886,
+      "submitMode": "enter",
+      "focus": "preview",
+      "reserve": [
+        "Space",
+        "Ctrl+R",
+        "Ctrl+F"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#181B24",
+        "panel": "#262A36",
+        "inset": "#10131C",
+        "accent": "#5697F5"
+      },
+      "light": {
+        "canvas": "#E2E6EE",
+        "panel": "#F3F6FA",
+        "inset": "#CDD4E1",
+        "accent": "#245DAA"
+      },
+      "panel": "场景与来源",
+      "example": "来源构图",
+      "design": "预览窗保持可见，录制与推流控制不映射到对话。"
+    },
+    {
+      "id": "openscreen",
+      "name": "OpenScreen",
+      "aliases": [
+        "Open Screen",
+        "dcc-mcp-openscreen"
+      ],
+      "surface": "review",
+      "input": "transport",
+      "density": "regular",
+      "font": "Inter",
+      "uiSize": 14,
+      "radius": 8,
+      "dock": "bottom",
+      "width": 552,
+      "compactBelow": 870,
+      "submitMode": "enter",
+      "focus": "preview",
+      "reserve": [
+        "Space",
+        "Left",
+        "Right"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#191921",
+        "panel": "#282835",
+        "inset": "#0F0F16",
+        "accent": "#9C97F8"
+      },
+      "light": {
+        "canvas": "#E9EAF2",
+        "panel": "#F9F9FC",
+        "inset": "#DADBEA",
+        "accent": "#5C549D"
+      },
+      "panel": "录屏预览",
+      "example": "缩放镜头",
+      "design": "以预览为中心，缩放和修剪使用独立区域。"
+    },
+    {
+      "id": "touchdesigner",
+      "name": "TouchDesigner",
+      "aliases": [
+        "Touch Designer",
+        "Derivative TouchDesigner",
+        "TD",
+        "dcc-mcp-touchdesigner"
+      ],
+      "surface": "network",
+      "input": "node",
+      "density": "compact",
+      "font": "Arial",
+      "uiSize": 12,
+      "radius": 2,
+      "dock": "bottom",
+      "width": 550,
+      "compactBelow": 912,
+      "submitMode": "ctrlEnter",
+      "focus": "network",
+      "reserve": [
+        "Tab",
+        "Space",
+        "U",
+        "I"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#1F1F1F",
+        "panel": "#2F2F2F",
+        "inset": "#111111",
+        "accent": "#6BC1B0"
+      },
+      "light": {
+        "canvas": "#D8DEDF",
+        "panel": "#EDEFEE",
+        "inset": "#C6D0CF",
+        "accent": "#146F67"
+      },
+      "panel": "算子网络",
+      "example": "信号路由",
+      "design": "算子路径紧凑排列，保留容器跳转和播放。"
+    },
+    {
+      "id": "wwise",
+      "name": "Wwise",
+      "aliases": [
+        "Audiokinetic Wwise",
+        "dcc-mcp-wwise"
+      ],
+      "surface": "mixer",
+      "input": "transport",
+      "density": "compact",
+      "font": "Segoe UI",
+      "uiSize": 13,
+      "radius": 3,
+      "dock": "bottom",
+      "width": 562,
+      "compactBelow": 960,
+      "submitMode": "ctrlEnter",
+      "focus": "transport",
+      "reserve": [
+        "Space",
+        "F5",
+        "F6"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#282C30",
+        "panel": "#383E42",
+        "inset": "#181D20",
+        "accent": "#75BB79"
+      },
+      "light": {
+        "canvas": "#E2E7EA",
+        "panel": "#F5F8F9",
+        "inset": "#CDD6DA",
+        "accent": "#356F45"
+      },
+      "panel": "混音台",
+      "example": "总线电平",
+      "design": "沿混音条分配宽度，保留试听和切换布局。"
+    },
+    {
+      "id": "illustrator",
+      "name": "Illustrator",
+      "aliases": [
+        "AI",
+        "Adobe Illustrator",
+        "dcc-mcp-illustrator"
+      ],
+      "surface": "layers",
+      "input": "pen",
+      "density": "compact",
+      "font": "Segoe UI",
+      "uiSize": 13,
+      "radius": 4,
+      "dock": "right",
+      "width": 316,
+      "compactBelow": 824,
+      "submitMode": "enter",
+      "focus": "artboard",
+      "reserve": [
+        "Space",
+        "Tab",
+        "P",
+        "V",
+        "A"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#303030",
+        "panel": "#404040",
+        "inset": "#212121",
+        "accent": "#ECA445"
+      },
+      "light": {
+        "canvas": "#DFDEDB",
+        "panel": "#F4F3F0",
+        "inset": "#CDCCC8",
+        "accent": "#944F08"
+      },
+      "panel": "画板与路径",
+      "example": "贝塞尔曲线",
+      "design": "绘制工具与属性并列，路径编辑使用原生快捷键。"
+    },
+    {
+      "id": "gimp",
+      "name": "GIMP",
+      "aliases": [
+        "GNU Image Manipulation Program",
+        "dcc-mcp-gimp"
+      ],
+      "surface": "docker",
+      "input": "pen",
+      "density": "regular",
+      "font": "Noto Sans",
+      "uiSize": 14,
+      "radius": 4,
+      "dock": "right",
+      "width": 348,
+      "compactBelow": 868,
+      "submitMode": "enter",
+      "focus": "canvas",
+      "reserve": [
+        "Tab",
+        "Space",
+        "P",
+        "F"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#292929",
+        "panel": "#3B3B3B",
+        "inset": "#191919",
+        "accent": "#A3BCDF"
+      },
+      "light": {
+        "canvas": "#E4E3E1",
+        "panel": "#F8F7F5",
+        "inset": "#D1D1CF",
+        "accent": "#3B6189"
+      },
+      "panel": "工具选项",
+      "example": "选区羽化",
+      "design": "双侧工具坞留出中间画布，预留选区和画笔操作。"
+    },
+    {
+      "id": "comfyui",
+      "name": "ComfyUI",
+      "aliases": [
+        "Comfy",
+        "Comfy UI",
+        "dcc-mcp-comfyui"
+      ],
+      "surface": "network",
+      "input": "node",
+      "density": "regular",
+      "font": "Inter",
+      "uiSize": 14,
+      "radius": 8,
+      "dock": "right",
+      "width": 398,
+      "compactBelow": 846,
+      "submitMode": "enter",
+      "focus": "workflow",
+      "reserve": [
+        "Ctrl+Enter",
+        "Space",
+        "Ctrl+S"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#1C1C1E",
+        "panel": "#2A2B2D",
+        "inset": "#111113",
+        "accent": "#83C9A3"
+      },
+      "light": {
+        "canvas": "#E4E9E8",
+        "panel": "#F9FBFA",
+        "inset": "#D3DEDA",
+        "accent": "#277052"
+      },
+      "panel": "工作流队列",
+      "example": "采样预览",
+      "design": "回车发送文字，组合键保留给队列，避免意外提交任务。"
+    },
+    {
+      "id": "photocraft",
+      "name": "PhotoCraft",
+      "aliases": [
+        "Photo Craft",
+        "dcc-mcp-photocraft"
+      ],
+      "surface": "review",
+      "input": "pen",
+      "density": "regular",
+      "font": "Segoe UI",
+      "uiSize": 14,
+      "radius": 8,
+      "dock": "right",
+      "width": 392,
+      "compactBelow": 854,
+      "submitMode": "enter",
+      "focus": "preview",
+      "reserve": [
+        "Space",
+        "Tab",
+        "Left",
+        "Right"
+      ],
+      "defaultTheme": "light",
+      "dark": {
+        "canvas": "#212225",
+        "panel": "#2F3035",
+        "inset": "#151518",
+        "accent": "#9ABAF5"
+      },
+      "light": {
+        "canvas": "#E7E9ED",
+        "panel": "#FAFAFC",
+        "inset": "#D6DAE1",
+        "accent": "#415F99"
+      },
+      "panel": "照片检查",
+      "example": "构图对照",
+      "design": "照片对照保持中性底，翻图操作归预览区。"
+    },
+    {
+      "id": "roblox-studio",
+      "name": "Roblox Studio",
+      "aliases": [
+        "Roblox",
+        "RobloxStudio",
+        "dcc-mcp-roblox-studio"
+      ],
+      "surface": "tree",
+      "input": "viewport",
+      "density": "regular",
+      "font": "Segoe UI",
+      "uiSize": 14,
+      "radius": 5,
+      "dock": "right",
+      "width": 332,
+      "compactBelow": 832,
+      "submitMode": "enter",
+      "focus": "explorer",
+      "reserve": [
+        "F5",
+        "F8",
+        "W",
+        "E",
+        "R"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#292C31",
+        "panel": "#393D43",
+        "inset": "#1B1D22",
+        "accent": "#66B4FD"
+      },
+      "light": {
+        "canvas": "#E2E6EB",
+        "panel": "#F8F9FB",
+        "inset": "#D0D7E0",
+        "accent": "#1B65AC"
+      },
+      "panel": "资源管理器",
+      "example": "吸附网格",
+      "design": "物体树和属性连贯显示，测试模式保持独立。"
+    },
+    {
+      "id": "tiled",
+      "name": "Tiled",
+      "aliases": [
+        "Tiled Map Editor",
+        "dcc-mcp-tiled"
+      ],
+      "surface": "grid",
+      "input": "pen",
+      "density": "compact",
+      "font": "Noto Sans",
+      "uiSize": 13,
+      "radius": 3,
+      "dock": "right",
+      "width": 336,
+      "compactBelow": 830,
+      "submitMode": "enter",
+      "focus": "map",
+      "reserve": [
+        "B",
+        "F",
+        "R",
+        "Space"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#303439",
+        "panel": "#40474E",
+        "inset": "#212529",
+        "accent": "#73B7DF"
+      },
+      "light": {
+        "canvas": "#E4E9ED",
+        "panel": "#F7FAFB",
+        "inset": "#D1DAE0",
+        "accent": "#23688D"
+      },
+      "panel": "图块与图层",
+      "example": "铺设瓦片",
+      "design": "紧凑网格匹配图块，笔刷键留在地图编辑区。"
+    },
+    {
+      "id": "renderdoc",
+      "name": "RenderDoc",
+      "aliases": [
+        "dcc-mcp-renderdoc"
+      ],
+      "surface": "inspector",
+      "input": "review",
+      "density": "compact",
+      "font": "Segoe UI",
+      "uiSize": 12,
+      "radius": 2,
+      "dock": "left",
+      "width": 400,
+      "compactBelow": 940,
+      "submitMode": "ctrlEnter",
+      "focus": "eventBrowser",
+      "reserve": [
+        "F3",
+        "F4",
+        "Up",
+        "Down"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#222931",
+        "panel": "#303B46",
+        "inset": "#141D24",
+        "accent": "#75BBDD"
+      },
+      "light": {
+        "canvas": "#E2E8EF",
+        "panel": "#F4F7FB",
+        "inset": "#CCD7E1",
+        "accent": "#2E618D"
+      },
+      "panel": "事件浏览器",
+      "example": "绘制调用",
+      "design": "事件编号和管线属性等宽对齐，保留帧内导航。"
+    },
+    {
+      "id": "tracy",
+      "name": "Tracy",
+      "aliases": [
+        "Tracy Profiler",
+        "dcc-mcp-tracy"
+      ],
+      "surface": "timeline",
+      "input": "review",
+      "density": "compact",
+      "font": "Roboto",
+      "uiSize": 12,
+      "radius": 2,
+      "dock": "bottom",
+      "width": 672,
+      "compactBelow": 1056,
+      "submitMode": "ctrlEnter",
+      "focus": "timeline",
+      "reserve": [
+        "Space",
+        "Left",
+        "Right",
+        "Ctrl+F"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#16191C",
+        "panel": "#23282E",
+        "inset": "#0D1014",
+        "accent": "#75CEA3"
+      },
+      "light": {
+        "canvas": "#DDE7E6",
+        "panel": "#F2F7F6",
+        "inset": "#C7D9D4",
+        "accent": "#1D7358"
+      },
+      "panel": "性能时间线",
+      "example": "帧耗时",
+      "design": "纳秒与毫秒分列，缩放时间轴时不截获滚轮。"
+    },
+    {
+      "id": "shotgrid",
+      "name": "Flow Production Tracking",
+      "aliases": [
+        "Shotgun",
+        "FPT",
+        "Autodesk Flow Production Tracking",
+        "dcc-mcp-fpt"
+      ],
+      "surface": "review",
+      "input": "review",
+      "density": "regular",
+      "font": "Arial",
+      "uiSize": 14,
+      "radius": 6,
+      "dock": "right",
+      "width": 420,
+      "compactBelow": 866,
+      "submitMode": "ctrlEnter",
+      "focus": "reviewPlayer",
+      "reserve": [
+        "Space",
+        "Left",
+        "Right",
+        "Enter"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#222B34",
+        "panel": "#303D4A",
+        "inset": "#17202A",
+        "accent": "#6AADD7"
+      },
+      "light": {
+        "canvas": "#DFE7F0",
+        "panel": "#F6F9FC",
+        "inset": "#CFD9E4",
+        "accent": "#286690"
+      },
+      "panel": "版本审片",
+      "example": "镜头批注",
+      "design": "按版本整理意见，长批注支持多行编辑。"
+    },
+    {
+      "id": "excel",
+      "name": "Excel",
+      "aliases": [
+        "Microsoft Excel",
+        "dcc-mcp-excel"
+      ],
+      "surface": "grid",
+      "input": "sheet",
+      "density": "regular",
+      "font": "Aptos",
+      "uiSize": 14,
+      "radius": 4,
+      "dock": "right",
+      "width": 364,
+      "compactBelow": 840,
+      "submitMode": "ctrlEnter",
+      "focus": "worksheet",
+      "reserve": [
+        "F2",
+        "Tab",
+        "Enter",
+        "Ctrl+Arrow"
+      ],
+      "defaultTheme": "light",
+      "dark": {
+        "canvas": "#1D2924",
+        "panel": "#2B3932",
+        "inset": "#13201B",
+        "accent": "#66BD8D"
+      },
+      "light": {
+        "canvas": "#E8F0EB",
+        "panel": "#FFFFFF",
+        "inset": "#D9E8DF",
+        "accent": "#176D45"
+      },
+      "panel": "工作表窗格",
+      "example": "区域图表",
+      "design": "范围地址等宽显示，编辑与移动单元格的键交还工作表。"
+    },
+    {
+      "id": "powerpoint",
+      "name": "PowerPoint",
+      "aliases": [
+        "Microsoft PowerPoint",
+        "PPT",
+        "dcc-mcp-PowerPoint"
+      ],
+      "surface": "slides",
+      "input": "document",
+      "density": "regular",
+      "font": "Aptos",
+      "uiSize": 14,
+      "radius": 6,
+      "dock": "right",
+      "width": 372,
+      "compactBelow": 848,
+      "submitMode": "ctrlEnter",
+      "focus": "slide",
+      "reserve": [
+        "F5",
+        "Shift+F5",
+        "PageUp",
+        "PageDown"
+      ],
+      "defaultTheme": "light",
+      "dark": {
+        "canvas": "#2C2422",
+        "panel": "#3F3330",
+        "inset": "#201916",
+        "accent": "#F69678"
+      },
+      "light": {
+        "canvas": "#F2EBE8",
+        "panel": "#FFFFFF",
+        "inset": "#EDE0DB",
+        "accent": "#AC4025"
+      },
+      "panel": "幻灯片窗格",
+      "example": "版式对齐",
+      "design": "幻灯片缩略图留在宿主，放映键不触发对话。"
+    },
+    {
+      "id": "word",
+      "name": "Word",
+      "aliases": [
+        "Microsoft Word",
+        "dcc-mcp-word"
+      ],
+      "surface": "document",
+      "input": "document",
+      "density": "regular",
+      "font": "Aptos",
+      "uiSize": 14,
+      "radius": 6,
+      "dock": "right",
+      "width": 378,
+      "compactBelow": 850,
+      "submitMode": "ctrlEnter",
+      "focus": "document",
+      "reserve": [
+        "Ctrl+F",
+        "Ctrl+S",
+        "Tab",
+        "Enter"
+      ],
+      "defaultTheme": "light",
+      "dark": {
+        "canvas": "#1F2733",
+        "panel": "#303B4D",
+        "inset": "#151E2A",
+        "accent": "#81ADEA"
+      },
+      "light": {
+        "canvas": "#E8EDF5",
+        "panel": "#FFFFFF",
+        "inset": "#D9E3F1",
+        "accent": "#235A9F"
+      },
+      "panel": "文档窗格",
+      "example": "标题样式",
+      "design": "按段落组织修改说明，保留正文编辑手势。"
+    },
+    {
+      "id": "epic",
+      "name": "Epic Games Launcher",
+      "aliases": [
+        "Epic Games",
+        "EpicGamesLauncher",
+        "dcc-mcp-epic"
+      ],
+      "surface": "library",
+      "input": "review",
+      "density": "regular",
+      "font": "Inter",
+      "uiSize": 14,
+      "radius": 8,
+      "dock": "right",
+      "width": 426,
+      "compactBelow": 894,
+      "submitMode": "ctrlEnter",
+      "focus": "library",
+      "reserve": [
+        "Ctrl+F",
+        "Enter",
+        "Escape"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#101014",
+        "panel": "#1E1E24",
+        "inset": "#08090C",
+        "accent": "#7FB5FC"
+      },
+      "light": {
+        "canvas": "#E8E9EC",
+        "panel": "#F8F9FB",
+        "inset": "#DADCE2",
+        "accent": "#2E619D"
+      },
+      "panel": "内容库",
+      "example": "项目筛选",
+      "design": "库搜索与对话隔离，避免误触启动。"
+    },
+    {
+      "id": "modo",
+      "name": "Modo",
+      "aliases": [
+        "Foundry Modo"
+      ],
+      "surface": "properties",
+      "input": "viewport",
+      "density": "compact",
+      "font": "Arial",
+      "uiSize": 12,
+      "radius": 3,
+      "dock": "right",
+      "width": 352,
+      "compactBelow": 852,
+      "submitMode": "enter",
+      "focus": "viewport",
+      "reserve": [
+        "Space",
+        "W",
+        "E",
+        "R"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#343437",
+        "panel": "#444449",
+        "inset": "#222225",
+        "accent": "#E5B361"
+      },
+      "light": {
+        "canvas": "#E6E3DD",
+        "panel": "#F6F5F1",
+        "inset": "#D3CEC5",
+        "accent": "#855826"
+      },
+      "panel": "项目属性",
+      "example": "组件选择",
+      "design": "紧邻工具属性组织选项，保留组件选择切换。"
+    },
+    {
+      "id": "cascadeur",
+      "name": "Cascadeur",
+      "aliases": [],
+      "surface": "transport",
+      "input": "transport",
+      "density": "compact",
+      "font": "Roboto",
+      "uiSize": 13,
+      "radius": 4,
+      "dock": "bottom",
+      "width": 562,
+      "compactBelow": 942,
+      "submitMode": "ctrlEnter",
+      "focus": "timeline",
+      "reserve": [
+        "Space",
+        "Left",
+        "Right"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#202B32",
+        "panel": "#2C3D47",
+        "inset": "#121D24",
+        "accent": "#65D3BC"
+      },
+      "light": {
+        "canvas": "#DBEAE8",
+        "panel": "#F4F9F8",
+        "inset": "#C4DDD9",
+        "accent": "#166D64"
+      },
+      "panel": "姿势时间线",
+      "example": "重心轨迹",
+      "design": "姿势段落与时间标记相邻，播放不抢焦点。"
+    },
+    {
+      "id": "blockbench",
+      "name": "Blockbench",
+      "aliases": [],
+      "surface": "tree",
+      "input": "viewport",
+      "density": "regular",
+      "font": "Inter",
+      "uiSize": 14,
+      "radius": 6,
+      "dock": "right",
+      "width": 332,
+      "compactBelow": 800,
+      "submitMode": "enter",
+      "focus": "outliner",
+      "reserve": [
+        "Space",
+        "F",
+        "Ctrl+S"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#202732",
+        "panel": "#2E3846",
+        "inset": "#171D27",
+        "accent": "#65B4EC"
+      },
+      "light": {
+        "canvas": "#DFE9F3",
+        "panel": "#F4F8FD",
+        "inset": "#CEDBE9",
+        "accent": "#27659D"
+      },
+      "panel": "大纲视图",
+      "example": "立方体分组",
+      "design": "按方块组组织层级，保留编辑模式切换。"
+    },
+    {
+      "id": "nomad",
+      "name": "Nomad Sculpt",
+      "aliases": [
+        "NomadSculpt"
+      ],
+      "surface": "shelf",
+      "input": "pen",
+      "density": "regular",
+      "font": "Roboto",
+      "uiSize": 15,
+      "radius": 10,
+      "dock": "floating",
+      "width": 392,
+      "compactBelow": 980,
+      "submitMode": "enter",
+      "focus": "canvas",
+      "reserve": [
+        "Pinch",
+        "TwoFingerTap",
+        "Pen"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#25262B",
+        "panel": "#373941",
+        "inset": "#181A1F",
+        "accent": "#E49D6B"
+      },
+      "light": {
+        "canvas": "#EFEAE5",
+        "panel": "#FFFBF8",
+        "inset": "#DED6D0",
+        "accent": "#954E22"
+      },
+      "panel": "触控工具架",
+      "example": "雕刻笔触",
+      "design": "优先触控与手写笔，避免悬停依赖和跨面板手势。"
+    },
+    {
+      "id": "marvelous",
+      "name": "Marvelous Designer",
+      "aliases": [
+        "MarvelousDesigner"
+      ],
+      "surface": "properties",
+      "input": "viewport",
+      "density": "regular",
+      "font": "Segoe UI",
+      "uiSize": 14,
+      "radius": 4,
+      "dock": "right",
+      "width": 384,
+      "compactBelow": 900,
+      "submitMode": "enter",
+      "focus": "pattern",
+      "reserve": [
+        "Space",
+        "Alt+LMB",
+        "F"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#2D3137",
+        "panel": "#3D434C",
+        "inset": "#21252C",
+        "accent": "#84ABC8"
+      },
+      "light": {
+        "canvas": "#E0E5EB",
+        "panel": "#F4F7FB",
+        "inset": "#CDD6E1",
+        "accent": "#365E87"
+      },
+      "panel": "版片属性",
+      "example": "缝合线",
+      "design": "二维版片与三维服装并排，避免覆盖缝线。"
+    },
+    {
+      "id": "clo3d",
+      "name": "CLO 3D",
+      "aliases": [
+        "CLO",
+        "CLO3D"
+      ],
+      "surface": "attributes",
+      "input": "viewport",
+      "density": "regular",
+      "font": "Segoe UI",
+      "uiSize": 14,
+      "radius": 6,
+      "dock": "right",
+      "width": 396,
+      "compactBelow": 916,
+      "submitMode": "enter",
+      "focus": "pattern",
+      "reserve": [
+        "Space",
+        "Alt+LMB",
+        "F"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#2A3138",
+        "panel": "#394651",
+        "inset": "#1E262E",
+        "accent": "#72B4C8"
+      },
+      "light": {
+        "canvas": "#DFEBEE",
+        "panel": "#F7FBFC",
+        "inset": "#CBDEE4",
+        "accent": "#206A7D"
+      },
+      "panel": "服装属性",
+      "example": "面料厚度",
+      "design": "以面料和部件为组，保留模拟控制。"
+    },
+    {
+      "id": "gaffer",
+      "name": "Gaffer",
+      "aliases": [],
+      "surface": "graph",
+      "input": "node",
+      "density": "compact",
+      "font": "Noto Sans",
+      "uiSize": 13,
+      "radius": 3,
+      "dock": "bottom",
+      "width": 548,
+      "compactBelow": 934,
+      "submitMode": "ctrlEnter",
+      "focus": "graph",
+      "reserve": [
+        "Tab",
+        "F",
+        "Space"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#26262A",
+        "panel": "#36373D",
+        "inset": "#1B1B1F",
+        "accent": "#78B6CF"
+      },
+      "light": {
+        "canvas": "#DEE3E5",
+        "panel": "#F3F6F8",
+        "inset": "#D0D9DD",
+        "accent": "#2A6881"
+      },
+      "panel": "节点编辑器",
+      "example": "场景处理",
+      "design": "按节点上下文显示路径，保留图编辑操作。"
+    },
+    {
+      "id": "clarisse",
+      "name": "Clarisse",
+      "aliases": [
+        "Isotropix Clarisse"
+      ],
+      "surface": "tree",
+      "input": "viewport",
+      "density": "compact",
+      "font": "Arial",
+      "uiSize": 12,
+      "radius": 2,
+      "dock": "left",
+      "width": 360,
+      "compactBelow": 888,
+      "submitMode": "ctrlEnter",
+      "focus": "browser",
+      "reserve": [
+        "F",
+        "Space",
+        "Alt+LMB"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#292B30",
+        "panel": "#383C41",
+        "inset": "#1B1C21",
+        "accent": "#99AFD0"
+      },
+      "light": {
+        "canvas": "#DEDFE4",
+        "panel": "#F3F4FA",
+        "inset": "#CDD0D8",
+        "accent": "#455C82"
+      },
+      "panel": "场景浏览器",
+      "example": "实例集合",
+      "design": "层级与属性并排，保留浏览器选择。"
+    },
+    {
+      "id": "embergen",
+      "name": "EmberGen",
+      "aliases": [
+        "JangaFX EmberGen"
+      ],
+      "surface": "simulation",
+      "input": "node",
+      "density": "compact",
+      "font": "Inter",
+      "uiSize": 13,
+      "radius": 5,
+      "dock": "bottom",
+      "width": 582,
+      "compactBelow": 958,
+      "submitMode": "ctrlEnter",
+      "focus": "simulation",
+      "reserve": [
+        "Space",
+        "Tab",
+        "F"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#272429",
+        "panel": "#383239",
+        "inset": "#1B181E",
+        "accent": "#FF9B60"
+      },
+      "light": {
+        "canvas": "#EDE4DD",
+        "panel": "#FBF6F1",
+        "inset": "#DDD0C5",
+        "accent": "#995021"
+      },
+      "panel": "模拟节点",
+      "example": "烟雾密度",
+      "design": "按模拟步骤分段，时间推进留给宿主。"
+    },
+    {
+      "id": "o3de",
+      "name": "Open 3D Engine",
+      "aliases": [
+        "Open3DEngine"
+      ],
+      "surface": "inspector",
+      "input": "viewport",
+      "density": "compact",
+      "font": "Open Sans",
+      "uiSize": 13,
+      "radius": 4,
+      "dock": "right",
+      "width": 394,
+      "compactBelow": 904,
+      "submitMode": "enter",
+      "focus": "viewport",
+      "reserve": [
+        "W",
+        "E",
+        "R",
+        "F"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#202429",
+        "panel": "#30353B",
+        "inset": "#16191D",
+        "accent": "#54AEED"
+      },
+      "light": {
+        "canvas": "#DEE5ED",
+        "panel": "#F3F6F9",
+        "inset": "#CAD6E1",
+        "accent": "#24649A"
+      },
+      "panel": "实体检查器",
+      "example": "组件实体",
+      "design": "实体列表和组件栈并排，保留视口焦点。"
+    },
+    {
+      "id": "omniverse",
+      "name": "NVIDIA Omniverse",
+      "aliases": [
+        "Omniverse USD Composer",
+        "USD Composer"
+      ],
+      "surface": "tree",
+      "input": "viewport",
+      "density": "compact",
+      "font": "Roboto",
+      "uiSize": 13,
+      "radius": 4,
+      "dock": "right",
+      "width": 408,
+      "compactBelow": 936,
+      "submitMode": "ctrlEnter",
+      "focus": "stage",
+      "reserve": [
+        "F",
+        "W",
+        "E",
+        "R"
+      ],
+      "defaultTheme": "dark",
+      "dark": {
+        "canvas": "#242728",
+        "panel": "#34393B",
+        "inset": "#151819",
+        "accent": "#9DCB57"
+      },
+      "light": {
+        "canvas": "#E2E8DE",
+        "panel": "#F6FAF1",
+        "inset": "#CDD7C3",
+        "accent": "#4E6B16"
+      },
+      "panel": "舞台属性",
+      "example": "图层组合",
+      "design": "舞台树与属性紧邻，预留视口导航。"
+    },
+    {
+      "id": "rhino",
+      "name": "Rhino 3D",
+      "aliases": [
+        "Rhinoceros",
+        "Rhino3D"
+      ],
+      "surface": "command",
+      "input": "command",
+      "density": "compact",
+      "font": "Segoe UI",
+      "uiSize": 13,
+      "radius": 3,
+      "dock": "bottom",
+      "width": 576,
+      "compactBelow": 922,
+      "submitMode": "ctrlEnter",
+      "focus": "commandLine",
+      "reserve": [
+        "Enter",
+        "Space",
+        "Ctrl+Tab",
+        "F8"
+      ],
+      "defaultTheme": "light",
+      "dark": {
+        "canvas": "#282D32",
+        "panel": "#383F46",
+        "inset": "#1B2026",
+        "accent": "#79B1DE"
+      },
+      "light": {
+        "canvas": "#E1E4E7",
+        "panel": "#F9FAFB",
+        "inset": "#CED4D8",
+        "accent": "#365F8C"
+      },
+      "panel": "命令提示",
+      "example": "曲面分析",
+      "design": "命令历史沿底部展开，避免重复建模命令。"
+    }
+  ]
+}

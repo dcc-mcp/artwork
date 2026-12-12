@@ -9,10 +9,10 @@
 | P01、02 | plush/Pxx-pattern.pdf、SVG 与 embroidery.svg | 短绒立体公仔。A3 横向 100% 原尺寸，不缩放，先量底部 100 mm 线。正片先绣后裁。 |
 | P03–10 | plush/Pxx-pattern.pdf、SVG 与 print.svg | 双片圆形短绒抱枕。净直径 138，裁直径 150，单侧缝份 6 mm。前片 152 方稿对中心，先印后裁，后片取同底色。两片正面相对车缝，底留 45 mm 返口，填棉后暗缝。小C绣感由印花表达。 |
 | F01–03 | print/Fxx-*.stl | 带底座的一体摆件，按 mm 导入，Z 向上，正面朝负 Y。小C耳机在观察者左侧。 |
-| F04–10 | print/Fxx-*.stl | 工种收藏浮雕章，直径 58 mm，图案向上，平背。无需支架，非活动玩具。 |
+| F04–10 | print/Fxx-*.stl | [R2 极简浮雕章](review/r2/README.md)，直径 58 mm，总高约 4.74 mm，图案朝 +Z，平背。打印方向、支撑和收缩补偿待实机打样。 |
 
 **工厂回单。** 在 [清单](BOM.csv) 补报单价、开版费、最低量、交期、样号和实测尺寸。proof.png 的洋红线不印。扁平稿均为 sRGB，输出配置和材料由厂方回传，签实物后锁版。首样通过前不授权大货。概念图仅传达质感，矢量版、STL 和签样控制尺寸。
 
 ## 360° 修订
 
-查看 [逐角校样](review/README.md) 后再切片。F03 已增加尾羽，总深 46.39 mm。F04–10 直径不变，外缘倒角。打印以 after 核对过的 print 目录为准。
+查看 [逐角校样](review/README.md) 后再切片。F03 已增加尾羽，总深 46.39 mm。F04–10 使用 [R2 第三轮](review/after/medals.mp4) 的凹眼、双层折面和圆肩边，以 [逐件尺寸](print/inspection.json) 为准。旧版手册中的浮雕图按 [P1 历史稿](review/p1/manifest.json) 区分。

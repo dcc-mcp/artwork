@@ -46,10 +46,10 @@
     "xyz_mm": [
       58.0,
       58.0,
-      4.73
+      4.74
     ],
-    "triangles": 20614,
-    "volume_cm3": 9.75,
+    "triangles": 43608,
+    "volume_cm3": 9.82,
     "watertight": true,
     "shells": 1,
     "euler": 2,
@@ -60,10 +60,10 @@
     "xyz_mm": [
       58.0,
       58.0,
-      4.722
+      4.74
     ],
-    "triangles": 20324,
-    "volume_cm3": 9.71,
+    "triangles": 45168,
+    "volume_cm3": 9.79,
     "watertight": true,
     "shells": 1,
     "euler": 2,
@@ -74,10 +74,10 @@
     "xyz_mm": [
       58.0,
       58.0,
-      4.722
+      4.74
     ],
-    "triangles": 20272,
-    "volume_cm3": 9.66,
+    "triangles": 44018,
+    "volume_cm3": 9.62,
     "watertight": true,
     "shells": 1,
     "euler": 2,
@@ -88,10 +88,10 @@
     "xyz_mm": [
       58.0,
       58.0,
-      4.722
+      4.74
     ],
-    "triangles": 20734,
-    "volume_cm3": 9.76,
+    "triangles": 46216,
+    "volume_cm3": 10.01,
     "watertight": true,
     "shells": 1,
     "euler": 2,
@@ -102,10 +102,10 @@
     "xyz_mm": [
       58.0,
       58.0,
-      4.722
+      4.74
     ],
-    "triangles": 20674,
-    "volume_cm3": 9.91,
+    "triangles": 46124,
+    "volume_cm3": 9.86,
     "watertight": true,
     "shells": 1,
     "euler": 2,
@@ -116,10 +116,10 @@
     "xyz_mm": [
       58.0,
       58.0,
-      4.722
+      4.74
     ],
-    "triangles": 20218,
-    "volume_cm3": 9.72,
+    "triangles": 45302,
+    "volume_cm3": 9.49,
     "watertight": true,
     "shells": 1,
     "euler": 2,
@@ -130,10 +130,10 @@
     "xyz_mm": [
       58.0,
       58.0,
-      4.722
+      4.74
     ],
-    "triangles": 20484,
-    "volume_cm3": 9.8,
+    "triangles": 46486,
+    "volume_cm3": 9.53,
     "watertight": true,
     "shells": 1,
     "euler": 2,

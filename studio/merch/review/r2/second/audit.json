@@ -1,0 +1,97 @@
+{
+  "frames": 96,
+  "fps": 24,
+  "projection": "orthographic",
+  "start": "+Z, +Y up",
+  "angleStep": 30,
+  "files": {
+    "F04-model.stl": "e31ac32e7f96d56928cff67bc5e3121dc41322444c7af45449838088011ce9a9",
+    "F05-rig.stl": "52935d3045de0c93fb41f266f7ee71c1f0de849313169b8481994a92c7a301b4",
+    "F06-skin.stl": "3b934dbd1299665c1669658ce87dcd509ed879a5eeb01cf07c1b3449f162a410",
+    "F07-anim.stl": "6c00658634a11514c5cef02daf14e06b5e904d899884eef6e1bcc3b9feee006b",
+    "F08-param.stl": "fb887692a7b9f16f141e104634f0f83cf96c93edd388e44c8b47f08d50ef0ef4",
+    "F09-lookdev.stl": "4172ada99ecc82155ab0f768621ddddf80d009a0435803743958318fbac6114c",
+    "F10-code.stl": "b904dfab4cd890d09118204b11fac1c050055553a44d5eb45a9a032a085ad3f1"
+  },
+  "video": {
+    "medals": {
+      "width": 1440,
+      "height": 720,
+      "duration": "4.000000",
+      "nb_read_frames": "96",
+      "sha256": "874bad3cb4b51963ea3efef9b9f465bf2e57f1cb2b27295295d33c0bba27f201",
+      "angles": [
+        {
+          "frame": 0,
+          "deg": 0,
+          "pngSha256": "a9bdab534e8191fb4a6e7576e96ae26d62696e5be6d118a3d21a756d68b0fdcd"
+        },
+        {
+          "frame": 8,
+          "deg": 30,
+          "pngSha256": "cdea56f26cd42cdb1fbb1b6f8152aa6e90ec2d5166723dbb66658ee113dd5315"
+        },
+        {
+          "frame": 16,
+          "deg": 60,
+          "pngSha256": "69a06514dc647aa0c2272247baaed7c4ec8258cba7b4db89ccc3957cb3eb7aad"
+        },
+        {
+          "frame": 24,
+          "deg": 90,
+          "pngSha256": "f4d87837369bdb1e32384a8fea014b8ec4a01e3edda77bf21d009d9c4fba86c7"
+        },
+        {
+          "frame": 32,
+          "deg": 120,
+          "pngSha256": "fbaeedece4458a1ae637c2d2e48df9f94a6b18e100ba3d6b310a17957d9bde22"
+        },
+        {
+          "frame": 40,
+          "deg": 150,
+          "pngSha256": "f63934d551dd3a42f05069282c6ab0e59de031e57951a4649bcd4cfd5620bf7c"
+        },
+        {
+          "frame": 48,
+          "deg": 180,
+          "pngSha256": "90603fc03f7b6ecb387233fc76f3dbe2285737b2e1cfe8f8c25863be53e1e7b5"
+        },
+        {
+          "frame": 56,
+          "deg": 210,
+          "pngSha256": "20212c9d587086ada64681123f26812254bb93163ae450955870d93ce1cba4ed"
+        },
+        {
+          "frame": 64,
+          "deg": 240,
+          "pngSha256": "28f0e444385820997da25d03acdd53fc2ab4f8daff7b74b73230e7ab824bd1b0"
+        },
+        {
+          "frame": 72,
+          "deg": 270,
+          "pngSha256": "0803099ca423269f5f7c3b384a95cd1f2317ba1f6218d7f802db9068fca4c89f"
+        },
+        {
+          "frame": 80,
+          "deg": 300,
+          "pngSha256": "aa4ccaddcff5b86d071b2b782e6ae8cd2bf18bdd264ad1c773f1fd995c1846c2"
+        },
+        {
+          "frame": 88,
+          "deg": 330,
+          "pngSha256": "a6be182ba1cca0b121049a5883045acd5701df1a882e4b68fda2899227d10d91"
+        }
+      ],
+      "codec": "h264",
+      "frameRate": "24/1",
+      "start": "+Z, +Y up",
+      "axis": "+Y",
+      "pivotMm": [
+        0,
+        0,
+        2
+      ],
+      "pixelsPerMm": 5.45
+    }
+  }
+}

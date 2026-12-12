@@ -27,3 +27,13 @@
 
 - [人形与道具转台](studio/production/review/README.md) 通过 Blender 导入 GLB。打印件使用 node tools/turntable.mjs after，依赖 FFmpeg、FFprobe 与 npm ci 的渲染组件。检查台使用面法线与屏幕空间遮蔽，成品预览另用 Cycles。
 - [完整场景与分件](https://github.com/dcc-mcp/showcase/tree/2b47c247af86a706c1b675fe41564946640d0c25/docs/showcase/voxy-crane-theatre/qa) 在 Showcase 仓库生成。核对同一版号后使用 node tools/orbit_evidence.mjs <showcase-checkout> 计算各组原件、成片、抽样哈希。抽样按当前 FFmpeg 的 RGB24 解码器和 320 × 180 哈希代理计算，视觉评审使用原比例抽帧板。实际对比片使用 node tools/orbit_reel.mjs <showcase-checkout> 生成。
+
+## DCC Buddy 角色和宿主
+
+先运行 `npm ci` 和 `npm ci --prefix tools/promo`。采用 Node 24，图册中文排印依赖 Windows 系统雅黑。离线构建采用下列顺序。
+
+1. `node tools/portraits.mjs`、`node tools/portrait-proof.mjs`。逐帧资源依照 [Maya 和 Cycles 制作顺序](tools/maya/README.md) 渲染。交互预览用 `node tools/promo/portraits.mjs`。只验证成品时运行 `npm run motion:check`。
+2. 宿主档案更新后依次运行 `node tools/hosts/build.mjs`、`node tools/hosts/proofs.mjs`、`node tools/hosts/manifest.mjs`、`node tools/adapters/build.mjs` 和 `python skills/prepare.py --write`。核对两个消费端的共享会话模块，保留每个下游的固定来源。原生主题和保留按键优先。
+3. `node tools/proofs.mjs` 后用 `uv run --python 3.12 tools/books.py` 排版。按 [宣传片说明](tools/promo/README.md) 从三维源重建镜头与音乐。最终影片及 SRT 存在 output/film。
+4. 查看每个校样与转台，复核版本后 `node tools/snapshot.mjs --write`。运行 `npm run check`、`node --test tools/specialists/*.test.mjs tools/reliefs/*.test.mjs skills/tests/*.test.mjs` 及 `python -m unittest discover -s skills/tests`。
+5. 十个离线交付件使用 `uv run --python 3.12 tools/delivery.py --bill --showcase <Showcase仓库> --sanitized <脱敏工程目录> --full-exports output/kits`。完整输出另需十二个经过验证的 Maya 场景和音频分轨。缺少这些本地文件时，可独立运行前六包。文件清单或摘要变化需要重新验收。

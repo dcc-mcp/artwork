@@ -1,0 +1,142 @@
+{
+  "id": "classic",
+  "source": "sources/classic-grid.png",
+  "sha256": "29f4e0b6fad55703f0a22c79c5f13ccd2f9023ea38534e6a953eb6ca331679d0",
+  "poses": {
+    "idle": {
+      "image": "classic",
+      "cell": {
+        "left": 0,
+        "top": 0,
+        "width": 418,
+        "height": 418
+      },
+      "crop": {
+        "left": 72,
+        "top": 7,
+        "width": 279,
+        "height": 402
+      }
+    },
+    "thinking": {
+      "image": "classic-thinking",
+      "cell": {
+        "left": 418,
+        "top": 0,
+        "width": 418,
+        "height": 418
+      },
+      "crop": {
+        "left": 62,
+        "top": 7,
+        "width": 275,
+        "height": 402
+      }
+    },
+    "searching": {
+      "image": "classic-searching",
+      "cell": {
+        "left": 836,
+        "top": 0,
+        "width": 418,
+        "height": 418
+      },
+      "crop": {
+        "left": 52,
+        "top": 7,
+        "width": 286,
+        "height": 402
+      }
+    },
+    "executing": {
+      "image": "classic-executing",
+      "cell": {
+        "left": 0,
+        "top": 418,
+        "width": 418,
+        "height": 418
+      },
+      "crop": {
+        "left": 69,
+        "top": 6,
+        "width": 281,
+        "height": 403
+      }
+    },
+    "waiting": {
+      "image": "classic-waiting",
+      "cell": {
+        "left": 418,
+        "top": 418,
+        "width": 418,
+        "height": 418
+      },
+      "crop": {
+        "left": 61,
+        "top": 7,
+        "width": 283,
+        "height": 402
+      }
+    },
+    "success": {
+      "image": "classic-success",
+      "cell": {
+        "left": 836,
+        "top": 418,
+        "width": 418,
+        "height": 418
+      },
+      "crop": {
+        "left": 52,
+        "top": 6,
+        "width": 288,
+        "height": 403
+      }
+    },
+    "failed": {
+      "image": "classic-failed",
+      "cell": {
+        "left": 0,
+        "top": 836,
+        "width": 418,
+        "height": 418
+      },
+      "crop": {
+        "left": 70,
+        "top": 6,
+        "width": 283,
+        "height": 403
+      }
+    },
+    "speaking": {
+      "image": "classic-speaking",
+      "cell": {
+        "left": 418,
+        "top": 836,
+        "width": 418,
+        "height": 418
+      },
+      "crop": {
+        "left": 59,
+        "top": 7,
+        "width": 283,
+        "height": 402
+      }
+    },
+    "blink": {
+      "image": "classic-blink",
+      "cell": {
+        "left": 836,
+        "top": 836,
+        "width": 418,
+        "height": 418
+      },
+      "crop": {
+        "left": 52,
+        "top": 6,
+        "width": 289,
+        "height": 403
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+1
+00:00:00,000 --> 00:00:02,000
+How do you make a drawing smile?
+
+2
+00:00:02,000 --> 00:00:04,000
+Meet DCC Buddy, your AI creative partner.
+
+3
+00:00:04,000 --> 00:00:06,000
+Xiao L codes the rig.
+
+4
+00:00:06,000 --> 00:00:08,000
+Xiao X directs the performance.
+
+5
+00:00:08,000 --> 00:00:10,000
+Xiao C finds the rhythm.
+
+6
+00:00:10,000 --> 00:00:14,000
+Turn these drawings into an animation. Make them smile together.
+
+7
+00:00:14,000 --> 00:00:18,000
+Your companion steps in to build an editable Maya model.
+
+8
+00:00:18,000 --> 00:00:22,000
+Build each detail in Maya, from hair to headphones.
+
+9
+00:00:22,000 --> 00:00:25,000
+Dress the cast and add the props.
+
+10
+00:00:25,000 --> 00:00:27,000
+Six accessories to reuse across shots.
+
+11
+00:00:27,000 --> 00:00:30,000
+Turn each character around and check the silhouette.
+
+12
+00:00:30,000 --> 00:00:32,000
+Each character has 29 deform joints.
+
+13
+00:00:32,000 --> 00:00:34,000
+Inspect the elbow weights.
+
+14
+00:00:34,000 --> 00:00:35,500
+35 controls per character.
+
+15
+00:00:35,500 --> 00:00:37,500
+Raise a hand.
+
+16
+00:00:37,500 --> 00:00:38,500
+Shift the gaze.
+
+17
+00:00:38,500 --> 00:00:40,000
+There’s that smile.
+
+18
+00:00:40,000 --> 00:00:44,000
+Pose in Maya. Subdivide in Blender.
+
+19
+00:00:44,000 --> 00:00:48,000
+Create particles in Houdini. Assemble scenes in Godot.
+
+20
+00:00:48,000 --> 00:00:50,000
+Check the composition from every angle.
+
+21
+00:00:50,000 --> 00:00:52,000
+Bring the cast together.
+
+22
+00:00:52,000 --> 00:00:54,000
+Take the characters into a new scene.
+
+23
+00:00:54,000 --> 00:01:00,000
+Start your first scene with DCC Buddy at dcc-mcp.github.io.

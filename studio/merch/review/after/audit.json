@@ -8,13 +8,13 @@
     "F01-classic.stl": "bf6d95cebadc47fe9c8d380ce4bdebe6655e7899710192361ffeacd8b5c95daf",
     "F02-fold.stl": "72848351748fd1f0830d8a96d434ac6e4f9d43d007bbb69bb943e493a3514e38",
     "F03-chick.stl": "9e2e864e7090d02c1120685ec8332f729ac9955d58c17fbbc4313dbc7457f899",
-    "F04-model.stl": "71d2df2941edf741192692941babb89d85f703052bcf762271fdacb7c15e5f66",
-    "F05-rig.stl": "4c180740fd504b4524d0cb3837719368ef745d1733c5aefb2c8986214d574a49",
-    "F06-skin.stl": "b0ace7eea65d58925c8ea12fc9fb8d1e11525870c006d9d4eb0d50ccf935ef2b",
-    "F07-anim.stl": "09621a03d2e2f82f715960c47e32e0ff77029fa3630d1bb911419af2d4547223",
-    "F08-param.stl": "3c42c6908998f89710918cb1a4cfb36eb5590660e5abf1c19495d2f958cfb2d8",
-    "F09-lookdev.stl": "1e7d8890446c73df302ea4f104999c2a0eddd18f989549210f6539f994d5f2fe",
-    "F10-code.stl": "604e85cd85d1444c349ca4af02ae33c9b8c946c382303cdcf19495730a58429a"
+    "F04-model.stl": "87d8026236e3435101c191e29795fef18bc061f2c9450ce52a6846922aee41b4",
+    "F05-rig.stl": "6a09bb6fa47df9a18559778bd1012a86dbf070e34b307868eca5c97e54da05bd",
+    "F06-skin.stl": "af88578202888a2b922ad3a5cb5ff4ea0d8bc404ead5758021607232a37dea4b",
+    "F07-anim.stl": "9f8e27a430678a4dabd015917076fa2ed514a0dce7f6d414cd06f56bfa903639",
+    "F08-param.stl": "c472592caa9408b7bc6425f88cae963a32a2cd286e94f72c0d96c23d370b833a",
+    "F09-lookdev.stl": "6d41e62c9bb91a133514d89836ea6b31cc660558de73c1faf3a107913b824999",
+    "F10-code.stl": "ee8b77a1ce752f8ee8f5d52f5a1c3ec407dc5fb105bf04457aec5c1b0cfecdb2"
   },
   "video": {
     "figures": {
@@ -79,57 +79,79 @@
       "height": 720,
       "duration": "4.000000",
       "nb_read_frames": "96",
-      "sha256": "dc2d1fad24c355087eb876dedfcce99e0181893e9b69a34e0bde33e07c3e3230",
+      "sha256": "4ad4b2e452338cca52489f981ee4b1027b534f8dfcf77ce7ae27a7527eeefc76",
       "angles": [
         {
           "frame": 0,
-          "deg": 0
+          "deg": 0,
+          "pngSha256": "ae6727c0f3e6cbee599b03b95bfd4143738ff36e29b2c2aade463c9553e10048"
         },
         {
           "frame": 8,
-          "deg": 30
+          "deg": 30,
+          "pngSha256": "6e07014c5ad693b95e18438c47263ae64a960dbbaab97d35a6a8729e06abfca1"
         },
         {
           "frame": 16,
-          "deg": 60
+          "deg": 60,
+          "pngSha256": "88da749eef713b63536d85976d7fc31e052f9d5aac9e6eff97ebb220cfeb230c"
         },
         {
           "frame": 24,
-          "deg": 90
+          "deg": 90,
+          "pngSha256": "b4c4c82a3fe67fa03e269db4395c37dafcf77b0818b3c19cf2deffeb33a4d18a"
         },
         {
           "frame": 32,
-          "deg": 120
+          "deg": 120,
+          "pngSha256": "3313d489c19878d472e7fe24f264495116e3db73607eb4793007b6adab029fd3"
         },
         {
           "frame": 40,
-          "deg": 150
+          "deg": 150,
+          "pngSha256": "751c66aca24a2f240018049c51bb9f2496aeed7cf3ec3e6900583ae8df6e6746"
         },
         {
           "frame": 48,
-          "deg": 180
+          "deg": 180,
+          "pngSha256": "014e005aeedb6b4733a8b3b233b386f76898698d52a5a0fd9f458253145c6bf3"
         },
         {
           "frame": 56,
-          "deg": 210
+          "deg": 210,
+          "pngSha256": "4d47c4c57e09f3bc85a2ac0d4bdf93d9c2c54817709c2fd641899dd3f1470e1b"
         },
         {
           "frame": 64,
-          "deg": 240
+          "deg": 240,
+          "pngSha256": "4507a1afb29635b2df22e873cecb393fc7cec650509d40d9cb1d69dff7c324e3"
         },
         {
           "frame": 72,
-          "deg": 270
+          "deg": 270,
+          "pngSha256": "4ee783010852a0b245b933e862303221a70c77e26dae54f6c48a3e10392f4100"
         },
         {
           "frame": 80,
-          "deg": 300
+          "deg": 300,
+          "pngSha256": "bd3ff20acdb8d1b2e2e1affc592a524d0ae6942ed5b27a923a1b8d17d128ee9b"
         },
         {
           "frame": 88,
-          "deg": 330
+          "deg": 330,
+          "pngSha256": "7c61050f90e279953f9b54162e3e084e5ba94d0ddbf0e149f49970685148a004"
         }
-      ]
+      ],
+      "codec": "h264",
+      "frameRate": "24/1",
+      "start": "+Z, +Y up",
+      "axis": "+Y",
+      "pivotMm": [
+        0,
+        0,
+        2
+      ],
+      "pixelsPerMm": 5.45
     }
   }
 }

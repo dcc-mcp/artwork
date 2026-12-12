@@ -1,5 +1,7 @@
 # 纸鹤剧场 · 镜头和游戏复用
 
+新三人制作母版见 [Maya 项目](maya/README.md) 和 [Maya 全流程实录](maya/lessons/window.mp4)。下方 Blender 双人库和剧场游戏样例各自保留原有骨架。
+
 [动画人形](models/) · [镜头与关卡数据](episode.json) · [换装](../art/gear.webp) · [剧场](../art/fx.webp) · [关卡](../art/level.webp) · [双人动作](models/action.png)
 
 ## 一集只解决一个问题

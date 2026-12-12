@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img">
+<title>刻度团 / side</title>
+<g data-part="tab.L"><path fill="#DC9847" d="M46 18Q50 14 57 14H77Q87 14 89 24L90 30Q99 34 99 44V86Q99 96 90 100Q90 117 75 117H58Q44 117 44 103Q31 103 31 90V42Q31 30 43 29Z"/></g>
+<g data-part="body"><path fill="#F4CD86" d="M46 18Q50 14 57 14H64Q72 14 74 30Q82 34 82 43V88Q82 98 74 101Q72 117 61 117H58Q44 117 44 103Q31 103 31 90V42Q31 30 43 29Z"/></g>
+<g data-part="face"><g transform="translate(49 62) scale(1)"><ellipse cx="0" cy="0" rx="3.7" ry="6.25" fill="#102544"/></g></g>
+
+</svg>

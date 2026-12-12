@@ -1,0 +1,4 @@
+interface:
+  display_name: "DCC Buddy interface assets"
+  short_description: "Review portraits, controls and accessible theme pairs"
+  default_prompt: "Use $dcc-admin-ui-assets to review the DCC Buddy interface in both themes, including human portraits and dispatch-only pets."

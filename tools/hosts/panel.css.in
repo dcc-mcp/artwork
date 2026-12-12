@@ -1,0 +1,311 @@
+/* DCC Buddy / embedded surfaces only. Import after the shared conversation stylesheet. */
+/* SCHEMES */
+
+[data-dcc-host],
+[data-dcc-host] :is(.cm-workbench, .dc-transcript, .dc-prose, .dc-gallery, .dc-preview, .dcc-personal-workbench) {
+  /* SEMANTIC */
+  --dc-hover: var(--dc-action);
+  --dc-pressed: var(--dc-accent);
+  --dcc-canvas: var(--dc-canvas);
+  --dcc-panel: var(--dc-panel);
+  --dcc-inset: var(--dc-inset);
+  --dcc-card: var(--dc-panel);
+  --dcc-pane: var(--dc-panel);
+  --dcc-sidebar: var(--dc-panel);
+  --dcc-elevated: var(--dc-inset);
+  --dcc-user: var(--dc-inset);
+  --dcc-divider: var(--dc-line);
+  --dcc-card-border: var(--dc-line);
+  --dcc-border-strong: var(--dc-line);
+  --dcc-focus-border: var(--dc-focus);
+  --dcc-text: var(--dc-text);
+  --dcc-muted: var(--dc-muted);
+  --dcc-secondary: var(--dc-muted);
+  --dcc-subtle: var(--dc-muted);
+  --dcc-link: var(--dc-link);
+  --dcc-connected: var(--dc-success);
+  --dcc-running: var(--dc-link);
+  --dcc-failed: var(--dc-danger);
+  --av-agent-canvas: var(--dc-canvas);
+  --av-agent-text: var(--dc-text);
+  --av-agent-muted: var(--dc-muted);
+  --av-agent-border: var(--dc-line);
+  --av-agent-accent: var(--dc-action);
+  --av-agent-accent-text: var(--dc-on-action);
+  --av-agent-composer-bg: var(--dc-inset);
+  --av-agent-user-bg: var(--dc-inset);
+  --av-agent-link: var(--dc-link);
+  --dh-font: var(--dcc-native-font, var(--dcc-host-font));
+  --dh-size: var(--dcc-native-type, var(--dcc-host-type));
+  --dh-radius: var(--dcc-host-radius);
+  --dh-gap: var(--dcc-host-gutter);
+  --dh-target: var(--dcc-host-target);
+  color-scheme: var(--dh-scheme, var(--dcc-host-scheme));
+}
+[data-dcc-host], [data-dcc-host].cm-workbench.av-agent-workspace,
+[data-dcc-host] :is(.cm-workbench.av-agent-workspace, .av-agent-thread, .dcc-personal-workbench) {
+  background: var(--dc-canvas);
+  color: var(--dc-text);
+  font-family: var(--dh-font);
+  font-size: var(--dh-size);
+  line-height: 1.55;
+}
+[data-dcc-host] :is(.av-workspace-toolbar, [data-dcc-slot="toolbar"], .cm-chat-header, [data-dcc-slot="header"]) {
+  background: var(--dc-panel);
+  color: var(--dc-text);
+  border-color: var(--dc-line);
+  padding: 0 var(--dh-gap);
+  min-height: var(--dh-target);
+  gap: calc(var(--dh-gap) / 2);
+}
+[data-dcc-host] :is(.cm-title-button, .cm-main-agent-copy strong, .cm-history-list button strong, .cm-mode-picker) {
+  color: var(--dc-text);
+  font-size: var(--dh-size);
+}
+[data-dcc-host] :is(.cm-history, .cm-history-search, .cm-history-list button, .av-agent-latest, .cm-mode-picker select) {
+  background: var(--dc-panel);
+  color: var(--dc-text);
+  border-color: var(--dc-line);
+  border-radius: var(--dh-radius);
+}
+[data-dcc-host] :is(.cm-history-list button[aria-current], .av-agent-navigation button[aria-pressed="true"]) {
+  color: var(--dc-text);
+  background: var(--dc-inset);
+  box-shadow: inset 0 -2px var(--dc-focus);
+}
+[data-dcc-host] :is(.cm-connection-status, .cm-identity-detail, .cm-history-list small, .cm-history-heading, .cm-main-agent-label, .av-agent-source, .dc-hint) { color: var(--dc-muted); }
+[data-dcc-host] :is(.cm-conversation, [data-dcc-slot="thread"]) { background: var(--dc-canvas); }
+[data-dcc-host] .av-agent-thread :is(.av-agent-messages, .av-agent-composer-wrap) {
+  padding-inline: var(--dh-gap);
+  gap: calc(var(--dh-gap) + 4px);
+}
+[data-dcc-host] :is(.dc-reply .av-agent-reply, .dc-prose.dcc-prose, .av-agent-user-text, .av-agent-composer textarea) {
+  font-family: var(--dh-font);
+  font-size: max(14px, var(--dh-size));
+  line-height: 1.6;
+  color: var(--dc-text);
+}
+[data-dcc-host] .av-agent-thread .av-agent-user {
+  background: var(--dc-inset);
+  border-radius: var(--dh-radius);
+  padding: 6px var(--dh-gap);
+}
+[data-dcc-host] .av-agent-thread .av-agent-composer,
+[data-dcc-host] :is(.av-agent-composer, [data-dcc-slot="composer"]) {
+  background: var(--dc-inset);
+  border: 1px solid var(--dc-line);
+  border-radius: var(--dh-radius);
+  box-shadow: none;
+  padding: var(--dh-gap);
+}
+[data-dcc-host] :is(.av-agent-composer textarea, .cm-history-search input)::placeholder { color: var(--dc-muted); }
+[data-dcc-host] :is(.av-agent-composer, [data-dcc-slot="composer"]):focus-within { outline: 2px solid var(--dc-focus); outline-offset: 2px; }
+[data-dcc-host] :is(.av-agent-send, .cm-icon, .av-agent-navigation button, .cm-mode-picker select, [data-dcc-slot="send"]) {
+  min-width: var(--dh-target);
+  min-height: var(--dh-target);
+  border-radius: var(--dh-radius);
+}
+[data-dcc-host] .av-agent-thread .av-agent-send,
+[data-dcc-host] [data-dcc-slot="send"] { background: var(--dc-action); color: var(--dc-on-action); }
+[data-dcc-host] .av-agent-thread .av-agent-send:hover:not(:disabled) {
+  background: var(--dc-action);
+  color: var(--dc-on-action);
+  box-shadow: inset 0 0 0 2px var(--dc-on-action);
+}
+[data-dcc-host] .av-agent-thread .av-agent-send:disabled { background: var(--dc-panel); color: var(--dc-muted); }
+[data-dcc-host] :is(.cm-icon, .cm-history-list button, .av-agent-navigation button):hover:not(:disabled) {
+  color: var(--dc-text); background: var(--dc-inset);
+}
+[data-dcc-host] :is(.dc-code, .dc-table, .av-agent-activity, .dc-thumb) { border-radius: var(--dh-radius); }
+[data-dcc-host] :is(.cm-chat-error, .cm-notice) { background: var(--dc-panel); color: var(--dc-text); border-color: var(--dc-warning); }
+[data-dcc-host] :is(.cm-error, [data-dcc-status="failed"]) { border-color: var(--dc-danger); }
+[data-dcc-host] :is(button, input, select, [tabindex]):focus-visible { outline: 2px solid var(--dc-focus); outline-offset: 2px; }
+[data-dcc-host] :is(.av-agent-viewport, [data-dcc-slot="thread"]) { overscroll-behavior: contain; scrollbar-color: var(--dc-line) transparent; }
+[data-dcc-host] :is(.dc-host-panel, [data-dcc-slot="panel"]) {
+  display: flex; gap: var(--dh-gap); align-items: center; min-width: 0;
+  padding-inline: var(--dh-gap); min-height: 28px; color: var(--dc-muted);
+  background: var(--dc-panel); border-bottom: 1px solid var(--dc-line);
+  font-size: var(--dh-size); line-height: 1.5;
+}
+[data-dcc-host] .dc-host-panel strong { color: var(--dc-text); font-weight: 600; }
+[data-dcc-host] .dc-host-panel > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+[data-dcc-host] .dc-host-panel > :first-child { flex: none; }
+[data-dcc-host] .dc-host-panel :is(code, output), [data-dcc-host] :is(time, kbd) { font-variant-numeric: tabular-nums; }
+[data-dcc-host] .dc-host-hint { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; color: var(--dc-muted); font-size: 12px; }
+[data-dcc-host] .dc-host-hint kbd { font: inherit; font-weight: 600; color: var(--dc-text); }
+[data-dcc-host] .dc-host-return { min-height: var(--dh-target); min-width: var(--dh-target); color: var(--dc-link); }
+[data-dcc-host] .av-agent-composer-wrap { padding-block: 4px max(var(--dh-gap), env(safe-area-inset-bottom)); }
+
+[data-dcc-host] .dc-host-return { margin-inline-start: auto; display: grid; place-items: center; flex: none; border-radius: var(--dh-radius); }
+[data-dcc-host] .dc-host-return:hover { background: var(--dc-inset); }
+[data-dcc-host] .dc-host-panel:has(.dc-host-return) { min-height: var(--dh-target); }
+[data-dcc-host] .av-workspace-toolbar .av-agent-navigation { gap: 2px; }
+[data-dcc-host] .cm-chat-header { padding-block: 4px; }
+[data-dcc-host] .cm-workbench .cm-mode-picker select,
+[data-dcc-host].cm-workbench .cm-mode-picker select { color-scheme: var(--dh-scheme, var(--dcc-host-scheme)); }
+[data-dcc-host] .av-agent-composer-wrap .av-agent-controls { min-width: 0; }
+[data-dcc-host] .cm-history-list button:hover:not(:disabled) { box-shadow: inset 3px 0 var(--dc-focus); }
+[data-dcc-host] .cm-chat-header .cm-conversation-identity { min-width: 0; }
+[data-dcc-host] .cm-chat-header .cm-connection-status { flex: none; }
+[data-dcc-host] .cm-history .cm-main-agent-copy strong { color: var(--dc-text); }
+[data-dcc-host] .av-agent-thread .av-agent-composer:focus-within { border-color: var(--dc-focus); }
+[data-dcc-host] .av-agent-thread .av-agent-send:active:not(:disabled) { background: var(--dc-action); color: var(--dc-on-action); }
+[data-dcc-host] .av-agent-thread .av-agent-send { border-radius: var(--dh-radius); }
+[data-dcc-host] .av-agent-thread .av-agent-viewport { min-height: 0; }
+[data-dcc-host] .av-agent-thread .av-agent-messages { gap: calc(var(--dh-gap) + 4px); }
+[data-dcc-host] .av-agent-thread .av-agent-composer-wrap { padding-inline: var(--dh-gap); }
+[data-dcc-host] .av-agent-thread .av-agent-messages { padding-inline: var(--dh-gap); }
+[data-dcc-host] .av-agent-thread .av-agent-composer textarea { caret-color: var(--dc-focus); }
+[data-dcc-host] .av-agent-thread .av-agent-reply .dc-code { border-color: var(--dc-line); }
+[data-dcc-host] :is(.dc-prose, .dc-reply) a { color: var(--dc-link); }
+[data-dcc-host] .av-agent-thread .dc-prose :is(code, pre, kbd) { font-variant-ligatures: none; }
+
+/* A local UXP panel can inherit these values directly. Premiere requires explicit appearance. */
+[data-dcc-host="photoshop"] {
+  --dcc-native-canvas: var(--uxp-host-background-color);
+  --dcc-native-panel: var(--uxp-host-background-color);
+  --dcc-native-text: var(--uxp-host-text-color);
+  --dcc-native-muted: var(--uxp-host-text-color-secondary);
+  --dcc-native-line: var(--uxp-host-border-color);
+  --dcc-native-link: var(--uxp-host-link-text-color);
+  --dcc-native-type: var(--uxp-host-font-size);
+}
+
+/* Channel strips align values. Rollouts and property editors group controls into bands. */
+SURFACE(channels) :is(.dc-host-panel, [data-dcc-slot="panel"]), SURFACE(attributes) [data-dcc-slot="panel"] {
+  display: grid; grid-template-columns: max-content minmax(0, 1fr) auto; border-inline-start: 3px solid var(--dc-accent);
+}
+SURFACE(channels) .dc-host-panel > span, SURFACE(attributes) .dc-host-panel > span {
+  text-align: end; font-variant-numeric: tabular-nums;
+}
+SURFACE(rollout) :is(.dc-host-panel, [data-dcc-slot="panel"]), SURFACE(properties) [data-dcc-slot="panel"] {
+  margin: 4px var(--dh-gap); padding-block: 3px; border: 1px solid var(--dc-line); border-radius: var(--dh-radius);
+}
+SURFACE(rollout) .av-agent-thread .av-agent-messages { gap: 8px; }
+SURFACE(rollout) .cm-history-list button:nth-child(odd) { background: var(--dc-canvas); }
+SURFACE(properties) :is(.av-agent-composer, [data-dcc-slot="composer"]) { border-top-width: 3px; }
+SURFACE(tree) :is(.dc-host-panel, [data-dcc-slot="panel"]), SURFACE(details) [data-dcc-slot="panel"],
+SURFACE(inspector) [data-dcc-slot="panel"], SURFACE(tray) [data-dcc-slot="panel"] {
+  border-inline-start: 3px solid var(--dc-focus); padding-inline-start: calc(var(--dh-gap) + 4px);
+}
+SURFACE(tree) .cm-history-list button { padding-inline-start: calc(var(--dh-gap) + 12px); }
+
+/* Network editors use a path strip. Transport surfaces leave review space above the playhead. */
+SURFACE(graph) [data-dcc-slot="panel"], SURFACE(network) [data-dcc-slot="panel"],
+SURFACE(parameters) [data-dcc-slot="panel"], SURFACE(simulation) [data-dcc-slot="panel"] {
+  background: var(--dc-inset); border-bottom: 2px solid var(--dc-accent);
+}
+SURFACE(graph) .dc-host-panel > span, SURFACE(parameters) .dc-host-panel > span,
+SURFACE(command) .dc-host-panel > span, SURFACE(editor) .dc-host-panel > span {
+  font-family: "Cascadia Mono", Consolas, monospace;
+}
+SURFACE(command) :is(.av-agent-composer, [data-dcc-slot="composer"]), SURFACE(editor) [data-dcc-slot="composer"] {
+  border-inline-start: 3px solid var(--dc-accent); font-variant-ligatures: none;
+}
+SURFACE(timeline) [data-dcc-slot="panel"], SURFACE(grading) [data-dcc-slot="panel"],
+SURFACE(transport) [data-dcc-slot="panel"], SURFACE(mixer) [data-dcc-slot="panel"] {
+  background: var(--dc-inset); justify-content: space-between; font-variant-numeric: tabular-nums;
+  border-top: 2px solid var(--dc-accent);
+}
+SURFACE(grading) .dc-reply .av-agent-reply { font-weight: 400; }
+SURFACE(mixer) .dc-host-panel > :first-child { border-inline-end: 2px solid var(--dc-focus); padding-inline-end: 8px; }
+
+/* Painting uses generous pen targets. Office surfaces follow task panes and document rhythm. */
+SURFACE(shelf) [data-dcc-slot="panel"], SURFACE(docker) [data-dcc-slot="panel"], SURFACE(layers) [data-dcc-slot="panel"] {
+  min-height: 36px; border-inline-end: 4px solid var(--dc-accent);
+}
+SURFACE(shelf) .av-agent-thread .av-agent-user { max-width: 96%; }
+SURFACE(layers) .cm-history-list button, SURFACE(docker) .cm-history-list button { min-height: var(--dh-target); }
+SURFACE(grid) [data-dcc-slot="panel"] { font-variant-numeric: tabular-nums; border-block: 1px solid var(--dc-line); }
+SURFACE(slides) [data-dcc-slot="panel"], SURFACE(document) [data-dcc-slot="panel"], SURFACE(library) [data-dcc-slot="panel"],
+SURFACE(review) [data-dcc-slot="panel"] { justify-content: space-between; background: var(--dc-panel); border-block-end: 2px solid var(--dc-accent); }
+
+/* Optional, host-published display fields. Nothing here enables a scene edit. */
+[data-dcc-host] .dc-host-fields {
+  flex: none; max-height: min(22dvh, 132px); overflow: auto; scrollbar-gutter: stable;
+  padding: 4px var(--dh-gap); border-block-end: 1px solid var(--dc-line); background: var(--dc-panel);
+  font-size: var(--dh-size); color: var(--dc-text); font-variant-numeric: tabular-nums;
+}
+[data-dcc-host] .dc-host-fields dl { display: grid; margin: 0; gap: 2px; }
+[data-dcc-host] .dc-host-fields dl > div { display: flex; align-items: center; min-width: 0; gap: 8px; padding: 4px 6px; }
+[data-dcc-host] .dc-host-fields :is(dt, dd) { margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+[data-dcc-host] .dc-host-fields dt { color: var(--dc-muted); }
+[data-dcc-host] .dc-host-fields dd { margin-inline-start: auto; }
+[data-dcc-host] .dc-host-fields summary { cursor: pointer; line-height: 32px; color: var(--dc-text); }
+[data-dcc-host] .dc-host-fields summary:focus-visible { outline: 2px solid var(--dc-focus); outline-offset: -2px; }
+SURFACE(channels) .dc-host-fields dl, SURFACE(attributes) .dc-host-fields dl,
+SURFACE(grid) .dc-host-fields dl, SURFACE(inspector) .dc-host-fields dl, SURFACE(slides) .dc-host-fields dl {
+  grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 4px;
+}
+SURFACE(channels) .dc-host-fields dl > div, SURFACE(attributes) .dc-host-fields dl > div,
+SURFACE(grid) .dc-host-fields dl > div, SURFACE(inspector) .dc-host-fields dl > div, SURFACE(slides) .dc-host-fields dl > div {
+  background: var(--dc-inset); border-radius: var(--dh-radius);
+}
+SURFACE(rollout) .dc-host-fields dl > div:nth-child(odd), SURFACE(properties) .dc-host-fields dl > div,
+SURFACE(tray) .dc-host-fields dl > div { background: var(--dc-canvas); border-radius: var(--dh-radius); }
+SURFACE(rollout) .dc-host-fields summary { font-weight: 600; }
+SURFACE(tree) .dc-host-fields dl > div, SURFACE(details) .dc-host-fields dl > div {
+  border-inline-start: 2px solid var(--dc-line); padding-inline-start: 10px;
+}
+SURFACE(tree) .dc-host-fields dl > div + div, SURFACE(details) .dc-host-fields dl > div + div { margin-inline-start: 14px; }
+[data-dcc-host][data-dcc-input="node"] .dc-host-fields dl, [data-dcc-host][data-dcc-input="transport"] .dc-host-fields dl {
+  display: flex; align-items: center; gap: 6px;
+}
+[data-dcc-host][data-dcc-input="node"] .dc-host-fields dl > div, [data-dcc-host][data-dcc-input="transport"] .dc-host-fields dl > div {
+  display: grid; flex: 1; gap: 0; overflow: hidden;
+}
+[data-dcc-host][data-dcc-input="node"] .dc-host-fields dl > div + div { border-inline-start: 1px solid var(--dc-line); }
+[data-dcc-host][data-dcc-input="node"] .dc-host-fields dd, [data-dcc-host][data-dcc-input="transport"] .dc-host-fields dd {
+  color: var(--dc-link); font-family: "Cascadia Mono", Consolas, monospace; margin: 0;
+}
+[data-dcc-host][data-dcc-input="pen"] .dc-host-fields dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+[data-dcc-host][data-dcc-input="pen"] .dc-host-fields dl > div { border-block-end: 1px solid var(--dc-line); }
+SURFACE(shelf) .dc-host-fields dl > div { background: var(--dc-inset); border-radius: var(--dh-radius); padding-block: 8px; }
+@media (pointer: coarse) { [data-dcc-host] .dc-host-fields summary { line-height: 44px; } }
+@media (max-height: 480px) {
+  [data-dcc-host] .dc-host-fields { max-height: 56px; }
+  [data-dcc-host] .av-agent-thread .av-agent-composer textarea { max-height: 18dvh; }
+}
+@media (max-height: 380px) {
+  [data-dcc-host] .dc-host-fields, [data-dcc-host] .dc-host-panel:not(:has(.dc-host-return)) { display: none; }
+  [data-dcc-host] .cm-notice-region { max-height: 3rem; }
+  [data-dcc-host] .av-agent-thread .av-agent-composer { padding-block: 4px; }
+}
+
+/* A shallow timeline dock uses the available width instead of covering the playhead. */
+[data-dcc-host] .cm-conversation { container: dcc-buddy-pane / inline-size; }
+@container dcc-buddy-pane (min-width: 560px) {
+  [data-dcc-host][data-dcc-dock="bottom"] .av-agent-thread {
+    display: grid; grid-template-columns: minmax(0, 1fr) clamp(236px, 38%, 448px);
+    grid-template-rows: minmax(0, 1fr); align-items: stretch; min-height: 0;
+  }
+  [data-dcc-host][data-dcc-dock="bottom"] .av-agent-thread .av-agent-composer-wrap {
+    border-inline-start: 1px solid var(--dc-line); padding-block: var(--dh-gap);
+    display: flex; flex-direction: column; justify-content: end; overflow-y: auto;
+  }
+  [data-dcc-host][data-dcc-dock="bottom"] .av-agent-thread .av-agent-viewport { min-width: 0; }
+  [data-dcc-host][data-dcc-dock="bottom"] .dc-host-newline { display: none; }
+  [data-dcc-host][data-dcc-dock="bottom"] .av-agent-thread .av-agent-latest { position: static; transform: none; margin: 0 auto 4px; }
+}
+[data-dcc-host][data-dcc-input="pen"] .av-agent-send { touch-action: manipulation; }
+[data-dcc-host][data-dcc-input="sheet"] :is(.av-agent-composer textarea, .dc-table) { font-variant-numeric: tabular-nums; }
+[data-dcc-host][data-dcc-input="command"] .av-agent-composer textarea { font-family: "Cascadia Mono", Consolas, monospace; }
+[data-dcc-host][data-dcc-input="document"] .av-agent-thread .av-agent-reply { line-height: 1.75; }
+[data-dcc-host][data-dcc-input="review"] .dc-gallery { gap: 4px; }
+[data-dcc-host][data-dcc-input="node"] .dc-host-panel { font-variant-numeric: tabular-nums; }
+[data-dcc-host][data-dcc-input="transport"] .dc-host-panel > span { letter-spacing: .02em; }
+[data-dcc-host][data-dcc-input="viewport"] .av-agent-navigation button { border-radius: 0; }
+@container (max-width: 400px) {
+  [data-dcc-host] :is(.dc-host-hint .dc-host-newline, .cm-identity-detail) { display: none; }
+  [data-dcc-host] .av-agent-thread .av-agent-composer textarea { max-height: min(26dvh, 9em); }
+  [data-dcc-host] .cm-chat-header { padding-inline: 8px; }
+  [data-dcc-host] .cm-conversation-identity { overflow: hidden; }
+}
+@media (pointer: coarse) {
+  [data-dcc-host] :is(.cm-history-list button, .cm-history-search input, .av-agent-latest) { min-height: 48px; }
+  [data-dcc-host] { --dh-target: 48px; }
+}
+@media (forced-colors: active) {
+  [data-dcc-host] :focus-visible { outline-color: Highlight; }
+  [data-dcc-host] [data-dcc-slot="panel"] { border-color: CanvasText; }
+}

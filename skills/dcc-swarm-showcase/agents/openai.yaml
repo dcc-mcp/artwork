@@ -1,0 +1,4 @@
+interface:
+  display_name: "DCC Buddy dispatch showcase"
+  short_description: "Attribute real specialist work in a StageCut recording"
+  default_prompt: "Use $dcc-swarm-showcase to plan a DCC Buddy demo with real dispatches, matched readback and clearly identified footage."

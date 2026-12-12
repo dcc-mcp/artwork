@@ -1,6 +1,6 @@
 # Buddy Ink
 
-Two independently selectable, static display faces for the Agent Buddy sticker set. Both files in each row carry the same TrueType outlines and advances.
+Two independently selectable, static display faces for the DCC Buddy sticker set. Both files in each row carry the same TrueType outlines and advances.
 
 | Family | CSS weight | Desktop | Web |
 | --- | ---: | --- | --- |

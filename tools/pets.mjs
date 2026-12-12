@@ -1,5 +1,6 @@
 import { system, group, path, rect, oval, svg } from './art.mjs';
-import { duck, specialist } from './team.mjs';
+import { duckFragment, specialist } from './team.mjs';
+import { fragment } from './specialists/render.mjs';
 const { ink, plum, coral, milk, ivory, tab, tabBack, amber, blush, gold, signal, cobalt } = system.color;
 const line = (d, color=plum, weight=2.8) => path(d,'none',color,weight);
 const shape = (d, fill, color=plum, weight=2.6) => path(d,fill,color,weight);
@@ -73,10 +74,16 @@ function props(cube,t) {
 // All joints in the same 128-unit transparent canvas, positive Y down.
 // Paws and insignia can follow different timing without mirroring a character.
 export function pet(profile,pose,phase=0,blink=false) {
+  if(system.profiles[profile].role) return specialist(profile,pose,Math.sin(phase),blink);
+  return svg(system.profiles[profile].pet+' / '+pose,128,128,petFragment(profile,pose,phase,blink));
+}
+
+// A caller composing a sheet needs the drawing alone, with no nested root or duplicate title.
+export function petFragment(profile,pose,phase=0,blink=false) {
   const cube=profile==='classic';
   const t=Math.sin(phase);
-  if(profile==='chick') return duck(pose,t,blink);
-  if(system.profiles[profile].role) return specialist(profile,pose,t,blink,{insignia,face,paw});
+  if(profile==='chick') return duckFragment(pose,t,blink);
+  if(system.profiles[profile].role) return fragment(profile,pose,{beat:t,blink});
   const [lx,ly,rx,ry]={
     idle:[18,101,109,100], look:cube?[19,100,108,74]:[18,74,108,99],
     work:cube?[38,105+t*4,101,101-t*4]:[20,100,91+t*2,94-t*2],
@@ -87,11 +94,11 @@ export function pet(profile,pose,phase=0,blink=false) {
   const tilt = pose==='look'?(cube?-6:6):pose==='work'?t*2:pose==='happy'?t*3:0;
   const head=part('body',cube?sugar():seed())+part('face',face(cube,pose,blink))
     +part(cube?'crown':'tab.L',group(0,cube?-t*1.7:0,insignia(cube)));
-  return svg(system.profiles[profile].pet+' / '+pose,128,128,
-    `<g transform="rotate(${tilt} 64 69)">${head}</g>`+accent+
+  return `<g transform="rotate(${tilt} 64 69)">${head}</g>`+accent+
     (pose==='work'?part('tool',props(cube,t)):'')+
-    part('paw.R',paw(lx,ly-t*2))+part('paw.L',paw(rx,ry+t*2)));
+    part('paw.R',paw(lx,ly-t*2))+part('paw.L',paw(rx,ry+t*2));
 }
+
 export function skin(profile) {
   const p=system.profiles[profile];
   const slots=Object.fromEntries([...new Set(Object.values(system.statusArt))].map(n=>[n,n+'.png']));
@@ -100,6 +107,6 @@ export function skin(profile) {
     version:system.version,body_shape:'custom_sprite',
     palette:{primary:system.roles[p.role]??({classic:signal,fold:tab,chick:system.color.butter})[profile],secondary:profile==='classic'?cobalt:tabBack,accent:amber},
     sprites:{...slots,flip_with_gaze:false,scale:1},
-    brand:{organization:'DCC-MCP',hud_title:'AGENT BUDDY'}
+    brand:{organization:'DCC-MCP',hud_title:p.role?system.products.buddy:'DCC BUDDY'}
   };
 }

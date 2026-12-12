@@ -1,0 +1,570 @@
+{
+  "total": 50,
+  "dcc_types": [
+    {
+      "dcc_type": "3dsmax",
+      "adapters": [
+        {
+          "name": "dcc-mcp-3dsmax",
+          "version": "0.2.19",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-3dsmax",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "aftereffects",
+      "adapters": [
+        {
+          "name": "dcc-mcp-aftereffects",
+          "version": "0.7.3",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-aftereffects",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "autocad",
+      "adapters": [
+        {
+          "name": "dcc-mcp-autocad",
+          "version": "0.1.2",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-autocad",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "blender",
+      "adapters": [
+        {
+          "name": "dcc-mcp-blender",
+          "version": "0.2.30",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-blender",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "c4d",
+      "adapters": [
+        {
+          "name": "dcc-mcp-cinema4d",
+          "version": "0.2.0",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-cinema4d",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "capcut",
+      "adapters": [
+        {
+          "name": "dcc-mcp-capcut",
+          "version": "0.5.0",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-capcut",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "comfyui",
+      "adapters": [
+        {
+          "name": "dcc-mcp-comfyui",
+          "version": "0.1.4",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-comfyui",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "epic",
+      "adapters": [
+        {
+          "name": "dcc-mcp-epic",
+          "version": "0.2.1",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-epic",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "excel",
+      "adapters": [
+        {
+          "name": "dcc-mcp-excel",
+          "version": "0.1.3",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-excel",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "freecad",
+      "adapters": [
+        {
+          "name": "dcc-mcp-freecad",
+          "version": "0.3.0",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-freecad",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "gaea",
+      "adapters": [
+        {
+          "name": "dcc-mcp-gaea",
+          "version": "0.1.1",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-gaea",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "gimp",
+      "adapters": [
+        {
+          "name": "dcc-mcp-gimp",
+          "version": "0.6.1",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-gimp",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "godot",
+      "adapters": [
+        {
+          "name": "dcc-mcp-godot",
+          "version": "0.9.6",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-godot",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "houdini",
+      "adapters": [
+        {
+          "name": "dcc-mcp-houdini",
+          "version": "0.45.0",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-houdini",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "illustrator",
+      "adapters": [
+        {
+          "name": "dcc-mcp-illustrator",
+          "version": "0.3.3",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-illustrator",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "katana",
+      "adapters": [
+        {
+          "name": "dcc-mcp-katana",
+          "version": "0.5.3",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-katana",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "kdenlive",
+      "adapters": [
+        {
+          "name": "dcc-mcp-kdenlive",
+          "version": "0.1.2",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-kdenlive",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "krita",
+      "adapters": [
+        {
+          "name": "dcc-mcp-krita",
+          "version": "0.4.0",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-krita",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "liquigen",
+      "adapters": [
+        {
+          "name": "dcc-mcp-liquigen",
+          "version": "0.1.0",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-liquigen",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "mari",
+      "adapters": [
+        {
+          "name": "dcc-mcp-mari",
+          "version": "0.2.1",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-mari",
+          "catalog_install_available": false
+        }
+      ]
+    },
+    {
+      "dcc_type": "marmoset",
+      "adapters": [
+        {
+          "name": "dcc-mcp-marmoset",
+          "version": "0.1.1",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-marmoset",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "material-maker",
+      "adapters": [
+        {
+          "name": "dcc-mcp-material-maker",
+          "version": "0.3.1",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-material-maker",
+          "catalog_install_available": false
+        }
+      ]
+    },
+    {
+      "dcc_type": "maya",
+      "adapters": [
+        {
+          "name": "dcc-mcp-maya",
+          "version": "0.9.49",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-maya",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "mobu",
+      "adapters": [
+        {
+          "name": "dcc-mcp-mobu",
+          "version": "0.4.0",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-mobu",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "nuke",
+      "adapters": [
+        {
+          "name": "dcc-mcp-nuke",
+          "version": "0.21.1",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-nuke",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "obs",
+      "adapters": [
+        {
+          "name": "dcc-mcp-obs",
+          "version": "1.5.1",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-obs",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "openscad",
+      "adapters": [
+        {
+          "name": "dcc-mcp-openscad",
+          "version": "0.2.1",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-openscad",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "openscreen",
+      "adapters": [
+        {
+          "name": "dcc-mcp-openscreen",
+          "version": "0.1.1",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-openscreen",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "openusd",
+      "adapters": [
+        {
+          "name": "dcc-mcp-openusd",
+          "version": "0.8.2",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-openusd",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "photocraft",
+      "adapters": [
+        {
+          "name": "dcc-mcp-photocraft",
+          "version": "0.2.0",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-photocraft",
+          "catalog_install_available": false
+        }
+      ]
+    },
+    {
+      "dcc_type": "photoshop",
+      "adapters": [
+        {
+          "name": "dcc-mcp-photoshop",
+          "version": "0.1.46",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-photoshop",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "powerpoint",
+      "adapters": [
+        {
+          "name": "dcc-mcp-PowerPoint",
+          "version": "0.2.3",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-PowerPoint",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "premiere",
+      "adapters": [
+        {
+          "name": "dcc-mcp-premiere",
+          "version": "0.6.3",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-premiere",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "renderdoc",
+      "adapters": [
+        {
+          "name": "dcc-mcp-renderdoc",
+          "version": "0.3.0",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-renderdoc",
+          "catalog_install_available": false
+        }
+      ]
+    },
+    {
+      "dcc_type": "roblox",
+      "adapters": [
+        {
+          "name": "dcc-mcp-roblox-studio",
+          "version": "0.1.4",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-roblox-studio",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "roblox-studio",
+      "adapters": [
+        {
+          "name": "dcc-mcp-roblox-studio",
+          "version": "0.1.4",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-roblox-studio",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "shogun",
+      "adapters": [
+        {
+          "name": "dcc-mcp-shogun",
+          "version": "0.10.0",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-shogun",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "shotgrid",
+      "adapters": [
+        {
+          "name": "dcc-mcp-fpt",
+          "version": "0.1.9",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-fpt",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "sketchup",
+      "adapters": [
+        {
+          "name": "dcc-mcp-sketchup",
+          "version": "0.2.0",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-sketchup",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "speedtree",
+      "adapters": [
+        {
+          "name": "dcc-mcp-speedtree",
+          "version": "0.1.1",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-speedtree",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "substance3d_designer",
+      "adapters": [
+        {
+          "name": "dcc-mcp-substance3d-designer",
+          "version": "0.3.0",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-substance3d-designer",
+          "catalog_install_available": false
+        }
+      ]
+    },
+    {
+      "dcc_type": "substance3d_painter",
+      "adapters": [
+        {
+          "name": "dcc-mcp-substance3d-painter",
+          "version": "0.4.1",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-substance3d-painter",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "tiled",
+      "adapters": [
+        {
+          "name": "dcc-mcp-tiled",
+          "version": "0.5.1",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-tiled",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "touchdesigner",
+      "adapters": [
+        {
+          "name": "dcc-mcp-touchdesigner",
+          "version": "0.1.1",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-touchdesigner",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "tracy",
+      "adapters": [
+        {
+          "name": "dcc-mcp-tracy",
+          "version": "0.2.5",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-tracy",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "unity",
+      "adapters": [
+        {
+          "name": "dcc-mcp-unity",
+          "version": "0.11.2",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-unity",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "unreal",
+      "adapters": [
+        {
+          "name": "dcc-mcp-epic",
+          "version": "0.2.1",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-epic",
+          "catalog_install_available": true
+        },
+        {
+          "name": "dcc-mcp-unreal",
+          "version": "0.3.19",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-unreal",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "word",
+      "adapters": [
+        {
+          "name": "dcc-mcp-word",
+          "version": "0.1.2",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-word",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "wwise",
+      "adapters": [
+        {
+          "name": "dcc-mcp-wwise",
+          "version": "0.1.6",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-wwise",
+          "catalog_install_available": true
+        }
+      ]
+    },
+    {
+      "dcc_type": "zbrush",
+      "adapters": [
+        {
+          "name": "dcc-mcp-zbrush",
+          "version": "0.2.35",
+          "url": "https://github.com/dcc-mcp/dcc-mcp-zbrush",
+          "catalog_install_available": true
+        }
+      ]
+    }
+  ],
+  "custom_types_supported": true,
+  "catalog": {
+    "source": "cache",
+    "latest_checked": false,
+    "sha256": "7673ffe009c643e76a352abe666a4c60ebe02d47ce26511ae8963ff02d31a86d",
+    "source_revision": "1a95e9a66992461d235d5cc67cee1f1cc52fd00a",
+    "issued_at": 1797027433,
+    "expires_at": 1797632233
+  }
+}

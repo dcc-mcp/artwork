@@ -11,6 +11,7 @@
 | 组 | 证据 | 时间轴 |
 | --- | --- | --- |
 | 双主角与 PM 道具 | [逐角记录及视频](review/README.md) | 每组 72 帧，12 fps |
+| 小L、小X、小C 与六件配饰 | [单体、配件、完整组合和摄影棚](maya/review/README.md) | Maya 三组各 180 帧，Cycles 120 帧。均为 30 fps，从成片各取 12 个角度。 |
 | 三只桌宠、纸鹤、舞台 | [Showcase 复核](https://github.com/dcc-mcp/showcase/pull/66) | 角色独立转台与完整场景各 72 帧，12 fps。外壳尺寸改变，两版按各自包围盒取景。 |
 | 3 个摆件与 7 个浮雕章 | [逐角记录及视频](../merch/review/README.md) | 每组 96 帧，24 fps |
 
