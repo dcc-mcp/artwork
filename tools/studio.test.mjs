@@ -157,3 +157,29 @@ test('shot continuity, props and character rigs',()=>{
     }
   }
 });
+
+test('every reviewed model is bound to matching before and after movies',()=>{
+  const {groups}=json('studio/production/review/orbits.json');
+  assert.deepEqual(groups.map(g=>g.name),['heroes','props','cast','stage','figures','medals']);
+  const covered=new Set();
+  for(const group of groups) {
+    assert.deepEqual(group.captures.map(c=>c.stage),['before','after']);
+    assert.notEqual(group.captures[0].sha256,group.captures[1].sha256);
+    for(const clip of group.captures) {
+      assert.equal(clip.decoded.length,12);
+      clip.decoded.forEach(({degree,frame},i)=>{
+        assert.equal(degree,i*30);
+        assert.equal(frame,i*Number(clip.nb_read_frames)/12);
+      });
+      if(group.repository==='artwork')assert.equal(digest(read('studio/'+clip.path)),clip.sha256);
+    }
+    if(group.repository==='artwork')for(const [file,sha] of Object.entries(group.files)){
+      const rel=group.assetDir+'/'+file;
+      assert.equal(digest(read('studio/'+rel)),sha,'Stale review for '+rel);
+      covered.add(rel);
+    }
+  }
+  for(const file of readdirSync(join(root,'studio'),{recursive:true})){
+    if(/\.(glb|stl)$/i.test(file)) assert.ok(covered.has(file.replaceAll('\\','/')),file);
+  }
+});

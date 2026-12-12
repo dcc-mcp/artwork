@@ -41,6 +41,10 @@ def coat(x):
             for d in (-1, 1):
                 f.oval("coral", (0, -b - 4 + (d * 1.4), h), (15, 3.9, 3.7), (0, 41 * d, 0), 0.76)
             f.oval("gold", (0, -b - 9, h), (2, 1.3, 2), n=12)
+        # The quilt folds down into a V yoke at the back.
+        for s in (-1, 1):
+            f.line("sage", [(0, 39, 153), (s * 16, 35, 164), (s * 30, 27, 175), (s * 39, 18, 183)], 2.1)
+            f.stitch([(s * i * 4, 38 - 0.36 * i * i, 157 + i * 3) for i in range(8)], 0.56)
         f.place((42, -42, 114), (8, -6, 19))
         f.box("wine", (0, 0, 0), (42, 10, 37), 5)
         f.line("berry", [(-20, -5, 13), (-2, -7, -2), (20, -5, 13)], 2)
@@ -77,10 +81,12 @@ def coat(x):
             )
             f.stitch([((12 + i * 4) * s, -42 + i * 1.5, 188 + 6 * sin(i * pi / 7)) for i in range(8)])
         f.loft("cobalt", [(193, 37, 30), (200, 35, 30), (210, 27, 25)])
+        f.loft("piping", [(172, 49, 34), (175, 50, 35), (178, 49, 34)])
+        f.loft("piping", [(105, 61, 40), (109, 62, 41), (112, 61, 40)])
         f.box("seam", (0, -43, 151), (14, 3, 14), 2)
         f.oval("brass", (0, -46, 162), (4, 3, 9))
         for s in (-1, 1):
-            f.stitch([(s * (8 + i * 4), 39 - i * 0.8, 167 - i * 1.4) for i in range(8)])
+            f.stitch([(s * 49 * sin(i * 0.1), 35 * cos(i * 0.1), 175) for i in range(14)], 0.72)
             f.line("piping", [(0, 39, 106), (s * 3, 37, 131), (0, 33, 167)], 1.1)
         for d in (-1, 1):
             f.box("coral", (8 * d, -50, 151), (5, 7, 20), 2)
@@ -112,6 +118,9 @@ def leg(s, x):
     boot.loft("sole", [(0, 27, 36), (2, 28, 37), (8, 29, 38), (10, 28, 37)], (0, -11, 0), 0.7)
     boot.loft("amber", [(8, 29, 38), (10, 29.5, 38.5), (12, 28, 37)], (0, -11, 0), 0.7)
     boot.stitch([(27 * sin(a * 0.13), -15 - 33 * cos(a * 0.13), 13) for a in range(-12, 13)], 0.7)
+    boot.box("leather", (0, 22, 31), (12, 6, 28), 2)
+    for side in (-1, 1):
+        boot.stitch([(5 * side, 25, 22 + 4 * i) for i in range(6)], 0.58)
     for h in (27, 32):
         boot.line("thread", [(-10, -25, h), (0, -27, h + 1), (10, -25, h)], 1.2)
     return upper, lower, boot
@@ -138,13 +147,31 @@ def arms(s, x):
     upper.oval(c, elbow, (21, 21, 21))
     fore.sweep(c, [(*elbow, 21), (*elbow.lerp(wrist, 0.53), 23), (*wrist, 18)], n=24)
     cuff = "sage" if x else "cobalt"
-    fore.sweep(
-        cuff, [(*elbow.lerp(wrist, k), r) for k, r in [(0.47, 22), (0.55, 25), (0.95, 25), (1, 22)]], n=28
-    )
+
     axis = (wrist - elbow).normalized()
     u = axis.orthogonal().normalized()
     v = axis.cross(u)
-    for k in (0.62, 0.91):
+    # Monotone axial rings prevent a spline reversal at the wrist edge.
+    # Roll the cloth inwards, leaving the palm outside the turned lip.
+    profile = [
+        (0.46, 21),
+        (0.48, 23),
+        (0.56, 25),
+        (0.88, 25),
+        (0.96, 24.6),
+        (1, 23),
+        (1.015, 19),
+        (0.98, 16),
+        (0.93, 13),
+    ]
+    fore.rings(
+        cuff,
+        [
+            [elbow.lerp(wrist, k) + r * (u * cos(i * TAU / 32) + v * sin(i * TAU / 32)) for i in range(32)]
+            for k, r in profile
+        ],
+    )
+    for k in (0.62, 0.88):
         fore.stitch(
             [
                 elbow.lerp(wrist, k) + 25.3 * (u * sin(i * TAU / 27) + v * cos(i * TAU / 27))
@@ -153,6 +180,8 @@ def arms(s, x):
             0.6,
         )
     hand.oval("skin", palm, (16, 18, 17))
+    if not active:
+        hand.oval("skin", palm + V((s * 1, 0, -6)), (14, 16, 12))
     hand.oval("skin", palm + V((-s * 12, -5, 4 if active else -4)), (8, 10, 10))
     if active:
         for i in range(3):
@@ -164,6 +193,12 @@ def keyboard():
     f = Form("Prop_Keyboard")
     f.place((-11, -16, 14), (-12, 31, 2))
     f.box("seam", (0, 0, 0), (52, 14, 100), 5)
+    for s in (-1, 1):
+        for end in (-1, 1):
+            f.oval("slate", (18 * s, 7, 42 * end), (3, 1.3, 3), n=14)
+    f.line("tab", [(-5, 7, 26), (-12, 7, 20), (-5, 7, 14)], 1.45)
+    f.line("tab", [(5, 7, 26), (12, 7, 20), (5, 7, 14)], 1.45)
+    f.line("tab", [(3, 7, 31), (-3, 7, 9)], 1.4)
     f.box("slate", (0, -6, 0), (50, 5, 98), 2)
     for i in range(4):
         for j in range(8):

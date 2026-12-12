@@ -20,3 +20,10 @@
 当前 `studio/system.json` 是界面语义、产品、角色和宿主的入口。复制历史稿做衍生时为成品新建 ID，注明父版本、作者或工具、许可状态、变更与用途。推广到正式版本时记录审批人、批准范围、日期和准确哈希。保留旧版本回滚路径。只更换配色、背景或尺寸时从同一母版导出。禁止把未审阅的商标、私有屏幕、个人资料或账号信息放进发布包。
 
 **扩展顺序。** 先在 system.json 里登记形象或宿主，随后更新对应的几何、名词和映射。新角色须具备五态与缺省行为，新宿主提供明暗操作图标和一个组合图。运行 16/32/48 px、小头像、单色、明暗主题与对比度检查。若改动属于桌宠协议、运行权限或工作流执行，需在相应产品单独实现和验证。
+
+## 三维复核顺序
+
+先读 [逐角验收规范](studio/production/ORBIT.md)。对留存的初版视频只做解码。模型改动先重拍基线，再修复和重拍 after。首轮文件需按版本留存，避免覆盖。
+
+- [人形与道具转台](studio/production/review/README.md) 通过 Blender 导入 GLB。打印件使用 node tools/turntable.mjs after，依赖 FFmpeg、FFprobe 与 npm ci 的渲染组件。检查台使用面法线与屏幕空间遮蔽，成品预览另用 Cycles。
+- [完整场景与分件](https://github.com/dcc-mcp/showcase/tree/2b47c247af86a706c1b675fe41564946640d0c25/docs/showcase/voxy-crane-theatre/qa) 在 Showcase 仓库生成。核对同一版号后使用 node tools/orbit_evidence.mjs <showcase-checkout> 计算各组原件、成片、抽样哈希。抽样按当前 FFmpeg 的 RGB24 解码器和 320 × 180 哈希代理计算，视觉评审使用原比例抽帧板。实际对比片使用 node tools/orbit_reel.mjs <showcase-checkout> 生成。

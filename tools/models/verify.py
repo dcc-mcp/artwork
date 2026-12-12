@@ -20,6 +20,22 @@ def glb(path):
     return data
 
 
+def check_contacts(prop):
+    """Intentional overlaps at the neutral toy seams, in evaluated world space."""
+    graph = bpy.context.evaluated_depsgraph_get()
+
+    def surface(name):
+        obj = bpy.data.objects[name].evaluated_get(graph)
+        return BVHTree.FromPolygons(
+            [obj.matrix_world @ v.co for v in obj.data.vertices], [p.vertices[:] for p in obj.data.polygons]
+        )
+
+    palm = "Palm.L" if prop.name == "Prop_Keyboard" else "Palm.R"
+    for a, b in (("Cuff.L", "Palm.L"), ("Cuff.R", "Palm.R"), ("Portrait", "Gaze"), (palm, prop.name)):
+        assert surface(a).overlap(surface(b)), (a, b)
+    print("Wrist, eye and grip contacts OK", prop.name)
+
+
 def check_face(rig, prop, first, last):
     # The face is rigidly skinned to Head. Test in its rest coordinates.
     face = bpy.data.objects["Portrait"].data
@@ -68,6 +84,9 @@ def motion(rig, label, prop, clip):
 def inspect(label):
     rig = next(o for o in bpy.context.scene.objects if o.type == "ARMATURE")
     prop = next(o for o in bpy.context.scene.objects if o.name.startswith("Prop_"))
+    if bpy.data.filepath:
+        bpy.context.scene.frame_set(1)
+        check_contacts(prop)
     assert prop.parent_type == "BONE" and len(rig.pose.bones) == 21
     return [p for clip in ("Idle", "Action") for p in motion(rig, label, prop, clip)]
 

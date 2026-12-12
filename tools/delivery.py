@@ -99,7 +99,7 @@ if __name__=='__main__':
          'studio/wechat/pm/meanings.csv','studio/wechat/crew/meanings.csv'])
     pack('04-Product',['studio/brand','studio/pets','studio/ui','studio/system.json',
          'studio/art/workflows','studio/proofs','NOTICES.md'])
-    pack('05-Animation',['studio/production','tools/models','studio/system.json',
+    pack('05-Animation',['studio/production','tools/models','studio/font/BuddyInkDisplay.ttf','studio/system.json',
          'studio/art/cover.webp','studio/art/gear.webp','studio/art/turn.webp','studio/art/level.webp',
          'studio/art/rig.webp','studio/art/fx.webp','studio/art/introC.webp','studio/art/cel.webp','NOTICES.md'])
     pack('06-Cast',['studio/art','studio/pets','studio/system.json','NOTICES.md'])

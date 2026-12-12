@@ -31,3 +31,9 @@
 ### 交付与发布
 
 [跨仓库变更](ROLLOUT.md) · [新稿 SHA-256](studio.sha256) · [原始素材与生成记录](studio/art/prompts.json)。当前为候选版。开 PR、素材校验、平台审核和生产签样各自独立。软件在构建前固定必要资源，避免抓取浮动分支。
+
+## 360° 验收
+
+[32 秒修前修后对比](studio/production/review/comparison.mp4) · [验收要求](studio/production/ORBIT.md) · [人形与道具](studio/production/review/README.md) · [打印件](studio/merch/review/README.md) · [剧场与桌宠逐角记录](https://github.com/dcc-mcp/showcase/tree/2b47c247af86a706c1b675fe41564946640d0c25/docs/showcase/voxy-crane-theatre/qa)
+
+![剧场重建后的 Blender 主镜头](studio/production/review/theatre.jpg)

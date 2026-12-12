@@ -197,7 +197,7 @@ def merch_intro():
     feature('07    /    ADDITIVE','打印样件  /  从 STL 回读','proofs/printed.png',[
         ('F01   方糖',['宽 54，深 44.28，高 60 mm。','金冠落在顶部，脸部保留眉、眼与嘴形。']),
         ('F02   折角团',['宽 54，深 44.28，高 49.84 mm。','方扣在正面右上。底座宽度与方糖相同。']),
-        ('交样',['F03 小C高 57.2 mm。三款先交素色样。','检查细节、支撑痕和底座平稳度后再上色。'])],
+        ('交样',['F03 小C深 46.39，高 57.2 mm。','检查细节、支撑痕和底座平稳度后再上色。'])],
         '从交付 STL 离线渲染。已验证单壳与闭合性，尚未做实物打印或工艺测试。')
 
 def factory():
@@ -262,6 +262,7 @@ if __name__=='__main__':
     plates.type_pages(feature,page,art,txt,note,c)
     palette()
     plates.production(feature)
+    plates.orbit(feature,proof)
     theater()
     plates.chat(feature)
     merch_intro()
