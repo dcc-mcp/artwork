@@ -13,7 +13,11 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: '24'
-      - run: node tools/export.mjs --check
-      - run: node --test tools/export.test.mjs
-      - run: sha256sum --check --quiet history/SHA256SUMS
-      - run: node tools/collections.mjs
+      - run: node --test tools/studio.test.mjs
+      - name: Verify original archive in its own directory
+        working-directory: backup/2026-12-12
+        run: |
+          node tools/export.mjs --check
+          node --test tools/export.test.mjs
+          sha256sum --check --quiet history/SHA256SUMS
+          node tools/collections.mjs

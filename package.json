@@ -1,0 +1,19 @@
+{
+  "name": "dcc-mcp-artwork",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs && node tools/cua.mjs && node tools/vignettes.mjs",
+    "test": "node --test tools/studio.test.mjs",
+    "proofs": "node tools/proofs.mjs",
+    "stickers": "node tools/pm.mjs && node tools/stickers.mjs",
+    "factory": "node tools/factory.mjs && uv run --python 3.12 tools/figures.py",
+    "delivery": "uv run --python 3.12 tools/delivery.py",
+    "check": "npm test && uv run tools/font/run.py --test-only"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "gifenc": "1.0.3",
+    "sharp": "0.34.5"
+  }
+}

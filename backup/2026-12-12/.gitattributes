@@ -1,0 +1,9 @@
+# Snapshot checks hash exact bytes, including on Windows checkouts.
+/palette.json text eol=lf
+/catalog.json text eol=lf
+marks/*.svg text eol=lf
+tools/*.mjs text eol=lf
+exports/manifest.json text eol=lf
+exports/**/*.svg text eol=lf
+exports/**/*.png binary
+exports/**/*.ico binary

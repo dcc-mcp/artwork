@@ -1,0 +1,135 @@
+{
+  "frames": 96,
+  "fps": 24,
+  "projection": "orthographic",
+  "start": "-Y, +Z up",
+  "angleStep": 30,
+  "files": {
+    "F01-classic.stl": "f73fd86744b8d7c652853106f8ecb9bed76a354d9378e693b09951200408bd19",
+    "F02-fold.stl": "295d1ec030193217dfb1e43c6fa8a4cf60f43f31969c700b1b6c80cd344c6252",
+    "F03-chick.stl": "40cc73cdadf97a90d56f2219ce4b8bc6c41056b693e17201652d12192b21802e",
+    "F04-model.stl": "58f9703510540ebf702ed767a689c42e512d5156522c8a4d1bcb0efb4272eafa",
+    "F05-rig.stl": "744f222be5765265a1f8d75af01267a0dba87eba03d2ea3207f7d871a2e2fc1b",
+    "F06-skin.stl": "39f46ba5156b09adbf41c31d5efe553dda71334a2a60b680bb3d2aa62801c46c",
+    "F07-anim.stl": "d77a38d63a2eb87694bd439d1c57a953c7eeb23e782bb66171143485a6745796",
+    "F08-param.stl": "52b769cbc6631157974b41ce091bc2a7101a5a829b3a163272c27246153ec833",
+    "F09-lookdev.stl": "184bce93e18e654e28c088527c30875df193ea612e122856ccd08baebfffdf41",
+    "F10-code.stl": "82f889a1ac6ff3794534471647208b776d68570faa7f8277e087c96d58c7aac5"
+  },
+  "video": {
+    "figures": {
+      "width": 1536,
+      "height": 608,
+      "duration": "4.000000",
+      "nb_read_frames": "96",
+      "sha256": "3a1e44a99e3276b775445ab0e835f4a144dfbe3b27ebc6cb6ad89b205e7d80a4",
+      "angles": [
+        {
+          "frame": 0,
+          "deg": 0
+        },
+        {
+          "frame": 8,
+          "deg": 30
+        },
+        {
+          "frame": 16,
+          "deg": 60
+        },
+        {
+          "frame": 24,
+          "deg": 90
+        },
+        {
+          "frame": 32,
+          "deg": 120
+        },
+        {
+          "frame": 40,
+          "deg": 150
+        },
+        {
+          "frame": 48,
+          "deg": 180
+        },
+        {
+          "frame": 56,
+          "deg": 210
+        },
+        {
+          "frame": 64,
+          "deg": 240
+        },
+        {
+          "frame": 72,
+          "deg": 270
+        },
+        {
+          "frame": 80,
+          "deg": 300
+        },
+        {
+          "frame": 88,
+          "deg": 330
+        }
+      ]
+    },
+    "medals": {
+      "width": 1440,
+      "height": 720,
+      "duration": "4.000000",
+      "nb_read_frames": "96",
+      "sha256": "ad6979f87f6023a8ac3d596b2d80353c4a5fcf727ad1eebe565dff11e585f100",
+      "angles": [
+        {
+          "frame": 0,
+          "deg": 0
+        },
+        {
+          "frame": 8,
+          "deg": 30
+        },
+        {
+          "frame": 16,
+          "deg": 60
+        },
+        {
+          "frame": 24,
+          "deg": 90
+        },
+        {
+          "frame": 32,
+          "deg": 120
+        },
+        {
+          "frame": 40,
+          "deg": 150
+        },
+        {
+          "frame": 48,
+          "deg": 180
+        },
+        {
+          "frame": 56,
+          "deg": 210
+        },
+        {
+          "frame": 64,
+          "deg": 240
+        },
+        {
+          "frame": 72,
+          "deg": 270
+        },
+        {
+          "frame": 80,
+          "deg": 300
+        },
+        {
+          "frame": 88,
+          "deg": 330
+        }
+      ]
+    }
+  }
+}

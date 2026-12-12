@@ -1,9 +1,17 @@
-# Snapshot checks hash exact bytes, including on Windows checkouts.
-/palette.json text eol=lf
-/catalog.json text eol=lf
-marks/*.svg text eol=lf
-tools/*.mjs text eol=lf
-exports/manifest.json text eol=lf
-exports/**/*.svg text eol=lf
-exports/**/*.png binary
-exports/**/*.ico binary
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.webp binary
+*.glb binary
+*.blend binary
+*.gif binary
+*.stl binary
+*.pdf binary
+*.zip binary
+/studio/brand/family/*.svg -text
+# The legacy repository is a byte-for-byte snapshot, including mixed newlines.
+/backup/2026-12-12/** -text
+*.ttf binary
+*.woff2 binary
+*.jpg binary
+*.mp4 binary

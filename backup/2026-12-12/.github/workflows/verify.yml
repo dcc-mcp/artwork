@@ -1,0 +1,19 @@
+name: Verify artwork snapshot
+
+# Read-only checks for the public design archive.
+# This job verifies committed bytes. It cannot publish, update pins or approve art.
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: node tools/export.mjs --check
+      - run: node --test tools/export.test.mjs
+      - run: sha256sum --check --quiet history/SHA256SUMS
+      - run: node tools/collections.mjs

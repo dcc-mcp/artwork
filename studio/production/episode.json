@@ -1,0 +1,179 @@
+{
+  "id": "paper-theatre.ep01",
+  "title": "纸鹤试飞",
+  "fps": 24,
+  "frameOrigin": 1,
+  "shots": [
+    {
+      "id": "SH010",
+      "frames": [
+        1,
+        96
+      ],
+      "story": "小X画线，小L接上连杆",
+      "actors": [
+        "voxy.x",
+        "voxy.l"
+      ],
+      "props": [
+        "sketchbook",
+        "debug-link"
+      ],
+      "art": "../art/cover.webp",
+      "output": "linework"
+    },
+    {
+      "id": "SH020",
+      "frames": [
+        97,
+        192
+      ],
+      "story": "试翼，控制环调整支点",
+      "actors": [
+        "voxy.l",
+        "voxy.x"
+      ],
+      "props": [
+        "debug-link",
+        "control-ring"
+      ],
+      "art": "../art/rig.webp",
+      "output": "crane-rig"
+    },
+    {
+      "id": "SH030",
+      "frames": [
+        193,
+        288
+      ],
+      "story": "星灯发射粒子，胶片盘定节奏",
+      "actors": [
+        "voxy.x",
+        "voxy.l"
+      ],
+      "props": [
+        "star-lantern",
+        "film-reel"
+      ],
+      "art": "../art/fx.webp",
+      "output": "particles"
+    },
+    {
+      "id": "SH040",
+      "frames": [
+        289,
+        384
+      ],
+      "story": "抖翅起飞，光点落在回车键",
+      "actors": [
+        "voxy.l",
+        "voxy.x"
+      ],
+      "props": [
+        "keyboard",
+        "star-lantern"
+      ],
+      "art": "../art/cel.webp",
+      "output": "composite"
+    }
+  ],
+  "guest": {
+    "id": "voxy.c",
+    "stinger": "小C按下回车，纸鹤飞出屏幕",
+    "art": "../art/introC.webp"
+  },
+  "equipment": {
+    "rigger": [
+      "debug-link",
+      "control-ring",
+      "spool",
+      "backpack"
+    ],
+    "projectionist": [
+      "star-lantern",
+      "film-reel",
+      "cape"
+    ],
+    "pm": [
+      "clock",
+      "hourglass",
+      "calendar",
+      "purse"
+    ]
+  },
+  "game": {
+    "name": "纸鹤桥",
+    "units": "metres",
+    "player": {
+      "height": 1.2,
+      "radius": 0.29,
+      "speed": 3.6,
+      "jumpSpeed": 5,
+      "gravity": 12
+    },
+    "platforms": [
+      {
+        "id": "entry",
+        "span": [
+          0,
+          5
+        ],
+        "height": 0
+      },
+      {
+        "id": "wing",
+        "span": [
+          5,
+          11
+        ],
+        "height": 0,
+        "requires": "hinge"
+      },
+      {
+        "id": "upper",
+        "span": [
+          9,
+          11
+        ],
+        "height": 0.8,
+        "optional": true
+      },
+      {
+        "id": "stage",
+        "span": [
+          11,
+          16
+        ],
+        "height": 0
+      },
+      {
+        "id": "exit",
+        "span": [
+          16,
+          19
+        ],
+        "height": 0.35,
+        "requires": "light"
+      }
+    ],
+    "interact": [
+      {
+        "at": "entry",
+        "x": 3,
+        "gives": "hinge"
+      },
+      {
+        "at": "upper",
+        "x": 10,
+        "gives": "film"
+      },
+      {
+        "at": "stage",
+        "x": 13,
+        "gives": "light"
+      }
+    ],
+    "respawn": "last-safe-platform",
+    "preserveKeys": true
+  }
+}
