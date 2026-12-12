@@ -1,0 +1,1322 @@
+{
+  "units": "mm",
+  "python": "3.12.13",
+  "libraries": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "manifold3d": "4.0.0",
+    "trimesh": "5.2.4",
+    "pillow": "13.0.0"
+  },
+  "files": {
+    "F04-model.stl": {
+      "svg_sha256": "8d8e78a25581eb0a5133e81f797c3bc261d6ad7e351441630f00fc09dbec5def",
+      "png_sha256": "bce502469eadeb4b36663ebe72f2c2880fb4fae67027f9a789a5228bb9c9a66b",
+      "before": {
+        "stl_sha256": "3821e30225c9233e4f1508d10a3ae5f005e7f1077e99f38ead717320fdb016f2",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.7683
+        ],
+        "vertices": 5381,
+        "triangles": 10758,
+        "volume_cm3": 9.81217,
+        "min_triangle_mm2": 0.0012542,
+        "min_edge_mm": 0.022712,
+        "seat_diameter_mm": 58.0,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.3866667,
+        "section_z_mm": 3.58,
+        "contour_max_mm": 0.1832,
+        "contour_p95_mm": 0.1264,
+        "eye_delta_mm": [
+          0.6497,
+          0.6515
+        ],
+        "near_minus_return_mm": -0.2244,
+        "artwork_wh_mm": [
+          37.787,
+          37.94
+        ],
+        "section_to_rim_mm": 4.1328,
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.739,
+          31.93,
+          4.768,
+          31.93,
+          51.739,
+          58.0,
+          51.739,
+          31.93,
+          4.768,
+          31.93,
+          51.739
+        ]
+      },
+      "second": {
+        "stl_sha256": "e31ac32e7f96d56928cff67bc5e3121dc41322444c7af45449838088011ce9a9",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.7399
+        ],
+        "vertices": 21806,
+        "triangles": 43608,
+        "volume_cm3": 9.84167,
+        "min_triangle_mm2": 0.0029307,
+        "min_edge_mm": 0.078096,
+        "seat_diameter_mm": 57.1,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.393,
+        "section_z_mm": 3.38,
+        "contour_max_mm": 0.127,
+        "contour_p95_mm": 0.1263,
+        "eye_delta_mm": [
+          -1.0178,
+          -1.0178
+        ],
+        "near_minus_return_mm": 0.943,
+        "artwork_wh_mm": [
+          38.247,
+          38.556
+        ],
+        "section_to_rim_mm": 3.6148,
+        "cap_projected_area_error_mm2": 1.38e-05,
+        "cap_nonpositive_faces": 0,
+        "cap_min_z_mm": 3.0,
+        "relief_to_rim_mm": 3.3025,
+        "eye_openings_at_z4_23_mm": [
+          [
+            2.616,
+            4.003
+          ],
+          [
+            2.648,
+            4.052
+          ]
+        ],
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517,
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517
+        ]
+      },
+      "after": {
+        "stl_sha256": "87d8026236e3435101c191e29795fef18bc061f2c9450ce52a6846922aee41b4",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.7399
+        ],
+        "vertices": 21806,
+        "triangles": 43608,
+        "volume_cm3": 9.82352,
+        "min_triangle_mm2": 0.0029307,
+        "min_edge_mm": 0.078096,
+        "seat_diameter_mm": 57.1,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.393,
+        "section_z_mm": 3.38,
+        "contour_max_mm": 0.0042,
+        "contour_p95_mm": 0.0008,
+        "eye_delta_mm": [
+          -1.0178,
+          -1.0178
+        ],
+        "near_minus_return_mm": 0.943,
+        "artwork_wh_mm": [
+          38.121,
+          38.304
+        ],
+        "section_to_rim_mm": 3.703,
+        "cap_projected_area_error_mm2": 1.38e-05,
+        "cap_nonpositive_faces": 0,
+        "cap_min_z_mm": 3.0,
+        "relief_to_rim_mm": 3.3025,
+        "eye_openings_at_z4_23_mm": [
+          [
+            2.616,
+            4.003
+          ],
+          [
+            2.648,
+            4.052
+          ]
+        ],
+        "horizontal_sections": {
+          "step_mm": 0.05,
+          "first_center_mm": 0.025,
+          "last_center_mm": 4.725,
+          "count": 95,
+          "max_components": 2,
+          "detached_components": 0,
+          "min_previous_overlap_ratio": 0.992764,
+          "first_area_mm2": 2585.694,
+          "peak_area_mm2": 2641.91
+        },
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517,
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517
+        ]
+      }
+    },
+    "F05-rig.stl": {
+      "svg_sha256": "26a338b17c6d6e99debcd3ca83782ab3a5c28aa126a68693e785f262522a258f",
+      "png_sha256": "e838ca37092756953b007c9595643728eba1f393fc11281693b26e85654929cb",
+      "before": {
+        "stl_sha256": "be9c13a190a69d955b8a95752b80ba51c9ed56ae48a91fb1aaa3e05745fdc82c",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.7684
+        ],
+        "vertices": 5017,
+        "triangles": 10030,
+        "volume_cm3": 9.6617,
+        "min_triangle_mm2": 0.0012542,
+        "min_edge_mm": 0.02116,
+        "seat_diameter_mm": 58.0,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.3866667,
+        "section_z_mm": 3.58,
+        "contour_max_mm": 0.1433,
+        "contour_p95_mm": 0.1241,
+        "eye_delta_mm": [
+          0.6279,
+          0.6287
+        ],
+        "near_minus_return_mm": -0.1994,
+        "artwork_wh_mm": [
+          40.013,
+          36.952
+        ],
+        "section_to_rim_mm": 4.7732,
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.739,
+          31.93,
+          4.768,
+          31.93,
+          51.739,
+          58.0,
+          51.739,
+          31.93,
+          4.768,
+          31.93,
+          51.739
+        ]
+      },
+      "second": {
+        "stl_sha256": "52935d3045de0c93fb41f266f7ee71c1f0de849313169b8481994a92c7a301b4",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.74
+        ],
+        "vertices": 22586,
+        "triangles": 45168,
+        "volume_cm3": 9.80666,
+        "min_triangle_mm2": 0.0033376,
+        "min_edge_mm": 0.078033,
+        "seat_diameter_mm": 57.1,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.402,
+        "section_z_mm": 3.38,
+        "contour_max_mm": 0.1302,
+        "contour_p95_mm": 0.1295,
+        "eye_delta_mm": [
+          -1.0177,
+          -1.0177
+        ],
+        "near_minus_return_mm": 0.9479,
+        "artwork_wh_mm": [
+          41.556,
+          38.315
+        ],
+        "section_to_rim_mm": 3.7098,
+        "cap_projected_area_error_mm2": 1.38e-05,
+        "cap_nonpositive_faces": 0,
+        "cap_min_z_mm": 3.0,
+        "relief_to_rim_mm": 3.4333,
+        "eye_openings_at_z4_23_mm": [
+          [
+            2.676,
+            4.096
+          ],
+          [
+            2.695,
+            4.124
+          ]
+        ],
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517,
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517
+        ]
+      },
+      "after": {
+        "stl_sha256": "6a09bb6fa47df9a18559778bd1012a86dbf070e34b307868eca5c97e54da05bd",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.74
+        ],
+        "vertices": 22586,
+        "triangles": 45168,
+        "volume_cm3": 9.7949,
+        "min_triangle_mm2": 0.0033376,
+        "min_edge_mm": 0.078033,
+        "seat_diameter_mm": 57.1,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.402,
+        "section_z_mm": 3.38,
+        "contour_max_mm": 0.0034,
+        "contour_p95_mm": 0.0005,
+        "eye_delta_mm": [
+          -1.0177,
+          -1.0177
+        ],
+        "near_minus_return_mm": 0.9479,
+        "artwork_wh_mm": [
+          41.431,
+          38.19
+        ],
+        "section_to_rim_mm": 3.8333,
+        "cap_projected_area_error_mm2": 1.38e-05,
+        "cap_nonpositive_faces": 0,
+        "cap_min_z_mm": 3.0,
+        "relief_to_rim_mm": 3.4333,
+        "eye_openings_at_z4_23_mm": [
+          [
+            2.676,
+            4.096
+          ],
+          [
+            2.695,
+            4.124
+          ]
+        ],
+        "horizontal_sections": {
+          "step_mm": 0.05,
+          "first_center_mm": 0.025,
+          "last_center_mm": 4.725,
+          "count": 95,
+          "max_components": 2,
+          "detached_components": 0,
+          "min_previous_overlap_ratio": 0.992764,
+          "first_area_mm2": 2585.694,
+          "peak_area_mm2": 2641.91
+        },
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517,
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517
+        ]
+      }
+    },
+    "F06-skin.stl": {
+      "svg_sha256": "d4c44d2b5126978f0364234678f67c8a25d23e8192f930eac764d0ab37f7b12d",
+      "png_sha256": "d82b0957a575eb1e416af404a50c853a8843a41a380956f2da44efcbc9dec867",
+      "before": {
+        "stl_sha256": "b6fd93527fe68db16bd7b1064e5bedc0e72c43ea7bc4fa5346567e53b2ce5045",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.7687
+        ],
+        "vertices": 5097,
+        "triangles": 10190,
+        "volume_cm3": 9.53261,
+        "min_triangle_mm2": 0.0012542,
+        "min_edge_mm": 0.043044,
+        "seat_diameter_mm": 58.0,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.3866667,
+        "section_z_mm": 3.58,
+        "contour_max_mm": 0.1573,
+        "contour_p95_mm": 0.1201,
+        "eye_delta_mm": [
+          0.6702,
+          0.6721
+        ],
+        "near_minus_return_mm": -0.2161,
+        "artwork_wh_mm": [
+          35.753,
+          40.162
+        ],
+        "section_to_rim_mm": 5.445,
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.739,
+          31.93,
+          4.769,
+          31.93,
+          51.739,
+          58.0,
+          51.739,
+          31.93,
+          4.769,
+          31.93,
+          51.739
+        ]
+      },
+      "second": {
+        "stl_sha256": "3b934dbd1299665c1669658ce87dcd509ed879a5eeb01cf07c1b3449f162a410",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.74
+        ],
+        "vertices": 22011,
+        "triangles": 44018,
+        "volume_cm3": 9.63228,
+        "min_triangle_mm2": 0.0033983,
+        "min_edge_mm": 0.078163,
+        "seat_diameter_mm": 57.1,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.408,
+        "section_z_mm": 3.38,
+        "contour_max_mm": 0.1281,
+        "contour_p95_mm": 0.1279,
+        "eye_delta_mm": [
+          -1.0177,
+          -1.0177
+        ],
+        "near_minus_return_mm": 0.9493,
+        "artwork_wh_mm": [
+          37.662,
+          42.35
+        ],
+        "section_to_rim_mm": 4.0398,
+        "cap_projected_area_error_mm2": 1.38e-05,
+        "cap_nonpositive_faces": 0,
+        "cap_min_z_mm": 3.0,
+        "relief_to_rim_mm": 3.7643,
+        "eye_openings_at_z4_23_mm": [
+          [
+            2.721,
+            4.163
+          ],
+          [
+            2.738,
+            4.189
+          ]
+        ],
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517,
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517
+        ]
+      },
+      "after": {
+        "stl_sha256": "af88578202888a2b922ad3a5cb5ff4ea0d8bc404ead5758021607232a37dea4b",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.74
+        ],
+        "vertices": 22011,
+        "triangles": 44018,
+        "volume_cm3": 9.62131,
+        "min_triangle_mm2": 0.0033983,
+        "min_edge_mm": 0.078163,
+        "seat_diameter_mm": 57.1,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.408,
+        "section_z_mm": 3.38,
+        "contour_max_mm": 0.0045,
+        "contour_p95_mm": 0.0005,
+        "eye_delta_mm": [
+          -1.0177,
+          -1.0177
+        ],
+        "near_minus_return_mm": 0.9493,
+        "artwork_wh_mm": [
+          37.536,
+          42.224
+        ],
+        "section_to_rim_mm": 4.1659,
+        "cap_projected_area_error_mm2": 1.38e-05,
+        "cap_nonpositive_faces": 0,
+        "cap_min_z_mm": 3.0,
+        "relief_to_rim_mm": 3.7643,
+        "eye_openings_at_z4_23_mm": [
+          [
+            2.721,
+            4.163
+          ],
+          [
+            2.738,
+            4.189
+          ]
+        ],
+        "horizontal_sections": {
+          "step_mm": 0.05,
+          "first_center_mm": 0.025,
+          "last_center_mm": 4.725,
+          "count": 95,
+          "max_components": 2,
+          "detached_components": 0,
+          "min_previous_overlap_ratio": 0.992764,
+          "first_area_mm2": 2585.694,
+          "peak_area_mm2": 2641.91
+        },
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517,
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517
+        ]
+      }
+    },
+    "F07-anim.stl": {
+      "svg_sha256": "e8ab427dd3569ddba052981a54453a756e5222425bb8c38b0c6e6e1390f81ac7",
+      "png_sha256": "62845437ab2a257789865e8fb65aaf944bd195ed1f7e489859b90643ed6502c1",
+      "before": {
+        "stl_sha256": "0b22ede06386ca9a0803ef3dd0694508ab3353c94e424b25e3af0c5387e75e19",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.7679
+        ],
+        "vertices": 5047,
+        "triangles": 10090,
+        "volume_cm3": 9.66835,
+        "min_triangle_mm2": 0.0012542,
+        "min_edge_mm": 0.037861,
+        "seat_diameter_mm": 58.0,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.3866667,
+        "section_z_mm": 3.58,
+        "contour_max_mm": 0.224,
+        "contour_p95_mm": 0.1508,
+        "eye_delta_mm": [
+          0.6392,
+          0.6389
+        ],
+        "near_minus_return_mm": -0.1961,
+        "artwork_wh_mm": [
+          41.881,
+          42.094
+        ],
+        "section_to_rim_mm": 5.1852,
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.739,
+          31.93,
+          4.768,
+          31.93,
+          51.739,
+          58.0,
+          51.739,
+          31.93,
+          4.768,
+          31.93,
+          51.739
+        ]
+      },
+      "second": {
+        "stl_sha256": "6c00658634a11514c5cef02daf14e06b5e904d899884eef6e1bcc3b9feee006b",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.74
+        ],
+        "vertices": 23110,
+        "triangles": 46216,
+        "volume_cm3": 10.01897,
+        "min_triangle_mm2": 0.0029487,
+        "min_edge_mm": 0.078018,
+        "seat_diameter_mm": 57.1,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.423,
+        "section_z_mm": 3.38,
+        "contour_max_mm": 0.1271,
+        "contour_p95_mm": 0.1264,
+        "eye_delta_mm": [
+          -1.0175,
+          -1.0175
+        ],
+        "near_minus_return_mm": 0.9402,
+        "artwork_wh_mm": [
+          45.807,
+          45.81
+        ],
+        "section_to_rim_mm": 3.1356,
+        "cap_projected_area_error_mm2": 1.38e-05,
+        "cap_nonpositive_faces": 0,
+        "cap_min_z_mm": 3.0,
+        "relief_to_rim_mm": 2.7355,
+        "eye_openings_at_z4_23_mm": [
+          [
+            2.819,
+            4.315
+          ],
+          [
+            2.832,
+            4.334
+          ]
+        ],
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517,
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517
+        ]
+      },
+      "after": {
+        "stl_sha256": "9f8e27a430678a4dabd015917076fa2ed514a0dce7f6d414cd06f56bfa903639",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.74
+        ],
+        "vertices": 23110,
+        "triangles": 46216,
+        "volume_cm3": 10.0062,
+        "min_triangle_mm2": 0.0029487,
+        "min_edge_mm": 0.078018,
+        "seat_diameter_mm": 57.1,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.423,
+        "section_z_mm": 3.38,
+        "contour_max_mm": 0.0056,
+        "contour_p95_mm": 0.0007,
+        "eye_delta_mm": [
+          -1.0175,
+          -1.0175
+        ],
+        "near_minus_return_mm": 0.9402,
+        "artwork_wh_mm": [
+          45.684,
+          45.682
+        ],
+        "section_to_rim_mm": 3.1356,
+        "cap_projected_area_error_mm2": 1.38e-05,
+        "cap_nonpositive_faces": 0,
+        "cap_min_z_mm": 3.0,
+        "relief_to_rim_mm": 2.7355,
+        "eye_openings_at_z4_23_mm": [
+          [
+            2.819,
+            4.315
+          ],
+          [
+            2.832,
+            4.334
+          ]
+        ],
+        "horizontal_sections": {
+          "step_mm": 0.05,
+          "first_center_mm": 0.025,
+          "last_center_mm": 4.725,
+          "count": 95,
+          "max_components": 2,
+          "detached_components": 0,
+          "min_previous_overlap_ratio": 0.992764,
+          "first_area_mm2": 2585.694,
+          "peak_area_mm2": 2641.91
+        },
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517,
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517
+        ]
+      }
+    },
+    "F08-param.stl": {
+      "svg_sha256": "ab0d9e7cb6096bb7c518e96cc8fb4ba79840f69ea2603f5a8e6810d60bef74d8",
+      "png_sha256": "a9c01ecee882f8360fa69bec085cf1b8d2faf90842defabe453727c03d81e323",
+      "before": {
+        "stl_sha256": "6084405730243466189dc861ae4985dbb6ada45c0fea1d294860f9d26c0c07af",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.7679
+        ],
+        "vertices": 5201,
+        "triangles": 10398,
+        "volume_cm3": 9.74538,
+        "min_triangle_mm2": 0.0012542,
+        "min_edge_mm": 0.037861,
+        "seat_diameter_mm": 58.0,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.3866667,
+        "section_z_mm": 3.58,
+        "contour_max_mm": 0.1843,
+        "contour_p95_mm": 0.1272,
+        "eye_delta_mm": [
+          0.6872,
+          0.6873
+        ],
+        "near_minus_return_mm": -0.1776,
+        "artwork_wh_mm": [
+          41.533,
+          40.758
+        ],
+        "section_to_rim_mm": 4.8122,
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.739,
+          31.93,
+          4.768,
+          31.93,
+          51.739,
+          58.0,
+          51.739,
+          31.93,
+          4.768,
+          31.93,
+          51.739
+        ]
+      },
+      "second": {
+        "stl_sha256": "fb887692a7b9f16f141e104634f0f83cf96c93edd388e44c8b47f08d50ef0ef4",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.74
+        ],
+        "vertices": 23064,
+        "triangles": 46124,
+        "volume_cm3": 9.87048,
+        "min_triangle_mm2": 0.0029417,
+        "min_edge_mm": 0.078293,
+        "seat_diameter_mm": 57.1,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.378,
+        "section_z_mm": 3.38,
+        "contour_max_mm": 0.1303,
+        "contour_p95_mm": 0.1277,
+        "eye_delta_mm": [
+          -1.018,
+          -1.018
+        ],
+        "near_minus_return_mm": 0.9472,
+        "artwork_wh_mm": [
+          40.571,
+          39.816
+        ],
+        "section_to_rim_mm": 5.2096,
+        "cap_projected_area_error_mm2": 1.38e-05,
+        "cap_nonpositive_faces": 0,
+        "cap_min_z_mm": 3.0,
+        "relief_to_rim_mm": 4.8091,
+        "eye_openings_at_z4_23_mm": [
+          [
+            2.518,
+            3.854
+          ],
+          [
+            2.527,
+            3.867
+          ]
+        ],
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517,
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517
+        ]
+      },
+      "after": {
+        "stl_sha256": "c472592caa9408b7bc6425f88cae963a32a2cd286e94f72c0d96c23d370b833a",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.74
+        ],
+        "vertices": 23064,
+        "triangles": 46124,
+        "volume_cm3": 9.85766,
+        "min_triangle_mm2": 0.0029417,
+        "min_edge_mm": 0.078293,
+        "seat_diameter_mm": 57.1,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.378,
+        "section_z_mm": 3.38,
+        "contour_max_mm": 0.0055,
+        "contour_p95_mm": 0.0015,
+        "eye_delta_mm": [
+          -1.018,
+          -1.018
+        ],
+        "near_minus_return_mm": 0.9472,
+        "artwork_wh_mm": [
+          40.446,
+          39.69
+        ],
+        "section_to_rim_mm": 5.2095,
+        "cap_projected_area_error_mm2": 1.38e-05,
+        "cap_nonpositive_faces": 0,
+        "cap_min_z_mm": 3.0,
+        "relief_to_rim_mm": 4.8091,
+        "eye_openings_at_z4_23_mm": [
+          [
+            2.518,
+            3.854
+          ],
+          [
+            2.527,
+            3.867
+          ]
+        ],
+        "horizontal_sections": {
+          "step_mm": 0.05,
+          "first_center_mm": 0.025,
+          "last_center_mm": 4.725,
+          "count": 95,
+          "max_components": 2,
+          "detached_components": 0,
+          "min_previous_overlap_ratio": 0.992764,
+          "first_area_mm2": 2585.694,
+          "peak_area_mm2": 2641.91
+        },
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517,
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517
+        ]
+      }
+    },
+    "F09-lookdev.stl": {
+      "svg_sha256": "0d754c1391b9e07e77bb1470298b21aacbab198cf99dc7d9df4f20ec44e51c54",
+      "png_sha256": "f7f7dcdb005c38c97692a79bd7f4c28b51c936a11fce9f0709d14f04d4fb988c",
+      "before": {
+        "stl_sha256": "bbd232b016cf82096ae1d27276878daca85d254fe981ea1499de7b81da2938ef",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.7677
+        ],
+        "vertices": 5340,
+        "triangles": 10676,
+        "volume_cm3": 9.6115,
+        "min_triangle_mm2": 0.0012542,
+        "min_edge_mm": 0.037916,
+        "seat_diameter_mm": 58.0,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.3866667,
+        "section_z_mm": 3.58,
+        "contour_max_mm": 0.3071,
+        "contour_p95_mm": 0.1264,
+        "eye_delta_mm": [
+          0.6502,
+          0.6497
+        ],
+        "near_minus_return_mm": -0.1796,
+        "artwork_wh_mm": [
+          38.855,
+          39.685
+        ],
+        "section_to_rim_mm": 3.0859,
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.739,
+          31.93,
+          4.768,
+          31.93,
+          51.739,
+          58.0,
+          51.739,
+          31.93,
+          4.768,
+          31.93,
+          51.739
+        ]
+      },
+      "second": {
+        "stl_sha256": "4172ada99ecc82155ab0f768621ddddf80d009a0435803743958318fbac6114c",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.74
+        ],
+        "vertices": 22653,
+        "triangles": 45302,
+        "volume_cm3": 9.50215,
+        "min_triangle_mm2": 0.002811,
+        "min_edge_mm": 0.07828,
+        "seat_diameter_mm": 57.1,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.39,
+        "section_z_mm": 3.38,
+        "contour_max_mm": 0.2128,
+        "contour_p95_mm": 0.1304,
+        "eye_delta_mm": [
+          -1.0179,
+          -1.0179
+        ],
+        "near_minus_return_mm": 0.9485,
+        "artwork_wh_mm": [
+          39.125,
+          40.005
+        ],
+        "section_to_rim_mm": 2.6335,
+        "cap_projected_area_error_mm2": 1.38e-05,
+        "cap_nonpositive_faces": 0,
+        "cap_min_z_mm": 3.0,
+        "relief_to_rim_mm": 2.355,
+        "eye_openings_at_z4_23_mm": [
+          [
+            2.6,
+            3.978
+          ],
+          [
+            2.616,
+            4.002
+          ]
+        ],
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517,
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517
+        ]
+      },
+      "after": {
+        "stl_sha256": "6d41e62c9bb91a133514d89836ea6b31cc660558de73c1faf3a107913b824999",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.74
+        ],
+        "vertices": 22653,
+        "triangles": 45302,
+        "volume_cm3": 9.48818,
+        "min_triangle_mm2": 0.002811,
+        "min_edge_mm": 0.07828,
+        "seat_diameter_mm": 57.1,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.39,
+        "section_z_mm": 3.38,
+        "contour_max_mm": 0.0244,
+        "contour_p95_mm": 0.0009,
+        "eye_delta_mm": [
+          -1.0179,
+          -1.0179
+        ],
+        "near_minus_return_mm": 0.9485,
+        "artwork_wh_mm": [
+          39.0,
+          39.881
+        ],
+        "section_to_rim_mm": 2.7603,
+        "cap_projected_area_error_mm2": 1.38e-05,
+        "cap_nonpositive_faces": 0,
+        "cap_min_z_mm": 3.0,
+        "relief_to_rim_mm": 2.355,
+        "eye_openings_at_z4_23_mm": [
+          [
+            2.6,
+            3.978
+          ],
+          [
+            2.616,
+            4.002
+          ]
+        ],
+        "horizontal_sections": {
+          "step_mm": 0.05,
+          "first_center_mm": 0.025,
+          "last_center_mm": 4.725,
+          "count": 95,
+          "max_components": 2,
+          "detached_components": 0,
+          "min_previous_overlap_ratio": 0.992764,
+          "first_area_mm2": 2585.694,
+          "peak_area_mm2": 2641.91
+        },
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517,
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517
+        ]
+      }
+    },
+    "F10-code.stl": {
+      "svg_sha256": "6f5d1e98bf18852b4713e2f87f4b6dbc31635549da2cbcaa4132804f676c57ad",
+      "png_sha256": "3b01df9df53803c11a597302a1496a550e63e57cf0b7e9830b66227198203e61",
+      "before": {
+        "stl_sha256": "48d688e22cfe1345ff18f70c19f65bab6317efc858158570d2e9833266bb02a9",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.7686
+        ],
+        "vertices": 5533,
+        "triangles": 11062,
+        "volume_cm3": 9.85996,
+        "min_triangle_mm2": 0.0012542,
+        "min_edge_mm": 0.045439,
+        "seat_diameter_mm": 58.0,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.3866667,
+        "section_z_mm": 3.58,
+        "contour_max_mm": 0.2061,
+        "contour_p95_mm": 0.1495,
+        "eye_delta_mm": [
+          0.6208,
+          0.6211
+        ],
+        "near_minus_return_mm": -0.2047,
+        "artwork_wh_mm": [
+          39.049,
+          36.651
+        ],
+        "section_to_rim_mm": 2.5171,
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.739,
+          31.93,
+          4.769,
+          31.93,
+          51.739,
+          58.0,
+          51.739,
+          31.93,
+          4.769,
+          31.93,
+          51.739
+        ]
+      },
+      "second": {
+        "stl_sha256": "b904dfab4cd890d09118204b11fac1c050055553a44d5eb45a9a032a085ad3f1",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.74
+        ],
+        "vertices": 23245,
+        "triangles": 46486,
+        "volume_cm3": 9.53712,
+        "min_triangle_mm2": 0.0026569,
+        "min_edge_mm": 0.078016,
+        "seat_diameter_mm": 57.1,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.376,
+        "section_z_mm": 3.38,
+        "contour_max_mm": 0.1394,
+        "contour_p95_mm": 0.1281,
+        "eye_delta_mm": [
+          -1.018,
+          -1.018
+        ],
+        "near_minus_return_mm": 0.9563,
+        "artwork_wh_mm": [
+          37.6,
+          35.721
+        ],
+        "section_to_rim_mm": 3.094,
+        "cap_projected_area_error_mm2": 1.38e-05,
+        "cap_nonpositive_faces": 0,
+        "cap_min_z_mm": 3.0,
+        "relief_to_rim_mm": 2.6944,
+        "eye_openings_at_z4_23_mm": [
+          [
+            2.506,
+            3.834
+          ],
+          [
+            2.51,
+            3.841
+          ]
+        ],
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517,
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517
+        ]
+      },
+      "after": {
+        "stl_sha256": "ee8b77a1ce752f8ee8f5d52f5a1c3ec407dc5fb105bf04457aec5c1b0cfecdb2",
+        "xyz_mm": [
+          58.0,
+          58.0,
+          4.74
+        ],
+        "vertices": 23245,
+        "triangles": 46486,
+        "volume_cm3": 9.52765,
+        "min_triangle_mm2": 0.0026569,
+        "min_edge_mm": 0.078016,
+        "seat_diameter_mm": 57.1,
+        "seat_z_mm": 0.0,
+        "shells": 1,
+        "euler": 2,
+        "watertight": true,
+        "winding_consistent": true,
+        "incident_faces_per_edge": 2,
+        "mm_per_svg_unit": 0.376,
+        "section_z_mm": 3.38,
+        "contour_max_mm": 0.0286,
+        "contour_p95_mm": 0.0012,
+        "eye_delta_mm": [
+          -1.018,
+          -1.018
+        ],
+        "near_minus_return_mm": 0.9563,
+        "artwork_wh_mm": [
+          37.6,
+          35.469
+        ],
+        "section_to_rim_mm": 3.094,
+        "cap_projected_area_error_mm2": 1.38e-05,
+        "cap_nonpositive_faces": 0,
+        "cap_min_z_mm": 3.0,
+        "relief_to_rim_mm": 2.6944,
+        "eye_openings_at_z4_23_mm": [
+          [
+            2.506,
+            3.834
+          ],
+          [
+            2.51,
+            3.841
+          ]
+        ],
+        "horizontal_sections": {
+          "step_mm": 0.05,
+          "first_center_mm": 0.025,
+          "last_center_mm": 4.725,
+          "count": 95,
+          "max_components": 2,
+          "detached_components": 0,
+          "min_previous_overlap_ratio": 0.992764,
+          "first_area_mm2": 2585.694,
+          "peak_area_mm2": 2641.91
+        },
+        "projected_width_mm_0_to_330": [
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517,
+          58.0,
+          51.517,
+          31.554,
+          4.74,
+          31.554,
+          51.517
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "id": "fold",
+  "source": "sources/fold-grid.png",
+  "sha256": "d6761ee427cbc446806670b3d14a5293566dbf2217b224f70383cf81e9fca6f6",
+  "poses": {
+    "idle": {
+      "image": "fold",
+      "cell": {
+        "left": 0,
+        "top": 0,
+        "width": 431,
+        "height": 418
+      },
+      "crop": {
+        "left": 70,
+        "top": 22,
+        "width": 334,
+        "height": 384
+      }
+    },
+    "thinking": {
+      "image": "fold-thinking",
+      "cell": {
+        "left": 431,
+        "top": 0,
+        "width": 392,
+        "height": 418
+      },
+      "crop": {
+        "left": 30,
+        "top": 22,
+        "width": 334,
+        "height": 383
+      }
+    },
+    "searching": {
+      "image": "fold-searching",
+      "cell": {
+        "left": 823,
+        "top": 0,
+        "width": 431,
+        "height": 418
+      },
+      "crop": {
+        "left": 30,
+        "top": 21,
+        "width": 333,
+        "height": 384
+      }
+    },
+    "executing": {
+      "image": "fold-executing",
+      "cell": {
+        "left": 0,
+        "top": 418,
+        "width": 431,
+        "height": 418
+      },
+      "crop": {
+        "left": 70,
+        "top": 22,
+        "width": 333,
+        "height": 383
+      }
+    },
+    "waiting": {
+      "image": "fold-waiting",
+      "cell": {
+        "left": 431,
+        "top": 418,
+        "width": 392,
+        "height": 418
+      },
+      "crop": {
+        "left": 30,
+        "top": 21,
+        "width": 334,
+        "height": 384
+      }
+    },
+    "success": {
+      "image": "fold-success",
+      "cell": {
+        "left": 823,
+        "top": 418,
+        "width": 431,
+        "height": 418
+      },
+      "crop": {
+        "left": 30,
+        "top": 21,
+        "width": 334,
+        "height": 384
+      }
+    },
+    "failed": {
+      "image": "fold-failed",
+      "cell": {
+        "left": 0,
+        "top": 836,
+        "width": 431,
+        "height": 418
+      },
+      "crop": {
+        "left": 70,
+        "top": 22,
+        "width": 334,
+        "height": 383
+      }
+    },
+    "speaking": {
+      "image": "fold-speaking",
+      "cell": {
+        "left": 431,
+        "top": 836,
+        "width": 392,
+        "height": 418
+      },
+      "crop": {
+        "left": 30,
+        "top": 21,
+        "width": 335,
+        "height": 384
+      }
+    },
+    "blink": {
+      "image": "fold-blink",
+      "cell": {
+        "left": 823,
+        "top": 836,
+        "width": 431,
+        "height": 418
+      },
+      "crop": {
+        "left": 30,
+        "top": 22,
+        "width": 336,
+        "height": 383
+      }
+    }
+  }
+}

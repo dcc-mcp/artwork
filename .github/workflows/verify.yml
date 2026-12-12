@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: '24'
-      - run: node --test tools/studio.test.mjs
+      - run: node --test tools/studio.test.mjs tools/motion.test.mjs
       - name: Verify original archive in its own directory
         working-directory: backup/2026-12-12
         run: |

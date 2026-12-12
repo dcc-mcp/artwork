@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img">
+<title>折页团 / side</title>
+<g data-part="tab.L"><path fill="#CF689F" d="M36 34Q36 25 43 23L58 18Q63 16 68 20L78 27L88 24Q94 23 94 30V97Q94 104 88 105L77 108L67 101L50 111Q36 116 36 103Z"/></g>
+<g data-part="body"><path fill="#EFA8C9" d="M36 34Q36 25 43 23L58 18Q63 16 68 20L68 101L50 111Q36 116 36 103Z"/></g>
+<g data-part="face"><g transform="translate(50 65) scale(1)"><ellipse cx="0" cy="0" rx="3.7" ry="6.25" fill="#102544"/></g></g>
+
+</svg>

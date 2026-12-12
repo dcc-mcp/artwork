@@ -2,7 +2,8 @@
 # requires-python = ">=3.11"
 # dependencies = ["manifold3d==4.0.0","trimesh==5.2.4","numpy==2.5.5","scipy==1.18.1","pillow==13.0.0"]
 # ///
-"""F01 to F03 desk models and seven reliefs. All design coordinates in mm, front -Y, up +Z."""
+"""Millimetres. F01–03 stand upright. F04–10 sit flush on XY with relief towards +Z."""
+import argparse
 from itertools import product
 from pathlib import Path
 import json
@@ -87,8 +88,8 @@ def chick():
     parts.extend(rod(a,b,1.55) for a,b in zip(points,points[1:]))
     return parts
 
-def relief(role):
-    # Sample the studio vector render into a shallow embossed medallion.
+def first_pass(role):
+    # Reproduce the P1 luminance transfer on the new R2 PNGs for the first orbit only.
     rgba=np.asarray(Image.open(OUT.parents[1]/'pets'/role/'idle.png'),dtype=float)/255
     z=rgba[:,:,3]*(1.7-rgba[:,:,:3]@np.array([.3,.6,.1]))
     rings,sides=94,256
@@ -111,12 +112,12 @@ def relief(role):
         faces.append([1,q,p])
     return [M(md.Mesh(np.asarray(points,dtype='f'),np.asarray(faces,dtype='uint32')))]
 
-def export(name, pieces):
+def export(name, pieces, directory=OUT):
     solid=M.batch_boolean(pieces,md.OpType.Add).simplify(0.006)
     assert solid.status()==md.Error.NoError and len(solid.decompose())==1
     raw=solid.to_mesh()
     mesh=trimesh.Trimesh(vertices=raw.vert_properties[:,:3],faces=raw.tri_verts)
-    file=OUT/(name+".stl")
+    file=directory/(name+".stl")
     mesh.export(file)
     # Audit the binary a shop will actually load, including float32 rounding.
     body=trimesh.load_mesh(file)
@@ -128,10 +129,35 @@ def export(name, pieces):
                 volume_cm3=round(body.volume/1000,2),watertight=True,shells=1,
                 euler=body.euler_number,base_z_mm=0)
 
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--medals', choices=('before','second','after'), help='Only build trial F04–10 in the local review workspace')
+    mode.add_argument('--inspect-medals', action='store_true', help='Reopen and measure all three recorded STL sets')
+    args = parser.parse_args()
+    if args.inspect_medals:
+        from reliefs.assess import assess
+        return assess()
+    stage = args.medals
+    directory = Path(__file__).resolve().parent/'reliefs'/'.work'/stage if stage else OUT
+    directory.mkdir(exist_ok=True,parents=True)
+    records = []
+    if not stage:
+        records = [export('F01-classic',classic()),export('F02-fold',fold()),export('F03-chick',chick())]
+    profiles = json.loads((OUT.parents[1]/'system.json').read_text(encoding='utf8'))['profiles']
+    for index,role in enumerate(('model','rig','skin','anim','param','lookdev','code'),4):
+        name = f'F{index:02d}-{role}'
+        assert profiles[role]['sku'] == name[1:3] and profiles[role]['role'] == role
+        if stage == 'before':
+            entry = export(name, first_pass(role), directory)
+        else:
+            from reliefs.model import build_medal
+            entry = build_medal(OUT.parents[1]/'pets'/role/'idle.svg', directory/(name+'.stl'),
+                                lock_outline=stage!='second')
+        records.append(entry)
+        print(name, entry['xyz_mm'], entry['triangles'], entry['volume_cm3'], flush=True)
+    (directory/'inspection.json').write_text(json.dumps(records,indent=2)+'\n',encoding='utf8',newline='\n')
+
+
 if __name__=='__main__':
-    OUT.mkdir(exist_ok=True,parents=True)
-    records=[export("F01-classic",classic()),export("F02-fold",fold()),export("F03-chick",chick())]
-    profiles=json.loads((OUT.parents[1]/'system.json').read_text(encoding='utf8'))['profiles']
-    records.extend(export('F'+p['sku']+'-'+k,relief(k)) for k,p in profiles.items() if 'role' in p)
-    (OUT/'inspection.json').write_text(json.dumps(records,indent=2)+'\n',encoding='utf8',newline='\n')
-    print(records)
+    main()

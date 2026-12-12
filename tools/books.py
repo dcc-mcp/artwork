@@ -46,7 +46,7 @@ def txt(x,y,text,size=16,color=navy,font='regular',limit=None):
 
 def art(file,x,y,w,h):
     # Retain alpha and UI text. Only the full-bleed illustrations use JPEG encoding.
-    if (file.startswith('art/sources/') and Path(file).stem not in ('l','x')) or file.startswith('production/models/'):
+    if (file.startswith(('art/sources/','portraits/sources/')) and Path(file).stem not in ('l','x')) or file.startswith(('production/models/','production/maya/','ui/hosts/proofs/','specialists/')):
         with TemporaryDirectory() as tmp:
             jpg=Path(tmp)/'page.jpg'
             subprocess.run(['magick',str(S/file),'-resize','1920x1600>','-sampling-factor','4:4:4','-quality','92',str(jpg)],check=True)
@@ -154,6 +154,20 @@ def palette():
 
     proof('04    /    DESKTOP','双端对话和图片布局','conversation','同一份回复与图库组件在桌面和宿主内复用，图稿显示两列并排、完整比例和键盘入口。')
     proof('04    /    DESKTOP','宿主面板与恢复路径','panels','窄面板把对象和结果放在首屏，显示当前状态、主要操作和退出方式。')
+    feature('04    /    MOTION','从对话头像到工具执行','portraits/proof.png',[
+        ('对话',['思考、检索、普通命令、等待和回应','始终显示人物。历史消息保持静态。']),
+        ('工具',['活动的 MCP 或 CUA 任务让桌宠出动。','工具完成、取消和断开时及时收回。']),
+        ('动作',['每段两秒，共 120 格。按时间取帧。','失败和成功只播一次。低动态模式','保留静态表情和状态文字。'])],
+        '图集为 60 Hz 取样。实际显示帧率由宿主和设备决定。')
+    for tag,title,file,desc in [
+        ('VIEWPORT','视口旁的助理','01-viewport','Maya 保留通道盒的紧凑排布。Blender 采用属性区和修改器习惯。'),
+        ('NODES','节点编辑器里的焦点','02-nodes','在可编辑区域处理输入法和回车。离开面板后把焦点交还宿主。'),
+        ('ENGINES','从场景树到属性面板','04-engines','按引擎自己的区域、停靠和选择方式安排主操作。'),
+        ('TIMELINE','让时间线和预览保有空间','05-timeline','窄屏优先保留时间码、当前任务和恢复入口。')]:
+        page('04    /    '+tag,title)
+        art('ui/hosts/proofs/'+file+'.png',42,119,1068,491)
+        txt(48,648,desc+'  宿主交互设计示意。',15,sub)
+        c.showPage()
 
 def theater():
     for title,slug,notes,caption in [
@@ -233,7 +247,7 @@ def factory():
         ('验样','建议轮廓 ±0.3 mm，套印偏差 ≤0.2 mm。边缘无毛刺，挂圈可自由转动。磁贴竖挂 24 小时无滑移或翘边。'),
         ('首样数量','每个 SKU 1 件，先报材料、工艺、起订量、交期和打样费用。替代材料需标明差异。')]),
         ('首样单  /  打印与放行',[
-        ('模型','STL 按 mm 导入，比例 100%，Z 向上、负 Y 为正面、底面 Z=0。文件为封闭实体。不可仅按预览图估计尺寸。'),
+        ('模型','STL 按 mm 导入，比例 100%。F01–03 摆件正面朝负 Y，F04–10 浮雕章图案朝正 Z。平底或平背在 Z=0。'),
         ('试制','建议先做哑光浅色树脂样，0.05 mm 层高起试。由工厂按机台安排方向和支撑，接点避开脸与徽记。'),
         ('检查','切片预览核对冠、折签、眼部、爪下和底面。未经确认不抽壳、不缩放。高度及宽度建议 ±0.5 mm。'),
         ('表面','清除支撑痕及残料，检查翘曲、开裂、摇晃和尖角。供应商提供工艺记录、材料资料和样件照片。'),

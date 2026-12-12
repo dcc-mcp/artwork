@@ -1,6 +1,10 @@
 # Artwork workspace
 
-从 README、studio/system.json 和对应的子目录说明开始。backup 为旧稿和原授权，只读。不要把历史图或厂商标记吸收到新模板中。
+设计或改界面前先读 README.md、studio/system.json、studio/ui/README.md、studio/ui/tokens.css 和 studio/brand/README.md。backup 为旧稿和原授权，只读。不要把历史图或厂商标记吸收到新模板中。
+
+- 用户看到的产品统一为 DCC Buddy。新机器名采用 dcc-buddy、DCC_BUDDY、DccBuddy。保留 DCC-MCP 组织与协议、既有软件包、命令、仓库和兼容字段。
+- 三位对话搭档用 studio/portraits。只有来自真实工具事件、状态仍为运行中的 MCP / CUA 调用可切换对应工作桌宠。搜索、普通命令、任务计划和提及工具名称均使用人像。每个角色具有独立身份。七位专员采用 studio/specialists 的简约版。
+- 桌面、手机、网页和宿主共用消息与图片组件，阅读 studio/ui/hosts 适配宿主的原生颜色、热键、停靠、焦点与 DPI。每个下游都固定 Artwork 版本和所用文件的 SHA-256。DCC 宿主标记从 studio/adapters 选择。
 
 - 先选择 family、desktop、buddy、cua 的语义，再选主题。源文件为 tools 下的生成器和 studio 下的原稿。不得从压缩预览反推颜色。
 - 使用现有十个形象和八个协议角色。创作小L、方糖、小X、折角团和小C时读取 studio/pets/README.md。英文与中文短标题优先用 Buddy Ink。正文、代码和密集表格用系统字体。增加新标题前查字表。

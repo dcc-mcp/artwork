@@ -2,12 +2,13 @@
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { digest, root } from './snapshot.mjs';
+import { digest, json, root } from './snapshot.mjs';
 
 const remote='2b47c247af86a706c1b675fe41564946640d0c25';
-const dir=resolve(process.argv[2]);
-if(execFileSync('git',['-C',dir,'rev-parse','HEAD'],{encoding:'utf8'}).trim()!==remote)throw Error('Select reviewed showcase revision');
-const source=join(dir,'docs/showcase/voxy-crane-theatre');
+const medalsOnly=process.argv[2]==='--medals';
+const dir=medalsOnly?null:resolve(process.argv[2]);
+if(!medalsOnly && execFileSync('git',['-C',dir,'rev-parse','HEAD'],{encoding:'utf8'}).trim()!==remote)throw Error('Select reviewed showcase revision');
+const source=medalsOnly?null:join(dir,'docs/showcase/voxy-crane-theatre');
 const proofs={showcaseRevision:remote,groups:[]};
 for (const [name,assetDir,movie,sources,frames] of [
   ['heroes','production/models','production/review/heroes_REV',['xiao_l.glb','xiao_x.glb'],72],
@@ -17,6 +18,7 @@ for (const [name,assetDir,movie,sources,frames] of [
   ['figures','merch/print','merch/review/REV/figures',['F01-classic.stl','F02-fold.stl','F03-chick.stl'],96],
   ['medals','merch/print','merch/review/REV/medals',['F04-model.stl','F05-rig.stl','F06-skin.stl','F07-anim.stl','F08-param.stl','F09-lookdev.stl','F10-code.stl'],96],
 ]){
+  if(medalsOnly && name!=='medals')continue;
   const external=assetDir==='native/cast';
   const base=external?source:join(root,'studio');
   const record={name,repository:external?'showcase':'artwork',assetDir,files:{},captures:[]};
@@ -35,8 +37,24 @@ for (const [name,assetDir,movie,sources,frames] of [
     const decoded=Array.from({length:12},(_,i)=>({degree:i*30,frame:i*frames/12,
       sampleSha256:digest(sample.subarray(i*bytes,(i+1)*bytes))}));
     if(new Set(decoded.map(v=>v.sampleSha256)).size<10)throw Error('Repeated views in '+file);
-    record.captures.push({stage,path:stem+'.mp4',sha256:digest(readFileSync(file)),...info,decoded});
+    const sha256=digest(readFileSync(file));
+    if(name==='medals'){
+      const audit=json('studio/merch/review/'+stage+'/audit.json');
+      if(sha256!==audit.video.medals.sha256)throw Error('Unreviewed relief film: '+stage);
+      if(stage==='after' && sources.some(key=>record.files[key]!==audit.files[key]))
+        throw Error('Rebuild and review the reliefs before refreshing their orbit record');
+    }
+    record.captures.push({stage,path:stem+'.mp4',sha256,...info,decoded});
   }
   proofs.groups.push(record);
 }
-writeFileSync(join(root,'studio/production/review/orbits.json'),JSON.stringify(proofs,null,2)+'\n');
+const index=join(root,'studio/production/review/orbits.json');
+if(medalsOnly){
+  // Read after decoding. Replace only the medals record, preserving all other groups verbatim.
+  const current=readFileSync(index,'utf8');
+  const groups=JSON.parse(current).groups.filter(group=>group.name==='medals');
+  const block=group=>JSON.stringify(group,null,2).replaceAll('\n','\n    ');
+  if(groups.length!==1 || !current.includes(block(groups[0])))throw Error('Unexpected medals record');
+  const updated=current.replace(block(groups[0]),block(proofs.groups[0]));
+  if(updated!==current)writeFileSync(index,updated);
+}else writeFileSync(index,JSON.stringify(proofs,null,2)+'\n');

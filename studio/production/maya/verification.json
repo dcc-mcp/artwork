@@ -1,0 +1,464 @@
+{
+  "DccBuddy_model.mb": {
+    "sha256": "27e170cc8871050d3bf9bd067784082a053fe084eed39213fe5c74c062d77203",
+    "actors": {
+      "L": {
+        "parts": 21,
+        "vertices": 56484,
+        "faces": 52006
+      },
+      "X": {
+        "parts": 21,
+        "vertices": 54402,
+        "faces": 48288
+      },
+      "C": {
+        "parts": 21,
+        "vertices": 59154,
+        "faces": 55040
+      }
+    }
+  },
+  "DccBuddy_rig.mb": {
+    "sha256": "b329c0e6ca422738b6733d93654464f3ae832477602d772a5e2c40f2c858ce6e",
+    "actors": {
+      "L": {
+        "parts": 21,
+        "vertices": 56484,
+        "faces": 52006,
+        "joints": 29,
+        "controllers": 35,
+        "skinClusters": 21,
+        "weightedEntries": 10912,
+        "ikHandles": 4,
+        "faceTargets": 19,
+        "tests": {
+          "residualsCm": {
+            "0.5": 7.62939453125e-06,
+            "2.0": 0.0,
+            "translate": 7.62939453125e-06,
+            "reset": 0.0
+          },
+          "testTravelCm": {
+            "Head.rotateX": 13.5746,
+            "Spine.rotateZ": 6.8917,
+            "Elbow_L_FK.rotateY": 6.4473,
+            "Ankle_L_IK.translateY": 6.0,
+            "Ankle_R_IK.toeRoll": 10.1346,
+            "Ankle_L_IK.bank": 5.0268,
+            "Grip_L.rotateX": 2.8925,
+            "Gaze.translateX": 1.3333,
+            "Face.think": 3.8101,
+            "Face.search": 2.8157,
+            "Face.focus": 4.364,
+            "Face.surprise": 3.0065,
+            "Face.worry": 3.8411,
+            "Face.laugh": 13.2155,
+            "Face.talk": 3.8655,
+            "Face.blink": 10.95,
+            "Hand_L_IK.translateY": 7.0,
+            "Hand_R_IK.translateY": 7.0
+          }
+        }
+      },
+      "X": {
+        "parts": 21,
+        "vertices": 54402,
+        "faces": 48288,
+        "joints": 29,
+        "controllers": 35,
+        "skinClusters": 21,
+        "weightedEntries": 24494,
+        "ikHandles": 4,
+        "faceTargets": 19,
+        "tests": {
+          "residualsCm": {
+            "0.5": 0.0,
+            "2.0": 0.0,
+            "translate": 7.62939453125e-06,
+            "reset": 0.0
+          },
+          "testTravelCm": {
+            "Head.rotateX": 13.5746,
+            "Spine.rotateZ": 6.8917,
+            "Elbow_L_FK.rotateY": 5.8395,
+            "Ankle_L_IK.translateY": 6.0,
+            "Ankle_R_IK.toeRoll": 10.1346,
+            "Ankle_L_IK.bank": 5.0268,
+            "Grip_R.rotateX": 3.7312,
+            "Gaze.translateX": 1.3333,
+            "Face.think": 3.3287,
+            "Face.search": 2.8157,
+            "Face.focus": 4.5085,
+            "Face.surprise": 3.1,
+            "Face.worry": 3.8411,
+            "Face.laugh": 14.0437,
+            "Face.talk": 3.8655,
+            "Face.blink": 11.8,
+            "Hand_L_IK.translateY": 7.0,
+            "Hand_R_IK.translateY": 7.0
+          }
+        }
+      },
+      "C": {
+        "parts": 21,
+        "vertices": 59154,
+        "faces": 55040,
+        "joints": 29,
+        "controllers": 35,
+        "skinClusters": 21,
+        "weightedEntries": 12410,
+        "ikHandles": 4,
+        "faceTargets": 19,
+        "tests": {
+          "residualsCm": {
+            "0.5": 7.62939453125e-06,
+            "2.0": 0.0,
+            "translate": 7.62939453125e-06,
+            "reset": 0.0
+          },
+          "testTravelCm": {
+            "Head.rotateX": 13.9628,
+            "Spine.rotateZ": 6.8917,
+            "Elbow_L_FK.rotateY": 4.8645,
+            "Ankle_L_IK.translateY": 6.0,
+            "Ankle_R_IK.toeRoll": 10.1346,
+            "Ankle_L_IK.bank": 5.0268,
+            "Grip_R.rotateX": 2.0104,
+            "Gaze.translateX": 1.3333,
+            "Face.think": 3.8101,
+            "Face.search": 2.8157,
+            "Face.focus": 4.364,
+            "Face.surprise": 3.0065,
+            "Face.worry": 3.8411,
+            "Face.laugh": 13.2155,
+            "Face.talk": 3.8655,
+            "Face.blink": 10.95,
+            "Hand_L_IK.translateY": 7.0,
+            "Hand_R_IK.translateY": 7.0
+          }
+        }
+      }
+    }
+  },
+  "DccBuddy_performance.mb": {
+    "sha256": "39f738f1259210f6fb8314ed720481613feb78446a738190e0ba81bea4238211",
+    "actors": {
+      "L": {
+        "parts": 21,
+        "vertices": 56484,
+        "faces": 52006,
+        "joints": 29,
+        "controllers": 35,
+        "skinClusters": 21,
+        "weightedEntries": 10912,
+        "ikHandles": 4,
+        "faceTargets": 19,
+        "performanceDisplacementCm": {
+          "5": 3.618342,
+          "14": 10.77178,
+          "34": 8.907837,
+          "50": 7.75393,
+          "70": 6.907715,
+          "92": 8.782928,
+          "105": 5.07283,
+          "117": 12.638615,
+          "131": 8.434036,
+          "144": 0.0
+        }
+      },
+      "X": {
+        "parts": 21,
+        "vertices": 54402,
+        "faces": 48288,
+        "joints": 29,
+        "controllers": 35,
+        "skinClusters": 21,
+        "weightedEntries": 24494,
+        "ikHandles": 4,
+        "faceTargets": 19,
+        "performanceDisplacementCm": {
+          "5": 12.992645,
+          "14": 10.944924,
+          "34": 10.658531,
+          "50": 8.507864,
+          "70": 6.240585,
+          "92": 10.130288,
+          "105": 8.345882,
+          "117": 24.948143,
+          "131": 7.182617,
+          "144": 0.0
+        }
+      },
+      "C": {
+        "parts": 21,
+        "vertices": 59154,
+        "faces": 55040,
+        "joints": 29,
+        "controllers": 35,
+        "skinClusters": 21,
+        "weightedEntries": 12410,
+        "ikHandles": 4,
+        "faceTargets": 19,
+        "performanceDisplacementCm": {
+          "5": 3.241719,
+          "14": 10.527721,
+          "34": 7.89679,
+          "50": 7.403079,
+          "70": 3.88941,
+          "92": 8.93425,
+          "105": 10.307017,
+          "117": 22.278507,
+          "131": 9.626938,
+          "144": 0.0
+        }
+      }
+    }
+  },
+  "XiaoL_model.mb": {
+    "sha256": "6530a7d20a259eaebb47b05ce0f06449693e3cee52e444866eb78fbd0e3a1d8b",
+    "actors": {
+      "L": {
+        "parts": 21,
+        "vertices": 56484,
+        "faces": 52006
+      }
+    }
+  },
+  "XiaoL_rig.mb": {
+    "sha256": "f9246a967a9b0e7d9739c40406707b81100656a78c8633867ef954dc5db4c116",
+    "actors": {
+      "L": {
+        "parts": 21,
+        "vertices": 56484,
+        "faces": 52006,
+        "joints": 29,
+        "controllers": 35,
+        "skinClusters": 21,
+        "weightedEntries": 10912,
+        "ikHandles": 4,
+        "faceTargets": 19,
+        "tests": {
+          "residualsCm": {
+            "0.5": 0.0,
+            "2.0": 0.0,
+            "translate": 7.62939453125e-06,
+            "reset": 0.0
+          },
+          "testTravelCm": {
+            "Head.rotateX": 13.5746,
+            "Spine.rotateZ": 6.8917,
+            "Elbow_L_FK.rotateY": 6.4473,
+            "Ankle_L_IK.translateY": 6.0,
+            "Ankle_R_IK.toeRoll": 10.1346,
+            "Ankle_L_IK.bank": 5.0268,
+            "Grip_L.rotateX": 2.8925,
+            "Gaze.translateX": 1.3333,
+            "Face.think": 3.8101,
+            "Face.search": 2.8157,
+            "Face.focus": 4.364,
+            "Face.surprise": 3.0065,
+            "Face.worry": 3.8411,
+            "Face.laugh": 13.2155,
+            "Face.talk": 3.8655,
+            "Face.blink": 10.95,
+            "Hand_L_IK.translateY": 7.0,
+            "Hand_R_IK.translateY": 7.0
+          }
+        }
+      }
+    }
+  },
+  "XiaoL_performance.mb": {
+    "sha256": "73d757b5db0c4ca0d22005ee08c8a778f3b05d209dd10e244cf01999d8829403",
+    "actors": {
+      "L": {
+        "parts": 21,
+        "vertices": 56484,
+        "faces": 52006,
+        "joints": 29,
+        "controllers": 35,
+        "skinClusters": 21,
+        "weightedEntries": 10912,
+        "ikHandles": 4,
+        "faceTargets": 19,
+        "performanceDisplacementCm": {
+          "5": 3.618342,
+          "14": 10.77178,
+          "34": 8.90785,
+          "50": 7.75393,
+          "70": 6.907715,
+          "92": 8.782931,
+          "105": 5.07283,
+          "117": 12.638615,
+          "131": 8.434036,
+          "144": 0.0
+        }
+      }
+    }
+  },
+  "XiaoX_model.mb": {
+    "sha256": "865b8348163ef96996bab20648625a699caffb1c7762fff2c08fb9b2c72f1972",
+    "actors": {
+      "X": {
+        "parts": 21,
+        "vertices": 54402,
+        "faces": 48288
+      }
+    }
+  },
+  "XiaoX_rig.mb": {
+    "sha256": "6338ad8eec1bed10d8c498230a1c59e610d671fe837c4cd3037fc09e7c91df26",
+    "actors": {
+      "X": {
+        "parts": 21,
+        "vertices": 54402,
+        "faces": 48288,
+        "joints": 29,
+        "controllers": 35,
+        "skinClusters": 21,
+        "weightedEntries": 24494,
+        "ikHandles": 4,
+        "faceTargets": 19,
+        "tests": {
+          "residualsCm": {
+            "0.5": 0.0,
+            "2.0": 0.0,
+            "translate": 7.62939453125e-06,
+            "reset": 0.0
+          },
+          "testTravelCm": {
+            "Head.rotateX": 13.5746,
+            "Spine.rotateZ": 6.8917,
+            "Elbow_L_FK.rotateY": 5.8395,
+            "Ankle_L_IK.translateY": 6.0,
+            "Ankle_R_IK.toeRoll": 10.1346,
+            "Ankle_L_IK.bank": 5.0268,
+            "Grip_R.rotateX": 3.7312,
+            "Gaze.translateX": 1.3333,
+            "Face.think": 3.3287,
+            "Face.search": 2.8157,
+            "Face.focus": 4.5085,
+            "Face.surprise": 3.1,
+            "Face.worry": 3.8411,
+            "Face.laugh": 14.0437,
+            "Face.talk": 3.8655,
+            "Face.blink": 11.8,
+            "Hand_L_IK.translateY": 7.0,
+            "Hand_R_IK.translateY": 7.0
+          }
+        }
+      }
+    }
+  },
+  "XiaoX_performance.mb": {
+    "sha256": "62d2d778ac1836ad0c5734c1ca429f6b6f0685f3e49a369268d1fedba83a3e4a",
+    "actors": {
+      "X": {
+        "parts": 21,
+        "vertices": 54402,
+        "faces": 48288,
+        "joints": 29,
+        "controllers": 35,
+        "skinClusters": 21,
+        "weightedEntries": 24494,
+        "ikHandles": 4,
+        "faceTargets": 19,
+        "performanceDisplacementCm": {
+          "5": 12.992645,
+          "14": 10.944924,
+          "34": 10.658531,
+          "50": 8.507864,
+          "70": 6.240585,
+          "92": 10.130288,
+          "105": 8.345882,
+          "117": 24.948143,
+          "131": 7.182617,
+          "144": 0.0
+        }
+      }
+    }
+  },
+  "XiaoC_model.mb": {
+    "sha256": "a1fa8bf267479aff1b7a3596cd293face0e305c0069a9dcae01d4825363b124b",
+    "actors": {
+      "C": {
+        "parts": 21,
+        "vertices": 59154,
+        "faces": 55040
+      }
+    }
+  },
+  "XiaoC_rig.mb": {
+    "sha256": "b9dc45d3d93c13aaec1acc268aa794a5ffdc6bcb85d40754ce4ed1f1083898cc",
+    "actors": {
+      "C": {
+        "parts": 21,
+        "vertices": 59154,
+        "faces": 55040,
+        "joints": 29,
+        "controllers": 35,
+        "skinClusters": 21,
+        "weightedEntries": 12410,
+        "ikHandles": 4,
+        "faceTargets": 19,
+        "tests": {
+          "residualsCm": {
+            "0.5": 0.0,
+            "2.0": 0.0,
+            "translate": 7.62939453125e-06,
+            "reset": 0.0
+          },
+          "testTravelCm": {
+            "Head.rotateX": 13.9628,
+            "Spine.rotateZ": 6.8917,
+            "Elbow_L_FK.rotateY": 4.8645,
+            "Ankle_L_IK.translateY": 6.0,
+            "Ankle_R_IK.toeRoll": 10.1346,
+            "Ankle_L_IK.bank": 5.0268,
+            "Grip_R.rotateX": 2.0104,
+            "Gaze.translateX": 1.3333,
+            "Face.think": 3.8101,
+            "Face.search": 2.8157,
+            "Face.focus": 4.364,
+            "Face.surprise": 3.0065,
+            "Face.worry": 3.8411,
+            "Face.laugh": 13.2155,
+            "Face.talk": 3.8655,
+            "Face.blink": 10.95,
+            "Hand_L_IK.translateY": 7.0,
+            "Hand_R_IK.translateY": 7.0
+          }
+        }
+      }
+    }
+  },
+  "XiaoC_performance.mb": {
+    "sha256": "463dc3146871019bc2e79d9a313178f2a9315aee30eaffb78f13ee6b9f4d9e16",
+    "actors": {
+      "C": {
+        "parts": 21,
+        "vertices": 59154,
+        "faces": 55040,
+        "joints": 29,
+        "controllers": 35,
+        "skinClusters": 21,
+        "weightedEntries": 12410,
+        "ikHandles": 4,
+        "faceTargets": 19,
+        "performanceDisplacementCm": {
+          "5": 3.24172,
+          "14": 10.527722,
+          "34": 7.896788,
+          "50": 7.403079,
+          "70": 3.88941,
+          "92": 8.934247,
+          "105": 10.307018,
+          "117": 22.278507,
+          "131": 9.626938,
+          "144": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img">
+<title>帧章 / side</title>
+<g data-part="tab.L"><path fill="#DD708A" d="M51 18Q64 4 77 18L98 51Q107 65 98 79L77 112Q64 126 51 112L30 79Q21 65 30 51Z"/></g>
+<g data-part="body"><path fill="#F3B0BC" d="M51 18Q55 13 61 12L79 49Q88 65 79 81L61 118Q55 117 51 112L30 79Q21 65 30 51Z"/></g>
+<g data-part="face"><g transform="translate(47 62) scale(1)"><ellipse cx="0" cy="0" rx="3.7" ry="6.25" fill="#102544"/></g></g>
+
+</svg>

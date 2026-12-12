@@ -1,0 +1,68 @@
+{
+  "variation": "motion atlas preview",
+  "fps": 60,
+  "seconds": 20,
+  "framesPerState": 120,
+  "states": [
+    {
+      "id": "idle",
+      "title": "待机",
+      "example": "可以开始了",
+      "note": "轻轻呼吸，偶尔眨眼。"
+    },
+    {
+      "id": "thinking",
+      "title": "思考",
+      "example": "先看看画稿",
+      "note": "视线上移，停一下再回应。"
+    },
+    {
+      "id": "searching",
+      "title": "检索",
+      "example": "查找场景参考",
+      "note": "眼神先到，头部跟上。"
+    },
+    {
+      "id": "executing",
+      "title": "执行",
+      "example": "整理本地文件",
+      "note": "普通命令保留人像。"
+    },
+    {
+      "id": "waiting",
+      "title": "等待确认",
+      "example": "需要你确认导出位置",
+      "note": "收起忙碌提示，等你选择。"
+    },
+    {
+      "id": "mcp",
+      "title": "调用 MCP",
+      "example": "在 Maya 里检查骨骼",
+      "note": "派出对应桌宠。"
+    },
+    {
+      "id": "failed",
+      "title": "未完成",
+      "example": "目录不可写，换个位置重试",
+      "note": "保留上下文和重试入口。"
+    },
+    {
+      "id": "cua",
+      "title": "调用 CUA",
+      "example": "在预览窗口核对画面",
+      "note": "桌宠跟随操作方向。"
+    },
+    {
+      "id": "success",
+      "title": "完成",
+      "example": "已核对预览",
+      "note": "确认结果后，只庆祝一次。"
+    },
+    {
+      "id": "speaking",
+      "title": "回应",
+      "example": "预览好了，接着看哪一帧？",
+      "note": "回答时回到人物形态。"
+    }
+  ]
+}

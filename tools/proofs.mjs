@@ -3,6 +3,7 @@ import { group, oval, path, png, read, rect, save, svg, system } from './art.mjs
 import { motif, symbol } from './identity.mjs';
 import { pet } from './pets.mjs';
 import { vignette } from './vignettes.mjs';
+import { palette } from './hosts/palette.mjs';
 
 const { color, theme, hosts }=system;
 const fonts={loadSystemFonts:false,fontFiles:['msyh.ttc','msyhbd.ttc','consola.ttf','consolab.ttf'].map(f=>join(process.env.WINDIR||'C:/Windows','Fonts',f)),defaultFontFamily:'Microsoft YaHei'};
@@ -31,7 +32,7 @@ function identity() {
     +text(54,116,'品牌与产品标识',42,ink,true)+text(1040,108,'桌面端与伴侣共用轮廓粗细和留白',19,ink);
   for(const [i,id] of ['family','desktop','buddy'].entries()){
     const x=56+i*448;
-    out+=text(x,172,system.products[id],21,ink,true);
+    out+=text(x,172,['DCC-MCP  ·  组织','DCC Buddy  ·  桌面应用','DCC Buddy  ·  对话助理'][i],21,ink,true);
     for(const [j,mode] of ['light','dark'].entries()) {
       const y=196+j*174;
       const file=id==='family'?'brand/family/dcc-mcp-wordmark-'+mode+'.svg':'brand/'+id+'/lockup-'+mode+'.svg';
@@ -57,7 +58,7 @@ function identity() {
 }
 function pets(){
   const {ink}=color;
-  let out=rect(0,0,1440,934,0,'#FFFAF0')+tiny(56,56,'AGENT BUDDY    /    SPRITES     02',ink)
+  let out=rect(0,0,1440,934,0,'#FFFAF0')+tiny(56,56,'DCC BUDDY    /    SPRITES     02',ink)
     +text(54,119,'小L 与小X的桌宠形态',42,ink,true)+text(1070,113,'同一状态，各自的表演方式',19,ink);
   const poses=['idle','look','work','happy','warn'];
   for(const [i,id] of ['classic','fold'].entries()){
@@ -81,8 +82,8 @@ function desktop(mode){
   const T=(x,y,s,size=15,c=fg,b=false)=>text(x,y,s,size,c,b);
   const m=(x,y,s)=>tiny(x,y,s,muted);
   let out=rect(0,0,1360,864,0,canvas)+rect(0,0,234,864,0,panel)
-    +group(22,22,symbol('desktop',mode),.39)+T(72,46,'DCC-MCP',20,fg,true)
-    +T(72,66,'Desktop',13,muted)+rule(234,0,234,864,line)
+    +group(22,22,symbol('desktop',mode),.39)+T(72,46,'DCC Buddy',20,fg,true)
+    +T(72,66,'桌面工作区',13,muted)+rule(234,0,234,864,line)
     +T(27,128,'工作区',13,muted,true);
   const nav=['M5 5H18V18H5ZM5 10H18M10 10V18','M4 6H20V18H4ZM9 10L14 12L9 14Z',
     'M5 6H19M5 12H16M5 18H13','M6 6H18V18H6ZM3 9H6M18 15H21M9 3V6M15 18V21'];
@@ -97,7 +98,7 @@ function desktop(mode){
     const y=420+i*48;
     out+=(i===1?rect(16,y,202,44,8,inset):'')+m(34,y+27,'SH'+n)+T(104,y+28,title,15,fg,i===1);
   });
-  out+=rule(24,764,210,764,line)+petAt('classic','idle',22,784,48)+T(82,803,'方糖',15,fg,true)+T(82,827,'小L 的桌宠',13,muted)
+  out+=rule(24,764,210,764,line)+img('portraits/classic.png',22,784,48,48)+T(82,803,'小L',15,fg,true)+T(82,827,'技术助理',13,muted)
     +T(268,47,'纸鹤剧场',17,fg,true)+T(366,47,'/     第一集     /     试翼',15,muted)
     +m(1168,46,'EP01    /    SH020')
     +rule(234,78,1360,78,line)+T(268,140,'检查纸鹤的右翅',30,fg,true)
@@ -116,7 +117,7 @@ function desktop(mode){
     const y=311+i*40;
     out+=T(1056,y,k,14,muted)+T(1204,y,v,15,fg,true);
   });
-  out+=rule(1056,460,1304,460,line)+petAt('fold','look',1053,483,55)+T(1119,507,'折角团',16,fg,true)+T(1119,531,'小X 的审阅建议',13,muted)
+  out+=rule(1056,460,1304,460,line)+img('portraits/fold-speaking.png',1053,483,55,55)+T(1119,507,'小X',16,fg,true)+T(1119,531,'美术审阅建议',13,muted)
     +T(1056,579,'重点看第 48 帧。右翅抬起时，',15)+T(1056,605,'翅尖和纸面之间要留一点空隙。',15)
     +button(1056,661,248,'确认此版本',t)+button(1056,719,248,'标记需要修改',t,false)
     +m(271,846,'DESIGN STUDY    /    '+mode.toUpperCase()+'    /    1360 × 864');
@@ -137,16 +138,20 @@ function workflowSheet(){
   proof('workflows',1440,1040,g);
 }
 function panels(){
+  const profiles=JSON.parse(read('ui/hosts/profiles.json')).hosts;
   let g=rect(0,0,1440,820,0,'#E2EBF4')+tiny(56,50,'DCC-MCP    /    HOST PANELS     04',color.ink)
     +text(54,110,'窄栏里，一次只做一个决定',38,color.ink,true);
   ['连接中','等待确认','未能保存'].forEach((title,i)=>{
-    const x=56+448*i,t=i===1?theme.light:theme.dark;
+    const x=56+448*i;
     const host=hosts[[1,0,2][i]], code=['SH010','SH020','SH030'][i];
+    const profile=profiles.find(row=>row.id===host.type);
+    const colors=palette(profile[profile.defaultTheme],profile.defaultTheme);
+    const t={...colors,secondary:colors.muted};
     const a=(u,v,s,size=15,c=t.text,b=false)=>text(x+u,v,s,size,c,b);
     g+=rect(x,159,424,600,12,t.panel)+icon(host.type,x+26,185,32,t.text)+a(72,208,host.name,19,t.text,true)
       +tiny(x+321,206,code,t.secondary)+rule(x+24,240,x+400,240,t.line)
-      +petAt(i===1?'fold':'classic',['look','idle','warn'][i],x+144,265,136)
-      +centered(x+212,452,title,26,[t.action,t.warning,t.danger][i],true)
+      +img('portraits/'+['classic-searching','fold-waiting','chick-failed'][i]+'.png',x+144,265,136,136)
+      +centered(x+212,452,title,26,[t.link,t.warning,t.danger][i],true)
       +a(32,511,['正在查找本机的 Blender 会话。','即将把右翅的姿势存为第 4 版。','缓存目录不可写，已保留当前设置。'][i],16)
       +a(32,545,['取消后可以从设备列表重新连接。','第 3 版会保留，可随时返回。','请选择另一个目录后重试。'][i],16,t.secondary)
       +button(x+32,605,360,['取消连接','保存为新版本','选择缓存目录'][i],t)
@@ -158,7 +163,7 @@ workflowSheet();
 panels();
 
 function ensemble(){
-  let out=rect(0,0,1440,980,0,color.paper)+tiny(56,54,'AGENT BUDDY    /    SUPPORTING CAST',color.ink)
+  let out=rect(0,0,1440,980,0,color.paper)+tiny(56,54,'DCC BUDDY    /    SUPPORTING CAST',color.ink)
     +text(54,116,'小C 和七位工种伙伴',42,color.ink,true)
     +text(941,112,'工种决定工具，形象不改变权限。',19,color.ink);
   Object.entries(system.profiles).slice(2).forEach(([id,p],i)=>{
@@ -182,14 +187,14 @@ function conversation(){
     const a=compact?22:68,inner=w-2*a;
     const label=(left,top,string,size=15,c=t.text,b=false)=>text(x+left,top,string,size,c,b);
     const stroke=(d)=>path(d,'none',t.secondary,2);
-    const title=compact?'DCC Assistant':'DCC Buddy';
+    const title='DCC Buddy';
     art+=rect(x,143,w,806,16,t.canvas)+group(x+23,165,symbol(compact?'buddy':'desktop',compact?'light':'dark'),.36)
       +label(70,188,title,17,t.text,true)+label(w-145,188,'纸鹤剧场   /   01',14,t.secondary)
       +rule(x+1,216,x+w-1,216,t.line)
       +rect(x+w-a-305,249,305,53,14,t.inset)
       +label(w-a-285,282,'对比一下这两版，哪一版更适合开场？',15)
-      +petAt('fold','idle',x+a-3,337,37)+label(a+46,361,'折角团',16,t.text,true)
-      +label(a+119,361,'已对比 2 张图',13,t.secondary)
+      +img('portraits/fold-speaking.png',x+a-3,337,37,37)+label(a+46,361,'小X',16,t.text,true)
+      +label(a+90,361,'已对比 2 张图',13,t.secondary)
       +label(a,410,'建议用第一版开场。',20,t.text,true)
       +label(a,445,'先让观众看清小L与小X如何修好翅膀，再让纸鹤飞起来。',15);
     const cell=(inner-12)/2,ph=cell*9/16;

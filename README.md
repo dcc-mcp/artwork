@@ -1,13 +1,24 @@
-# DCC-MCP 设计工作室
+# DCC Buddy · 角色与产品设计
 
 **Studio 0.2.0-rc.1** · [中文设计手册](output/pdf/DCC-MCP-Studio.pdf) · [Agent 接入](AGENTS.md) · [源码与生成](BUILD.md) · [历史备份](backup/README.md) · [范围与来源](NOTICES.md)
 
-![小L写出纸鹤的结构，小X画出它的翅膀](studio/art/cover.webp)
+**一分钟看 DCC Buddy**　[中文影片](output/film/DCC-Buddy-60s-zh-CN.mp4) · [English film](output/film/DCC-Buddy-60s-en.mp4) · [中文字幕](output/film/DCC-Buddy-60s-zh-CN.srt) · [English captions](output/film/DCC-Buddy-60s-en.srt) · [制作与校验](tools/promo/README.md)
+
+[![小L写出纸鹤的结构，小X画出它的翅膀](studio/art/cover.webp)](output/film/DCC-Buddy-60s-zh-CN.mp4)
 
 小L写程序，变成桌宠时叫**方糖**。小X画分镜，变成桌宠时叫**折角团**。小C是戴着青色耳机的胖鸭。它能坐满工作室，也能趴在一颗键帽上。
 
+[对话动效 · 20 秒](studio/portraits/states.mp4) · [Maya 窗口实录](studio/production/maya/lessons/window.mp4) · [制作过程](studio/production/maya/lessons/production.mp4) · [绑定技术演示](studio/production/maya/lessons/technical.mp4) · [设计 Skills](skills/README.md)
+
+![小L、小X、小C与派出的桌宠](studio/portraits/proof.png)
+
+平时对话使用卡通半身像。只有明确执行中的 MCP 或 CUA 调用才切换成桌宠。三位角色各有十段两秒动作。每套 120 格，按实际刷新时间选帧。减少动态效果时保留静态表情。可查看[图集、帧率测试与状态规范](studio/portraits/README.md)。
+
 | 想做的事 | 直接打开 |
 | --- | --- |
+| 在不同软件内落地 | [49 款宿主标识](studio/adapters/README.md) · [62 份交互和配色档案](studio/ui/hosts/README.md) · [Maya](studio/adapters/maya/) · [Blender](studio/adapters/blender/) |
+| 为小L、小X、小C做动画 | [三人 Maya 绑定](studio/production/maya/scenes/DccBuddy_rig.mb) · [表演场景](studio/production/maya/scenes/DccBuddy_performance.mb) · [多轮转台](studio/production/maya/review/README.md) · [重建](tools/maya/README.md) |
+| 做简约子 Agent | [七个轮廓和五种状态](studio/specialists/README.md) · [工种章和试制规格](studio/merch/review/r2/README.md) |
 | 设计新产品、选 Logo | [总标、Desktop、Buddy 与 CUA](studio/brand/README.md) · [平台图标包](studio/brand/desktop/kit.zip) · [应用对照](studio/proofs/identity.png) |
 | 做桌宠、专员与衍生插画 | [10 个角色、50 个姿态](studio/pets/README.md) · [小C设定](studio/art/c.webp) · [分工图](studio/proofs/crew.png) · [八种 DCC 工作流](studio/proofs/workflows.png) |
 | 实现对话与工具界面 | [交互规范](studio/ui/README.md) · [明暗主题 CSS](studio/ui/tokens.css) · [机器可读的规范](studio/system.json) · [窄屏](studio/proofs/panels.png) |
@@ -18,9 +29,11 @@
 
 ## 设计取舍
 
-总标只留开口的 D 和一枚关键帧。Desktop 用取景框，Buddy 把两位搭档的眼形收进同一个对话框。表演中人形、桌宠与职业工具分别管理，工种不会改变角色名。卡通是主线，CG 模型负责镜头与游戏复用，真人只留站位参考。
+组织总标只留开口的 D 和一枚关键帧。DCC Buddy 的桌面入口用取景框，对话入口把两位搭档的眼形收进同一个对话框。表演中人形、桌宠与职业工具分别管理，工种不会改变角色名。卡通是主线，CG 模型负责镜头与游戏复用，真人只留站位参考。
 
 ![小C加入小L和小X的纸鹤工作室](studio/art/introC.webp)
+
+![七位专员的简约形象](studio/specialists/proof.png)
 
 ### 小X客串项目经理
 

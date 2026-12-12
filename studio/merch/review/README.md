@@ -1,12 +1,22 @@
 # 打印件 360° 校样
 
-第一轮 [摆件视频](before/figures.mp4) · [摆件抽帧](before/figures.jpg) · [徽章视频](before/medals.mp4) · [徽章抽帧](before/medals.jpg)
+## F04–10 · R2 极简浮雕章
 
-修订后 [摆件视频](after/figures.mp4) · [摆件抽帧](after/figures.jpg) · [徽章视频](after/medals.mp4) · [徽章抽帧](after/medals.jpg)
+[逐角复核与实测](r2/README.md) · [原稿对照](r2/front.png) · [原尺寸侧视](r2/edges.png) · [终版展示](../../proofs/medals.png)
+
+首轮 [视频](before/medals.mp4) · [解码板](before/medals.jpg)　第二轮 [视频](r2/second/medals.mp4) · [解码板](r2/second/medals.jpg)　第三轮 [交付视频](after/medals.mp4) · [解码板](after/medals.jpg)
+
+当前 [before](before/audit.json) 和 [after](after/audit.json) 分别记录 R2 浮雕章首轮及第三轮。摆件仍沿用下方 P1 两轮记录。旧浮雕章文件见 [P1 历史清单](p1/manifest.json)。
+
+## F01–03 现用摆件与 F04–10 历史版 P1
+
+第一轮 [摆件视频](before/figures.mp4) · [摆件抽帧](before/figures.jpg) · [旧徽章视频](p1/before/medals.mp4) · [旧徽章抽帧](p1/before/medals.jpg)
+
+修订后 [摆件视频](after/figures.mp4) · [摆件抽帧](after/figures.jpg) · [旧徽章视频](p1/after/medals.mp4) · [旧徽章抽帧](p1/after/medals.jpg)
 
 每格从左至右为 F01 方糖、F02 折角团、F03 小C。徽章上排 F04–07，下排 F08–10。两轮均从二进制 STL 三角面直接投影，固定正交比例和侧上方光照。摆件俯 6°，圆章直立平视。起始正面，90° 面向右侧。96 帧，24 fps，4 秒，步长 3.75°。解码完整 MP4，每 8 帧取 1 张。画面在最后一帧后回到首帧。
 
-| 角度 | F01–03 轮廓复核与调整 | F04–10 浅浮雕 |
+| 角度 | F01–03 轮廓复核与调整 | F04–10 历史浅浮雕 P1 |
 | --- | --- | --- |
 | 0° | 保留三尖冠、侧签和 C 耳机。小C双脚降低，坐稳底座。 | 额饰放大，压低外缘尖线，七个工种可分。 |
 | 30° | 冠根接触由直线改为弧面。折角团的脸与侧面连续。 | 外环高点移离边界，轮廓不碰边。 |
@@ -21,4 +31,4 @@
 | 300° | 短爪和眼眶有投影重叠，保留实体根部。头梁不穿过眼睛。 | 七枚眼睛重新出现，浅侧光下小徽记较弱。 |
 | 330° | 方扣位于正面右上，喙底留分层，回正时三款外轮廓连续。 | 外圈回正，圆台均完整。 |
 
-**尺寸变更。** F03 新尾羽使总深变为 46.39 mm。F04–10 改为约 4.73 mm 厚的圆肩边。小装饰、爪下支撑和薄线条须首件实测。印刷稿的悬浮符号改为实体连接。两版 SHA-256 见 [before](before/audit.json) 和 [after](after/audit.json)。原始几何来自 cc2d53d。复验用 `node tools/turntable.mjs after --extract`，修改后删去 --extract 重拍。
+**P1 尺寸变更。** F03 新尾羽使总深变为 46.39 mm。旧 F04–10 改为约 4.73 mm 厚的圆肩边。小装饰、爪下支撑和薄线条须首件实测。印刷稿的悬浮符号改为实体连接。摆件两版 SHA-256 见 [before](before/audit.json) 和 [after](after/audit.json)，P1 浮雕章见 [历史清单](p1/manifest.json)。原始几何来自 cc2d53d。复验用 `node tools/turntable.mjs after --extract`，修改后删去 --extract 重拍。

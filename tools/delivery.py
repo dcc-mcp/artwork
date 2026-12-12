@@ -2,104 +2,703 @@
 # requires-python = ">=3.12"
 # dependencies = ["pillow==13.0.0","pypdf>=6"]
 # ///
-"""Package distinct audiences without publishing anything or fetching a branch."""
+"""Build deterministic review kits offline. No recursive filesystem discovery.
+
+Default: 01–06. Add --showcase CHECKOUT --sanitized DIRECTORY to also build
+07, 08 and the combined archive. --only-theatre builds 08 independently.
+For a Git-free export, --ledger expects a reviewed repository-relative SHA256SUMS
+including the selected Studio entries, tools, notices and any extra documents.
+The normal checkout uses studio.sha256 (paths relative to studio/) plus Git.
+"""
+
+from __future__ import annotations
+
 import argparse
 import csv
-import hashlib
 import json
-from pathlib import Path
-from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
+import os
+import posixpath
+import re
+import subprocess
+from collections.abc import Iterable
+from hashlib import sha1, sha256
+from io import BytesIO, StringIO
+from pathlib import Path, PurePosixPath
+from tempfile import TemporaryDirectory
+from urllib.parse import unquote
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
-from PIL import Image
-from pypdf import PdfReader
+if __package__:
+    from . import sanitize_theatre as theatre
+else:
+    import sanitize_theatre as theatre
 
 ROOT = Path(__file__).resolve().parents[1]
-STUDIO = ROOT / 'studio'
-OUT = ROOT / 'output' / 'kits'
-SYSTEM = json.loads((STUDIO/'system.json').read_text(encoding='utf8'))
+OUT = ROOT / "output/kits"
+CASE = "docs/showcase/voxy-crane-theatre"
+THEATRE = "08-Paper-Theatre.zip"
+REEL = "07-360-Review.mp4"
+ALL = "DCC-MCP-Studio-All.zip"
+MAYA = "09-Maya-Studio.zip"
+CAMPAIGN = "10-DCC-Buddy-Film.zip"
+# The upstream manifest enumerates every tracked case file except the manifest
+# itself. Update these pins only after reviewing a new case and its native master.
+CASE_MANIFEST = "7eff800d0b8ae299e98b53f37b07f2ff79357f5def1f894f469c29778b088c1e"
+CASE_LICENSE = "7caceaa6a2c6958f6e3ad82d91d126f68735e565d52799cb128b89d67dfcba9c"
+NOTICES = (
+    "NOTICES.md",
+    "backup/2026-12-12/NOTICES.md",
+    "backup/2026-12-12/notices/dcc-mcp-core-LICENSE.txt",
+    "backup/2026-12-12/collections/personas/notices/agent-buddy-LICENSE.txt",
+    "backup/2026-12-12/collections/platforms/rights/organization/TRADEMARKS.md",
+)
+KITS = {
+    "01-WeChat.zip": (
+        "studio/wechat/",
+        "studio/proofs/wechat.png",
+        "studio/proofs/crew-stickers.png",
+    ),
+    "02-Factory-P1.zip": ("studio/merch/",),
+    "03-Buddy-Ink.zip": (
+        "studio/font/",
+        "studio/system.json",
+        "studio/wechat/pm/meanings.csv",
+        "studio/wechat/crew/meanings.csv",
+        *(f"tools/font/{p}.py" for p in ("build", "display", "han", "latin", "proof", "run", "test_font")),
+    ),
+    "04-Product.zip": (
+        "studio/brand/",
+        "studio/pets/",
+        "studio/ui/",
+        "studio/system.json",
+        "studio/art/workflows/",
+        "studio/proofs/",
+        *(
+            f"studio/art/{p}"
+            for p in (
+                "cover.webp",
+                "turn.webp",
+                "faces.webp",
+                "c.webp",
+                "introC.webp",
+                "sources/l.png",
+                "sources/x.png",
+            )
+        ),
+    ),
+    "05-Animation.zip": (
+        "studio/production/",
+        "studio/font/BuddyInkDisplay.ttf",
+        "studio/system.json",
+        "tools/models/README.md",
+        *(
+            f"tools/models/{p}.py"
+            for p in ("costume", "forms", "heroes", "pm", "portrait", "proof", "turntable", "verify")
+        ),
+        *(f"studio/art/{p}.webp" for p in ("cover", "gear", "turn", "level", "rig", "fx", "introC", "cel")),
+        *(f"studio/art/sources/{p}.png" for p in ("turn", "cast", "pm1")),
+    ),
+    "06-Cast.zip": ("studio/art/", "studio/pets/", "studio/system.json", "studio/proofs/crew.png"),
+}
+# Older checked ledgers predate these sets. Include each when inventoried.
+ADDITIONS = {
+    "04-Product.zip": ("studio/adapters/", "studio/portraits/", "studio/specialists/"),
+    "06-Cast.zip": ("studio/portraits/", "studio/specialists/"),
+}
+EXTENSIONS = {
+    ".blend",
+    ".mb",
+    ".mel",
+    ".srt",
+    ".css",
+    ".csv",
+    ".gif",
+    ".glb",
+    ".ico",
+    ".jpg",
+    ".json",
+    ".md",
+    ".mp4",
+    ".pdf",
+    ".png",
+    ".stl",
+    ".svg",
+    ".ts",
+    ".ttf",
+    ".webp",
+    ".woff2",
+    ".zip",
+}
+LINK = re.compile(r"(!?)\[([^\]\n]+)\]\(([^)\n]+)\)")
+PENDING = (
+    "Review material only. No trademark, font redistribution, publication or "
+    "manufacturing rights are granted by this package. Check the applicable "
+    "notices and obtain approval for the intended use."
+)
 
-def verify():
-    for slug,kind,count in [('pm','png',16),('crew','gif',8)]:
-        base=STUDIO/'wechat'/slug
-        files=sorted((base/kind).glob('*.'+kind))
-        assert len(files)==count
-        for f in files:
-            with Image.open(f) as im:
-                assert im.size==(240,240) and f.stat().st_size<=500000
-                assert im.n_frames==(10 if kind=='gif' else 1)
-                if kind=='gif':
-                    assert im.info.get('loop')==0
-                frames=set()
-                for idx in range(im.n_frames):
-                    im.seek(idx)
-                    frame=im.convert('RGBA')
-                    assert frame.getpixel((0,0))[3]==0, f
-                    assert frame.getchannel('A').getextrema()==(0,255)
-                    if kind=='gif':
-                        assert im.info['duration']==120
-                    frames.add(hashlib.sha256(frame.tobytes()).digest())
-                assert len(frames)>=(5 if kind=='gif' else 1), f
-        for name in ('icon','cover','banner'):
-            with Image.open(base/(name+'.png')) as image:
-                pixel=image.convert('RGBA').getpixel((0,0))
-                assert pixel[3]==(255 if name=='banner' else 0)
-    for f in sorted((STUDIO/'merch/plush').glob('*.pdf')):
-        box=PdfReader(f).pages[0].mediabox
-        assert all(abs(float(size)*25.4/72-exact)<.01 for size,exact in zip((box.width,box.height),(420,297)))
-    print('24 stickers, six album images and A3 pattern page boxes verified')
 
-def bill():
-    records=json.loads((STUDIO/'merch/print/inspection.json').read_text(encoding='utf8'))
-    with (STUDIO/'merch/BOM.csv').open('w',encoding='utf-8-sig',newline='') as out:
-        rows=csv.writer(out,lineterminator='\n')
-        rows.writerow(['款号','角色','首件','工艺','尺寸参考 mm','材料建议','单价','开版费','起订量','交期','样号','实测','签样结论'])
-        for p in SYSTEM['profiles'].values():
-            sku=p['sku']
-            info=next(r for r in records if r['file'].startswith('F'+sku+'-'))
-            dims=' × '.join(str(v) for v in info['xyz_mm'])
-            body=int(sku)<=2
-            for prefix,craft,dim,material in [
-                ('M','整背磁贴','直径 58','柔性磁片 0.8 + 印刷哑膜'),
-                ('K','透明挂件','50 × 58 × 3','透明亚克力 + 25 圈'),
-                ('P','绣花公仔' if body else '双片印花抱枕',
-                 '140 × 122 × 78 净样' if sku=='01' else '直径 138 × 72 净样' if body else '直径 138 净样',
-                 '聚酯短毛绒 + 聚酯填充'),
-                ('F','连体摆件' if int(sku)<=3 else '浮雕章',dims,'素色树脂')]:
-                rows.writerow([prefix+sku,p['pet'],1,craft,dim,material]+['']*7)
+def digest(data: bytes) -> str:
+    return sha256(data).hexdigest()
 
-def pack(name,paths):
-    items={}
-    for rel in paths:
-        src=ROOT/rel
-        if not src.exists():
-            raise FileNotFoundError(src)
-        for f in (sorted(src.rglob('*')) if src.is_dir() else [src]):
-            if f.is_file() and '__pycache__' not in f.parts:
-                items[f.relative_to(ROOT).as_posix()]=f.read_bytes()
-    checks=''.join(hashlib.sha256(b).hexdigest()+' *'+k+'\n' for k,b in items.items())
-    archive=OUT/(name+'.zip')
-    with ZipFile(archive,'w') as z:
-        for key,data in {**items,'SHA256SUMS':checks.encode()}.items():
-            z.writestr(ZipInfo(key),data,compress_type=ZIP_DEFLATED)
-    with ZipFile(archive) as z:
-        assert z.testzip() is None
-    print(name,len(items),archive.stat().st_size)
 
-if __name__=='__main__':
-    parser=argparse.ArgumentParser()
-    parser.add_argument('--bill',action='store_true')
-    options=parser.parse_args()
-    verify()
-    if options.bill:
-        bill()
-    OUT.mkdir(exist_ok=True,parents=True)
-    pack('01-WeChat',['studio/wechat','studio/proofs/wechat.png','studio/proofs/crew-stickers.png'])
-    pack('02-Factory-P1',['studio/merch'])
-    pack('03-Buddy-Ink',['studio/font','tools/font','studio/system.json',
-         'studio/wechat/pm/meanings.csv','studio/wechat/crew/meanings.csv'])
-    pack('04-Product',['studio/brand','studio/pets','studio/ui','studio/system.json',
-         'studio/art/workflows','studio/proofs','NOTICES.md'])
-    pack('05-Animation',['studio/production','tools/models','studio/font/BuddyInkDisplay.ttf','studio/system.json',
-         'studio/art/cover.webp','studio/art/gear.webp','studio/art/turn.webp','studio/art/level.webp',
-         'studio/art/rig.webp','studio/art/fx.webp','studio/art/introC.webp','studio/art/cel.webp','NOTICES.md'])
-    pack('06-Cast',['studio/art','studio/pets','studio/system.json','NOTICES.md'])
+def safe_name(name: str) -> str:
+    """Require one portable, relative spelling, including on Windows."""
+    parts = name.split("/")
+    if (
+        not name
+        or re.search(r'[\x00-\x1f\\:*?"<>|]', name)
+        or any(
+            not p
+            or p.endswith((" ", "."))
+            or re.fullmatch(r"(?i)(?:con|prn|aux|nul|com[1-9]|lpt[1-9])(?:\..*)?", p)
+            for p in parts
+        )
+    ):
+        raise ValueError(f"Unsafe archive path {name!r}")
+    return name
+
+
+def checked_bytes(root: Path, name: str) -> bytes:
+    path = root / safe_name(name)
+    if path.resolve(strict=True) != path or not path.is_file():
+        raise ValueError(f"Linked or non-file source: {name}")
+    return path.read_bytes()
+
+
+def read_ledger(data: bytes, prefix: str = "") -> dict[str, str]:
+    result = {}
+    folded = set()
+    for line in data.decode("utf-8-sig").splitlines():
+        row = re.fullmatch(r"([0-9a-f]{64}) [* ](.+)", line)
+        if not row:
+            raise ValueError("Expected SHA-256 and a relative filename on every ledger line")
+        name = safe_name(prefix + row[2])
+        if name.casefold() in folded:
+            raise ValueError(f"Duplicate ledger path: {name}")
+        folded.add(name.casefold())
+        result[name] = row[1]
+    if not result:
+        raise ValueError("Empty source ledger")
+    return result
+
+
+def git(root: Path, *args: str) -> bytes:
+    return subprocess.check_output(
+        ["git", "-C", root, *args],
+        env={**os.environ, "GIT_NO_LAZY_FETCH": "1", "GIT_TERMINAL_PROMPT": "0"},
+    )
+
+
+def tracked(root: Path) -> set[str]:
+    if Path(git(root, "rev-parse", "--show-toplevel").decode().strip()).resolve() != root:
+        raise ValueError("Expected the Artwork checkout root. For standalone sources use --ledger.")
+    rows = git(
+        root,
+        "ls-files",
+        "--stage",
+        "-z",
+        "--",
+        "studio",
+        "tools",
+        "backup",
+        "output/pdf",
+        "output/film",
+        "NOTICES.md",
+        "ROLLOUT.md",
+    )
+    names = set()
+    for entry in rows.rstrip(b"\0").split(b"\0"):
+        if not entry:
+            continue
+        header, name = entry.split(b"\t", 1)
+        mode, _, stage = header.split()
+        if mode in (b"100644", b"100755") and stage == b"0":
+            names.add(name.decode())
+    return names
+
+
+class Sources:
+    def __init__(self, root: Path, ledger: Path | None = None):
+        self.root = root.resolve(strict=True)
+        self.used: dict[str, str] = {}
+        if ledger is not None:
+            self.hashes = read_ledger(ledger.read_bytes())
+            self.names = set(self.hashes)
+        else:
+            self.hashes = read_ledger(checked_bytes(self.root, "studio.sha256"), "studio/")
+            self.names = tracked(self.root) | self.hashes.keys()
+
+    def get(self, name: str) -> bytes:
+        if name not in self.names:
+            raise ValueError(f"Source not tracked or ledger-listed: {name}")
+        data = checked_bytes(self.root, name)
+        fingerprint = digest(data)
+        if fingerprint != self.hashes.get(name, fingerprint):
+            raise ValueError(f"Review ledger mismatch: {name}")
+        if self.used.setdefault(name, fingerprint) != fingerprint:
+            raise ValueError(f"Source changed during packaging: {name}")
+        return data
+
+    def select(self, paths: Iterable[str]) -> dict[str, bytes]:
+        items = {}
+        for path in paths:
+            if path.endswith("/"):
+                names = sorted(n for n in self.names if n.startswith(path))
+                if not names:
+                    raise ValueError(f"No inventoried files under {path}")
+            else:
+                names = [path]
+            for name in names:
+                if name.startswith("studio/"):
+                    parts = PurePosixPath(name).parts
+                    if (
+                        any(p.startswith((".", "~")) or p == "__pycache__" for p in parts)
+                        or PurePosixPath(name).suffix not in EXTENSIONS
+                        or re.search(r"(?i)(?:^|[._/-])(?:temp|tmp|bak|draft-copy)(?:[._/-]|$)", name)
+                    ):
+                        raise ValueError(f"Unexpected Studio member: {name}")
+                items[name] = self.get(name)
+        return items
+
+
+def verify(stickers: dict[str, bytes], patterns: dict[str, bytes]) -> None:
+    from PIL import Image
+    from pypdf import PdfReader
+
+    for slug, kind, count in (("pm", "png", 16), ("crew", "gif", 8)):
+        base = f"studio/wechat/{slug}/"
+        expected = {f"{base}{kind}/{i:02d}.{kind}" for i in range(1, count + 1)}
+        if {p for p in stickers if p.startswith(f"{base}{kind}/")} != expected:
+            raise ValueError(f"Unexpected {slug} sticker set")
+        for name in sorted(expected):
+            with Image.open(BytesIO(stickers[name])) as image:
+                if (
+                    image.size != (240, 240)
+                    or len(stickers[name]) > 500000
+                    or image.n_frames != (10 if kind == "gif" else 1)
+                    or (kind == "gif" and image.info.get("loop") != 0)
+                ):
+                    raise ValueError(name)
+                frames = set()
+                for idx in range(image.n_frames):
+                    image.seek(idx)
+                    frame = image.convert("RGBA")
+                    if (
+                        frame.getpixel((0, 0))[3]
+                        or frame.getchannel("A").getextrema() != (0, 255)
+                        or (kind == "gif" and image.info.get("duration") != 120)
+                    ):
+                        raise ValueError(name)
+                    frames.add(digest(frame.tobytes()))
+                if len(frames) < (5 if kind == "gif" else 1):
+                    raise ValueError(name)
+        for stem in ("icon", "cover", "banner"):
+            with Image.open(BytesIO(stickers[base + stem + ".png"])) as image:
+                if image.convert("RGBA").getpixel((0, 0))[3] != (255 if stem == "banner" else 0):
+                    raise ValueError(stem)
+    for sku in range(1, 11):
+        name = f"studio/merch/plush/P{sku:02d}-pattern.pdf"
+        box = PdfReader(BytesIO(patterns[name])).pages[0].mediabox
+        if any(
+            abs(float(size) * 25.4 / 72 - mm) >= 0.01
+            for size, mm in zip((box.width, box.height), (420, 297))
+        ):
+            raise ValueError(f"Expected A3 landscape: {name}")
+
+
+def local_link(doc: str, link: str) -> str | None:
+    if link.startswith(("https://", "http://", "mailto:", "#")):
+        return None
+    path = unquote(link.split("#", 1)[0].split("?", 1)[0])
+    if not path or path.startswith("/") or "\\" in path:
+        raise ValueError(f"Non-portable link in {doc}: {link}")
+    return safe_name(posixpath.normpath(posixpath.join(posixpath.dirname(doc), path)))
+
+
+def portable_docs(items: dict[str, bytes], *, source_docs: set[str]) -> list[str]:
+    """Keep local links offline. Cite known omitted source paths as literal text."""
+    targets = set(items)
+    for name in items:
+        targets.update(p.as_posix() for p in PurePosixPath(name).parents if p.parts)
+    changed = []
+    for name, data in items.items():
+        if not name.endswith(".md"):
+            continue
+
+        def rewrite(match, name=name):
+            target = local_link(name, match[3])
+            if target is None or target in targets:
+                return match[0]
+            if (
+                name not in source_docs
+                or not target.startswith(("studio/", "tools/", "backup/", "output/film/"))
+                or (name.startswith("studio/") and target.split("/")[:2] == name.split("/")[:2])
+            ):
+                raise ValueError(f"Unresolved link in {name}: {target}")
+            return f"{match[2]} (full Artwork source `{target}`)"
+
+        result = LINK.sub(rewrite, data.decode("utf-8")).encode()
+        if result != data:
+            changed.append(name)
+            items[name] = result
+    return sorted(changed)
+
+
+def checksums(items: dict[str, bytes]) -> bytes:
+    return "".join(f"{digest(items[k])} *{k}\n" for k in sorted(items)).encode()
+
+
+def archive(
+    target: Path, items: dict[str, bytes], *, source_docs: set[str], source: str, start: str
+) -> None:
+    if {"KIT.md", "SHA256SUMS"} & items.keys() or "NOTICES.md" not in items:
+        raise ValueError("Missing notices or reserved archive member")
+    items["KIT.md"] = b""
+    changed = portable_docs(items, source_docs=source_docs)
+    guide = (
+        f"# {target.stem}\n\n{start}\n\n{source}\n\n"
+        f"[Notices](NOTICES.md) · [File hashes](SHA256SUMS)\n\n{PENDING}\n"
+    )
+    if changed:
+        guide += (
+            "\nLinks to omitted files are written as repository-relative paths in "
+            "the following documents. Use the full Artwork source to consult them.\n\n"
+            + "".join(f"- `{p}`\n" for p in changed)
+        )
+    items["KIT.md"] = guide.encode()
+    items["SHA256SUMS"] = checksums(items)
+    portable_docs(items, source_docs=set())
+    if len({p.casefold() for p in items}) != len(items):
+        raise ValueError("Case-insensitive archive name collision")
+    with ZipFile(target, "x") as z:
+        for name, data in sorted(items.items()):
+            safe_name(name)
+            if name.endswith(".blend"):
+                if not data.startswith(b"BLENDER") or any(theatre.private_counts(data).values()):
+                    raise ValueError(f"Unverified or private Blender data in {name}")
+            elif name.endswith(
+                (".py", ".mjs", ".md", ".json", ".ts", ".css", ".svg", ".gd", ".csv", ".mb", ".mel", ".srt")
+            ) and theatre.PRIVATE.search(data):
+                raise ValueError(f"Private path in {name}")
+            z.writestr(ZipInfo(name), data, compress_type=ZIP_DEFLATED)
+    with ZipFile(target) as z:
+        expected = read_ledger(z.read("SHA256SUMS"))
+        if set(z.namelist()) != expected.keys() | {"SHA256SUMS"}:
+            raise ValueError("Unexpected archive member")
+        for name, fingerprint in expected.items():
+            if digest(z.read(name)) != fingerprint:
+                raise ValueError(f"ZIP verification failed for {name}")
+    print(target.name, len(items), target.stat().st_size, digest(target.read_bytes()))
+
+
+def theatre_files(checkout: Path, sanitized: Path) -> tuple[dict[str, bytes], str]:
+    """Read only the audited, tracked Showcase inventory, never ignored build output."""
+    checkout = checkout.resolve(strict=True)
+    sanitized = sanitized.resolve(strict=True)
+    revision = git(checkout, "rev-parse", "--verify", "HEAD").decode().strip()
+    tracked_files = {}
+    for row in git(checkout, "ls-tree", "-rz", revision, "--", CASE, "LICENSE").split(b"\0"):
+        if row:
+            header, name = row.split(b"\t", 1)
+            mode, kind, oid = header.split()
+            if mode in (b"100644", b"100755") and kind == b"blob":
+                tracked_files[name.decode()] = oid
+
+    def member(name: str, expected: str) -> bytes:
+        if name not in tracked_files:
+            raise ValueError(f"Missing tracked Showcase file: {name}")
+        # Use the committed license, independent of checkout line endings.
+        # Case files use -text upstream and must also match the working copy.
+        if name == "LICENSE":
+            data = git(checkout, "cat-file", "blob", tracked_files[name].decode())
+        else:
+            data = checked_bytes(checkout, name)
+            oid = sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+            if oid.encode() != tracked_files[name]:
+                raise ValueError(f"Modified Showcase file: {name}")
+        if digest(data) != expected:
+            raise ValueError(f"Showcase hash mismatch: {name}")
+        return data
+
+    manifest = member(CASE + "/manifest.json", CASE_MANIFEST)
+    items = {"manifest.json": manifest, "LICENSE": member("LICENSE", CASE_LICENSE)}
+    for row in json.loads(manifest)["files"]:
+        name = safe_name(row["path"])
+        if name in items or name.startswith("build/") or ".godot" in PurePosixPath(name).parts:
+            raise ValueError(f"Invalid Showcase entry: {name}")
+        items[name] = member(f"{CASE}/{name}", row["sha256"])
+        if len(items[name]) != row["bytes"]:
+            raise ValueError(f"Showcase size mismatch: {name}")
+    counts = json.loads(items["validation.json"])["blender"]["supplemental_counts"]
+    if counts["master_sha256"] != theatre.SOURCE_SHA or any(
+        counts[k] != v for k, v in theatre.COUNTS.items()
+    ):
+        raise ValueError("Showcase evidence does not describe the audited master")
+    clean = checked_bytes(sanitized, "theatre.blend")
+    receipt = checked_bytes(sanitized, "theatre.sanitization.json")
+    theatre.validate_clean(clean, json.loads(receipt))
+    items["build/theatre.blend"] = clean
+    items["build/theatre.sanitization.json"] = receipt
+    return items, revision
+
+
+def bill(system: dict, inspection: bytes) -> bytes:
+    """Rebuild the blank form in memory. Never overwrite a filled source BOM."""
+    records = json.loads(inspection)
+    out = StringIO(newline="")
+    rows = csv.writer(out, lineterminator="\n")
+    rows.writerow(
+        [
+            "款号",
+            "角色",
+            "首件",
+            "工艺",
+            "尺寸参考 mm",
+            "材料建议",
+            "单价",
+            "开版费",
+            "起订量",
+            "交期",
+            "样号",
+            "实测",
+            "签样结论",
+        ]
+    )
+    for p in system["profiles"].values():
+        sku = p["sku"]
+        info = next(r for r in records if r["file"].startswith("F" + sku + "-"))
+        dims = " × ".join(str(v) for v in info["xyz_mm"])
+        is_hero = int(sku) <= 2
+        for prefix, craft, dim, material in [
+            ("M", "整背磁贴", "直径 58", "柔性磁片 0.8 + 印刷哑膜"),
+            ("K", "透明挂件", "50 × 58 × 3", "透明亚克力 + 25 圈"),
+            (
+                "P",
+                "绣花公仔" if is_hero else "双片印花抱枕",
+                "140 × 122 × 78 净样"
+                if sku == "01"
+                else "直径 138 × 72 净样"
+                if is_hero
+                else "直径 138 净样",
+                "聚酯短毛绒 + 聚酯填充",
+            ),
+            ("F", "连体摆件" if int(sku) <= 3 else "浮雕章", dims, "素色树脂"),
+        ]:
+            rows.writerow([prefix + sku, p["pet"], 1, craft, dim, material] + [""] * 7)
+    return out.getvalue().encode("utf-8-sig")
+
+
+def pack_studio(sources: Sources, directory: Path, rebuild_bill: bool) -> str:
+    system = json.loads(sources.get("studio/system.json"))
+    source = f"Source `dcc-mcp/artwork` · Studio {system['version']} · {system['status']}."
+    notices = sources.select(NOTICES)
+    stickers = sources.select(KITS["01-WeChat.zip"])
+    patterns = sources.select(KITS["02-Factory-P1.zip"])
+    verify(stickers, patterns)
+    if rebuild_bill:
+        blank = bill(system, patterns["studio/merch/print/inspection.json"])
+        if blank != patterns["studio/merch/BOM.csv"]:
+            raise ValueError("Blank BOM differs from the inventoried source. Review the BOM separately.")
+    validated = {"01-WeChat.zip": stickers, "02-Factory-P1.zip": patterns}
+    for name, paths in KITS.items():
+        items = validated[name] if name in validated else sources.select(paths)
+        for prefix in ADDITIONS.get(name, ()):
+            if any(k.startswith(prefix) for k in sources.names):
+                items.update(sources.select([prefix]))
+        items.update(notices)
+        guides = [p for p in sorted(items) if p.startswith("studio/") and p.endswith("/README.md")]
+        start = " · ".join(f"[{p[7:-10]}]({p})" for p in guides)
+        archive(directory / name, items, source_docs=set(items), source=source, start=start)
+    return source
+
+
+def pack_theatre(sources: Sources, directory: Path, checkout: Path, sanitized: Path) -> None:
+    items, revision = theatre_files(checkout, sanitized)
+    notices = sources.select(NOTICES)
+    items.update(notices)
+    archive(
+        directory / THEATRE,
+        items,
+        source_docs=set(notices),
+        start=(
+            "[Scene and recipe](README.md) · [Recorded orbit review](qa/README.md) · "
+            "[Editable copy](build/theatre.blend) · [Blender reopen checks](build/theatre.sanitization.json) · "
+            "[Showcase license](LICENSE)"
+        ),
+        source=(
+            f"Source `dcc-mcp/showcase` at `{revision}`, `{CASE}`. "
+            "The [upstream inventory](manifest.json) and [original validation](validation.json) "
+            "apply to the original case. The added Blender file is a sanitized copy of the "
+            "locally retained master. Its only change is the cleared file-browser directory. "
+            "The reopened copy has separate hashes and counts. No new renders, engine tests "
+            "or visual approval are claimed. Artwork notices come from `dcc-mcp/artwork`."
+        ),
+    )
+
+
+def maya_kit(sources: Sources, directory: Path, project: Path, source: str) -> None:
+    """Only accept the twelve known native documents that passed Maya readback."""
+    items = sources.select((*NOTICES, "studio/production/maya/", "studio/art/turn.webp",
+                            "studio/portraits/cturn.webp", "studio/art/faces.webp", "studio/portraits/states.mp4"))
+    root = "studio/production/maya/"
+    records = json.loads(items[root + "verification.json"])
+    expected = {f"{person}_{kind}.mb" for person in ("DccBuddy", "XiaoL", "XiaoX", "XiaoC")
+                for kind in ("model", "rig", "performance")}
+    if set(records) != expected:
+        raise ValueError("Expected the reviewed cast, models, rigs and performance takes")
+    for name in sorted(expected):
+        data = checked_bytes(project.resolve(), "scenes/" + name)
+        if digest(data) != records[name]["sha256"] or not data.startswith(b"FOR"):
+            raise ValueError(f"Unreviewed Maya scene {name}")
+        path = root + "scenes/" + name
+        if items.setdefault(path, data) != data:
+            raise ValueError(f"Different source and delivered documents for {name}")
+    for name in sorted(sources.names):
+        if name.startswith("tools/maya/") and name.endswith((".py", ".mjs", ".md")):
+            items[name] = sources.get(name)
+    # The theatre and the GLB release are separate kits.
+    ref = root + "README.md"
+    items[ref] = items[ref].replace(b"](../README.md)", b"](https://github.com/dcc-mcp/showcase/pull/66)")
+    archive(directory / MAYA, items, source_docs=set(items), source=source,
+            start="[Maya project](studio/production/maya/README.md) · [Rebuild](tools/maya/README.md)")
+
+
+def film_kit(sources: Sources, directory: Path, audio_root: Path, source: str) -> None:
+    items = sources.select((*NOTICES, "output/film/", "tools/promo/music/"))
+    audio = audio_root.resolve()
+    receipt = checked_bytes(audio, "QA.json")
+    qa = json.loads(receipt)
+    items["audio/QA.json"] = receipt
+    for name in ("LICENSE-NOTES.md", "README.md", "cue-map.csv"):
+        items["audio/" + name] = checked_bytes(audio, name)
+    items["audio/README.md"] = items["audio/README.md"].replace(
+        b"../../../../tools/promo/music/README.md", b"../tools/promo/music/README.md")
+    items["audio/LICENSE-NOTES.md"] = items["audio/LICENSE-NOTES.md"].replace(b"../../../../", b"../")
+    items["tools/promo/music/README.md"] = items["tools/promo/music/README.md"].replace(
+        b"../../../output/kits/Film/audio/", b"../../../audio/")
+    allowed = {"DCC-Buddy-60s.wav", "DCC-Buddy-Foley-60s.wav"}
+    stems = {s for s in qa["files"] if re.fullmatch(r"stems/0[1-5]-[a-zA-Z0-9-]+\.flac", s)}
+    if {s[6:8] for s in stems} != {"01", "02", "03", "04", "05"} or len(stems) != 5 or set(qa["files"]) != allowed | stems:
+        raise ValueError("Unexpected soundtrack inventory")
+    for file, record in qa["files"].items():
+        data = checked_bytes(audio, file)
+        if digest(data) != record["sha256"]:
+            raise ValueError(f"Audio mismatch in {file}")
+        items["audio/" + file] = data
+    for locale in ("zh-CN", "en"):
+        prefix = "output/film/DCC-Buddy-60s-" + locale
+        record = json.loads(items[prefix + ".json"])
+        if digest(items[prefix + ".mp4"]) != record["sha256"] or digest(items[prefix + ".srt"]) != record["subtitlesSha256"]:
+            raise ValueError("Different film and captions: " + locale)
+        for role, file in [("score", "DCC-Buddy-60s.wav"), ("fx", "DCC-Buddy-Foley-60s.wav")]:
+            if record["audio"][role + "Sha256"] != qa["files"][file]["sha256"]:
+                raise ValueError("Different audio mix")
+    archive(directory / CAMPAIGN, items, source_docs=set(items), source=source,
+            start="[Chinese film](output/film/DCC-Buddy-60s-zh-CN.mp4) · [English film](output/film/DCC-Buddy-60s-en.mp4) · [Soundtrack](audio/README.md)")
+
+
+def combine(sources: Sources, directory: Path, source: str, extras: tuple[str, ...] = ()) -> None:
+    movie = sources.get("studio/production/review/comparison.mp4")
+    (directory / REEL).write_bytes(movie)
+    names = [*KITS, REEL, THEATRE, *extras]
+    items = {name: (directory / name).read_bytes() for name in names}
+    items.update(sources.select((*NOTICES, "ROLLOUT.md")))
+    items["DCC-MCP-Studio.pdf"] = sources.get("output/pdf/DCC-MCP-Studio.pdf")
+    orbit = "studio/production/ORBIT.md"
+    # In the combined ZIP the two review directories live in separate children.
+    items["ORBIT.md"] = (
+        sources.get(orbit)
+        .replace(b"](review/README.md)", b"](05-Animation.zip) (`studio/production/review/README.md`)")
+        .replace(b"](maya/review/README.md)", b"](05-Animation.zip) (`studio/production/maya/review/README.md`)")
+        .replace(b"](../merch/review/README.md)", b"](02-Factory-P1.zip) (`studio/merch/review/README.md`)")
+    )
+    # Original file hashes, before packaging-only Markdown edits. This allowlist
+    # can also rebuild the same kits from a standalone copy of the source tree.
+    items["ARTWORK-SOURCES.sha256"] = "".join(
+        f"{value} *{name}\n" for name, value in sorted(sources.used.items())
+    ).encode()
+    start = "[Manual](DCC-MCP-Studio.pdf) · [3D review](ORBIT.md) · [Rollout](ROLLOUT.md)\n\n" + "\n".join(
+        f"- [{name}]({name})" for name in names
+    )
+    source += (
+        " [Artwork input hashes](ARTWORK-SOURCES.sha256) describe the source tree before "
+        "offline link edits. Use that ledger with --ledger on a copy of those originals. "
+        "The theatre checkout and sanitized Blender copy are verified separately. "
+        "See each archive’s KIT.md for its references. ORBIT.md cites the full source paths."
+    )
+    archive(directory / ALL, items, source_docs=set(NOTICES), source=source, start=start)
+
+
+def build(
+    sources: Sources,
+    output: Path,
+    *,
+    showcase: Path | None = None,
+    sanitized: Path | None = None,
+    only_theatre: bool = False,
+    rebuild_bill: bool = False,
+    full_exports: Path | None = None,
+) -> None:
+    if (showcase is None) != (sanitized is None) or (only_theatre and showcase is None):
+        raise ValueError("Supply both --showcase and --sanitized for Paper Theatre")
+    if only_theatre and rebuild_bill:
+        raise ValueError("--bill is not applicable to --only-theatre")
+    if full_exports and (only_theatre or not showcase):
+        raise ValueError("Complete exports require the audited theatre")
+    output = output.resolve()
+    if any(output.is_relative_to(sources.root / p) for p in ("studio", "backup", "tools")) or any(
+        output.is_relative_to(p.resolve()) for p in (showcase, sanitized) if p
+    ):
+        raise ValueError("Choose an output directory outside the source assets")
+    output.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=output, prefix=".review-") as tmp:
+        directory = Path(tmp)
+        outputs = []
+        if not only_theatre:
+            source = pack_studio(sources, directory, rebuild_bill)
+            outputs.extend(KITS)
+        if showcase is not None:
+            pack_theatre(sources, directory, showcase, sanitized)
+            outputs.append(THEATRE)
+            if not only_theatre:
+                extras = ()
+                if full_exports:
+                    maya_kit(sources, directory, full_exports / "MayaStudio", source)
+                    film_kit(sources, directory, full_exports / "Film/audio", source)
+                    extras = (MAYA, CAMPAIGN)
+                    outputs.extend(extras)
+                combine(sources, directory, source, extras)
+                outputs.extend((REEL, ALL))
+        for name in outputs:
+            if (output / name).is_symlink() or (output / name).is_dir():
+                raise ValueError(f"Refusing linked or directory output: {name}")
+        for name in outputs:
+            (directory / name).replace(output / name)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, default=OUT, help="Destination for verified kits")
+    parser.add_argument("--ledger", type=Path, help="Standalone repository-relative SHA256SUMS")
+    parser.add_argument("--showcase", type=Path, help="Existing local dcc-mcp/showcase checkout")
+    parser.add_argument("--sanitized", type=Path, help="Directory produced by sanitize_theatre.py")
+    parser.add_argument("--only-theatre", action="store_true", help="Build only the 08 review kit")
+    parser.add_argument("--bill", action="store_true", help="Regenerate and verify the blank BOM in memory")
+    parser.add_argument("--full-exports", type=Path, help="Root of the reviewed local MayaStudio and Film/audio directories")
+    options = parser.parse_args()
+    try:
+        build(
+            Sources(ROOT, options.ledger),
+            options.output,
+            showcase=options.showcase,
+            sanitized=options.sanitized,
+            only_theatre=options.only_theatre,
+            rebuild_bill=options.bill,
+            full_exports=options.full_exports,
+        )
+    except (OSError, ValueError, KeyError, subprocess.CalledProcessError) as error:
+        parser.exit(1, f"Packaging stopped. {error}\n")
+
+
+if __name__ == "__main__":
+    main()

@@ -42,7 +42,7 @@ def proof():
         draw.text((x, y), text, font=face, anchor=align, fill=fill)
 
     draw.rectangle((0, 0, width, 322), fill=ink)
-    line(72, 67, "DCC-MCP   /   AGENT BUDDY", 27, cyan)
+    line(72, 67, "DCC-MCP   /   DCC BUDDY", 27, cyan)
     line(1528, 67, "TYPE PROOF   /   " + VERSION, 27, paper, "rs")
     line(62, 233, "Buddy Ink", 151, paper, limit=931)
     line(1528, 229, "小L   小X   小C", 82, gold, "rs")
@@ -98,7 +98,7 @@ def print_proof():
         line(144, y+76, left, 46, blue, display=False)
         line(2335, y+76, right, 40, blue, display=False, anchor="rs")
 
-    line(145, 192, "DCC-MCP    /    AGENT BUDDY", 46, blue, display=False)
+    line(145, 192, "DCC-MCP    /    DCC BUDDY", 46, blue, display=False)
     line(2335, 192, "A4    /    300 DPI    /    " + VERSION, 41, blue, display=False, anchor="rs")
     line(132, 463, "Buddy Ink Display", 215)
     d.rounded_rectangle((142, 565, 2338, 1110), 52, navy)

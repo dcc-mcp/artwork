@@ -1,0 +1,4 @@
+interface:
+  display_name: "DCC workflow illustrations"
+  short_description: "Illustrate a verified workflow for a README or catalog"
+  default_prompt: "Use $dcc-showcase-visuals to explain one real host workflow with original art, a caption and source notes."

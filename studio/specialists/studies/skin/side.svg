@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img">
+<title>笔尖团 / side</title>
+<g data-part="tab.L"><path fill="#58B599" d="M60 13Q64 6 68 13C75 33 102 48 102 74C102 97 88 113 64 113C40 113 26 97 26 74C26 48 51 33 60 13Z"/></g>
+<g data-part="body"><path fill="#AFDFBF" d="M60 13Q64 6 68 13C72 34 83 47 83 69C83 92 67 107 42 107Q26 97 26 74C26 48 51 33 60 13Z"/></g>
+<g data-part="face"><g transform="translate(46 72) scale(1)"><ellipse cx="0" cy="0" rx="3.7" ry="6.25" fill="#102544"/></g></g>
+
+</svg>

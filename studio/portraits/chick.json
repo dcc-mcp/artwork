@@ -1,0 +1,142 @@
+{
+  "id": "chick",
+  "source": "sources/chick-grid.png",
+  "sha256": "57c731b6075e79e08603791d9c803147d5c740c42caa1c9a9092cd4747d3b789",
+  "poses": {
+    "idle": {
+      "image": "chick",
+      "cell": {
+        "left": 0,
+        "top": 0,
+        "width": 418,
+        "height": 418
+      },
+      "crop": {
+        "left": 54,
+        "top": 4,
+        "width": 329,
+        "height": 392
+      }
+    },
+    "thinking": {
+      "image": "chick-thinking",
+      "cell": {
+        "left": 418,
+        "top": 0,
+        "width": 418,
+        "height": 418
+      },
+      "crop": {
+        "left": 51,
+        "top": 4,
+        "width": 326,
+        "height": 392
+      }
+    },
+    "searching": {
+      "image": "chick-searching",
+      "cell": {
+        "left": 836,
+        "top": 0,
+        "width": 418,
+        "height": 418
+      },
+      "crop": {
+        "left": 44,
+        "top": 4,
+        "width": 329,
+        "height": 392
+      }
+    },
+    "executing": {
+      "image": "chick-executing",
+      "cell": {
+        "left": 0,
+        "top": 418,
+        "width": 418,
+        "height": 418
+      },
+      "crop": {
+        "left": 55,
+        "top": 2,
+        "width": 330,
+        "height": 393
+      }
+    },
+    "waiting": {
+      "image": "chick-waiting",
+      "cell": {
+        "left": 418,
+        "top": 418,
+        "width": 418,
+        "height": 418
+      },
+      "crop": {
+        "left": 51,
+        "top": 2,
+        "width": 327,
+        "height": 393
+      }
+    },
+    "success": {
+      "image": "chick-success",
+      "cell": {
+        "left": 836,
+        "top": 418,
+        "width": 418,
+        "height": 418
+      },
+      "crop": {
+        "left": 44,
+        "top": 2,
+        "width": 329,
+        "height": 393
+      }
+    },
+    "failed": {
+      "image": "chick-failed",
+      "cell": {
+        "left": 0,
+        "top": 836,
+        "width": 418,
+        "height": 418
+      },
+      "crop": {
+        "left": 55,
+        "top": 1,
+        "width": 330,
+        "height": 392
+      }
+    },
+    "speaking": {
+      "image": "chick-speaking",
+      "cell": {
+        "left": 418,
+        "top": 836,
+        "width": 418,
+        "height": 418
+      },
+      "crop": {
+        "left": 51,
+        "top": 1,
+        "width": 328,
+        "height": 392
+      }
+    },
+    "blink": {
+      "image": "chick-blink",
+      "cell": {
+        "left": 836,
+        "top": 836,
+        "width": 418,
+        "height": 418
+      },
+      "crop": {
+        "left": 43,
+        "top": 1,
+        "width": 330,
+        "height": 393
+      }
+    }
+  }
+}

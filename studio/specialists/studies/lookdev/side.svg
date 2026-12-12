@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img">
+<title>灯滴 / side</title>
+<g data-part="tab.L"><path fill="#E78050" d="M26 72Q26 54 41 37Q43 47 51 41Q66 28 70 13Q73 5 76 13C79 36 103 49 103 75Q103 113 64 113Q26 113 26 72Z"/></g>
+<g data-part="body"><path fill="#F6BA91" d="M26 72Q26 54 41 37Q43 47 51 41Q66 28 70 13Q73 5 76 13C68 40 91 57 80 83Q69 108 39 105Q26 96 26 72Z"/></g>
+<g data-part="face"><g transform="translate(45 73) scale(1)"><ellipse cx="0" cy="0" rx="3.7" ry="6.25" fill="#102544"/></g></g>
+
+</svg>

@@ -1,5 +1,6 @@
-"""Offline Cycles proof from the actual STL files. Run with Blender -b -t 6 -P."""
+"""Cycles for F01–03, then the independent R2 STL plate. Run with Blender -b -t 6 -P."""
 import bpy
+import subprocess
 from pathlib import Path
 from mathutils import Vector
 from math import radians
@@ -62,14 +63,5 @@ for pos,power,size,tint in [((-82,-72,142),220000,70,(1,.9,.78)),
 scene.render.filepath=str(studio/'proofs/printed.png')
 bpy.ops.render.render(write_still=True)
 
-for i,obj in enumerate(models):
-    obj.hide_render=i<3
-    if i>=3:
-        j=i-3
-        obj.location.x=(j-1.5)*64 if j<4 else (j-5)*64
-        obj.location.y=30 if j<4 else -30
-cam.location=(0,-76,253)
-cam.data.ortho_scale=262
-aim(cam,(0,0,0))
-scene.render.filepath=str(studio/'proofs/medals.png')
-bpy.ops.render.render(write_still=True)
+# The medal-only path also works independently of Blender and leaves printed.png untouched.
+subprocess.run(['node',str(Path(__file__).resolve().parent/'reliefs'/'plate.mjs')],check=True)

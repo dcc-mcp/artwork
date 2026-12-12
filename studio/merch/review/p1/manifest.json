@@ -1,0 +1,33 @@
+{
+  "revision": "030216521c4c469b5995483e2d723612f8d93b18",
+  "units": "mm",
+  "version": "P1",
+  "files": {
+    "tools/figures.py": "7521f53491826a38b51b6d2f3202e4dc2dc749d6e00aedc6a72190439ea8aa69",
+    "tools/turntable.mjs": "12488f0ac31ea228b3c74650e3df366bb77f890595415d5de1fce6a8f22d2a19",
+    "tools/render_print.py": "350b33e8861c6f887e46069fed030698fecf5fb6934a0209f843091963852ce5",
+    "studio/merch/print/inspection.json": "241c78bfcde17b4e10043b6d3b0c43b2877cc1075255a0caea099d62e717d17c",
+    "studio/proofs/medals.png": "af4cce5440669581035e45975de6ff0da56c4da513fbd8796dc6d3044063b3a5",
+    "studio/merch/review/README.md": "af45b1b7933ddf9da6f368c6cdea67121f3661f2b01041c232401a9216610b69",
+    "studio/merch/print/F04-model.stl": "71d2df2941edf741192692941babb89d85f703052bcf762271fdacb7c15e5f66",
+    "studio/pets/model/idle.png": "eb44c2bf1c2945679256de9ed12ad89b3bd65dd12a59f5718ab6de58e6369e05",
+    "studio/merch/print/F05-rig.stl": "4c180740fd504b4524d0cb3837719368ef745d1733c5aefb2c8986214d574a49",
+    "studio/pets/rig/idle.png": "c524685238406ad5bda18ad7a50bd6e06ae1533ba71f46b7674e01867408262c",
+    "studio/merch/print/F06-skin.stl": "b0ace7eea65d58925c8ea12fc9fb8d1e11525870c006d9d4eb0d50ccf935ef2b",
+    "studio/pets/skin/idle.png": "e076b5405d31fba6d0382025716e8a4999dcd253b87fd368f29be35f90ba79cf",
+    "studio/merch/print/F07-anim.stl": "09621a03d2e2f82f715960c47e32e0ff77029fa3630d1bb911419af2d4547223",
+    "studio/pets/anim/idle.png": "2442492c89cda90d300c573148d1f761a9d4c5ed1193d44ddf57f4d961da96b6",
+    "studio/merch/print/F08-param.stl": "3c42c6908998f89710918cb1a4cfb36eb5590660e5abf1c19495d2f958cfb2d8",
+    "studio/pets/param/idle.png": "9b1f27eb122e852c42add58c68da6a179b65d9fd5f603903eddc62aec64da793",
+    "studio/merch/print/F09-lookdev.stl": "1e7d8890446c73df302ea4f104999c2a0eddd18f989549210f6539f994d5f2fe",
+    "studio/pets/lookdev/idle.png": "00e8b4b1f4a08a8e246909038fa50ee163bdf1cdadb16e02d1e74044d7ba7f8f",
+    "studio/merch/print/F10-code.stl": "604e85cd85d1444c349ca4af02ae33c9b8c946c382303cdcf19495730a58429a",
+    "studio/pets/code/idle.png": "d281eb8e09263ed134bd78095e192f6bff632d7492a9f817bf9b8c7bda9f9a60",
+    "studio/merch/review/before/audit.json": "8436a5fa86aa37aff7fa26e65a6d0d3e5d31917738eb6c0783484582ceeb4af4",
+    "studio/merch/review/before/medals.mp4": "ad6979f87f6023a8ac3d596b2d80353c4a5fcf727ad1eebe565dff11e585f100",
+    "studio/merch/review/before/medals.jpg": "8bccb6bc4abb983ecc24be1f125159c27ec44410d1b1e88c02869774de56583b",
+    "studio/merch/review/after/audit.json": "47384ce7473abcbb3bc9db1872054f736d7c285086ff79776d0b2e7588ce98a7",
+    "studio/merch/review/after/medals.mp4": "dc2d1fad24c355087eb876dedfcce99e0181893e9b69a34e0bde33e07c3e3230",
+    "studio/merch/review/after/medals.jpg": "7c3d4497892712f583ee7035541cdabe36d22baee59e06669cf3c8c971af72e5"
+  }
+}

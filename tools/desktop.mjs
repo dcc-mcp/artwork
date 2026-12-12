@@ -10,7 +10,7 @@ import { execFileSync } from 'node:child_process';
 const scratch=mkdtempSync(join(tmpdir(),'studio-kit-'));
 const file=(p,b)=>{mkdirSync(join(scratch,p,'..'),{recursive:true});writeFileSync(join(scratch,p),b)};
 const data=(p,b)=>{file(p,Buffer.from(b))};
-const tile=app('desktop').replace('DCC-MCP Desktop','DCC Buddy');
+const tile=app('desktop');
 const {ink,signal}=system.color;
 const full=svg('DCC Buddy',96,96,rect(0,0,96,96,0,ink)+group(12,12,symbol('desktop','dark'),.75));
 const mask=read('brand/desktop/mark-mono.svg').toString();

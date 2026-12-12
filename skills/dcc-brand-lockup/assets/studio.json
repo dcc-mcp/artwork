@@ -1,0 +1,33 @@
+{
+  "repository": "dcc-mcp/artwork",
+  "root": "studio",
+  "version": "0.2.0-rc.1",
+  "status": "candidate",
+  "adapterManifest": "adapters/manifest.json",
+  "adapterManifestSha256": "29e3a18cd433cdf2c53e8a2fc39cbd134d61b2cbda1989c59490e35a804f4e74",
+  "catalogRevision": "1a95e9a66992461d235d5cc67cee1f1cc52fd00a",
+  "use": "DCC Buddy wordmark and Maya/Blender lockups, workflows and icons in both themes",
+  "changes": "Byte copies of Studio SVGs. No color changes.",
+  "proof": "skills/tests/render.test.mjs checks SVG rendering at target widths, including 16 px icons.",
+  "review": "Pending visual approval at the intended minimum size.",
+  "sha256": {
+    "brand/buddy/lockup-light.svg": "c7109a79396b1a8d65cab7b51c8e19ad40cca4fdc1624cbfb9aa9f5b91f64cd5",
+    "adapters/maya/lockup-light.svg": "717668b3c27f6aec9934615f6985c67a0b20e010cd1977af5b54241f9a2245ca",
+    "adapters/maya/compact-light.svg": "6876b3b9fbe0620da0ced6c79cb49c7c15207d3b330bd9232b408abd6f5f6bce",
+    "adapters/maya/workflow-light.svg": "48c4cec6ebe893552cb5557ac6d3887bf5bc665b88f9d58c05a8ab34b35f2d86",
+    "adapters/maya/icon-light.svg": "8314bd6e99f102c2baee3a6d0ba6644383699be88d90311899afa5e3443a4f0b",
+    "adapters/blender/lockup-light.svg": "91680d1957811f38bd5000630515f83cda87ace8df82017a6c544f6c624e3f0a",
+    "adapters/blender/compact-light.svg": "59636431d0c1f0d2086858ddf1175e88c188f76799cadbbe157a02fd0216a8fa",
+    "adapters/blender/workflow-light.svg": "c39fe7800120888ff53ce17044e89723758f8ed495dcf10548768ba871d20e5a",
+    "adapters/blender/icon-light.svg": "5ab49d78614876d5466369ce11a5306cc5989f7c4562b6fd8eae23b33fdeedc2",
+    "brand/buddy/lockup-dark.svg": "86cc1d220c0f1f1cbc4b360b56e0cc9ac4d49da9e868864b4561493d3a6e43b1",
+    "adapters/maya/lockup-dark.svg": "01acd1984a03e97a2552820289d2e9c86cfdea06d14643fcdf35968dd2ccdcab",
+    "adapters/maya/compact-dark.svg": "e8dcf391cdd39f8f7f2edffebedf2ca3f5dfc0269e2103fe27b2d4d491e87e6a",
+    "adapters/maya/workflow-dark.svg": "eb28ff02ba24f6b64a1792bcd2da1a0037093401c21891c1517bf933e000355c",
+    "adapters/maya/icon-dark.svg": "56bb0882ed06e3aefdf8cbb763e26c56233849b81904a9b6e8f38392d40b46f2",
+    "adapters/blender/lockup-dark.svg": "e0351fd391e4793452a90de0105a5a7634268a02b185f54f48370b5ab25483f1",
+    "adapters/blender/compact-dark.svg": "4d5ae7bba5ff12a1a037cd0a6e6ce96fc59db50dd8dc2543dedce35a0790000e",
+    "adapters/blender/workflow-dark.svg": "24cac6c8167472ff56d27c0033df46a095ad6d2031c7e46266da741911ded80b",
+    "adapters/blender/icon-dark.svg": "ef7e802d19aeb2d0b0c44cc98564229b82bd397337e8af4d0d8ffc3a12034532"
+  }
+}

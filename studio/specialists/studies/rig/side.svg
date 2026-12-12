@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img">
+<title>关节豆 / side</title>
+<g data-part="tab.L"><path fill="#9781D2" d="M26 59C24 38 35 17 53 17C68 17 72 29 80 37C94 51 103 59 102 77C101 99 84 112 65 112C43 112 28 91 26 59Z"/></g>
+<g data-part="body"><path fill="#CAB7F1" d="M26 59C24 38 35 17 53 17C68 17 72 29 80 37C93 58 89 97 60 100C40 102 28 83 26 59Z"/></g>
+<g data-part="face"><g transform="translate(45 64) scale(1)"><ellipse cx="0" cy="0" rx="3.7" ry="6.25" fill="#102544"/></g></g>
+
+</svg>

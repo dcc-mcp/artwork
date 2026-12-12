@@ -1,0 +1,4 @@
+interface:
+  display_name: "DCC Buddy and adapter identity"
+  short_description: "Select Studio marks and original adapter illustrations"
+  default_prompt: "Use $dcc-brand-lockup to prepare a Studio adapter handoff with the host name, original workflow art and verified hashes."

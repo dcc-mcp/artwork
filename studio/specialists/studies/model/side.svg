@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img">
+<title>拓扑方糖 / side</title>
+<g data-part="tab.L"><path fill="#6498DA" d="M26 36Q26 17 45 17H83Q102 17 102 36V94Q102 113 83 113H45Q26 113 26 94Z"/></g>
+<g data-part="body"><path fill="#ABCFF7" d="M26 36Q26 17 45 17H58Q75 17 75 36V94Q75 113 58 113H45Q26 113 26 94Z"/></g>
+<g data-part="face"><g transform="translate(43 68) scale(1)"><ellipse cx="0" cy="0" rx="3.7" ry="6.25" fill="#102544"/></g></g>
+
+</svg>

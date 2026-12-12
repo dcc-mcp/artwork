@@ -1,0 +1,348 @@
+{
+  "maya": {
+    "name": "Maya",
+    "caption": "Rig the wings",
+    "scene": "A joint chain and control rings on the wing of a folded paper crane.",
+    "accent": "#A078F5",
+    "interaction": "Select a joint, show its parent chain and rotate a control ring in the viewport."
+  },
+  "blender": {
+    "name": "Blender",
+    "caption": "Mirror + subdivide",
+    "scene": "An editable quad cage meets its smoothed reflection across the centre of a gamepad.",
+    "accent": "#FFAE46",
+    "interaction": "Select an edge loop in Edit Mode and compare the cage with the mirrored subdivision preview."
+  },
+  "houdini": {
+    "name": "Houdini",
+    "caption": "Emit particles",
+    "scene": "An emitter fans out streams of particles on curved trajectories.",
+    "accent": "#FA7156",
+    "interaction": "Scrub the simulation and inspect a particle trail from the selected emitter."
+  },
+  "3dsmax": {
+    "name": "3ds Max",
+    "caption": "Stack modifiers",
+    "scene": "A box gains a bevel and a twist in successive modifier stages.",
+    "accent": "#30BCD2",
+    "interaction": "Step up the modifier stack and compare the base mesh with each result."
+  },
+  "c4d": {
+    "name": "Cinema 4D",
+    "caption": "Offset clones",
+    "scene": "An isometric array of cloned blocks rises along a falloff curve.",
+    "accent": "#8293FF",
+    "interaction": "Drag a falloff field across the clone array and inspect the offset."
+  },
+  "zbrush": {
+    "name": "ZBrush",
+    "caption": "Carve the clay",
+    "scene": "A sculpting stylus cuts curved grooves into a clay volume.",
+    "accent": "#DA8667",
+    "interaction": "Vary stylus pressure and brush radius while cutting into the surface."
+  },
+  "mobu": {
+    "name": "MotionBuilder",
+    "caption": "Retarget a pose",
+    "scene": "Motion transfers between two character skeletons of different proportions.",
+    "accent": "#67CE89",
+    "interaction": "Map source and destination skeletons, then scrub the retargeted take."
+  },
+  "shogun": {
+    "name": "Shogun Post",
+    "caption": "Fill marker gaps",
+    "scene": "A missing section of a motion capture marker trajectory is interpolated.",
+    "accent": "#E884B6",
+    "interaction": "Select the missing trajectory interval and preview the interpolated markers."
+  },
+  "openusd": {
+    "name": "OpenUSD",
+    "caption": "Compose layers",
+    "scene": "A ground plane, geometry and a light compose a single stage.",
+    "accent": "#579EEB",
+    "interaction": "Choose an edit target and mute a layer to inspect the composed stage."
+  },
+  "sketchup": {
+    "name": "SketchUp",
+    "caption": "Pull a face",
+    "scene": "A building footprint rises along a vertical construction guide.",
+    "accent": "#ED686E",
+    "interaction": "Select a face and set a push or pull distance along its normal."
+  },
+  "autocad": {
+    "name": "AutoCAD",
+    "caption": "Set dimensions",
+    "scene": "Dimension lines measure a floor plan with a hinged door.",
+    "accent": "#F55E8B",
+    "interaction": "Snap to two endpoints and place the dimension line outside the plan."
+  },
+  "freecad": {
+    "name": "FreeCAD",
+    "caption": "Pad a sketch",
+    "scene": "An annular sketch extrudes into a flanged hub.",
+    "accent": "#5EC0AA",
+    "interaction": "Constrain a closed sketch and preview the pad length before accepting it."
+  },
+  "openscad": {
+    "name": "OpenSCAD",
+    "caption": "Subtract a bore",
+    "scene": "A cylindrical cutter passes through a block in a Boolean difference.",
+    "accent": "#E9B73C",
+    "interaction": "Adjust the cutter radius in source and preview the Boolean difference."
+  },
+  "gaea": {
+    "name": "Gaea",
+    "caption": "Build a heightmap",
+    "scene": "Contour bands on a square terrain tile rise to a mountain ridge.",
+    "accent": "#84B653",
+    "interaction": "Inspect elevation contours and compare height outputs across terrain nodes."
+  },
+  "liquigen": {
+    "name": "LiquiGen",
+    "caption": "Simulate a splash",
+    "scene": "A liquid impact throws a crown of droplets over concentric ripples.",
+    "accent": "#2AC6EC",
+    "interaction": "Step through the splash cache and isolate the impact frame."
+  },
+  "speedtree": {
+    "name": "SpeedTree",
+    "caption": "Grow branches",
+    "scene": "Branch generators split a tapering trunk into leafy boughs.",
+    "accent": "#49B97D",
+    "interaction": "Change branch distribution on one generator and inspect its child growth."
+  },
+  "marmoset": {
+    "name": "Marmoset Toolbag",
+    "caption": "Bake normals",
+    "scene": "Projection rays connect a beveled surface to a simpler baking cage.",
+    "accent": "#CF9B74",
+    "interaction": "Adjust the projection cage and check the baked normals around the bevel."
+  },
+  "mari": {
+    "name": "Mari",
+    "caption": "Paint across tiles",
+    "scene": "One projected paint stroke spans adjacent UV tiles.",
+    "accent": "#B697F6",
+    "interaction": "Select adjacent UV patches and project a continuous paint stroke across the seam."
+  },
+  "material-maker": {
+    "name": "Material Maker",
+    "caption": "Tile a pattern",
+    "scene": "A procedural sample repeats across a staggered brick texture.",
+    "accent": "#52BDB0",
+    "interaction": "Change the repetition count and inspect the texture at the tile boundary."
+  },
+  "substance3d_designer": {
+    "name": "Substance 3D Designer",
+    "caption": "Blend two maps",
+    "scene": "A striped map and a noise map feed a blended output.",
+    "accent": "#B1C944",
+    "interaction": "Connect two inputs to a blend node and inspect the result at several opacities."
+  },
+  "substance3d_painter": {
+    "name": "Substance 3D Painter",
+    "caption": "Paint edge wear",
+    "scene": "A brush exposes bright wear along the bevels of a storage crate.",
+    "accent": "#ECB153",
+    "interaction": "Paint a wear mask along the selected texture set’s beveled edges."
+  },
+  "katana": {
+    "name": "Katana",
+    "caption": "Light a scene",
+    "scene": "A branching scene graph drives two lights over a shaded sphere.",
+    "accent": "#E79C43",
+    "interaction": "Follow a light branch in the scene graph and isolate its contribution."
+  },
+  "nuke": {
+    "name": "Nuke",
+    "caption": "Merge a matte",
+    "scene": "Foreground and background plates meet through a circular matte.",
+    "accent": "#F2CB4C",
+    "interaction": "Connect the foreground and background, inspect alpha and compare the merge."
+  },
+  "aftereffects": {
+    "name": "After Effects",
+    "caption": "Ease the motion",
+    "scene": "Two keyframes and their temporal handles shape an easing curve.",
+    "accent": "#AD8BF9",
+    "interaction": "Move a tangent handle in the graph editor and preview the change in timing."
+  },
+  "premiere": {
+    "name": "Premiere Pro",
+    "caption": "Trim the cut",
+    "scene": "Paired trim brackets meet at the edit point above a linked audio track.",
+    "accent": "#BC77EF",
+    "interaction": "Move a rolling edit point while monitoring both sides of the cut."
+  },
+  "kdenlive": {
+    "name": "Kdenlive",
+    "caption": "Crossfade clips",
+    "scene": "Two staggered filmstrips overlap under crossing opacity ramps.",
+    "accent": "#5D94DE",
+    "interaction": "Adjust overlap duration and scrub through the dissolve."
+  },
+  "capcut": {
+    "name": "CapCut",
+    "caption": "Time the captions",
+    "scene": "Caption segments line up with speech under a vertical video frame.",
+    "accent": "#2DBFBF",
+    "interaction": "Scrub the speech track and align the in and out points for each caption."
+  },
+  "obs": {
+    "name": "OBS Studio",
+    "caption": "Frame a source",
+    "scene": "A selected camera source sits over the corner of a wider scene.",
+    "accent": "#F07184",
+    "interaction": "Resize the selected capture source inside the scene preview."
+  },
+  "openscreen": {
+    "name": "OpenScreen",
+    "caption": "Zoom to a click",
+    "scene": "A recording zooms into a pointer location on a dotted cursor path.",
+    "accent": "#68A7DB",
+    "interaction": "Place a zoom interval and choose its focus on the recorded pointer path."
+  },
+  "touchdesigner": {
+    "name": "TouchDesigner",
+    "caption": "Route a signal",
+    "scene": "A waveform operator connects to a displaced line field.",
+    "accent": "#5FD0A4",
+    "interaction": "Route an operator output into a parameter and inspect the live channel."
+  },
+  "wwise": {
+    "name": "Wwise",
+    "caption": "Mix audio buses",
+    "scene": "Two waveforms route through faders to a common output meter.",
+    "accent": "#9086DB",
+    "interaction": "Solo a bus, adjust its fader and compare the output meters."
+  },
+  "illustrator": {
+    "name": "Illustrator",
+    "caption": "Shape a curve",
+    "scene": "Anchor points and tangent handles control a flowing vector ribbon.",
+    "accent": "#F6A548",
+    "interaction": "Select one anchor and move its tangent handle without moving the anchor."
+  },
+  "photoshop": {
+    "name": "Photoshop",
+    "caption": "Mask a layer",
+    "scene": "A linked mask reveals a mountain image over transparency.",
+    "accent": "#4EAEF3",
+    "interaction": "Select the mask thumbnail before painting to control layer visibility."
+  },
+  "gimp": {
+    "name": "GIMP",
+    "caption": "Feather a selection",
+    "scene": "An elliptical selection softens progressively toward its edge.",
+    "accent": "#A09CD7",
+    "interaction": "Set a feather radius and inspect the transition outside the selection."
+  },
+  "krita": {
+    "name": "Krita",
+    "caption": "Vary the pressure",
+    "scene": "A brush lays down a tapered paint stroke over a pressure curve.",
+    "accent": "#EE78AF",
+    "interaction": "Use a pressure-sensitive brush and compare thin and broad parts of a stroke."
+  },
+  "comfyui": {
+    "name": "ComfyUI",
+    "caption": "Sample an image",
+    "scene": "A sampler turns a noisy latent into a landscape through a decoder.",
+    "accent": "#88BD6B",
+    "interaction": "Connect sampler inputs, inspect a queued result and compare seeds."
+  },
+  "photocraft": {
+    "name": "PhotoCraft",
+    "caption": "Compose a photo",
+    "scene": "A crop frame and thirds guides isolate a landscape composition.",
+    "accent": "#E68A9D",
+    "interaction": "Adjust the crop against the thirds grid and preview the new framing."
+  },
+  "unity": {
+    "name": "Unity Editor",
+    "caption": "Place prefabs",
+    "scene": "A source object instantiates three linked copies on a scene grid.",
+    "accent": "#54BAC5",
+    "interaction": "Place a prefab instance and compare its overrides with the source."
+  },
+  "unreal": {
+    "name": "Unreal Engine",
+    "caption": "Key the camera",
+    "scene": "A film camera follows a curved rail marked with sequence keyframes.",
+    "accent": "#7E9BEF",
+    "interaction": "Scrub a camera cut in Sequencer and set a transform key on the camera track."
+  },
+  "epic": {
+    "name": "Epic Games Launcher",
+    "caption": "Browse projects",
+    "scene": "A magnifier inspects project folders in a local library.",
+    "accent": "#8EABD3",
+    "interaction": "Filter the project library and inspect the engine associated with a project."
+  },
+  "godot": {
+    "name": "Godot Engine",
+    "caption": "Build a scene tree",
+    "scene": "A root node parents a sprite and its collision outline.",
+    "accent": "#46AFE0",
+    "interaction": "Select a parent in the scene tree and check child transforms in local space."
+  },
+  "roblox-studio": {
+    "name": "Roblox Studio",
+    "caption": "Snap parts to grid",
+    "scene": "A selected building part snaps into a stepped platform.",
+    "accent": "#4E8EEC",
+    "interaction": "Choose a grid increment and use the move handles to align the selected part."
+  },
+  "roblox": {
+    "aliasOf": "roblox-studio"
+  },
+  "tiled": {
+    "name": "Tiled",
+    "caption": "Lay a tilemap",
+    "scene": "A selected terrain tile completes a bending path on a tile grid.",
+    "accent": "#9AC34C",
+    "interaction": "Pick a terrain tile and stamp it into the active tile layer."
+  },
+  "renderdoc": {
+    "name": "RenderDoc",
+    "caption": "Inspect a draw",
+    "scene": "A selected draw event isolates one triangle of a captured mesh.",
+    "accent": "#CC87FF",
+    "interaction": "Select a draw event and inspect the corresponding primitive in the mesh viewer."
+  },
+  "tracy": {
+    "name": "Tracy",
+    "caption": "Profile a frame",
+    "scene": "A time range highlights nested zones on two CPU lanes.",
+    "accent": "#F08857",
+    "interaction": "Select a frame interval and zoom into the longest nested CPU zone."
+  },
+  "shotgrid": {
+    "name": "Flow Production Tracking",
+    "caption": "Review a shot",
+    "scene": "A film frame and review check move through a shot tracking list.",
+    "accent": "#4AC69F",
+    "interaction": "Open a shot version, inspect a frame and record a review decision."
+  },
+  "excel": {
+    "name": "Excel",
+    "caption": "Plot a range",
+    "scene": "A selected cell range feeds a column chart.",
+    "accent": "#32B582",
+    "interaction": "Extend the selected cell range and check the chart series."
+  },
+  "powerpoint": {
+    "name": "PowerPoint",
+    "caption": "Arrange slides",
+    "scene": "Three slide thumbnails with different layouts change order.",
+    "accent": "#EC705D",
+    "interaction": "Move a slide thumbnail and inspect the presentation order."
+  },
+  "word": {
+    "name": "Word",
+    "caption": "Style a page",
+    "scene": "A paragraph, heading and margin guides align on a folded page.",
+    "accent": "#5A99EB",
+    "interaction": "Apply a paragraph style and inspect the heading hierarchy in the document."
+  }
+}
