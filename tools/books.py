@@ -10,6 +10,7 @@ from tempfile import TemporaryDirectory
 from pathlib import Path
 import extra_pages as plates
 
+from PIL import Image
 from pypdf import PdfReader
 from reportlab.graphics import renderPDF
 from reportlab.lib.colors import HexColor
@@ -46,7 +47,7 @@ def txt(x,y,text,size=16,color=navy,font='regular',limit=None):
 
 def art(file,x,y,w,h):
     # Retain alpha and UI text. Only the full-bleed illustrations use JPEG encoding.
-    if (file.startswith(('art/sources/','portraits/sources/')) and Path(file).stem not in ('l','x')) or file.startswith(('production/models/','production/maya/','ui/hosts/proofs/','specialists/')):
+    if (file.startswith(('art/sources/','portraits/sources/')) and Path(file).stem not in ('l','x')) or file.startswith(('production/models/','production/maya/','ui/hosts/proofs/','specialists/','wardrobe/','merch/review/')):
         with TemporaryDirectory() as tmp:
             jpg=Path(tmp)/'page.jpg'
             subprocess.run(['magick',str(S/file),'-resize','1920x1600>','-sampling-factor','4:4:4','-quality','92',str(jpg)],check=True)
@@ -72,9 +73,9 @@ def page(section,title,dark=False):
     name=f'p{n}'
     c.bookmarkPage(name)
     c.addOutlineEntry(title,name,0)
-    txt(48,42,'DCC-MCP    /    '+section,13,accent,'Helvetica-Bold')
+    txt(48,42,'DCC Buddy    /    '+section,13,accent,'Helvetica-Bold')
     txt(48,99,title,34,fg,'heavy')
-    txt(985,42,'DESIGN   /   RC.1',12,sub,'Helvetica-Bold')
+    txt(985,42,'DESIGN   /   R4',12,sub,'Helvetica-Bold')
     box(48,670,1056,1,'#395573' if dark else '#CDDBDA')
     txt(48,695,'DCC-MCP    /    2026.12     +     '+SYS['version'],11,sub,'Helvetica-Bold')
     txt(1040,696,f'{n:02d}   /   CN',12,sub,'Helvetica-Bold')
@@ -101,8 +102,8 @@ def proof(group,title,file,caption):
 def intro():
     box(0,0,W,H,navy)
     art('art/sources/cover.png',0,0,W,648)
-    txt(39,694,'小L 与小X',28,cream,'heavy')
-    txt(245,692,'角色、产品与衍生设计手册',18,cream)
+    txt(39,694,'DCC Buddy',25,cream,'heavy')
+    txt(235,692,'小L、小X、小C  /  角色、产品与衍生设计手册',17,cream)
     txt(858,692,'DCC-MCP     /     STUDIO     01',15,cyan,'Helvetica-Bold')
     c.showPage()
     page('01    /    CHARACTERS','两个搭档，四个叫法')
@@ -126,6 +127,11 @@ def intro():
         ('建模校正',['先对齐眼线、肩点和脚底。保持袖口、','衣摆和口袋的位置。侧视图仅供造型参考。'])],
         '卡通线稿决定人物表演。立体转面用于检查体积，衣扣以三枚为准。')
     plates.crew(feature,proof)
+    feature('02    /    COSTUMES','雨后邮局  /  角色换装','wardrobe/rain/limited.png',[
+        ('团团',['荷叶帽沿留出折签。雨披和邮袋分层，','检查投信时手臂能否越过背带。']),
+        ('方糖',['保留方眼与方形轮廓，安全帽和信件','用不同明度分开。']),
+        ('小C',['轻盈版仍有圆腹，雨帽避开双耳罩。','服装只改变外观，不改变任务权限。'])],
+        '限定造型概念稿。实物开版、纸样与许可另审，不新增报价款号。')
     proof('02    /    COMPANIONS','桌宠与常用 DCC 工具','pets','小尺寸保留可识别的脸和动作。软件名由文字说明，图形描绘工作内容。')
     proof('02    /    COMPANIONS','同一对搭档的八种工作','workflows','用中间的道具讲清楚操作。新增宿主只替换操作图，不给角色加厂商标记。')
     proof('03    /    IDENTITY','从总品牌到产品入口','identity','Desktop 用取景框和折起的底边，Buddy 的对话框里是一方一圆两只眼睛。总标把一枚关键帧放入 D 的留白。')
@@ -154,11 +160,12 @@ def palette():
 
     proof('04    /    DESKTOP','双端对话和图片布局','conversation','同一份回复与图库组件在桌面和宿主内复用，图稿显示两列并排、完整比例和键盘入口。')
     proof('04    /    DESKTOP','宿主面板与恢复路径','panels','窄面板把对象和结果放在首屏，显示当前状态、主要操作和退出方式。')
-    feature('04    /    MOTION','从对话头像到工具执行','portraits/proof.png',[
+    feature('04    /    MOTION','二维动效  /  从对话头像到工具执行','portraits/proof.png',[
         ('对话',['思考、检索、普通命令、等待和回应','始终显示人物。历史消息保持静态。']),
-        ('工具',['活动的 MCP 或 CUA 任务让桌宠出动。','工具完成、取消和断开时及时收回。']),
+        ('工具',['当前会话真实执行 MCP 或 CUA 时换宠。','工具完成、取消和断开时及时收回。']),
         ('动作',['每段两秒，共 120 格。按时间取帧。','失败和成功只播一次。低动态模式','保留静态表情和状态文字。'])],
         '图集为 60 Hz 取样。实际显示帧率由宿主和设备决定。')
+    motion_page()
     for tag,title,file,desc in [
         ('VIEWPORT','视口旁的助理','01-viewport','Maya 保留通道盒的紧凑排布。Blender 采用属性区和修改器习惯。'),
         ('NODES','节点编辑器里的焦点','02-nodes','在可编辑区域处理输入法和回车。离开面板后把焦点交还宿主。'),
@@ -168,6 +175,55 @@ def palette():
         art('ui/hosts/proofs/'+file+'.png',42,119,1068,491)
         txt(48,648,desc+'  宿主交互设计示意。',15,sub)
         c.showPage()
+
+def reading_pages():
+    feature('04    /    MAYA','同一条回复，装进 Maya 侧栏','ui/reading/maya.png',[
+        ('沿用宿主',['只读样例，使用真实 Maya 视口。','保留工具栏、时间轴与停靠区。']),
+        ('按可用空间排版',['物理宽度 748 px，系统缩放 200%。','阅读区按 374 个逻辑像素重排。']),
+        ('看图与对话',['参考图横滑，单图按比例显示。','点带图标的文字可直接打开图片。'])],
+        'Maya 2026.3.4 / Qt 6.5.3 / DCC Buddy 开发包。截图中的对话为本地演示。')
+    page('04    /    READING','从正文到第 3 张图')
+    for i,(asset,label) in enumerate([
+            ('narrow','01   正文中的图片入口'),('link','02   直达第 3 张'),
+            ('next','03   向后翻一张'),('return','04   关闭，回到原位')]):
+        x=48+266*i
+        art('ui/reading/'+asset+'.png',x,133,245,407)
+        txt(x,570,label,16,navy,'heavy',248)
+    txt(48,633,'同一窗口的四次核验。约 220 个逻辑像素宽，图片标题和操作栏分行。只有当前回复已发布的图片可以打开。',15,muted)
+    c.showPage()
+    page('04    /    MEDIA','参考图和作品图，各自怎样显示')
+    for i,(asset,label,explanation) in enumerate([
+            ('rail','浏览参考图','统一高度，保留横竖比例。'),
+            ('collapsed','折起查看记录','行内代码可断行，保留原文。'),
+            ('dock-result','返回作品','完整显示画面，图名在下方。')]):
+        x=48+357*i
+        art('ui/reading/'+asset+'.png',x,134,335,379)
+        txt(x,557,label,19,navy,'heavy',324)
+        txt(x,596,explanation,15,muted,'regular',324)
+    c.showPage()
+
+
+def motion_page():
+    page('04    /    CEL','三位搭档  /  从二维图集读动作')
+    cols=[('idle','待机'),('thinking','思考'),('searching','检索'),('executing','普通执行'),
+          ('waiting','等待'),('speaking','回应'),('success','成功'),('failed','失败'),
+          ('mcp','MCP'),('cua','CUA')]
+    for k,(_,label) in enumerate(cols):
+        txt(141+96*k,154,label,15,accent,'heavy',86)
+    for j,key in enumerate(('classic','fold','chick')):
+        y=177+125*j
+        box(48,y,1056,108,white if j!=1 else navy)
+        txt(66,y+60,SYS['profiles'][key]['person'],19,navy if j!=1 else white,'heavy',60)
+        for k,(state,_) in enumerate(cols):
+            with Image.open(S/'portraits/motion'/key/(state+'.webp')) as sheet:
+                assert sheet.size==(1536,1280)
+                i=119 if state in ('success','failed') else 42
+                x0,y0=i%12*128,i//12*128
+                tile=sheet.crop((x0,y0,x0+128,y0+128))
+                c.drawImage(ImageReader(tile),128+96*k,H-y-101,96,96,mask='auto')
+    txt(48,589,'30 套透明 WebP。按行读 12 列 × 10 行，每格 128 px。上图取第 42 格，成功与失败取第 119 格，从 0 计。',15,sub)
+    txt(48,625,'最后两列仅作外观对照。历史消息和减弱动效使用静态图。界面示意不作为宿主调用或性能证明。',15,sub)
+    c.showPage()
 
 def theater():
     for title,slug,notes,caption in [
@@ -209,14 +265,27 @@ def merch_intro():
         ('M 与 K   平面制品',['冰箱贴直径 58 mm，挂件为 50 × 58 mm','椭圆。套色与白墨以分层矢量图为准。']),
         ('F01–03   打印',['摆件采用连体造型。金冠、折签和球爪','都与主体连在一起，不留悬空小件。'])],
         '概念效果图。尺寸、表情、工艺和结构以各款工程文件及签样为准。')
-    feature('07    /    ADDITIVE','打印样件  /  从 STL 回读','proofs/printed.png',[
+    feature('07    /    ADDITIVE','打印样件  /  P1 原稿对照','proofs/printed.png',[
         ('F01   方糖',['宽 54，深 44.28，高 60 mm。','金冠落在顶部，脸部保留眉、眼与嘴形。']),
         ('F02   折角团',['宽 54，深 44.28，高 49.84 mm。','方扣在正面右上。底座宽度与方糖相同。']),
-        ('交样',['F03 小C深 46.39，高 57.2 mm。','检查细节、支撑痕和底座平稳度后再上色。'])],
-        '从交付 STL 离线渲染。已验证单壳与闭合性，尚未做实物打印或工艺测试。')
+        ('交样',['F03 小C深 46.39，高 57.2 mm。','检查支撑痕和底座平稳度后再上色。'])],
+        '早期三件组图供比例对照。旧单耳图不作新版签样依据，双耳方向见下页。')
+
+    if (S/'merch/review/f03/pair.png').is_file():
+        feature('07    /    F03','男生小C  /  标准件与轻盈验证件','merch/review/f03/pair.png',[
+            ('F03 标准件',['默认保留圆腹。双耳压线开口朝鸭嘴，','正面看两道弧的缺口相向。']),
+            ('F03-Active',['仅作体型对照。两款底座相同，','在离底 18 mm 处比腹宽，约为 85%。']),
+            ('分开记录',['沿用 40 款基础报价。验证件另记样号。','不按外包尺寸缩放，不加贴字。'])],
+            '离线涂装示意，非实物样。见 merch/review/f03/FACTORY.md。两款均待工艺验证及签样。')
+    else:
+        feature('07    /    F03','小C  /  双耳方向待对版','wardrobe/xiaoc/direction-study.png',[
+            ('正面',['屏幕左侧开口向右，右侧开口向左。','侧视开口朝鸭嘴。']),
+            ('工艺',['弧线沿壳缘压出，颜色随装扮调整。','勿外贴高亮字母。']),
+            ('待核对',['未附双款工程页。旧单耳件不可代签。','轻盈造型不增加基础款号。'])],
+            '方向参考图，压线厚度以复核后的工程件为准。')
 
 def factory():
-    start(S/'merch/specification.pdf','小L 与小X  /  工厂首样单 P1')
+    start(S/'merch/specification.pdf','DCC Buddy  /  工厂首样单 P1')
     merch_intro()
     plates.merch(feature,page,art,txt,note,c)
     page('FACTORY    /    P1','编号 03–10  /  双片印花抱枕')
@@ -227,7 +296,7 @@ def factory():
         art('pets/'+key+'/idle.png',x+53,y,137,137)
         txt(x+40,y+172,f"P{i+3:02d}   "+SYS['profiles'][key]['pet'],16)
     txt(48,574,'前片使用对应印稿，后片同底色。印后居中裁切，净直径 138，裁片直径 150，含单侧 6 mm 缝份。',16)
-    txt(48,611,'双片正面相对车合，底边预留 45 mm 返口。填棉后暗缝。每款首样各 1 件，色差和尺寸按实物确认。',16)
+    txt(48,611,'双片正面相对车合，底留 45 mm 返口，填棉后暗缝。每款首样 1 件。P03 按印稿对中，试印后检查绒面上两道细弧是否清晰。',16)
     c.showPage()
     for title,rows in [
         ('首样单  /  毛绒与刺绣',[
@@ -242,7 +311,7 @@ def factory():
         ('M01–10','58 mm 圆形，0.8 mm 整片柔性磁片背材，印刷面哑膜。正面文件 62 × 62，每侧出血 2。禁用散装小磁粒。'),
         ('K01–10','3 mm 透明亚克力，椭圆成品 50 × 58。中心孔直径 3.5，孔心距成品顶端 5。配 25 mm 银色开口圈与连接环。'),
         ('图层','所有文件以左上角和相同页面框对位。PRINT 正读，CutContour 洋红仅切割。K 白墨专版以黑示印，较彩图内缩 0.2。'),
-        ('背印','K 背面 UV 印刷时，制版端将彩稿和白墨一并镜像一次，先彩后白。正面看折签在右。刀线不入印，透明边保留。'),
+        ('背印','K 背面 UV 印刷时，制版端将彩稿和白墨一并镜像一次，先彩后白。正面看折签在右。小C双耳开口相向。刀线不入印，透明边保留。'),
         ('颜色','sRGB 交付。供应商按实际设备和材料转换并回传色样。同款同时送印刷样和套准放大图，不按屏幕直接定色。'),
         ('验样','建议轮廓 ±0.3 mm，套印偏差 ≤0.2 mm。边缘无毛刺，挂圈可自由转动。磁贴竖挂 24 小时无滑移或翘边。'),
         ('首样数量','每个 SKU 1 件，先报材料、工艺、起订量、交期和打样费用。替代材料需标明差异。')]),
@@ -272,10 +341,11 @@ def factory():
 
 if __name__=='__main__':
     path=OUT/'DCC-MCP-Studio.pdf'
-    start(path,'小L 与小X  /  角色、产品与衍生设计手册')
+    start(path,'DCC Buddy  /  三位搭档与七位工匠')
     intro()
     plates.type_pages(feature,page,art,txt,note,c)
     palette()
+    reading_pages()
     plates.production(feature)
     plates.orbit(feature,proof)
     theater()
@@ -285,5 +355,5 @@ if __name__=='__main__':
     c.save()
     factory()
     reader=PdfReader(path)
-    assert '小L' in reader.pages[0].extract_text()
+    assert 'DCC Buddy' in reader.pages[0].extract_text()
     print(len(reader.pages),'pages',path)

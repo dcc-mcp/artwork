@@ -17,3 +17,12 @@
 *.mp4 binary
 *.mb binary
 *.wav binary
+
+# Preserve measured CSVs and DCC receipts byte-for-byte across native and CI checkouts.
+/studio/merch/review/f03/angles.csv -text whitespace=cr-at-eol
+/studio/merch/review/f03/**/*.csv -text whitespace=cr-at-eol
+/studio/merch/review/f03/**/native.json -text whitespace=cr-at-eol
+/studio/production/maya/review/body/contacts.json -text whitespace=cr-at-eol
+/studio/ui/reading/layout-matrix.csv -text whitespace=cr-at-eol
+/studio/wardrobe/rain/scene/proof/after/handoff.json -text whitespace=cr-at-eol
+/studio/wardrobe/rain/scene/proof/after/inspection.json -text whitespace=cr-at-eol

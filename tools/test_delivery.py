@@ -218,7 +218,13 @@ class DeliveryTests(unittest.TestCase):
                 "build/theatre.sanitization.json",
             },
         )
-        self.assertEqual(kits.digest(members["build/theatre.blend"]), theatre.CLEAN_SHA)
+        original = project / kits.CASE / "build" / "theatre.blend"
+        expected = (
+            theatre.R4_CLEAN_SHA
+            if kits.digest(original.read_bytes()) == theatre.R4_SOURCE_SHA
+            else theatre.CLEAN_SHA
+        )
+        self.assertEqual(kits.digest(members["build/theatre.blend"]), expected)
         self.assertTrue(all(".godot" not in Path(name).parts for name in members))
         self.assertEqual(kits.portable_docs(members, source_docs=set()), [])
         with patch.object(kits, "git", wraps=kits.git) as local:

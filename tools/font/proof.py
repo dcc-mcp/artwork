@@ -124,13 +124,70 @@ def print_proof():
     page.save(OUTPUT / "print.png", dpi=(300, 300))
 
 
+# Break only on semantic boundaries. Preserve the CSV text, including spaces
+# between Latin words. A break can consume the visual width of a space.
+CODE_BREAKS = {2: 11, 3: 7, 4: 4, 5: 5, 12: 3, 13: 5, 15: 6, 16: 4}
+
+
+def code_lines(number, copy):
+    cut = CODE_BREAKS.get(number)
+    if cut is None:
+        return (copy,)
+    return copy[:cut].rstrip(), copy[cut:].lstrip()
+
+
+def caption_tile(lines, display):
+    """Measure actual ink, including low underscores and hanging punctuation."""
+    width, height = 240, 108
+    for size in range(42 if len(lines) == 2 else 48, 27, -1):
+        face = font(size, display)
+        if any(face.getlength(line) > 222 for line in lines):
+            continue
+        tile = Image.new("RGBA", (width, height))
+        draw = ImageDraw.Draw(tile)
+        for i, line in enumerate(lines):
+            # FreeType's logical advance includes the unused part of a full
+            # punctuation cell. Centre on the visible letters instead.
+            mask, (dx, dy) = face.getmask2(line, anchor="ls")
+            left, top, right, bottom = mask.getbbox()
+            x = (width - left - right) // 2 - dx
+            y = (height // len(lines) * (2*i + 1) - top - bottom) // 2 - dy
+            draw.text((x, y), line, COLORS["ink"], face, anchor="ls",
+                      stroke_width=2, stroke_fill="white")
+        return tile, size
+    raise ValueError(f"Caption needs another break: {lines}")
+
+
+def code_proof():
+    """Show the two actual 240 px caption strips at 1:1 scale."""
+    ink, blue, paper = (COLORS[k] for k in ("ink", "cobalt", "paper"))
+    page = Image.new("RGB", (1100, 1260), SYSTEM["theme"]["light"]["inset"])
+    d = ImageDraw.Draw(page)
+    d.rectangle((0, 0, 1100, 126), fill=ink)
+    d.text((40, 58), "Buddy Ink   /   CODE", paper, font(44, True), anchor="ls")
+    d.text((1060, 55), f"240 PX    /    {VERSION}", COLORS["gold"], font(23), anchor="rs")
+    d.text((40, 100), "01-16     Regular 400  /  Display 650     +     2 PX", paper, font(23), anchor="ls")
+    for i, copy in enumerate(captions("code")):
+        x, y = 40 + (i % 4) * 260, 178 + (i // 4) * 277
+        sizes = []
+        for j, bg in enumerate(("white", "black")):
+            tile, size = caption_tile(code_lines(i + 1, copy), bool(j))
+            sizes.append(size)
+            pos = (x, y + j * tile.height)
+            d.rectangle((*pos, x + tile.width - 1, pos[1] + tile.height - 1), fill=bg)
+            page.paste(tile, pos, tile)
+        d.text((x, y-11), f"{i+1:02}", blue, font(21, True), anchor="ls")
+        d.text((x+240, y-11), f"{sizes[0]} / {sizes[1]} PX", ink, font(19), anchor="rs")
+    page.save(OUTPUT / "code.png")
+
+
 def atlas():
     ink, blue = COLORS["ink"], COLORS["cobalt"]
     chars = list(dict.fromkeys("需候算期" + "".join(HAN)))
     page = Image.new("RGB", (1740, 160+136*((len(chars)+7)//8)), "white")
     d = ImageDraw.Draw(page)
     d.text((36, 25), "Buddy Ink   /   Regular", ink, font(41))
-    d.text((890, 25), "Buddy Ink Display", blue, font(41, True))
+    d.text((890, 25), "Buddy Ink Display   /   " + VERSION, blue, font(41, True))
     for i, char in enumerate(chars):
         x, y = 32 + (i%8)*211, 124 + (i//8)*136
         d.line((x, y-18, x+184, y-18), SYSTEM["theme"]["light"]["line"], 2)
@@ -143,3 +200,4 @@ if __name__ == "__main__":
     proof()
     atlas()
     print_proof()
+    code_proof()

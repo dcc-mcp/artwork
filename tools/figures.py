@@ -70,23 +70,17 @@ def fold():
               soft_box((0,0,0),(5.4,2.8,5.4),.7).rotate((0,-37,0)).translate((10.8,-16,39.6))]
     return parts
 
-def chick():
-    parts=[plinth(),blob((0,0,20),(22.5,19,17.5),96),blob((0,-1,38),(17,15,14),96),
-           blob((0,-3,51),(5,4,4)),blob((2,-4,54),(3.2,3.2,3.2)),
-           blob((0,-16,35.2),(6,5.1,1.95)),blob((0,-16,33.2),(4.9,4.2,1.65)),
-           blob((0,17.3,18),(7.6,5.8,4.9)),blob((0,20.1,21),(4.2,4.15,5.6))]
-    for s in (-1,1):
-        parts.extend([blob((s*7,-14,39),(3,2,4)),blob((s*7-.5,-15.45,40),(1,1,1)),
-                      blob((s*9.6,-11.5,7.3),(6.5,6.6,3.7)),
-                      blob((s*5.4,18.5,19.8),(3.8,4.6,4.4)),
-                      blob((0,0,0),(5.9,6.1,10.6)).rotate((25,0,0)).translate((s*18,-8,24))])
-    # Full headband attached to the head. Only the right ear has an earpiece.
-    band=[(16.6*np.cos(t),-3.2,38+13.6*np.sin(t)) for t in np.linspace(0,np.pi,27)]
-    parts.extend(rod(a,b,1.3) for a,b in zip(band,band[1:]))
-    parts.append(blob((-15,-8,38),(6.3,6.5,7.8)))
-    points=[(-15+4.4*np.cos(t),-12.6,38+5.1*np.sin(t)) for t in np.linspace(.82,5.46,16)]
-    parts.extend(rod(a,b,1.55) for a,b in zip(points,points[1:]))
-    return parts
+def export_chick(directory):
+    # The 40-SKU ledger contains only the default F03.
+    from f03.model import build
+    standard = build(directory / "F03-chick.stl")
+    variant = build(directory / "variants" / "F03-Active.stl", active=True)
+    (directory / "variants" / "inspection.json").write_text(
+        json.dumps({"parent": "F03", "sku_count_delta": 0, "variant": variant}, indent=2) + "\n",
+        encoding="utf8", newline="\n"
+    )
+    return standard
+
 
 def first_pass(role):
     # Reproduce the P1 luminance transfer on the new R2 PNGs for the first orbit only.
@@ -134,16 +128,24 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--medals', choices=('before','second','after'), help='Only build trial F04–10 in the local review workspace')
     mode.add_argument('--inspect-medals', action='store_true', help='Reopen and measure all three recorded STL sets')
+    mode.add_argument('--f03', action='store_true', help='Only rebuild F03 and its non-SKU Active variant')
     args = parser.parse_args()
     if args.inspect_medals:
         from reliefs.assess import assess
         return assess()
+    if args.f03:
+        ledger = OUT / 'inspection.json'
+        rows = json.loads(ledger.read_text(encoding='utf8'))
+        assert len(rows) == 10 and rows[2]['file'] == 'F03-chick.stl'
+        rows[2] = export_chick(OUT)
+        ledger.write_text(json.dumps(rows, indent=2)+'\n', encoding='utf8', newline='\n')
+        return
     stage = args.medals
     directory = Path(__file__).resolve().parent/'reliefs'/'.work'/stage if stage else OUT
     directory.mkdir(exist_ok=True,parents=True)
     records = []
     if not stage:
-        records = [export('F01-classic',classic()),export('F02-fold',fold()),export('F03-chick',chick())]
+        records = [export('F01-classic',classic()),export('F02-fold',fold()),export_chick(directory)]
     profiles = json.loads((OUT.parents[1]/'system.json').read_text(encoding='utf8'))['profiles']
     for index,role in enumerate(('model','rig','skin','anim','param','lookdev','code'),4):
         name = f'F{index:02d}-{role}'

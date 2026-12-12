@@ -4,9 +4,25 @@
 
 ![三人独立转台，每 30° 一格](review/figures-after.jpg)
 
+## 小C · 两种体型
+
+小C是男生。默认标准版胖嘟嘟，轻盈版保留同一头身比、手脚和录音机。角色朝向 +Z，双耳罩的青色弧形压边朝前，正面两道开口相向。单侧粗 C 是此前发行造型。
+
+在单人或三人绑定、表演工程中选择 `XiaoC_Master_CTRL`，调整 **Training fit**（属性名 `bodyFit`）。0 为标准，1 为轻盈，中间可连续调节。轻盈版腰腹测量带宽度收 15%，前后深度收 10%，身高不变。纯模型没有该通道。小C在 19 个面部目标之外另有一个服装体型目标，仍为 35 个控制器。
+
+| 标准 · 0 | 轻盈 · 1 |
+| --- | --- |
+| [60 fps 成片](review/body/regular-after.mp4) · [十二视角](review/body/regular-after.jpg) | [60 fps 成片](review/body/active-after.mp4) · [十二视角](review/body/active-after.jpg) |
+
+[体型与耳罩回读](review/body/measurements.json) · [握持与鞋底轨迹](review/body/contacts.json) · [逐角评审、遮挡和待确认项](review/README.md)
+
 ## 打开工程
 
 在 Maya 2026 中将本目录设为项目，打开 scenes 下的文件。单位 cm，Y 轴向上，角色朝向 +Z，24 fps。DccBuddy_rig.mb 适合开始新镜头。DccBuddy_performance.mb 已有一条 144 帧的表演，默认关闭控制器显示。使用图层 Buddy_BodyControls 和 Buddy_FaceControls 恢复控制曲线。单人绑定原点居中，三人组左右间隔 144 cm。新镜头用引用或另存副本。
+
+## 历史教程与窗口实录
+
+以下三条影像及字幕记录前一版制作过程，其中小C使用修订前耳罩。保留旧片用于说明建模、绑定和表演步骤。当前双耳罩与体型以本页工程及新版转台为准。
 
 [Maya 窗口全过程](lessons/window.mp4) · [字幕](lessons/window.zh-CN.srt) · [13 章读回](lessons/window.json)
 
@@ -16,7 +32,7 @@
 
 [硬件渲染制作记录](lessons/production.mp4) · [中文字幕](lessons/production.zh-CN.srt) · [绑定技术演示](lessons/technical.mp4) · [技术字幕](lessons/technical.zh-CN.srt)
 
-以上两条由 Maya Hardware 2.0 在实际命令执行后逐帧记录，再用 StageCut 排列镜头和字幕。教学时间按步骤编排。每人 21 个显示网格、29 个变形关节、21 个蒙皮节点、35 个动画控制器。两个 blendShape 共 19 个目标，含视线方向，面板提供 8 种可以组合的表情通道。每条手臂和腿有独立的 FK 与 IK。变形关节计数不含解算链和控制曲线。
+以上两条由 Maya Hardware 2.0 在实际命令执行后逐帧记录，再用 StageCut 排列镜头和字幕。教学时间按步骤编排。每人 21 个显示网格、29 个变形关节、21 个蒙皮节点、35 个动画控制器。眼、口两个 blendShape 共 19 个面部目标，含视线方向，面板提供 8 种可以组合的表情通道。每条手臂和腿有独立的 FK 与 IK。变形关节计数不含解算链和控制曲线。
 
 ## 从哪一个控制器开始
 

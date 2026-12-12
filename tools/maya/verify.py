@@ -3,10 +3,12 @@
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 import sys
 
 sys.dont_write_bytecode = True
+os.environ.setdefault("MAYA_SKIP_USERSETUP_PY", "1")
 from maya import standalone
 
 standalone.initialize(name="python")
@@ -45,6 +47,8 @@ def record(path, kind, characters):
     for blob in (normalized, normalized.replace(b"\0", b"")):
         assert b"pycharmprojects" not in blob, path.name
         assert not forbidden.intersection(blob.split(b"/")[1:-1]), path.name
+    # Maya restores the stored playback range through its scene configuration
+    # node. Keep the native open path when checking the 144-frame contract.
     cmds.file(str(path), open=True, force=True, prompt=False, loadReferenceDepth="all")
     assert (
         cmds.currentUnit(q=True, linear=True) == "cm"
@@ -84,6 +88,10 @@ def record(path, kind, characters):
         if kind == "model":
             continue
         a = performance.from_scene(k)
+        if k == "C":
+            fit = "XiaoC_Master_CTRL.bodyFit"
+            assert cmds.getAttr(fit) == 0
+            assert cmds.isConnected(fit, "XiaoC_BodyFit.weight[0]")
         joints = globs(prefix, "_JNT", "joint")
         solvers = globs(prefix, "_IKH", "ikHandle")
         skins = globs(prefix, "_SKIN", "skinCluster")
@@ -129,10 +137,13 @@ def record(path, kind, characters):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("directory", type=Path)
+    parser.add_argument("--check-only", action="store_true", help="Compare all twelve records without writing the receipt")
     args = parser.parse_args()
     root = args.directory.resolve()
     inventory = {}
     try:
+        receipt = root / "verification.json"
+        prior = json.loads(receipt.read_bytes()) if args.check_only else None
         for prefix, keys in [
             ("DccBuddy", "LXC"),
             ("XiaoL", "L"),
@@ -141,10 +152,16 @@ if __name__ == "__main__":
         ]:
             for kind in ("model", "rig", "performance"):
                 name = f"{prefix}_{kind}.mb"
+                if prior is not None:
+                    actual = hashlib.sha256((root / "scenes" / name).read_bytes()).hexdigest()
+                    assert actual == prior[name]["sha256"], name
                 inventory[name] = record(root / "scenes" / name, kind, keys)
                 print("PASS", name, flush=True)
-        (root / "verification.json").write_text(
-            json.dumps(inventory, indent=2) + "\n", encoding="utf8", newline="\n"
-        )
+        # Frame numbers are integer dictionary keys in memory and JSON strings on disk.
+        document = json.dumps(inventory, indent=2) + "\n"
+        if args.check_only:
+            assert json.loads(document) == prior, "Readback differs from the reviewed receipt"
+        else:
+            receipt.write_text(document, encoding="utf8", newline="\n")
     finally:
         standalone.uninitialize()

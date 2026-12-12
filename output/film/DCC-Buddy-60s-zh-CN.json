@@ -1,7 +1,7 @@
 {
   "title": "DCC Buddy · 开始你的第一幕",
   "language": "zh-CN",
-  "sha256": "f2077527685bd678bc2cc2fca2c02554ffea70c3ef141f6dbb1341ba3b99fd55",
+  "sha256": "d30019d0686ae8219a391931d7419780687fab2a0748a51948a1a61e6d40792d",
   "subtitlesSha256": "f6570e9db9caf31c641f65dbd3ad3748438578661ef26d52b0d6737df0c160a0",
   "captions": 23,
   "programs": [],
@@ -32,12 +32,14 @@
   ],
   "format": {
     "duration": "60.000000",
-    "size": "47056825"
+    "size": "47085488"
   },
-  "masterSha256": "06de435521fd3265c0b90ba418d76a5c77d527894fa6e03ebf4119f96f5b7e5d",
+  "masterSha256": "dc1cc9f2ed28169772adb2036120091174f7bccbbb1cc11f769edfa0f6838325",
   "audio": {
     "scoreSha256": "50a1a93336bd06a2cd0a9f29691805157b42c495ff1243bc7a68f52cd455dc78",
     "fxSha256": "ec23846015a8bc72179feb3413438387a44d92ff7bb77fe36c7bf5878f3f81ff",
+    "sourceFilmSha256": "001ebc42dfe0372565e541b36a395bbb1af64f5624575809a4a7a7c3c3a247b9",
+    "aacSha256": "13c391309848d91a1deafabf96622e1f0f32a72c486ae00788cb5cba213c37ef",
     "integratedLUFS": -14.56,
     "rangeLU": 5.7,
     "truePeakDBTP": -1.79

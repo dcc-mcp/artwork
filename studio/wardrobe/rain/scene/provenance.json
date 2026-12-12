@@ -1,0 +1,949 @@
+{
+  "schema": 1,
+  "product": "DCC Buddy",
+  "identity": {
+    "id": "voxy.x",
+    "profile": "fold",
+    "anchor": "tab.L",
+    "default": "Coffee",
+    "variant": "Daydream"
+  },
+  "studio": "0.2.0-rc.1",
+  "status": "concept only",
+  "factoryApproved": false,
+  "parent": {
+    "archive": "RainPost.zip",
+    "sha256": "265c882a173995e51f3b42d5b111a8dbd3cb149553d8172a691c64c8af878037",
+    "ledgerSha256": "7f1971cb615f7ffcf5f46b17db3a946f6535f8f2194c4f53838919f99d6e9c67",
+    "filesExcludingLedger": 204
+  },
+  "references": {
+    "studio/wardrobe/rain/limited.png": "f08fb2ed3a16c796b2d7060598a1e041371f00d8bbcc830dec858088d4128eb1",
+    "studio/wardrobe/rain/turn.png": "99ab3ab37e821fbca80f06df0eb8684dc1d48cc2a2ff427bb97435c3dac709c2"
+  },
+  "rounds": {
+    "before": {
+      "source": {
+        "build.py": "f12059aa6e0110b4729ece632136337cffeb8400976eb03a1711935ed93936c6",
+        "courier.py": "474d3fafdd893dc482d5eaef6c79bd0d9f3b2a1c4455a49c528c8fdd3b8236c8",
+        "forms.py": "b4ca4c5759810a410d77c540e0efe546f35c5ccf6322fc323f2ad5d52ed84336",
+        "lotus.py": "0d01ea66329f0b99cbda668b3e44cfe7e768fe45907d317c4595a972d4846708",
+        "shoot.py": "d7f1561ad5c16853c62e864f383a73a67300409aabe17899ca11956ca320263a"
+      },
+      "models": {
+        "Courier.glb": "67e30ec1df63cb750bfb919a5a7e3821593fbfbb33fc8e509eb8b5c33d21a689",
+        "RainPost.blend": "d1043711e495a1dc98e9e689502fbb460c43ceb16219f5605a74a6707f560345",
+        "RainPost.glb": "3310686bc5980d65a8e66326e8f143f6ef3d04afed2f3bf02019381e1b03016a"
+      },
+      "components": {
+        "coffee": [
+          178,
+          6,
+          1
+        ],
+        "daydream": [
+          178,
+          6,
+          1
+        ]
+      },
+      "clips": {
+        "figure": {
+          "video": "81a52bd134a91eed24db3fe75c60bc77b252f863ea084b2c163490793cd16cb8",
+          "edition": "5.1.1",
+          "engine": "Cycles",
+          "samples": 8,
+          "pose": "Coffee",
+          "units": "metres",
+          "view": "figure",
+          "projection": "orthographic",
+          "width_px": 800,
+          "span_m": 0.167,
+          "aim_z_m": 0.068825,
+          "elevation": 8.5,
+          "fps": 60,
+          "frames": 180,
+          "step_degrees": 2.0,
+          "initial": "-Y, +Z up",
+          "motion": "positive Z object spin",
+          "frames30": [
+            {
+              "deg": 0,
+              "n": 0,
+              "png": "dcc739a932ef5bb8acaae2820c0f5b3606ada429bdddc6d326bcf4740ad4d3e5"
+            },
+            {
+              "deg": 30,
+              "n": 15,
+              "png": "d26bfd47d0b80616778e8b332900bb291c3d56320c2ac80cdb2a7b234db5b0f4"
+            },
+            {
+              "deg": 60,
+              "n": 30,
+              "png": "0397365f0061ea8597ff5668349d3df76fabe07c5587469ff3d74765ad16cf52"
+            },
+            {
+              "deg": 90,
+              "n": 45,
+              "png": "a590486a64356814e1f74eb894f0820afa5abc66d76f2e7dc8922b3645f94dc2"
+            },
+            {
+              "deg": 120,
+              "n": 60,
+              "png": "0569f5cb91f3a41c9a595af1f2cbc82f31e2eb304c1908d8b553c56a471ac711"
+            },
+            {
+              "deg": 150,
+              "n": 75,
+              "png": "12c44c8615e2ce34be8213057909b6aa4d163aa80d464b15bf89748cb3b436b9"
+            },
+            {
+              "deg": 180,
+              "n": 90,
+              "png": "0f2213c277c0decc24ee98a4a4acb9fdd5b29cbb735e42f9fef3ab2a8fd91003"
+            },
+            {
+              "deg": 210,
+              "n": 105,
+              "png": "29d79194407243680f24125da97958808bfdfc82175dae594c5a3e3981ecaf7b"
+            },
+            {
+              "deg": 240,
+              "n": 120,
+              "png": "a53b1200c41bd58bdc7b2ad98ed1dee08505aa06fe26844eeef9b6c71b8d940f"
+            },
+            {
+              "deg": 270,
+              "n": 135,
+              "png": "fe72a761a4a707c0e8a3f8ad419220195a32f30c42672a7e7826054a3d7e4825"
+            },
+            {
+              "deg": 300,
+              "n": 150,
+              "png": "2b624ec52c43359c074f7eada2b3869f4c566de7357c860beea8ad056a353afc"
+            },
+            {
+              "deg": 330,
+              "n": 165,
+              "png": "e7b42c5151645a9d222c484e0873a89f6dfa97beb5ae38b465c1a065ae2bf988"
+            }
+          ],
+          "framemd5_sha256": "8961b9059669ac653c3dd971c1a539f527f8e42273a380804ff77cfdaa7061a8",
+          "sheet": "11ce3c8d913bc72abb146b510a82b8b797c926247abd904999a2e699c120294e"
+        },
+        "parts": {
+          "video": "bd364afdf552afb133505995e58de8e986b4e35b77dafb819332f93a53d6abec",
+          "edition": "5.1.1",
+          "engine": "Cycles",
+          "samples": 7,
+          "pose": "Coffee",
+          "units": "metres",
+          "view": "parts",
+          "projection": "orthographic",
+          "width_px": 1080,
+          "span_m": 0.2325,
+          "aim_z_m": 0.0,
+          "elevation": 8.5,
+          "fps": 60,
+          "frames": 180,
+          "step_degrees": 2.0,
+          "initial": "-Y, +Z up",
+          "motion": "positive Z object spin",
+          "frames30": [
+            {
+              "deg": 0,
+              "n": 0,
+              "png": "6b1366baa02a97aad1a71cff22f545fb2cba71c5045bc851750b449a89301846"
+            },
+            {
+              "deg": 30,
+              "n": 15,
+              "png": "770f8122afc05dcd9e167769e40e7412f82b900822d1a488444f2140af2402bd"
+            },
+            {
+              "deg": 60,
+              "n": 30,
+              "png": "1e79ab489ce0249d866240f584ffa330ca542e34a5015ed9cdf301ea4caa1f31"
+            },
+            {
+              "deg": 90,
+              "n": 45,
+              "png": "30b1dc80d73a2c07b00cecd3ec7e6b6b9cb40865de1261af52d0a8d9e246a341"
+            },
+            {
+              "deg": 120,
+              "n": 60,
+              "png": "74d51ff7f3d0b5b12b4f6789566850ee20310f89634b32a4868d69db2afd43c8"
+            },
+            {
+              "deg": 150,
+              "n": 75,
+              "png": "abfea6c26f21cd0807764036f0c2912c4b5c9d55da62f0b6fa679d9d3ba32244"
+            },
+            {
+              "deg": 180,
+              "n": 90,
+              "png": "ef68ccf87cbaafa99a3da4caae47501f01aeeecf1ec1247e494c23b62d4d18bb"
+            },
+            {
+              "deg": 210,
+              "n": 105,
+              "png": "4b114aa82317b974e27208618ca4977a26540ff23a53e3ae03ca177c184923c0"
+            },
+            {
+              "deg": 240,
+              "n": 120,
+              "png": "766a1657bed5968d20e9c9b2cb00fb1f7576aecbaddd4a3ed41c1367a343f713"
+            },
+            {
+              "deg": 270,
+              "n": 135,
+              "png": "7e8541d2f66964b19c51dbc0c9f29979598cb014a986bc4f93efa65a44222638"
+            },
+            {
+              "deg": 300,
+              "n": 150,
+              "png": "b8eacf0dc00256ce62a284178c9b48e243814c290247b6c55335332d7e0ff3e7"
+            },
+            {
+              "deg": 330,
+              "n": 165,
+              "png": "5c8725d2bc3279b6a53de9562c057825f422148f1403cd0c5293fdb993a2690a"
+            }
+          ],
+          "framemd5_sha256": "cb49298c30ddd757f34427769f6e0bfc1f2cc812b75e71c8129b7c6127dd81c4",
+          "sheet": "38549d3e7843061fb7ede81fb7150684c4cfbe2bb8cea16f482db20aa73ad489"
+        },
+        "scene": {
+          "video": "244f99da65a97435b351ab16bb92deab1f7be54c2b38b1a86927ae3d1e091d5f",
+          "edition": "5.1.1",
+          "engine": "Cycles",
+          "samples": 8,
+          "pose": "Coffee",
+          "units": "metres",
+          "view": "scene",
+          "projection": "orthographic",
+          "width_px": 800,
+          "span_m": 0.1725,
+          "aim_z_m": 0.066,
+          "elevation": 10.3,
+          "fps": 60,
+          "frames": 180,
+          "step_degrees": 2.0,
+          "initial": "-Y, +Z up",
+          "motion": "camera + softboxes around stationary set",
+          "frames30": [
+            {
+              "deg": 0,
+              "n": 0,
+              "png": "7871a86d28255fd8e79102edc4a091eb3f7380228b6f5ef013ebd534a86715c7"
+            },
+            {
+              "deg": 30,
+              "n": 15,
+              "png": "98dbc8a0ea11324c0262b0c2699b1fc025839388093b8f186a4249de09a606ca"
+            },
+            {
+              "deg": 60,
+              "n": 30,
+              "png": "df20416bf221284f6b91d330523c21fc098f5d6756680e8ac52533e1abfc3845"
+            },
+            {
+              "deg": 90,
+              "n": 45,
+              "png": "f2137ebdff4a99a77723689a3ace2ca968adcac8b2eeecfbae0d2898f3b6244d"
+            },
+            {
+              "deg": 120,
+              "n": 60,
+              "png": "8be6d66f724f5ad3cd3031ac53946f40bfad5f48991781fec69b77578bb2abda"
+            },
+            {
+              "deg": 150,
+              "n": 75,
+              "png": "f1da94074f5188ef1f915e7d4f4b3a22e01ea19ee851cc47f4594d1f16066142"
+            },
+            {
+              "deg": 180,
+              "n": 90,
+              "png": "7c0f6bc7572e905063acc10e5b57a191f46bbbbcbd6f27fa76a30964addee070"
+            },
+            {
+              "deg": 210,
+              "n": 105,
+              "png": "0188708ab0776a4f6ef663763d62ec52b3b9f7b93ddbe5f6acd855c675b332cf"
+            },
+            {
+              "deg": 240,
+              "n": 120,
+              "png": "5789d5fab23fe26f749e1ba4b97e358719c0617d31cf3a9cf014329f19bb288c"
+            },
+            {
+              "deg": 270,
+              "n": 135,
+              "png": "5698b2632f6368fdb1369bce370afdf17465a4242da4b676dbc70b06518411d7"
+            },
+            {
+              "deg": 300,
+              "n": 150,
+              "png": "f0a4ede2e86fbebb323fc23fef2d0c6032715858dc08a3e9d17ce93394a866fd"
+            },
+            {
+              "deg": 330,
+              "n": 165,
+              "png": "4444e38c4d63cc73d5ed1d83c70ec1385bc40a0ee458233339f36f61b8fabcc4"
+            }
+          ],
+          "framemd5_sha256": "f5a2018a25fcb704a2c558d5817618f062ebab73ab5a3d2d5f454219c2baa3be",
+          "sheet": "2eca691e1ac55120250d26a21d999d9a3f7158086071e6260f2b96a6ed55ba6b"
+        }
+      }
+    },
+    "second": {
+      "source": {
+        "build.py": "3e6a7849a26b1ec16027a18e662fab26af4633402613176ae8b68ff415840dc3",
+        "courier.py": "fb9dedf05380363c0678cdfa1869f0f2097c78b1227309ce38aae636769b88ed",
+        "forms.py": "49b84b0350922ba9f28df7c7357a622ff544f7a71da081e9d2e66951229fb740",
+        "inspect_model.py": "c241e0dcd876e14da84ba0ac364157e27abc271a4218103bc33aeb13e47b5bf0",
+        "lotus.py": "c24f31752074d2eefb0e428c3066c34b115e881ba2332dd05659659d87335680",
+        "shoot.py": "d5b477921a9bd6b563590198f550dd3aa880ecb519d52b5e247d83356c4086f2"
+      },
+      "models": {
+        "Courier.glb": "ca43533eebea1007f104afd6c074781112dc3bd0e8fdb64737800ceebcf74edd",
+        "RainPost.blend": "f8df574afed3112df48c154c2d362bf36a1317023b725468046b47fe7e8ba4ad",
+        "RainPost.glb": "88f16e901a2bc1be7356a3ef77482c0ba5959f8d6e122789682c0524eed0fbac"
+      },
+      "components": {
+        "coffee": [
+          285
+        ],
+        "daydream": [
+          285
+        ]
+      },
+      "clips": {
+        "figure": {
+          "video": "42b0e330264f2548a9393d4526c365d67c9643a7b21a8048d744dbced1c588b7",
+          "edition": "5.1.1",
+          "engine": "Cycles",
+          "samples": 8,
+          "pose": "Coffee",
+          "units": "metres",
+          "view": "figure",
+          "projection": "orthographic",
+          "width_px": 800,
+          "span_m": 0.167,
+          "aim_z_m": 0.068825,
+          "elevation": 8.5,
+          "fps": 60,
+          "frames": 180,
+          "step_degrees": 2.0,
+          "initial": "-Y, +Z up",
+          "motion": "positive Z object spin",
+          "frames30": [
+            {
+              "deg": 0,
+              "n": 0,
+              "png": "f8714e561e2586eade731aedd1abb1e2b6fac29d4d6ed03ca0112cca784235c0"
+            },
+            {
+              "deg": 30,
+              "n": 15,
+              "png": "ced8a9a77897ea4abe398ae862eb9bd72661b5a170e967bb511279b868269d76"
+            },
+            {
+              "deg": 60,
+              "n": 30,
+              "png": "6c478822f2afd2dce6bdcc078dc037d3c07ede230c731f18fa4952858ff7dc04"
+            },
+            {
+              "deg": 90,
+              "n": 45,
+              "png": "a331a0efba6f29ff9657692ab8ec0aef15d90797d6829c6cb0af9dd1a246db53"
+            },
+            {
+              "deg": 120,
+              "n": 60,
+              "png": "1f15615cecab86e4456c1aa6edd25708f4609bffe905f9c1bb4d867dc5224438"
+            },
+            {
+              "deg": 150,
+              "n": 75,
+              "png": "f34f10f48b0fa810ad498c8b87bf16acad2b26e63a9363957eb56c1f41c41363"
+            },
+            {
+              "deg": 180,
+              "n": 90,
+              "png": "975a67ae8efb755f5ebd13e8491d659f76023196962a64142a490fe78d7228d8"
+            },
+            {
+              "deg": 210,
+              "n": 105,
+              "png": "19d490deacb1d5e673324fd7eda7865f31b0005cfe760ed0ef9c6654c9eb81f5"
+            },
+            {
+              "deg": 240,
+              "n": 120,
+              "png": "65ca79f2c3cc63289b92d6f8718fe307f51d62a83c46daa65a5df9752962f0d7"
+            },
+            {
+              "deg": 270,
+              "n": 135,
+              "png": "58263961bd681a61b5e6049f7cf021cdfc891f1e06f7febe4bb16d33b56061e7"
+            },
+            {
+              "deg": 300,
+              "n": 150,
+              "png": "40908baa3dd5ad5d1854f26b9da5196bd5192abbeebaa8e048f4ab13e4aa5a76"
+            },
+            {
+              "deg": 330,
+              "n": 165,
+              "png": "1bd7284bca0752fa6089da3a3dc97961fd6697f5d85a45b37ce9152284b6b3b3"
+            }
+          ],
+          "framemd5_sha256": "36ccaf909438b0f3126fc3b9b8b1c399154843f814f0046dba5e3c59aeca7f3f",
+          "sheet": "f02bee84fc76f339e1b5183c0bd747da17d61577d9aab195352c77c57f32d3c6"
+        },
+        "parts": {
+          "video": "1f3e54e6fb0cf366033dbdff85e0fde1bc76f017d61091d1dde7cbaf098a9f94",
+          "edition": "5.1.1",
+          "engine": "Cycles",
+          "samples": 7,
+          "pose": "Coffee",
+          "units": "metres",
+          "view": "parts",
+          "projection": "orthographic",
+          "width_px": 1080,
+          "span_m": 0.2325,
+          "aim_z_m": 0.0,
+          "elevation": 8.5,
+          "fps": 60,
+          "frames": 180,
+          "step_degrees": 2.0,
+          "initial": "-Y, +Z up",
+          "motion": "positive Z object spin",
+          "frames30": [
+            {
+              "deg": 0,
+              "n": 0,
+              "png": "de98e4d7b34e41ed0ffde2621fd310f6c66465f1bfc2b897dcc24948142d624d"
+            },
+            {
+              "deg": 30,
+              "n": 15,
+              "png": "e744a9162ee5c22998c0bc44e24caf6343c8b26c25f5d415034ad8b561a276aa"
+            },
+            {
+              "deg": 60,
+              "n": 30,
+              "png": "578bbc5a7f74b74c87db659d5ddb57bc29e43f8983c61a2c1e39d7c39ba035f3"
+            },
+            {
+              "deg": 90,
+              "n": 45,
+              "png": "63e61d5d3d3843d870acb508ab6e61c8f20f829b267056785fdb9d6073fa1161"
+            },
+            {
+              "deg": 120,
+              "n": 60,
+              "png": "125dccff3ced29ea1211f133d17748aa5e67c6c589515c6156aebacf8e6ed857"
+            },
+            {
+              "deg": 150,
+              "n": 75,
+              "png": "da1ad20429156d3dd0509f6ecbcfb61f232f8bbdcd72f52c3b1947ff97adaad9"
+            },
+            {
+              "deg": 180,
+              "n": 90,
+              "png": "518fff35ce55913704db88feb8a649af20c475bba206966e041bdceb1663da29"
+            },
+            {
+              "deg": 210,
+              "n": 105,
+              "png": "20f3ca5531cf3790aedf11a5602a6cb2bcd1aebf284348521489e8f61dc8c453"
+            },
+            {
+              "deg": 240,
+              "n": 120,
+              "png": "2784fa117d9a6261ccefd533bfbc1bd9b334cf4e3a3265e2655311065c18222a"
+            },
+            {
+              "deg": 270,
+              "n": 135,
+              "png": "ff58de08fff4f952b17642e3ebb99b0e67bd47c78b79fcf1935d4283dffc7072"
+            },
+            {
+              "deg": 300,
+              "n": 150,
+              "png": "8f0e06c42d5d3ebbe18dacb792457eb8d69770214d13b81b37d94ecba24767f8"
+            },
+            {
+              "deg": 330,
+              "n": 165,
+              "png": "9ece5f4488cb3b9d64e73f09162ef2f52a1a2cd19f3835566e4cd502537ab5fa"
+            }
+          ],
+          "framemd5_sha256": "468add933973c71e1d102109b6029cb4a2693afc7d0b17e0ad980c7a145ffc90",
+          "sheet": "826c9241b29a577786f3ffe9f2942297f3f05154e24f012f5f4db3a7236b5a70"
+        },
+        "scene": {
+          "video": "dca658c208945fa817cd23a8c95718a31a0cd27e99d938886411133fcfc63489",
+          "edition": "5.1.1",
+          "engine": "Cycles",
+          "samples": 8,
+          "pose": "Coffee",
+          "units": "metres",
+          "view": "scene",
+          "projection": "orthographic",
+          "width_px": 800,
+          "span_m": 0.1725,
+          "aim_z_m": 0.066,
+          "elevation": 10.3,
+          "fps": 60,
+          "frames": 180,
+          "step_degrees": 2.0,
+          "initial": "-Y, +Z up",
+          "motion": "camera + softboxes around stationary set",
+          "frames30": [
+            {
+              "deg": 0,
+              "n": 0,
+              "png": "410373124327edf8dc4bf56565afb0431fed5f0c4d1961764c64a9651fcc2bdd"
+            },
+            {
+              "deg": 30,
+              "n": 15,
+              "png": "890d3064f7076bd9a48cc16f5608d781b4476df0eb298beb29a03ac63eacf9fe"
+            },
+            {
+              "deg": 60,
+              "n": 30,
+              "png": "75425b38d52f31ff6436bbf8bd273523c1f3791b9658534fbbb62da0dc718e73"
+            },
+            {
+              "deg": 90,
+              "n": 45,
+              "png": "ae4ca6581cc264bf053359856f416956ecb28709a3e3ef3ad32c64ecdfe3bd77"
+            },
+            {
+              "deg": 120,
+              "n": 60,
+              "png": "37360d2c6c042fb0255d5b90c097ac6c203d832eaa398072049b9627521dba49"
+            },
+            {
+              "deg": 150,
+              "n": 75,
+              "png": "555aa0a569584ffe416ba5ba2ddb761b3d163449d9bef8852d7e2a62163180ac"
+            },
+            {
+              "deg": 180,
+              "n": 90,
+              "png": "6094015546eb812c26f2da54f1bff40cf0d7b68a483af85a9538b61876edb101"
+            },
+            {
+              "deg": 210,
+              "n": 105,
+              "png": "7d1f85efc2ffcba577f22d31302ade10291b98f22068d0448b99010f0748169b"
+            },
+            {
+              "deg": 240,
+              "n": 120,
+              "png": "57a44a2a27b6b2f03099337f28b9181a0c084ae940bfcdcd32eab02ca14c901b"
+            },
+            {
+              "deg": 270,
+              "n": 135,
+              "png": "a3e994187a30d08ba1a2f08cce8eedf10afacf7089a18e97bd80030b6027b06c"
+            },
+            {
+              "deg": 300,
+              "n": 150,
+              "png": "2b73523a181ebf26c40f1e6ceae3a6c523824858b19a85b273185cfc372d95ba"
+            },
+            {
+              "deg": 330,
+              "n": 165,
+              "png": "47f6bc092a09da433f0f51a9150d500d7e41940145436345a98c8d82464fec52"
+            }
+          ],
+          "framemd5_sha256": "7a0e1a6f946f95f90d43419c5988e4752e68ae1b6d4d983dbf9dafd7f23257fd",
+          "sheet": "b032b203cf86a030531fad81d09acb64f9a47a85fd7bf40ee6b69c17717c21e1"
+        }
+      }
+    },
+    "after": {
+      "source": {
+        "build.py": "3e6a7849a26b1ec16027a18e662fab26af4633402613176ae8b68ff415840dc3",
+        "courier.py": "26da0938ddfb13e0901625eec9856588f39349bff5e19f1073bcea3a6d76a3de",
+        "forms.py": "49b84b0350922ba9f28df7c7357a622ff544f7a71da081e9d2e66951229fb740",
+        "handoff.py": "540680b1be83d4a3594dc35eeddc1c41d1fe535e2ad46723840035cc59c239d0",
+        "inspect_model.py": "4c8be036c895088ae36b398628d885e04ac06eda13123e3fb671f90ccf4322d5",
+        "lotus.py": "97aa77ebde9cf1a70bcfa4f0557de93252f14aee79d920641403f4b5f7bb89c3",
+        "shoot.py": "4560e5b0076da48d50cde1c968285d9cfcfae2fafc8aa52d035b1bd1fa773eb4"
+      },
+      "models": {
+        "Courier.glb": "6c4017490a9277d9ea458e74c7d54c05a62bab553486b7d5262b88c8b822d82a",
+        "RainPost.blend": "d271e5b04e33d63ef4dffe12e729f69b57f8ac818c251ad65daaddbebce23c36",
+        "RainPost.glb": "0de79f87a38774847c3379008ee84dabd67b6ad3af46899809583241b069b03f"
+      },
+      "components": {
+        "coffee": [
+          285
+        ],
+        "daydream": [
+          285
+        ]
+      },
+      "clips": {
+        "daydream": {
+          "video": "940f3b7880e18bf2a9df2b64eed673b720e8a52181e083291478a6379a46d1aa",
+          "edition": "5.1.1",
+          "engine": "Cycles",
+          "samples": 14,
+          "pose": "Daydream",
+          "units": "metres",
+          "view": "daydream",
+          "projection": "orthographic",
+          "width_px": 960,
+          "span_m": 0.1725,
+          "aim_z_m": 0.066,
+          "elevation": 10.3,
+          "fps": 60,
+          "frames": 180,
+          "step_degrees": 2.0,
+          "initial": "-Y, +Z up",
+          "motion": "camera + softboxes around stationary set",
+          "frames30": [
+            {
+              "deg": 0,
+              "n": 0,
+              "png": "c33c4042679151b5603e52915c8d2253df956209e5ab6d2a3ba4bd638111a887"
+            },
+            {
+              "deg": 30,
+              "n": 15,
+              "png": "ad8ac75401d77d7dda5e75a170b0700aeac027bd69a834bf0049f43ec63b05dc"
+            },
+            {
+              "deg": 60,
+              "n": 30,
+              "png": "dd91fec72472c418bc8000751142901ba5b4c0e7de260eb80a8013a5375fdb5b"
+            },
+            {
+              "deg": 90,
+              "n": 45,
+              "png": "881bc2a66c02d196c89f87bbf30f7bc56d5c4d5466c55968c8d011edf10cd1c7"
+            },
+            {
+              "deg": 120,
+              "n": 60,
+              "png": "3d5ad90e4e833508607fb9e35225940a12665a02534000c06976a9f728d340dd"
+            },
+            {
+              "deg": 150,
+              "n": 75,
+              "png": "41833dfc944216dc09eb204fbd6c529886e313caadb57134c4236b1929beea17"
+            },
+            {
+              "deg": 180,
+              "n": 90,
+              "png": "7d6c51b0e05b8453adbeff052f7c05fe9858d1693f7aa137cf7a2f32e7a5fc0f"
+            },
+            {
+              "deg": 210,
+              "n": 105,
+              "png": "0c7991fa895498876c802c5ff691d38adbd6c956ffcf75c3cdebd6c9e9e5d418"
+            },
+            {
+              "deg": 240,
+              "n": 120,
+              "png": "67c93d7038e5776d40c5ba949731b5c062b9be6dd6ec6cf5436d1af57a34818a"
+            },
+            {
+              "deg": 270,
+              "n": 135,
+              "png": "f13035fab4f97f4a3a3e709605d777f756c13d3ef839acca6043ff4a2e3b46b3"
+            },
+            {
+              "deg": 300,
+              "n": 150,
+              "png": "2a359f99d8d624387ff69dab2689fa219f364b77a3e9926912d96d41e6bb27c1"
+            },
+            {
+              "deg": 330,
+              "n": 165,
+              "png": "a8ac8a64cb99ba48d931ad71b434337239ea2893109823800b11660c0dab2a4e"
+            }
+          ],
+          "framemd5_sha256": "9a146f368dd70ec12be14b087a1ac745eaefdf1cab6efe8ce64b9793b878f539",
+          "sheet": "9559bbfc862c6abdc8b9de4765c82438b516f33be8d572d51597f8ae1c5a92ca"
+        },
+        "figure": {
+          "video": "1b38eabea6c8f9159ffab5d236e1d28b88e0ecd1e099491948985e3d5179491f",
+          "edition": "5.1.1",
+          "engine": "Cycles",
+          "samples": 14,
+          "pose": "Coffee",
+          "units": "metres",
+          "view": "figure",
+          "projection": "orthographic",
+          "width_px": 960,
+          "span_m": 0.167,
+          "aim_z_m": 0.068825,
+          "elevation": 8.5,
+          "fps": 60,
+          "frames": 180,
+          "step_degrees": 2.0,
+          "initial": "-Y, +Z up",
+          "motion": "positive Z object spin",
+          "frames30": [
+            {
+              "deg": 0,
+              "n": 0,
+              "png": "21913800a87f6df7c2e32654cc93fca1bbfb71dee77ad771c2d188acf23bfb37"
+            },
+            {
+              "deg": 30,
+              "n": 15,
+              "png": "f4730b0af4d9deae36a95978b223d0579c175bcb27db32fd65921b9fa7404db7"
+            },
+            {
+              "deg": 60,
+              "n": 30,
+              "png": "21be9b3245c33b9d2b8bebaca48d01d3cac51e5add9a3d51ce72b775b3e5ba1d"
+            },
+            {
+              "deg": 90,
+              "n": 45,
+              "png": "43a6583f6e9ddcbde15c42faf0552dae6dddb3bac1b6918293e925c825fb03da"
+            },
+            {
+              "deg": 120,
+              "n": 60,
+              "png": "76d5e136cd7c0661a506da9fb57f25efa9f446a95094d35e714afa201a56f8ea"
+            },
+            {
+              "deg": 150,
+              "n": 75,
+              "png": "c6c34b942ace7f4aba35299636041b76a5986ac4f53fcab1cba72359da042ac7"
+            },
+            {
+              "deg": 180,
+              "n": 90,
+              "png": "ee24b83986a8f8069c6f86716123f5bf5c1231da3d9775eebdfccb19025d6177"
+            },
+            {
+              "deg": 210,
+              "n": 105,
+              "png": "906e6f3d2912e117f5c714e2be2e5df3a214831bd4f480c7e7c1527adf1cd9c9"
+            },
+            {
+              "deg": 240,
+              "n": 120,
+              "png": "332b3b551799a35f12c82400ef8fd0c701965ddba5085500fdc9b27746d9da2c"
+            },
+            {
+              "deg": 270,
+              "n": 135,
+              "png": "58cc0b0d75a56538d402de74db781d78a8ea098105e8180b3a1aa99fa3aeacf9"
+            },
+            {
+              "deg": 300,
+              "n": 150,
+              "png": "4ed54ffb274392d459e4685eeb9f35fef98cadcd7661ca033cd14a1b941f3a97"
+            },
+            {
+              "deg": 330,
+              "n": 165,
+              "png": "d2dac7d1bcb593a7efcec0de1ce98ad5f875924909c06f1a5b4fc966c1e8d11e"
+            }
+          ],
+          "framemd5_sha256": "9d42822ec0084dcac0cffd5ffdeb9f7e1ef214bcdb6732482e8b938b31ad17f7",
+          "sheet": "798f03058f239122d4ca7e0e80eb85e261bbe798f398065998e3f85b6b3df14b"
+        },
+        "parts": {
+          "video": "5034916f732b4b714327f7ad89819861f9f279e6dd2ef6071cdfed85f770a061",
+          "edition": "5.1.1",
+          "engine": "Cycles",
+          "samples": 10,
+          "pose": "Coffee",
+          "units": "metres",
+          "view": "parts",
+          "projection": "orthographic",
+          "width_px": 1200,
+          "span_m": 0.2325,
+          "aim_z_m": 0.0,
+          "elevation": 8.5,
+          "fps": 60,
+          "frames": 180,
+          "step_degrees": 2.0,
+          "initial": "-Y, +Z up",
+          "motion": "positive Z object spin",
+          "frames30": [
+            {
+              "deg": 0,
+              "n": 0,
+              "png": "7152d1be66a31c9fdc8ecc77c32a971986d504f16dfb8faab0ce68d2791531a7"
+            },
+            {
+              "deg": 30,
+              "n": 15,
+              "png": "dfd6b5a6e0425562adaf7649d98f86657ef470f4c78abd27e976d475e7e30678"
+            },
+            {
+              "deg": 60,
+              "n": 30,
+              "png": "bdeb01f4cd6a9f3cecbdb2d556fa07a7c5507641c06574b05a6331e4bf825970"
+            },
+            {
+              "deg": 90,
+              "n": 45,
+              "png": "da4e10e202fba038e102db366ecc0310f95f76cc1634d0e899a2731e523d6776"
+            },
+            {
+              "deg": 120,
+              "n": 60,
+              "png": "9b1fd33df8bb51a66fb57f76395b70efadc84aef7bb41b95ff413564e35767f2"
+            },
+            {
+              "deg": 150,
+              "n": 75,
+              "png": "5117b7f17feef64eb86eac7a4d10f38519189b5b297d23282c96ebc4306a0fe5"
+            },
+            {
+              "deg": 180,
+              "n": 90,
+              "png": "8b527e3f7097b17193a79d09b8b76c09e0af430b9c1de1afacb93af6c07a22e4"
+            },
+            {
+              "deg": 210,
+              "n": 105,
+              "png": "db9b628f8b9f273815a120a85e5b2bd507b36584e950fbc7b28010a39bddb11b"
+            },
+            {
+              "deg": 240,
+              "n": 120,
+              "png": "ab730a5497575bc658dcfc07258fd8dd189a32ccf210c2d54e9033ac33e0da60"
+            },
+            {
+              "deg": 270,
+              "n": 135,
+              "png": "d18e3e162673491152b55a60d2dc51d53fd864a511e87503b97d4c2f3d78e423"
+            },
+            {
+              "deg": 300,
+              "n": 150,
+              "png": "2a1ffd132a0aaf6e9b2912153d0a12e94b41c14a08daa93876f35aaebe5f2350"
+            },
+            {
+              "deg": 330,
+              "n": 165,
+              "png": "8c968a1526d8a333417ee4cd8442db39765c24a26b5e7137951af79b6a1eeb8a"
+            }
+          ],
+          "framemd5_sha256": "a2ad960e1e1756699de867ae90d7ddbd1a11f78e66d9e7c181f5cc0337c5bdb9",
+          "sheet": "9d7a8f90e6decf63ea72e5176130951f744dedd9df40a1406bb347fddc33e18f"
+        },
+        "scene": {
+          "video": "2c0d7ff103d1eaf25f15ef9ddaa6ccc734b437df113538de1b23b57f6bec694d",
+          "edition": "5.1.1",
+          "engine": "Cycles",
+          "samples": 14,
+          "pose": "Coffee",
+          "units": "metres",
+          "view": "scene",
+          "projection": "orthographic",
+          "width_px": 960,
+          "span_m": 0.1725,
+          "aim_z_m": 0.066,
+          "elevation": 10.3,
+          "fps": 60,
+          "frames": 180,
+          "step_degrees": 2.0,
+          "initial": "-Y, +Z up",
+          "motion": "camera + softboxes around stationary set",
+          "frames30": [
+            {
+              "deg": 0,
+              "n": 0,
+              "png": "2a3d621e40ea64fda7cff463ea08c7330b2b48574d52556a28c57400901d9c7d"
+            },
+            {
+              "deg": 30,
+              "n": 15,
+              "png": "88dda465161b2f3c299afc3bcb273e5bb4a3f4502731008fe056e104613c5b92"
+            },
+            {
+              "deg": 60,
+              "n": 30,
+              "png": "96c54e93fc6c91d00faa4f99760d5636071dbe4bc485b65f0ecbcb339b911778"
+            },
+            {
+              "deg": 90,
+              "n": 45,
+              "png": "e7f6f98526eae098b23e037af42985bf23917678fe01bdbe0b0e35295f5c1899"
+            },
+            {
+              "deg": 120,
+              "n": 60,
+              "png": "b3755cce72cdbf65f8945b17378932e685d89e4956d73e0a6255a72629b17cb4"
+            },
+            {
+              "deg": 150,
+              "n": 75,
+              "png": "c8e0a27806d9f946c0207c78d2adf43500fb9fbfc682624782cb3e18ad925269"
+            },
+            {
+              "deg": 180,
+              "n": 90,
+              "png": "7ce9b1853dd18b17b2eca1d782037702b1a58b15aef73a9a79ad8b70de2d72d8"
+            },
+            {
+              "deg": 210,
+              "n": 105,
+              "png": "0592646017b31f1dbf1823c561932e5c66399df4024f6e8beabdc0aeef7dd901"
+            },
+            {
+              "deg": 240,
+              "n": 120,
+              "png": "699068bd49987b51b0a5b8145162fb3d5f262883d8f13597643ca041a1969466"
+            },
+            {
+              "deg": 270,
+              "n": 135,
+              "png": "cf54066c2b5f51831bb2cfb3e4ac8236db4871721524af2ca66fa3c6a61b5c1e"
+            },
+            {
+              "deg": 300,
+              "n": 150,
+              "png": "ed3135f65895f993cfeea614b7d67a45e6e0c7d3ad2a0e1bbcc2a1913802156c"
+            },
+            {
+              "deg": 330,
+              "n": 165,
+              "png": "ccc0a0a03cefa3aa8a30ff5f27e32727ec9ffd5c1ac6f4824c6a2330d6276426"
+            }
+          ],
+          "framemd5_sha256": "03bd73aedcacb6a33f03fef273e8fb4b323fb4b5d712465bdfc7aad2548258b6",
+          "sheet": "1384950fc6304793843143da6431d63b19b799a61a6513908eb2176f80a9fd43"
+        }
+      }
+    }
+  },
+  "project": "Rain Post",
+  "display": {
+    "person": "小X",
+    "pet": "折角团",
+    "nickname": "团团",
+    "Coffee": "深咖啡大瞳，暖白双高光",
+    "Daydream": "慢半拍，小瞳上望"
+  },
+  "previews": {
+    "coffee-256.png": "fabd30e1dbce0552586ec4c8a7c33b13fbea17ef2429366cea03a2618874e9f1",
+    "coffee.webp": "2e69b48f66791495bac3878943035b5e8080fca33c5822270ec59694751de907",
+    "daydream-256.png": "8a4afe5368d43e3ef8336225e5d6aeaf7e36a2842fdf63b527794a793f2c8a4a",
+    "daydream.webp": "fd39f485eddbce5b09c092e6099f7e0264cf1f99458f3d084b2b9c35e246ed33"
+  }
+}

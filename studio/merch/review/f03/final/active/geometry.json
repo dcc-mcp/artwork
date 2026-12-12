@@ -1,0 +1,49 @@
+{
+  "sha256": "ac7bd9b11ec8ae28be9599b5e89f501a356395133f9149f0a080a54391c55ad6",
+  "dimensions_mm": [
+    54.0,
+    46.39,
+    57.2
+  ],
+  "bounds_mm": [
+    [
+      -27.0,
+      -22.14,
+      0.0
+    ],
+    [
+      27.0,
+      24.25,
+      57.2
+    ]
+  ],
+  "vertices": 47146,
+  "facets": 94288,
+  "area_mm2": 9587.0727,
+  "volume_mm3": 38046.9107,
+  "closed": true,
+  "positive_volume": true,
+  "consistent": true,
+  "euler": 2,
+  "shells": 1,
+  "manifold_status": "No error",
+  "degenerate_faces": 0,
+  "open_edges": 0,
+  "nonmanifold_edges": 0,
+  "com_mm": [
+    0.0019,
+    -0.23,
+    18.993
+  ],
+  "base_contact_mm2": 1877.385,
+  "min_support_margin_mm": 21.9064,
+  "static_tilt_deg": 49.07,
+  "overhang_gt45_area_mm2": 450.049,
+  "step_mm": 0.05,
+  "layer_count": 1144,
+  "peak_section_mm2": 1877.385428,
+  "max_regions": 3,
+  "min_overlap": 0.9794364,
+  "islands": [],
+  "low_overlap_layers": []
+}

@@ -9,10 +9,13 @@ sys.dont_write_bytecode = True
 os.environ.setdefault("MAYA_SKIP_USERSETUP_PY", "1")
 parser = argparse.ArgumentParser()
 parser.add_argument("output", type=Path)
+parser.add_argument("--actor", choices=["L", "X", "C"])
 parser.add_argument(
     "--session", choices=["single", "cast", "record", "fast"], default="cast"
 )
 args = parser.parse_args()
+if args.actor and args.session != "single":
+    parser.error("--actor applies only to single mode")
 out = args.output.resolve()
 out.mkdir(parents=True, exist_ok=False)
 from maya import standalone
@@ -27,7 +30,7 @@ try:
     cmds.workspace(fileRule=["images", "raw"])
     cmds.workspace(saveWorkspace=True)
     if args.session == "single":
-        for k in "LXC":
+        for k in args.actor or "LXC":
             cmds.file(new=True, force=True)
             print(p.full_build(out / k, k, "Xiao" + k), flush=True)
     elif args.session == "cast":

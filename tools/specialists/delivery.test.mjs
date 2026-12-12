@@ -61,7 +61,7 @@ test('F04–10 reliefs and their own 360 degree proof match the current print in
   assert.equal(hash(read('merch/review/after/medals.mp4')),audit.video.medals.sha256);
 });
 
-test('the eight crew GIFs retain 10 distinct frames, 1.2 s loops, alpha and visible captions',async()=>{
+test('the eight crew GIFs retain 54 distinct frames, 1.8 s loops, alpha and visible captions',async()=>{
   const album='wechat/crew/';
   const rows=source(album+'meanings.csv').trim().split('\n').slice(1);
   assert.equal(rows.length,8);
@@ -74,13 +74,13 @@ test('the eight crew GIFs retain 10 distinct frames, 1.2 s loops, alpha and visi
     assert.ok(buf.length<=500000);
     const gif=sharp(buf,{animated:true});
     const m=await gif.metadata();
-    assert.deepEqual([m.width,m.pageHeight,m.pages,m.loop,m.hasAlpha],[240,240,10,0,true]);
-    assert.deepEqual(m.delay,Array(10).fill(120));
+    assert.deepEqual([m.width,m.pageHeight,m.pages,m.loop,m.hasAlpha],[240,240,54,0,true]);
+    assert.deepEqual(m.delay,Array.from({length:54},(_,i)=>[30,30,40][i%3]));
     const pixels=await gif.ensureAlpha().raw().toBuffer();
     const variants=new Set();
     const tileX=i%4*280+20, tileY=Math.floor(i/4)*280+20;
     const panel=Buffer.from(system.theme[i%4===1||i%4===2?'dark':'light'].panel.slice(1),'hex');
-    for(let f=0;f<10;f++){
+    for(let f=0;f<m.pages;f++){
       const frame=pixels.subarray(f*240*240*4,(f+1)*240*240*4);
       variants.add(hash(frame));
       let letters=0, rim=0, occupied=0;
@@ -101,7 +101,7 @@ test('the eight crew GIFs retain 10 distinct frames, 1.2 s loops, alpha and visi
       }
       assert.ok(occupied>12000 && rim>1000 && letters>350,number+' '+caption);
     }
-    assert.equal(variants.size,10,number+' duplicate frame');
+    assert.equal(variants.size,m.pages,number+' duplicate frame');
     const thumb=await sharp(read(album+'thumb/'+number+'.png')).metadata();
     assert.deepEqual([thumb.width,thumb.height,thumb.hasAlpha],[120,120,true]);
   }

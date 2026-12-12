@@ -37,8 +37,8 @@ ALTERNATES = {
 }
 
 # Bounces in design units, fixed across platforms and line breaks.
-HIGH = "么候我个要你又期超进剩天上会下节版别改再对收过交听好住调亮方团催伙鹤代绑画BInkacefijoprtvw"
-LOW = "时给这求久怎预度还今能拉看细小先就点来验通于付搭稳起漂折角伴纸场艺定桌Udxbygq"
+HIGH = "么候我个要你又期超进剩天上会下节版别改再对收过交听好住调亮方团催伙鹤代绑画跑是传五试出仨谁BInkacefijoprtvw"
+LOW = "时给这求久怎预度还今能拉看细小先就点来验通于付搭稳起漂折角伴纸场艺定桌行特崩祖突线鸭退编全写Udxbygq"
 
 
 def nib(x, y, dx, dy, width):
@@ -87,7 +87,7 @@ def display_outline(char, design, expand):
     diameter, *layers = ALTERNATES.get(char, design)
     # Ink compensation for stacked horizontals and narrow counters.
     gain = 1.29 if latin else min(1.30, 1.09 + (diameter - 6.2) * 0.068)
-    if char in "给这多怎超度还拉会就来对验终交在好接稳住起记糖和伴剧码绑定宠":
+    if char in "给这多怎超度还拉会就来对验终交在好接稳住起记糖和伴剧码绑定宠跑特性传线试救退修绿谁的":
         gain = min(gain, 1.125)
     weighted = []
     for layer in layers:

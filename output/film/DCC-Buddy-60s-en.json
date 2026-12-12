@@ -1,7 +1,7 @@
 {
   "title": "DCC Buddy · Direct your first scene",
   "language": "en",
-  "sha256": "bad4d9642e63ce95adc7cbb860fbfe4a7808ac3d231a612b188f02d3d91dd470",
+  "sha256": "e122e799a4e145e7564870deadf665e72824abfa9131511005532536d543783e",
   "subtitlesSha256": "c190da9ab2da5001c2e0efd4a0a1d614a64cd783a633a17236cd23d833577389",
   "captions": 23,
   "programs": [],
@@ -32,12 +32,14 @@
   ],
   "format": {
     "duration": "60.000000",
-    "size": "47035309"
+    "size": "47027187"
   },
-  "masterSha256": "12b5fa80705e356ee7bbeccfc02872397d2cd84fef63bceb9eb979cb6114053e",
+  "masterSha256": "bac3331ce0b267c17e82d3ae7381e4d46a48ee2568fdff4783f5d400533027ec",
   "audio": {
     "scoreSha256": "50a1a93336bd06a2cd0a9f29691805157b42c495ff1243bc7a68f52cd455dc78",
     "fxSha256": "ec23846015a8bc72179feb3413438387a44d92ff7bb77fe36c7bf5878f3f81ff",
+    "sourceFilmSha256": "62ad830dcac4de1128921c8ac12dec3e6e2cdb4e1f1af8dbc8e4e599eb5325d7",
+    "aacSha256": "13c391309848d91a1deafabf96622e1f0f32a72c486ae00788cb5cba213c37ef",
     "integratedLUFS": -14.56,
     "rangeLU": 5.7,
     "truePeakDBTP": -1.79

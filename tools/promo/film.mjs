@@ -4,7 +4,7 @@ import {join,resolve} from 'node:path';
 import {existsSync,mkdirSync,readFileSync,writeFileSync,statSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {loadImage} from '@napi-rs/canvas';
-import {png} from '../art.mjs';
+import {png,read} from '../art.mjs';
 import {workflow} from '../adapters/layout.mjs';
 import {illustrations} from '../adapters/illustrations.mjs';
 import {canvas,W,H,g,rate,art,at,cache} from './draw.mjs';
@@ -12,11 +12,13 @@ import {actors,studios,poses,specialists,shots,srt} from './story.mjs';
 import {hook,ident,cast,chat,craft,host,result,endCard,wipe} from './scenes.mjs';
 
 const [input,output,lang,mode]=process.argv.slice(2);
-if(!output||!['zh','en'].includes(lang)||!['boards','preflight','master'].includes(mode)){
-  throw Error('node film.mjs <capture-root> <fresh-output> zh|en boards|preflight|master');
+if(!output||!['zh','en'].includes(lang)||!['boards','preflight','master','chat'].includes(mode)){
+  throw Error('node film.mjs <capture-root> <fresh-output> zh|en boards|preflight|master|chat');
 }
 const root=resolve(input),out=resolve(output),en=lang==='en';
 const motionSheets=['idle','thinking','searching','mcp'];
+const chatOnly=mode==='chat';
+const sheetHashes=JSON.parse(read('portraits/motion/manifest.json')).actors.fold;
 const samples=new Set(),frames=new Map();
 const pad=i=>('00'+Math.floor(i)).slice(-3);
 const relative=path=>path.replaceAll('\\','/');
@@ -26,6 +28,13 @@ const jobs=[['buddyD','brand/buddy/lockup-dark.svg',1520],['buddyL','brand/buddy
   ...motionSheets.map(p=>[p,'portraits/motion/fold/'+p+'.webp']),
   ...actors.map(({id})=>[id+'idle','portraits/'+id+'.png']),
   ...specialists.map(key=>[key+'agent','pets/'+key+'/work.svg',260])];
+// The film uses the same reviewed 2D states as the conversation component.
+manifest.conversation={};
+for(const key of motionSheets){
+  const sha=createHash('sha256').update(read('portraits/motion/fold/'+key+'.webp')).digest('hex');
+  if(sha!==sheetHashes[key].sha256)throw Error('Stale Fold atlas: '+key);
+  manifest.conversation[key]=sha;
+}
 if(mode!=='preflight'){
   await Promise.all(jobs.map(row=>art(...row)));
   for(const [key] of studios){
@@ -108,7 +117,7 @@ if(mode==='boards'){
   }
 }else{
   let encode,finished;
-  if(mode==='master'){
+  if(mode==='master'||chatOnly){
     encode=spawn('ffmpeg',['-v','warning','-nostdin','-f','rawvideo','-pix_fmt','rgba','-video_size','1920x1080',
       '-framerate',String(rate),'-i','pipe:0','-an','-vf','scale=out_color_matrix=bt709','-c:v','libx264','-preset','fast',
       '-crf','14','-threads','7','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-pix_fmt','yuv420p',
@@ -116,16 +125,17 @@ if(mode==='boards'){
     finished=once(encode,'close');
   }
   try{
-    for(let i=0;i<rate*60;i++){
+    for(let i=chatOnly?10*rate:0;i<(chatOnly?18:60)*rate;i++){
       await frameAt(i);
       if(encode&&!encode.stdin.write(Buffer.from(canvas.data())))await once(encode.stdin,'drain');
       if(i%120===0)console.log('frame',i,Math.floor(process.memoryUsage().rss/1048576),'MiB');
     }
   }finally{if(encode)encode.stdin.end()}
   if(encode&&(await finished)[0]!==0)throw Error('Picture encode failed');
-  writeFileSync(join(out,lang+'.srt'),srt(en));
+  if(!chatOnly)writeFileSync(join(out,lang+'.srt'),srt(en));
 }
 manifest.frames=samples.size;
+if(chatOnly)manifest.rendered={firstFrame:600,lastFrame:1079,frames:480};
 for(const name of samples){
   const group=relative(name).split('/')[0];
   manifest.takes[group]??={files:0};manifest.takes[group].files+=1

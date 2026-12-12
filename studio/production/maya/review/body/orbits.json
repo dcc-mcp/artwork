@@ -1,0 +1,383 @@
+{
+  "version": 1,
+  "formerRigSha256": "23953fd998d188015453f36875c4d588cd2be117ba1c7c310271888685ed4153",
+  "currentRigSha256": "b10ad3345d86f5436920f40699fadfbcfb005343832fc4c8ea81814af789543d",
+  "captures": [
+    {
+      "take": "figures",
+      "engine": "Maya Hardware 2.0",
+      "version": "2026",
+      "source": "XiaoC_rig.mb",
+      "sourceSha256": "23953fd998d188015453f36875c4d588cd2be117ba1c7c310271888685ed4153",
+      "pose": "frame 1",
+      "camera": "orthographic",
+      "units": "cm",
+      "fps": 30,
+      "probe": {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1080,
+        "duration": "6.000000",
+        "nb_read_frames": "180"
+      },
+      "sha256": "29449230af949e9a9523890884c92eaad64656cc2e740f817263198eaffbb80a",
+      "samples": [
+        {
+          "frame": 0,
+          "degree": 0,
+          "sha256": "72f974cff2149a8c4f0165b677828c4bc273aa0e7cb0a47983c6aebff1c9158c"
+        },
+        {
+          "frame": 15,
+          "degree": 30,
+          "sha256": "d0600ae1a6f809f544f9efb95eb76d1ea7b0e38aa4fdcf18c745682188727f16"
+        },
+        {
+          "frame": 30,
+          "degree": 60,
+          "sha256": "d7c76c79caf3878071ba279b87c5dca9e8bfa549c53db09865e3e7c988d7f63b"
+        },
+        {
+          "frame": 45,
+          "degree": 90,
+          "sha256": "03dc907ddf458b9aa172a2c7f9d421c07de54bc9aad6124e4da40a39402a8b93"
+        },
+        {
+          "frame": 60,
+          "degree": 120,
+          "sha256": "6ec611f9e2c46af6c5916e9d17d1e350ad47f7ae65b9ae0967f993f7db002b63"
+        },
+        {
+          "frame": 75,
+          "degree": 150,
+          "sha256": "07124e836e12570716a4ff83ce06036cdf7a79cc1a141d630f0d96fcdf7fb8e3"
+        },
+        {
+          "frame": 90,
+          "degree": 180,
+          "sha256": "693d1da2fe2f2bb9e9042053dc97ecce9649b770fa84ad3a4ab7101c36980d25"
+        },
+        {
+          "frame": 105,
+          "degree": 210,
+          "sha256": "257105e5459338d89ba8d98188057e0346b493d43df21c9e2a91ebe382feb93e"
+        },
+        {
+          "frame": 120,
+          "degree": 240,
+          "sha256": "b48fe7883388138fe4683ddeb28144377f10acec5d69727a3ed29e341a9bc188"
+        },
+        {
+          "frame": 135,
+          "degree": 270,
+          "sha256": "be8689fcb5df95a07f1d3fbe743fdf00f20123ebe07db8f604851e14d0030fb9"
+        },
+        {
+          "frame": 150,
+          "degree": 300,
+          "sha256": "b023f21d2e32d491da29b2313ab86fd98a51e5b64c25d1b87a267a327b672d21"
+        },
+        {
+          "frame": 165,
+          "degree": 330,
+          "sha256": "58220a9e7c5c71e343aea3adb5bf3ccf70eae47289ca649b4de11b00718bc106"
+        }
+      ],
+      "bodyFit": 0,
+      "stage": "before",
+      "video": "regular-before.mp4",
+      "proof": "regular-before.jpg",
+      "cast": [
+        "XiaoC"
+      ],
+      "normalizedParts": false,
+      "lighting": "scene lights",
+      "background": "Studio gradient, sRGB",
+      "widthCm": 265,
+      "elevation": 3,
+      "proofSha256": "1471c8f6f3f7ee38a863d295ae812aee7f1257bb2d50dcc4661fbed64f5a1951"
+    },
+    {
+      "take": "figures",
+      "engine": "Maya Hardware 2.0",
+      "version": "2026",
+      "source": "XiaoC_rig.mb",
+      "sourceSha256": "23953fd998d188015453f36875c4d588cd2be117ba1c7c310271888685ed4153",
+      "pose": "frame 1",
+      "camera": "orthographic",
+      "units": "cm",
+      "fps": 30,
+      "probe": {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1080,
+        "duration": "6.000000",
+        "nb_read_frames": "180"
+      },
+      "sha256": "e08e32afd05a522a1f8a40e6098543a49decbdb2566f4bbf497e8d21be853863",
+      "samples": [
+        {
+          "frame": 0,
+          "degree": 0,
+          "sha256": "4261032843386c7373d01dc60dbdb4b3b12b68fb3af8c57db08cfd1d5f3b5dde"
+        },
+        {
+          "frame": 15,
+          "degree": 30,
+          "sha256": "7ffb4d5bf2d8dbefad2a3f2fe78db4e3250b9e7f5ef775a606f08e9117ea10b3"
+        },
+        {
+          "frame": 30,
+          "degree": 60,
+          "sha256": "90b68c2977849b7f6f3504bcbd3c0b325cc8aa0e34782a13ecedf9a9d2e1cca5"
+        },
+        {
+          "frame": 45,
+          "degree": 90,
+          "sha256": "939bdca6ff32654cc24617a76165a57892c8331d26bac0cb1a1142adbbaa3c5d"
+        },
+        {
+          "frame": 60,
+          "degree": 120,
+          "sha256": "2307b136d788210c7f444e5c4eda66524c5933d0a28d5e40d76b2221e64dec91"
+        },
+        {
+          "frame": 75,
+          "degree": 150,
+          "sha256": "0e898c650363a72335302c09df5d1d8ee417d7bd48d8f8b5955dce24c7478b2b"
+        },
+        {
+          "frame": 90,
+          "degree": 180,
+          "sha256": "54393674966b057b343f4828a5334ace30425817c6fde66e4a4b700e4b018c2f"
+        },
+        {
+          "frame": 105,
+          "degree": 210,
+          "sha256": "8cd84eebe3957cccc538c7f49d7464c27c8a1defe1df89037c51adaaae954066"
+        },
+        {
+          "frame": 120,
+          "degree": 240,
+          "sha256": "d99131993a8ca3279516ea13306a4cf7201ca53abdae0f2995f91ea4c60d485f"
+        },
+        {
+          "frame": 135,
+          "degree": 270,
+          "sha256": "4aa04a4f140a3ba53d47690f6b24eb7420837067b6e49181855d67b0958359c4"
+        },
+        {
+          "frame": 150,
+          "degree": 300,
+          "sha256": "658b83b46c88719db933e601bb8c17c729f7797a399a3339305e5e89ef582647"
+        },
+        {
+          "frame": 165,
+          "degree": 330,
+          "sha256": "377eba2d3f3ada849d75eae12c69681f2e500667b0b222e4fd463bdb3fcf8976"
+        }
+      ],
+      "bodyFit": 1,
+      "stage": "before",
+      "video": "active-before.mp4",
+      "proof": "active-before.jpg",
+      "cast": [
+        "XiaoC"
+      ],
+      "normalizedParts": false,
+      "lighting": "scene lights",
+      "background": "Studio gradient, sRGB",
+      "widthCm": 265,
+      "elevation": 3,
+      "proofSha256": "340ab88bbe6386082ac37d7e21729f44e1a825137e5557864706d5d196c4c94e"
+    },
+    {
+      "take": "figures",
+      "engine": "Maya Hardware 2.0",
+      "version": "2026",
+      "source": "XiaoC_rig.mb",
+      "sourceSha256": "b10ad3345d86f5436920f40699fadfbcfb005343832fc4c8ea81814af789543d",
+      "pose": "frame 1",
+      "camera": "orthographic",
+      "units": "cm",
+      "fps": 60,
+      "probe": {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1080,
+        "duration": "6.000000",
+        "nb_read_frames": "360"
+      },
+      "sha256": "4aa7d73c21e3b5dc74ce257a8ab9ca7d7df108a0c3f9761ea13d8e24cd49a3fa",
+      "samples": [
+        {
+          "frame": 0,
+          "degree": 0,
+          "sha256": "a9e8b154ccaba4e58de42b17f582e733f850d157af5fb3472f6904899da2d595"
+        },
+        {
+          "frame": 30,
+          "degree": 30,
+          "sha256": "c5794ddf02ecae44b9dafcbdd8149f0947eaeca9d2a493823563049f29215fa4"
+        },
+        {
+          "frame": 60,
+          "degree": 60,
+          "sha256": "cf19756d6a6e3937491b231d779a0b310a1b4043b5d96670ff0bc765d89c3e5b"
+        },
+        {
+          "frame": 90,
+          "degree": 90,
+          "sha256": "a0246dd8336db9aa9773d8c1366e385401daa0142346b8f78c7a0b594a020f2a"
+        },
+        {
+          "frame": 120,
+          "degree": 120,
+          "sha256": "7b9a2aee66290c357236c7b9631c3bdf27aec0d137cd34476892719bb8f67586"
+        },
+        {
+          "frame": 150,
+          "degree": 150,
+          "sha256": "c223c7f49e5965535432378475e9c5c818b5e6d82f9e7e229263bb74122b979d"
+        },
+        {
+          "frame": 180,
+          "degree": 180,
+          "sha256": "aa75139b2109c187d4de7d067963d433adc54d6f84640f685052d8e545325bbd"
+        },
+        {
+          "frame": 210,
+          "degree": 210,
+          "sha256": "e5983c006c6e967e4b0739d1008f18d56c688df3d9c67db7ca4c3fe75a21924f"
+        },
+        {
+          "frame": 240,
+          "degree": 240,
+          "sha256": "210f25e6e10079205467c0d53a55dd461d85ab22cc60b34d2339430080609317"
+        },
+        {
+          "frame": 270,
+          "degree": 270,
+          "sha256": "3da7caae1487fb76c23afa16a243fd9a3bdce095105958a3b39430022df44939"
+        },
+        {
+          "frame": 300,
+          "degree": 300,
+          "sha256": "7de87c4411476a59112249948ac3f78e6b65d37cecb0e909891dc726461df8e5"
+        },
+        {
+          "frame": 330,
+          "degree": 330,
+          "sha256": "f221fa802af23c595cd1f06479d118c278e70b1beeddfcc1adae49b37fcde4b6"
+        }
+      ],
+      "bodyFit": 0,
+      "stage": "after",
+      "video": "regular-after.mp4",
+      "proof": "regular-after.jpg",
+      "cast": [
+        "XiaoC"
+      ],
+      "normalizedParts": false,
+      "lighting": "scene lights",
+      "background": "Studio gradient, sRGB",
+      "widthCm": 265,
+      "elevation": 3,
+      "proofSha256": "f7e4b1dff23295decc153534d0b85be5796e78417e3edd1845564550d9984a35"
+    },
+    {
+      "take": "figures",
+      "engine": "Maya Hardware 2.0",
+      "version": "2026",
+      "source": "XiaoC_rig.mb",
+      "sourceSha256": "b10ad3345d86f5436920f40699fadfbcfb005343832fc4c8ea81814af789543d",
+      "pose": "frame 1",
+      "camera": "orthographic",
+      "units": "cm",
+      "fps": 60,
+      "probe": {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1080,
+        "duration": "6.000000",
+        "nb_read_frames": "360"
+      },
+      "sha256": "f455700d7b31f8194d16c3af00fd5a6247340d98abb97c8d59c69254363b28f9",
+      "samples": [
+        {
+          "frame": 0,
+          "degree": 0,
+          "sha256": "47e0055ede503a247402c13a10705c61431f42cfb7c612dc1f945b3096dbe4f2"
+        },
+        {
+          "frame": 30,
+          "degree": 30,
+          "sha256": "a125faf5ee44cd5f9fda469ffe67430bde4f06cd80cdec00a67ad45c2b71fc73"
+        },
+        {
+          "frame": 60,
+          "degree": 60,
+          "sha256": "f05bc70bb6ccb6db5290d869e3a0cb12bbc2a0b7314244e7e25585cc4d6d3b59"
+        },
+        {
+          "frame": 90,
+          "degree": 90,
+          "sha256": "3656827237b071122c12b28ad4c1b9ccb7940faa79379d682a7bd98ee16babf7"
+        },
+        {
+          "frame": 120,
+          "degree": 120,
+          "sha256": "840cbcce3d7e950b3bd067b3800df8f6908902f6d1f63cf6e857bf06f21a2fe8"
+        },
+        {
+          "frame": 150,
+          "degree": 150,
+          "sha256": "5e3e9f2a963a629e1ae15069dca654e41a974899f8f9926de4444bf70c8c3332"
+        },
+        {
+          "frame": 180,
+          "degree": 180,
+          "sha256": "70b202002a44c77b75a0532b8e42e22e0f1c33102bcf3c7e7bea4d3448282a64"
+        },
+        {
+          "frame": 210,
+          "degree": 210,
+          "sha256": "84787a69d0d6bb02431e25c1c62beb7cd3bc95fa6672871f1694c2762accc1ab"
+        },
+        {
+          "frame": 240,
+          "degree": 240,
+          "sha256": "e563beab245a013aa37891e486d7327b2f6b4d5384540e20e7ef78c3c052136d"
+        },
+        {
+          "frame": 270,
+          "degree": 270,
+          "sha256": "6c477bcabc4fede02d608de36440fbad8f3d7bb61f0f0b8aa8d80fe7b34f67e6"
+        },
+        {
+          "frame": 300,
+          "degree": 300,
+          "sha256": "006491ec5731f4e2008d5ee4f62da3dd0c796cfae12ce2338e386a1da41c9a61"
+        },
+        {
+          "frame": 330,
+          "degree": 330,
+          "sha256": "24b3e156693b4d38dc63abaf284a5c6a265b342cb5144fcc0adb15a2fb33fa5d"
+        }
+      ],
+      "bodyFit": 1,
+      "stage": "after",
+      "video": "active-after.mp4",
+      "proof": "active-after.jpg",
+      "cast": [
+        "XiaoC"
+      ],
+      "normalizedParts": false,
+      "lighting": "scene lights",
+      "background": "Studio gradient, sRGB",
+      "widthCm": 265,
+      "elevation": 3,
+      "proofSha256": "c662214cb3ce06b016522d2cc9b3c6ad69c8b64d81fad143eb829592140e4551"
+    }
+  ]
+}

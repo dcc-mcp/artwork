@@ -1,7 +1,7 @@
 {
   "id": "chick",
   "source": "sources/chick-grid.png",
-  "sha256": "57c731b6075e79e08603791d9c803147d5c740c42caa1c9a9092cd4747d3b789",
+  "sha256": "5da490b55f3e45cceb01cdf29cab1de958426399256424f97deffd6027a976f2",
   "poses": {
     "idle": {
       "image": "chick",
@@ -12,10 +12,10 @@
         "height": 418
       },
       "crop": {
-        "left": 54,
-        "top": 4,
-        "width": 329,
-        "height": 392
+        "left": 62,
+        "top": 3,
+        "width": 320,
+        "height": 395
       }
     },
     "thinking": {
@@ -27,10 +27,10 @@
         "height": 418
       },
       "crop": {
-        "left": 51,
-        "top": 4,
-        "width": 326,
-        "height": 392
+        "left": 60,
+        "top": 3,
+        "width": 318,
+        "height": 395
       }
     },
     "searching": {
@@ -42,10 +42,10 @@
         "height": 418
       },
       "crop": {
-        "left": 44,
-        "top": 4,
-        "width": 329,
-        "height": 392
+        "left": 55,
+        "top": 3,
+        "width": 318,
+        "height": 395
       }
     },
     "executing": {
@@ -57,9 +57,9 @@
         "height": 418
       },
       "crop": {
-        "left": 55,
-        "top": 2,
-        "width": 330,
+        "left": 62,
+        "top": 3,
+        "width": 320,
         "height": 393
       }
     },
@@ -72,9 +72,9 @@
         "height": 418
       },
       "crop": {
-        "left": 51,
-        "top": 2,
-        "width": 327,
+        "left": 59,
+        "top": 3,
+        "width": 319,
         "height": 393
       }
     },
@@ -87,9 +87,9 @@
         "height": 418
       },
       "crop": {
-        "left": 44,
-        "top": 2,
-        "width": 329,
+        "left": 54,
+        "top": 3,
+        "width": 324,
         "height": 393
       }
     },
@@ -102,10 +102,10 @@
         "height": 418
       },
       "crop": {
-        "left": 55,
-        "top": 1,
-        "width": 330,
-        "height": 392
+        "left": 63,
+        "top": 2,
+        "width": 321,
+        "height": 394
       }
     },
     "speaking": {
@@ -117,10 +117,10 @@
         "height": 418
       },
       "crop": {
-        "left": 51,
+        "left": 61,
         "top": 1,
-        "width": 328,
-        "height": 392
+        "width": 321,
+        "height": 395
       }
     },
     "blink": {
@@ -132,10 +132,10 @@
         "height": 418
       },
       "crop": {
-        "left": 43,
+        "left": 55,
         "top": 1,
-        "width": 330,
-        "height": 393
+        "width": 320,
+        "height": 395
       }
     }
   }

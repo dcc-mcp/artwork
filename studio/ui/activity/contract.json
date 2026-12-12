@@ -1,0 +1,103 @@
+{
+  "product": "DCC Buddy",
+  "parent": "0.2.0-rc.1",
+  "space": "sRGB",
+  "source": "dcc-mcp/dcc-assistant",
+  "revision": "f58f18833446870dc5d920b2bbf22f14514925c7",
+  "path": "src/conversation",
+  "sha256": {
+    "ActivityDots.tsx": "82cb68de4a50b35f51a113e6d3168f0728890f00e7ecfc0c51809c5e8ef5a0c7",
+    "activity-dots.css": "ba5fd31876bbb15206c5ef073c40d9f7ddfc1a2706a050724a913cfbc8425325",
+    "useActivityClock.ts": "6a169fc82f4756715394d09c82170bfa00de68a360aefdc4f9abfb45e05396ae",
+    "Persona.tsx": "72af6655c671ff2a99a622516b70df4475d1dc109c5799a66ade0922f983aeba",
+    "persona-motion.ts": "4462c0dba56d103ffe19ab00b078898b0835e3d78e02f2dd94e61143fa0ce0be",
+    "persona.css": "a6fea64dec8f56c1046f8f5aad6b368d261d70374002bb04f6a3976e62f917f3"
+  },
+  "atlas": {
+    "source": "studio/portraits/motion/manifest.json",
+    "sha256": "b92904c6c74f3e0cc8a25d2c7dcefde75c6cc3d576f1772ddf2991cb7c3967d1",
+    "scope": "current 2D cel"
+  },
+  "clock": {
+    "timerMs": 200,
+    "pauseWhenHidden": true,
+    "identity": [
+      "sessionId",
+      "runKey",
+      "attempt"
+    ],
+    "resetOnChangedDuration": true
+  },
+  "dots": {
+    "count": 3,
+    "periodMs": 1200,
+    "delaysMs": [
+      -300,
+      -150,
+      0
+    ],
+    "peak": 0.375,
+    "travelInDiameters": -0.25,
+    "baseScale": 0.88,
+    "baseOpacity": 0.48,
+    "interpolation": "ease-in-out",
+    "color": "currentColor",
+    "forcedColors": "CanvasText",
+    "units": "css-px",
+    "variants": {
+      "compact": {
+        "diameter": 3,
+        "gap": 2
+      },
+      "regular": {
+        "diameter": 4,
+        "gap": 3
+      },
+      "typing": {
+        "diameter": 6,
+        "gap": 6
+      }
+    }
+  },
+  "states": {
+    "idle": {
+      "busy": false
+    },
+    "thinking": {
+      "busy": true
+    },
+    "searching": {
+      "busy": true
+    },
+    "executing": {
+      "busy": true
+    },
+    "speaking": {
+      "busy": true
+    },
+    "waiting": {
+      "busy": false
+    },
+    "mcp": {
+      "busy": true,
+      "dispatch": "mcp"
+    },
+    "cua": {
+      "busy": true,
+      "dispatch": "cua"
+    },
+    "success": {
+      "busy": false,
+      "oneShot": true
+    },
+    "failed": {
+      "busy": false,
+      "oneShot": true
+    }
+  },
+  "measurementSource": {
+    "revision": "93d5f7b55ddb6877c1e3857d3e64252e6b17d667",
+    "atlasSha256": "e7b1d888911e2a71b3f4beecbae87b4271a2697a65ddf29b40502e2c1406a21f",
+    "scope": "Historical calibration before cel replacement"
+  }
+}

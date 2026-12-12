@@ -1,0 +1,32 @@
+{
+  "host": "Blender",
+  "version": "5.1.1",
+  "date": "2026-12-12",
+  "appearance": "dark",
+  "source": "Factory theme data from bpy.context.preferences.themes[0], background, factory startup, offline, auto-execution disabled.",
+  "adapter": "dcc-mcp/blender-assistant",
+  "revision": "0a81a2ba00e0af5482406e7f66d38447c6a1c299",
+  "scope": "Properties editor and selected controls. Synthetic light-theme cases covered separately. No GUI observation.",
+  "values": {
+    "canvas": {
+      "property": "properties.space.back",
+      "color": "#303030"
+    },
+    "text": {
+      "property": "properties.space.text",
+      "color": "#E6E6E6"
+    },
+    "inset": {
+      "property": "user_interface.wcol_text.inner",
+      "color": "#1D1D1D"
+    },
+    "action": {
+      "property": "user_interface.wcol_regular.inner_sel",
+      "color": "#4772B3"
+    },
+    "onAction": {
+      "property": "user_interface.wcol_regular.text_sel",
+      "color": "#FFFFFF"
+    }
+  }
+}

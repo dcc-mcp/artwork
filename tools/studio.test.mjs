@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {existsSync, readdirSync} from 'node:fs';
 import {join} from 'node:path';
+import {reviewedRainModels} from './rain/orbits.mjs';
 import {root,read,json,snapshot,digest} from './snapshot.mjs';
 import {checkIco,frames} from '../backup/2026-12-12/tools/icons.mjs';
 
@@ -28,6 +29,35 @@ test('review manifest covers every studio asset',()=>{
     }
     if(entry.transparent) assert.equal(read('studio/art/'+entry.source)[25],6);
   }
+});
+
+test('conversation evidence keeps local crop dimensions, pinned media and one DPI conversion',()=>{
+  const dir='studio/ui/reading/';
+  const data=json(dir+'contract.json');
+  assert.equal(data.studio, s.version);
+  assert.equal(data.capture.provider,'dcc-cua');
+  assert.equal(data.capture.mayaAuto.sceneSha256,digest(read('studio/production/maya/scenes/DccBuddy_performance.mb')));
+  assert.equal(digest(read(dir+data.matrix.file)),data.matrix.sha256);
+  const rows=text(dir+data.matrix.file).trim().split(/\r?\n/).slice(1);
+  assert.equal(rows.length,128);
+  const screens=new Set();
+  for(const line of rows) {
+    const [x,y,pct,mode,w,h,dock,hint,logicalW,logicalH]=line.split(',');
+    const scale=mode.endsWith('-physical')?Number(pct)/100:1;
+    assert.ok(Number(dock)<=Number(w)*.4 && Number(hint)<=Number(h)*.8);
+    assert.ok(Math.abs(Number(dock)/scale-Number(logicalW))<.01);
+    assert.ok(Math.abs(Number(hint)/scale-Number(logicalH))<.01);
+    screens.add([x,y,pct,mode].join('/'));
+  }
+  assert.equal(screens.size,128);
+  for(const proof of data.proofs) {
+    const {file,source,imageSha256,crop}=proof;
+    assert.match(data.capture[source].webSha256,/^[a-f0-9]{64}$/);
+    const bytes=read(dir+file);
+    assert.equal(digest(bytes),imageSha256,file);
+    assert.deepEqual([bytes.readUInt32BE(16),bytes.readUInt32BE(20)],crop.slice(2),file);
+  }
+  assert.equal(json('studio/ui/activity/contract.json').atlas.sha256,digest(read('studio/portraits/motion/manifest.json')));
 });
 test('companions resolve five local poses and use existing roles',()=>{
   const roster=Object.entries(s.profiles);
@@ -84,14 +114,15 @@ test('contrast and CSS bindings',()=>{
     for(const color of Object.values(t)) assert.ok(text('studio/ui/tokens.css').includes(color));
   }
 });
-test('two distinct WeChat albums, ordered copy and limits',()=>{
-  for(const [album,n,format] of [['pm',16,'png'],['crew',8,'gif']]){
+test('all three animated WeChat albums and the PM print sources keep their order and payload limits',()=>{
+  for(const [album,n,format] of [['pm',16,'png'],['pm',16,'gif'],['code',16,'gif'],['crew',8,'gif']]){
     const dir='studio/wechat/'+album+'/';
     const entries=text(dir+'meanings.csv').trim().split('\n').slice(1).map(l=>l.split(','));
     assert.equal(entries.length,n);
     assert.equal(readdirSync(join(root,dir,format)).length,n);
     assert.equal(new Set(entries.map(r=>r.at(-1))).size,n);
     if(album==='pm') assert.deepEqual(entries.slice(0,4).map(r=>r[1]),['什么时候给我','这个需求需要多久','你怎么又延期了','这个超预算了']);
+    if(album==='code') assert.deepEqual(entries.slice(0,2).map(r=>r[1]),['能跑就行','It works on my machine']);
     for (const row of entries) {
       assert.ok(row.at(-1).length<=4);
       const p=dir+format+'/'+row[0]+'.'+format;
@@ -103,7 +134,8 @@ test('two distinct WeChat albums, ordered copy and limits',()=>{
         assert.equal(buf.readUInt16LE(8),240);
         assert.ok(buf.includes('NETSCAPE2.0'));
       }
-      png(dir+'thumb/'+row[0]+'.png',120);
+      const thumbs = album==='pm' && format==='gif' ? 'gif-thumb' : 'thumb';
+      png(dir+thumbs+'/'+row[0]+'.png',120);
     }
     for(const [name,w] of [['cover',240],['icon',50]]) {
       const buf=png(dir+name+'.png',w);
@@ -161,7 +193,7 @@ test('shot continuity, props and character rigs',()=>{
 test('every reviewed model is bound to matching before and after movies',()=>{
   const {groups}=json('studio/production/review/orbits.json');
   assert.deepEqual(groups.map(g=>g.name),['heroes','props','cast','stage','figures','medals']);
-  const covered=new Set();
+  const covered=new Set(reviewedRainModels());
   for(const group of groups) {
     assert.deepEqual(group.captures.map(c=>c.stage),['before','after']);
     assert.notEqual(group.captures[0].sha256,group.captures[1].sha256);

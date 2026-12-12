@@ -11,11 +11,11 @@
   "inputs": {
     "brand/buddy/lockup-light.svg": "c7109a79396b1a8d65cab7b51c8e19ad40cca4fdc1624cbfb9aa9f5b91f64cd5",
     "brand/buddy/lockup-dark.svg": "86cc1d220c0f1f1cbc4b360b56e0cc9ac4d49da9e868864b4561493d3a6e43b1",
-    "font/BuddyInkDisplay.ttf": "f452515615c119996d0a013a21dd5c4faec0c22817928c5aa960b8348b6fddfc",
+    "font/BuddyInkDisplay.ttf": "2156c139321a720d581512380e415ee0e0450d76fb6ebbcd234e9b7fb47d3684",
     "adapters/catalog.json": "0f75df2419896ecd77381163d7c68ff34a1bf89d83ff50532c439877aa782a8c",
     "adapters/hosts.json": "71a0dc786a1d29e0ace4f47c8273754cf136e78ad2dd78d20b3cfa490282f5b2",
     "ui/hosts/profiles.json": "81d6c9b9827cd7f1555f905634cba81936ce7d347f32ccc5e488b86bfea2584a",
-    "system.json": "2e05acf368d4796cd5634239f8fa2eb8bd52fec2d365671cc9982bfc02c20766"
+    "system.json": "61b17ee077983f508677704f4c7c2b9d21bb7b165eb5ef31b9f7512eafbc52d6"
   },
   "sharedTools": {
     "art.mjs": "638fe27f6db11ab3914391ee6e38e7a7603800c2e468fec881875d19f8bddae3",

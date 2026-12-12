@@ -125,6 +125,33 @@ def skeleton(actor):
     return actor.gates["skeleton"]
 
 
+def fit_target(actor):
+    """Support the second Xiao C silhouette with the same rig, topology and UVs."""
+    base = actor.nodes["Tunic"]
+    target = cmds.duplicate(base, rr=True, name=actor.name("LeanTarget"))[0]
+    rest = points(base)
+    result = rest.copy()
+    # Keep leg openings and shoulders seated. Ease toward the full change
+    # at the bib and belly, deforming the thread and pocket with the garment.
+    y = rest[:, 1]
+    def ramp(a, b):
+        t = np.clip((y - a) / (b - a), 0.0, 1.0)
+        return t * t * (3 - 2 * t)
+
+    weight = ramp(32, 49) * (1 - ramp(70, 96))
+    result[:, 0] -= (rest[:, 0] - actor.pos) * 0.15 * weight
+    result[:, 2] -= rest[:, 2] * 0.10 * weight
+    mesh = mesh_fn(target)
+    mesh.setPoints(om.MPointArray(result.tolist()))
+    mesh.updateSurface()
+    node = cmds.blendShape(target, base, frontOfChain=True, name=actor.name("BodyFit"))[0]
+    cmds.delete(target)
+    cmds.setAttr(node + ".weight[0]", 1.0)
+    assert np.allclose(points(base), result, atol=1e-4)
+    cmds.setAttr(node + ".weight[0]", 0.0)
+    assert np.allclose(points(base), rest, atol=1e-4)
+
+
 def morphs(actor):
     assert actor.gates.get("skeleton") and not actor.ctrls
     for key, fn in [("Eyes", portrait.eyes), ("Mouth", portrait.mouth)]:
@@ -155,6 +182,8 @@ def morphs(actor):
         assert all(v > 0 for v in distances.values()), distances
         assert np.allclose(points(base), neutral, atol=0.0001)
         actor.gates[key] = distances
+    if actor.key == "C":
+        fit_target(actor)
     return actor.gates["Eyes"]
 
 

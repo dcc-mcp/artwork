@@ -24,7 +24,7 @@ const curve=Array.from({length:256},(_,i)=>{
   const f=i/255;
   return Math.round(255*(f<.0031308?12.92*f:1.055*f**(1/2.4)-.055));
 });
-const backdrop=new Resvg(`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 1920 1080"><defs>
+const backdrop=new Resvg(`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice"><defs>
   <radialGradient id="sky" cx=".5" cy=".36" r=".84"><stop stop-color="#526988"/><stop offset="1" stop-color="#132744"/></radialGradient>
   <pattern id="dots" patternUnits="userSpaceOnUse" width="40" height="40"><circle cx="1.2" cy="1.2" r="1.1" fill="#D9F4FF" opacity=".16"/></pattern>
   </defs><rect width="1920" height="1080" fill="url(#sky)"/>

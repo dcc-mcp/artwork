@@ -46,6 +46,21 @@ for (const [name,assetDir,movie,sources,frames] of [
     }
     record.captures.push({stage,path:stem+'.mp4',sha256,...info,decoded});
   }
+  if(name==='figures'){
+    const variant='variants/F03-Active.stl';
+    const sha=digest(readFileSync(join(base,assetDir,variant)));
+    const checks={};
+    for(const [id,key] of [['standard','F03-chick.stl'],['active',variant]]){
+      const path='merch/review/f03/final/'+id;
+      const audit=json('studio/'+path+'/audit.json');
+      const video=digest(readFileSync(join(base,path,'orbit.mp4')));
+      if(audit.stl_sha256!==(id==='active'?sha:record.files[key]) || audit.mp4_sha256!==video || audit.angles.length!==12)
+        throw Error('Unreviewed '+key);
+      checks[key]={audit:path+'/audit.json',sha256:video};
+    }
+    record.files[variant]=sha;
+    record.f03=checks;
+  }
   proofs.groups.push(record);
 }
 const index=join(root,'studio/production/review/orbits.json');

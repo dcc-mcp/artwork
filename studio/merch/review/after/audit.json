@@ -7,7 +7,7 @@
   "files": {
     "F01-classic.stl": "bf6d95cebadc47fe9c8d380ce4bdebe6655e7899710192361ffeacd8b5c95daf",
     "F02-fold.stl": "72848351748fd1f0830d8a96d434ac6e4f9d43d007bbb69bb943e493a3514e38",
-    "F03-chick.stl": "9e2e864e7090d02c1120685ec8332f729ac9955d58c17fbbc4313dbc7457f899",
+    "F03-chick.stl": "4958cf03d926bf9b410763bfa1c352205640b789331da889bff1a1839c4cabe0",
     "F04-model.stl": "87d8026236e3435101c191e29795fef18bc061f2c9450ce52a6846922aee41b4",
     "F05-rig.stl": "6a09bb6fa47df9a18559778bd1012a86dbf070e34b307868eca5c97e54da05bd",
     "F06-skin.stl": "af88578202888a2b922ad3a5cb5ff4ea0d8bc404ead5758021607232a37dea4b",
@@ -22,7 +22,7 @@
       "height": 608,
       "duration": "4.000000",
       "nb_read_frames": "96",
-      "sha256": "3919fb258ca13c434f9d615f80ecc1a618a83acb896f655115cffacce6fffd7d",
+      "sha256": "57efc45fa202af808000f7c77fe89353c735d78ac16d0da295f6ca3edbc024de",
       "angles": [
         {
           "frame": 0,

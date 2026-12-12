@@ -119,68 +119,117 @@ function signature(index,t,color){
   }
 }
 
-function attachment(id,start,x,y,t){
-  layer(()=>{rect(x,y,126,130,19,'#E9EEF3');picture(id,x+8,y+6,110)},ease((t-start)/.32),0,22*(1-ease((t-start)/.38)));
+// All coordinates below belong to the offline interaction concept, never a live session.
+function imageStrip(t,en){
+  const widths=[148,188,164];
+  const colors=['#CEE6FA','#DDF4EF','#FFF0CF'];
+  const y=248, height=140;
+  let x=1230;
+  layer(()=>{
+    rect(905,304,34,27,5,null,mist,2.5);
+    disc(929,312,3.4,mist);
+    path([[909,326],[919,316],[926,323],[931,319],[937,326]],mist,2.4);
+    label(en?'View images':'查看图像',955,328,28,mist,sans);
+    rect(1154,294,54,45,14,inset);
+    label('3',1181,327,26,aqua,mono,'center');
+  },ease((t-.12)/.35));
+  actors.forEach(({id},i)=>{
+    const w=widths[i];
+    layer(()=>{
+      rect(x,y,w,height,16,colors[i]);
+      picture(id+'idle',x+(w-136)/2,y+2,136,136);
+    },ease((t-i*.09)/.33));
+    x+=w+14;
+  });
 }
+
+function mayaSnippet(en,t){
+  const x=911,y=729,w=847;
+  rect(x,y,w,166,17,'#070F1F','#2D435E',2);
+  label('Python',x+25,y+37,24,mist,mono);
+  label(en?'Preview':'代码预览',x+w-26,y+37,23,mist,sans,'right');
+  rect(x+1,y+53,w-2,2,0,'#213049');
+  const tokens=(baseline,segments)=>{
+    let pen=x+26;
+    for(const [words,tint] of segments)pen+=label(words,pen,baseline,30,tint,mono);
+    if(pen>x+w-24)throw Error('Code column overflow');
+  };
+  tokens(y+96,[['import ',aqua],['maya.cmds',white],[' as ',aqua],['cmds',white]]);
+  layer(()=>tokens(y+138,[['cmds.',white],['group',gold],['(empty=',white],['True',aqua],
+    [', name=',white],['"Opening_CAST"',mint],[')',white]]),ease((t-.15)/.24));
+}
+
 export function chat(t,en,avatar){
   backdrop(t*.37);
-  const tool=t>=4,looking=t>2.3;
+  const tool=t>=4,looking=Math.round(t*60)>=138;
   const cpy=tool?(en?'Work inside Maya':'直接在 Maya 里'):(en?'Start with an idea':'像聊天一样');
   const sub=tool?(en?'Keep it editable.':'生成可编辑模型'):(en?'Show your drawings.':'说出想法');
   picture('buddyD',90,66,300);
   label(en?'Interaction concept':'交互示意',1810,111,29,mist,sans,'right');
   const local=tool?t-4:t;
   layer(()=>{
-    rise(cpy,104,390,en?60:tool?66:79,(local+.09)/.48,white);
-    rise(sub,100,522,en?57:tool?76:97,(local+.01)/.45,tool?gold:aqua);
-    const txt=tool?(en?'MCP  /  Maya':'MCP  /  Maya'):(en?'DCC Buddy':'DCC Buddy');
-    label(txt,110,613,38,mist,mono);
+    const headline=(str,y,size,delay,color)=>{
+      const p=ease((local+delay)/.48);
+      layer(()=>fitText(str,104,y,569,size,color),p,0,24*(1-p));
+    };
+    headline(cpy,390,en?60:tool?66:79,.09,white);
+    headline(sub,522,en?57:tool?76:97,.01,tool?gold:aqua);
+    label(tool?'MCP  /  Maya':'DCC Buddy',110,613,38,mist,mono);
     track(111,691,485,local/4,tool?gold:aqua,5);
   },1-smooth(at(local,3.80,4)));
-  const y=36*(1-ease(t/.54)),left=722;
+
+  // Grow downwards only. The image strip, user message and reply never reflow.
+  const enter=ease((t-1.07)/.37), expand=ease((t-4)/.32);
+  const bottom=515+227*ease((t-.81)/.38)+182*expand;
   layer(()=>{
     g.shadowColor='#060C1C66';g.shadowBlur=45;g.shadowOffsetY=18;
-    rect(left,175,1088,760,36,navy,'#50748E',2);g.shadowColor='#00000000';
-    for(let j=0;j<3;j++)disc(left+50+j*22,226,5.8,['#FF9982','#FFCB65','#72DDBC'][j]);
-    label(en?'Opening shot':'开场动画',left+539,238,33,white,bold,'center');
-    path([[left+1,274],[1809,274]],line,2);
-    for(let i=0;i<3;i++)attachment(actors[i].id+'idle',i*.09,1342+i*140,307,t);
-    const msg=en?'Animate these three. Make them smile together.':'让这三位一起笑起来，做成开场动画。';
-    const q=ease((t-.18)/.43);
+    rect(722,151,1088,bottom-151,32,navy,'#50748E',2);
+    g.shadowColor='#00000000';
+    for(let j=0;j<3;j++)disc(770+j*22,188,5.8,['#FF9982','#FFCB65','#72DDBC'][j]);
+    label(en?'Opening shot':'开场动画',1266,201,32,white,bold,'center');
+    path([[723,225],[1809,225]],line,2);
+    imageStrip(t,en);
+    const q=ease((t-.36)/.38);
     layer(()=>{
-      rect(863,463,884,93,26,inset);
-      fitText(msg,1704,523,800,40,white,sans,'right');
-    },q,0,26*(1-q));
-    const r=ease((t-1.08)/.41);
+      const msg=en?'Animate these three. Make them smile together.':'让这三位一起笑起来，做成开场动画。';
+      const w=en?893:710;
+      rect(1758-w,406,w,78,23,'#203A55');
+      fitText(msg,1728,457,w-60,36,white,sans,'right');
+    },q,0,12*(1-q));
+
     layer(()=>{
-      const h=tool?131:124;
       const {image,index}=avatar;
-      g.drawImage(image,index%12*128,Math.floor(index/12)*128,128,128,777,596,h,h);
-      const d=tool?(en?'Fold  ·  Working in Maya':'折角团  ·  正在调用 Maya'):looking?(en?'Xiao X  ·  Searching':'小X  ·  检索中'):(en?'Xiao X  ·  Thinking':'小X  ·  思考中');
-      fitText(d,938,641,786,35,tool?gold:aqua);
-      const reply=tool?(en?'Building the three characters…':'正在搭建三位角色的模型…'):looking?(en?'Checking the drawings and the scene.':'我先核对设计稿和场景。'):(en?'I’ll start with the drawings.':'先从三张设计稿开始。');
-      fitText(reply,938,710,805,40,white,sans);
-      const progress=tool?clamp((t-4)/3):clamp((t-1.16)/2);
-      layer(()=>{
-        rect(790,775,955,98,22,panel,line,1.5);
-        const status=tool?'MCP   /   Maya':(en?'References':'参考图');
-        label(status,829,836,31,white,tool?mono:bold);
-        if(tool){
-          orbit(1681,824,22,T*.79,gold,6,t*4);
-          for(let j=0;j<12;j++){
-            const h=9+21*(.5+.5*Math.sin(t*7+j*.52));
-            rect(1390+j*14,824-h/2,7,h,3,aqua)
-          }
-        }else{label('03  /  03',1696,836,31,mint,mono,'right')}
-      },ease(progress*4));
-    },r,0,32*(1-r))
-  },1,0,y);
+      g.drawImage(image,index%12*128,Math.floor(index/12)*128,128,128,758,507,128,128);
+      const name=tool?(en?'Fold':'折角团'):(en?'Xiao X':'小X');
+      const status=tool?(en?'Working in Maya':'正在调用 Maya'):looking?(en?'Searching':'检索中'):(en?'Thinking':'思考中');
+      const width=label(name,911,550,35,tool?gold:aqua);
+      disc(931+width,539,4,tool?gold:aqua);
+      label(status,951+width,549,26,mist,sans);
+      const reply=tool?(en?'Building three editable models in Maya.':'我来搭建三个可编辑的角色模型。'):
+        looking?(en?'Let me check their expressions and poses.':'我先核对三位的表情和姿态。'):
+          (en?'First, let me check the drawings.':'我先看看这三张设计稿。');
+      fitText(reply,911,607,847,36,white,sans);
+    },enter,0,14*(1-enter));
+
+    layer(()=>{
+      const color=tool?gold:aqua;
+      rect(911,637,847,72,18,panel,line,2);
+      orbit(952,673,13,T*.75,color,4,t*4);
+      const action=tool?(en?'Maya   /   Create a character group':'Maya   /   创建角色分组'):
+        (en?'View images   /   3 references':'查看图像   /   3 张角色参考图');
+      fitText(action,985,684,548,28,white,sans);
+      label(tool?'MCP':en?'Images':'图像',1685,683,25,color,tool?mono:sans,'right');
+      path([[1711,667],[1721,676],[1731,667]],mist,3);
+    },ease((t-1.29)/.29));
+    layer(()=>mayaSnippet(en,t-4.27),ease((t-4.27)/.26));
+  },1,0,36*(1-ease(t/.54)));
   if(tool){
     for(const [j,key] of specialists.entries()){
       const f=pop((t-4.04-j*.09)/.61);
       layer(()=>picture(key+'agent',-40,-40,80),f,140+j*81,810,f);
     }
-    rise(en?'Seven specialists, one workflow':'桌宠出动，七位专员分工',107,921,36,(t-4.63)/.54,white,sans);
+    const phase=ease((t-4.63)/.54);
+    layer(()=>fitText(en?'Seven specialists, one workflow':'桌宠出动，七位专员分工',107,912,567,36,white,sans),phase,0,16*(1-phase));
   }
 }
 
