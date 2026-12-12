@@ -3,3 +3,5 @@ node_modules/
 __pycache__/
 output/kits/
 tools/promo/music/.render/
+tools/houdini/.work/
+studio/production/houdini/scenes/
