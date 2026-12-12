@@ -1,27 +1,33 @@
-# DCC-MCP Artwork
+# DCC-MCP 设计工作室
 
-**Public design archive of the [DCC-MCP organization](https://github.com/dcc-mcp).** The role-mark snapshot is `0.1.0-rc.1`, not a stable product release. The original Mitre and Return studies are retained. Their Server and Client adaptations below are proposals, not approved replacements for the channel avatar or the horizontal DCC-MCP lockup.
+**Studio 0.2.0-rc.1** · [中文设计手册](output/pdf/DCC-MCP-Studio.pdf) · [Agent 接入](AGENTS.md) · [源码与生成](BUILD.md) · [历史备份](backup/README.md) · [范围与来源](NOTICES.md)
 
-**[Browse all design collections](collections/README.md)** · [Persona Lab and Foldbook](collections/personas/README.md) · [Design history](history/README.md) · [Palette](palette.json)
+![小L写出纸鹤的结构，小X画出它的翅膀](studio/art/cover.webp)
 
-![Server and Client role proof](proofs/role-pair.png)
+小L写程序，变成桌宠时叫**方糖**。小X画分镜，变成桌宠时叫**折角团**。小C是戴着青色耳机的胖鸭。它能坐满工作室，也能趴在一颗键帽上。
 
-| Need | Start here |
+| 想做的事 | 直接打开 |
 | --- | --- |
-| Edit the role geometry | [Server: Mitre / Socket](marks/server.svg) · [Client: Return / Sweep](marks/client.svg) |
-| Browse cross-platform and character designs | [Collection index](collections/README.md) · [Persona Lab](collections/personas/) · [Website Agent Crew](collections/agent-crew/) · [Product press kits](collections/identity-kits/) |
-| Find the parent artwork and reasons for each iteration | [Design history](history/README.md) · [unaltered Mitre](history/05-folds/mitre.svg) · [unaltered Return](history/05-folds/return.svg) |
-| Use SVGs, avatars, icons, QR badges or one-ink artwork | [Usage guide](USAGE.md) |
-| Consume colors or find a role programmatically | [sRGB tokens](palette.json) · [role catalog](catalog.json) |
-| Take a portable asset without installing design tools | [Server exports](exports/server/) · [Client exports](exports/client/) · [snapshot digests](exports/manifest.json) |
-| Propose a new derivative or promote a version | [Stewardship and release process](STEWARDSHIP.md) |
+| 设计新产品、选 Logo | [总标、Desktop、Buddy 与 CUA](studio/brand/README.md) · [平台图标包](studio/brand/desktop/kit.zip) · [应用对照](studio/proofs/identity.png) |
+| 做桌宠、专员与衍生插画 | [10 个角色、50 个姿态](studio/pets/README.md) · [小C设定](studio/art/c.webp) · [分工图](studio/proofs/crew.png) · [八种 DCC 工作流](studio/proofs/workflows.png) |
+| 实现对话与工具界面 | [交互规范](studio/ui/README.md) · [明暗主题 CSS](studio/ui/tokens.css) · [机器可读的规范](studio/system.json) · [窄屏](studio/proofs/panels.png) |
+| 用中英文品牌字 | [Buddy Ink 字库](studio/font/README.md) · [标题体](studio/font/BuddyInkDisplay.ttf) · [A4 印样](studio/font/print.png) |
+| 给团队发微信表情 | [团团催进度](studio/wechat/pm/png/) · [小C和伙伴](studio/wechat/crew/gif/) · [配套素材与投稿说明](studio/wechat/README.md) |
+| 做动画、游戏、短片 | [纸鹤剧场](studio/production/README.md) · [可编辑模型、动作与道具](studio/production/models/) · [装配方法](tools/models/README.md) · [Godot 样例](https://github.com/dcc-mcp/showcase/pull/66) |
+| 找厂商打样 | [工艺总表](studio/merch/README.md) · [首样单](studio/merch/specification.pdf) · [40 款 BOM](studio/merch/BOM.csv) · [打印模型](studio/merch/print/) |
 
-## Why a separate repository?
+## 设计取舍
 
-The horizontal lockup, channel identity, two role marks and future merchandise outlive any particular Rust or desktop release. This repository keeps their editable files, visual decisions and upstream provenance together. The role-mark catalog preserves its original candidate snapshot. Public archiving does not promote a design to production or transfer third-party trademarks. See [notices and reuse](NOTICES.md).
+总标只留开口的 D 和一枚关键帧。Desktop 用取景框，Buddy 把两位搭档的眼形收进同一个对话框。表演中人形、桌宠与职业工具分别管理，工种不会改变角色名。卡通是主线，CG 模型负责镜头与游戏复用，真人只留站位参考。
 
-The upstream holds editable art and proof sheets. A product takes only its pinned, reviewed exports. It must not fetch `main`, render artwork, or download a logo during a release build. The core docs and channel identity remain family marks; they do not automatically adopt either role. A future Desktop client may adopt the Client mark without changing the Server.
+![小C加入小L和小X的纸鹤工作室](studio/art/introC.webp)
 
-## Build the kit
+### 小X客串项目经理
 
-From this directory, verify the checked-in snapshot with `node tools/export.mjs --check`. Use `node tools/export.mjs` to re-export after an intentional source edit (ImageMagick 7 required). Then run `node proofs/render.mjs` to update the review sheet from the archived parent drawings and the actual native app pixels. Use the validation output and the pair proof for review before updating any consumer pin. The read-only CI workflow verifies the snapshot and archived bytes; it cannot publish a release or approve an artwork change. See the usage guide for file formats; a background, size or theme is an export, not a new source of geometry.
+第一排对应用户给定的四句台词。文字由本项目的 Buddy Ink Display 排印。旧日常表情留在 [draft-daily](backup/draft-daily/)，不混入投稿。
+
+![团团催进度的十六个聊天场景](studio/proofs/wechat.png)
+
+### 交付与发布
+
+[跨仓库变更](ROLLOUT.md) · [新稿 SHA-256](studio.sha256) · [原始素材与生成记录](studio/art/prompts.json)。当前为候选版。开 PR、素材校验、平台审核和生产签样各自独立。软件在构建前固定必要资源，避免抓取浮动分支。

@@ -11,3 +11,6 @@
 /studio/brand/family/*.svg -text
 # The legacy repository is a byte-for-byte snapshot, including mixed newlines.
 /backup/2026-12-12/** -text
+*.ttf binary
+*.woff2 binary
+*.jpg binary

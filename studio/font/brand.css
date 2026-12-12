@@ -1,0 +1,15 @@
+/* Buddy Ink 0.100. Supply a full system fallback for running text. */
+@font-face {
+  font-family: "Buddy Ink";
+  src: url("./BuddyInk.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Buddy Ink Display";
+  src: url("./BuddyInkDisplay.woff2") format("woff2");
+  font-weight: 650;
+  font-display: swap;
+}
+.dcc-caption { font: 400 24px/1.25 "Buddy Ink", system-ui, sans-serif; }
+.dcc-display { font: 650 36px/1.25 "Buddy Ink Display", system-ui, sans-serif; }

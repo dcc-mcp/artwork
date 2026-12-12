@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-12",
+  "tool": "OpenAI built-in image_gen",
+  "rights": "Review required before third-party use or manufacture",
+  "entries": [
+    {
+      "id": "cover",
+      "source": "sources/cover.png",
+      "preview": "cover.webp",
+      "reference": [
+        "sources/cast.png",
+        "../../backup/2026-12-12/collections/personas/voxy/desk-pose-study.webp",
+        "../../backup/2026-12-12/collections/personas/foldbook/origin.webp"
+      ],
+      "transparent": false,
+      "prompt": "Use case: illustration-story. DCC-MCP original 2D cartoon series character key visual for an artists' and coders' creative partnership. The first reference is the approved identity lineup, second and third are the founders' original sketch style and pet designs. Redraw these EXACT four forms as an exceptionally appealing contemporary hand-drawn 2D animated feature illustration, big clear confident shapes, thick-to-thin aubergine ink contours, expressive eyes, two steps of flat cel shading per color, soft risograph flecks, warm ivory paper. Keep the sweet handmade personality from the sketch, NOT plastic 3D. Widescreen 16:9 frame, clean edge to edge composition, uncluttered warm buttercream field with faint sky-blue squared graph paper fading at edges and tiny hand-drawn production doodles. No titles, words, watermark, branding or panels.\nCenter left, animated BOY programmer (exact spiky dark navy hair with ONE angular cyan forelock, small floating gold 3-tip crown, boxy cyan jacket with dark cobalt cuffs, coral square zipper pull, cream tee, navy shorts and tan boots), sits cross-legged leaning forward, confidently typing on his foreshortened little navy laptop. On the back of its lid a single clean mint-colored code pictogram </>. A short trail of cyan pixel squares and matching curly braces grow from the laptop into the left wing of a SMALL ivory origami crane with one brass hinge hovering right in the center. Center right, animated GIRL illustrator with navy bob, cream forelock, exactly ONE turquoise fabric tab with amber square on viewer right, quilted pale mint smock with three coral X clasps, plum envelope pocket, tan boots, is kneeling in a mirrored dynamic pose with big sketchbook in her lap, brushing the bird's right wing into existence with a long wooden pencil. A single curving vermilion-pink brush stroke with a few flecks of apricot paint arcs toward the bird. They gaze joyfully at their joint creation. Both characters equally large, two-head-tall chibi artists, matching poses but distinct personalities. At outer left floats the much smaller cyan cube boy pet with tiny gold crown and two ivory ball paws. At outer right floats the cream seed girl pet with teal folded tab and two ball paws. Keep all silhouettes fully in frame. A charming story in a single frame, detailed yet instantly readable."
+    },
+    {
+      "id": "cast",
+      "source": "sources/cast.png",
+      "preview": "cast.webp",
+      "reference": [
+        "../../backup/2026-12-12/collections/personas/voxy/desk-pose-study.webp",
+        "../../backup/2026-12-12/collections/personas/foldbook/origin.webp"
+      ],
+      "transparent": false,
+      "prompt": "Use case: stylized-concept. A premium original character model sheet for DCC-MCP Agent Buddy. Input reference 1 is the male lead's pet form, a floating cyan cube with indigo side plane, white rounded rectangular eye sockets, gold three-point floating crown, ball paws. Input 2 is the female lead in pet and pocket artisan form: cream seed, warm dark low oval eyes, blush, folded teal fabric tab with indigo reverse, ONE square amber pin on upper viewer-right. Preserve these traits exactly. Translate them into beautifully crafted collectible maquettes, velvety matte vinyl, fine woven textiles, hand-painted rosy cheeks, subtle beveled edges and seam details, soft studio key from upper left, delicate shadows, warm off-white seamless cyclorama. Dark navy hair as soft sculpted chunky locks, simple glossy dark brown oval eyes with clear highlights. Full body, big head, very short limbs, 2 heads tall, no exposed skin beyond face and hands, warm workwear, matching scale. No letters anywhere, no words, logos, watermarks, scenery or packaging. Landscape 16:9.\nA perfectly balanced cast lineup like a designer toy catalog. Four distinct full figures standing in ONE horizontal row together, even gaps, faces to camera with slight 3/4 angles toward the center. From LEFT to RIGHT: (1) small hovering cyan crowned cube boy pet from first reference, NO keyboard. (2) full-height male lead, pocket artisan boy with tousled cropped dark navy hair, a small ice-blue blocky forelock and a tiny floating three-point gold crown above his hair. Boxy cyan work jacket with a deep cobalt collar and cuffs over a cream tee, one square vermilion zipper pull, dark cropped wide worker trousers and tan suede boots. Carries a single little keyboard under one arm. Confident, warm smile. (3) equal-height female lead, pocket artisan girl from second reference with navy bob, cream lightning forelock, a cyan folded temple tab on viewer right with single brass square pin, quilted pale teal smock with three coral X fasteners and a plum envelope pocket, tan boots. Holds a long wooden pencil. Enthusiastic open smile. (4) smaller Fold milk seed pet from second reference with teal tab on viewer right and round detached paws. No crowns on female forms. Two pets at far edges float at hip level, each roughly half as tall as its human counterpart. Two equal-size artisans in the middle. All four silhouettes fully separated, generous air around the group. Exactly these four."
+    },
+    {
+      "id": "hero",
+      "source": "sources/hero.png",
+      "preview": "hero.webp",
+      "reference": [
+        "../../backup/2026-12-12/collections/personas/voxy/desk-pose-study.webp",
+        "../../backup/2026-12-12/collections/personas/foldbook/origin.webp"
+      ],
+      "transparent": false,
+      "prompt": "Use case: stylized-concept. DCC-MCP Agent Buddy original brand art. Two reference images define the EXACT identity of two forms of Voxy. From image one take ONLY the floating cyan sugar cube character, called Classic. From image two take ONLY the large ivory dumpling at top left, called Fold. Ignore the human, desk, text and alternate sketches. Reimagine both as premium handcrafted, subtly textured soft-touch matte designer toys with velvety ceramic finish, tiny crisply beveled edges, near-black espresso glass eyes with one white catchlight each, apricot blush dashes and short expressive mouth. Classic has rounded cube cyan blue face, deep cobalt left side, pale sky top plane, two large rounded white rectangular eye sockets with inky pupils, and a tiny detached warm yellow THREE-POINT crown floating above. Fold is a plump warm milk-white seed with soft cheek lobes, dark oval eyes low on face, a single folded turquoise fabric tab with indigo reverse and ONE square honey-colored brass stud on its upper VIEWER RIGHT temple. No ears. Both have two tiny, detached, ivory ball paws (no fingers, arms, legs or bodies). Make them iconic, charming, useful little studio artisans. Contemporary art direction, precise shape language, super-soft contact shadows, warm key from upper left and cool bounce, tactile macro detail. No text, no labels, no watermarks, no logos, no fake UI. Landscape 16:9 full bleed.\nCreate one striking brand campaign cover image. Seamless very pale warm alabaster studio sweep. Left, Classic lightly hovering with an eager smile and a slight clockwise tilt, looking diagonally down at a central object. Right, Fold almost resting on the ground with two minuscule feet tucked under, focused curious expression looking left. They are balancing a single bright apricot-orange keyframe diamond between their inner paws, suspended on one slender dark navy physical Bézier spline that arcs gracefully in a shallow wave from the far left edge to the far right edge. Show two small cyan ball joints along this spline and a tangent handle. The spline goes BEHIND the faces, never over them. Close three-quarter view at their eye level, both sculptures occupy most of image with breathing room top and sides, each about 52% of image height, clear space between the silhouettes. No plinths, extraneous props, confetti, symbols or scenery. Like a beautifully styled real collectible toy photograph for an industrial design magazine."
+    },
+    {
+      "id": "turn",
+      "source": "sources/turn.png",
+      "preview": "turn.webp",
+      "reference": [
+        "sources/cast.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: stylized-concept. Reference image is our original cast, the two CENTER human pocket artisans are the male Classic and female Fold. Match them exactly: boy's gold floating three-point crown, chunky navy spiky short hair, angular sky-blue forelock, teal boxy work jacket with cobalt collar and cuffs, coral square zipper, cream undershirt, navy cargo shorts, tan suede boots. Girl's navy bob with cream forelock, folded turquoise tab with one square amber pin on viewer right in front view (character left), quilted seafoam smock, three coral X closures and plum envelope pocket, dark leggings, tan boots. Both have glossy dark oval eyes, peach blush, very large heads, compact chibi proportions two heads tall. Preserve the sculpted hair, tactile stitching and premium matte designer maquette look, no generic replacements. Only these two humans. Omit both pets. Landscape 16:9. No text, words, lettering, watermark, UI, logo or brand marks.\nCreate a very precise full-body turnaround MODEL sheet for 3D modelers. Warm white flat paper with a few hairline pale grey horizontal registration guides, seamless floor, flat neutral frontal studio lighting, minimal soft shadows, strict orthographic, no perspective. Exactly TWO horizontal ROWS of four figures, EIGHT total. All figures same size and height, inside margins with feet visible, equal gaps. TOP row: the SAME BOY in four poses: direct front, 45 degree front three-quarter, strict side profile looking left, direct back view. BOTTOM row: the SAME GIRL in four poses in identical order. Keep accessories on the correct side as she turns. Both stand neutrally feet flat apart with arms slightly held out and hands empty. NO pencil, keyboard or extra props. Consistent faces and outfits across views, especially the back of boy's jacket with one central pleat, plain quilted back of girl's coat with one envelope-shaped seam. No other images."
+    },
+    {
+      "id": "gear",
+      "source": "sources/gear.png",
+      "preview": "gear.webp",
+      "reference": [
+        "sources/cast.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: stylized-concept. Reference image is our original cast, the two CENTER human pocket artisans are the male Classic and female Fold. Match them exactly: boy's gold floating three-point crown, chunky navy spiky short hair, angular sky-blue forelock, teal boxy work jacket with cobalt collar and cuffs, coral square zipper, cream undershirt, navy cargo shorts, tan suede boots. Girl's navy bob with cream forelock, folded turquoise tab with one square amber pin on viewer right in front view (character left), quilted seafoam smock, three coral X closures and plum envelope pocket, dark leggings, tan boots. Both have glossy dark oval eyes, peach blush, very large heads, compact chibi proportions two heads tall. Preserve the sculpted hair, tactile stitching and premium matte designer maquette look, no generic replacements. Only these two humans. Omit both pets. Landscape 16:9. No text, words, lettering, watermark, UI, logo or brand marks.\nDesign a practical game equipment and costume expansion sheet on a pale powder-blue seamless floor. Four full length figures standing side by side at equal scale, evenly spaced, generously framed with feet visible. From left to right, BOY then GIRL as field riggers, then BOY then GIRL as projectionists. KEEP their original faces, hair, crown and tab visible, boots, outlines, and their signature red clasps. Field riggers wear modular dark cobalt climbing chest harnesses over original clothes, little spools of violet rigging cord and brass carabiners on the hip, and compact backpacks. Boy holds a violet three-joint linkage, girl holds an amber ring-shaped controller. Projectionists wear short sleeveless translucent apricot rain capes over their original clothes with reef-blue edging, little frosted glass canisters on their backs. Boy holds a cylindrical miniature reel of glowing cyan film and girl holds an antique brass lantern with warm star dust inside. No hats or weapons. Below them an orderly short row of five SEPARATE unmounted props on the same floor like a product flat lay: purple linkage, ring, rigger backpack, small film canister and lamp. Restrained studio lighting, tactile resin, cloth, copper, crisp vivid readable silhouettes. Nothing overlaps."
+    },
+    {
+      "id": "rig",
+      "source": "sources/rig.png",
+      "preview": "rig.webp",
+      "reference": [
+        "sources/cast.png",
+        "sources/gear.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: stylized-concept, original DCC-MCP mini-series key frame. First reference: exact faces, identity and size of our two human pocket artisans (center pair ONLY). Second reference: wardrobe and props. Boy Classic: short tousled navy hair with sky-blue forelock and tiny floating three-point gold crown, cyan boxy jacket, cobalt cuffs, square coral zipper, dark shorts. Girl Fold: navy bob with cream forelock, folded turquoise fabric tab with square amber pin on upper viewer-right, quilted pale teal smock with three X clasps and plum pocket. Keep them two heads tall, warm skin, tiny tan boots, glossy dark eyes and rosy blush; equal billing, fully clothed. Consistent miniature soft-touch vinyl toy art direction, handstitched cloth, polished brass, soft volumetric cinematic lighting, an evocative and focused still with clean silhouette separation. Landscape 16:9. No text, labels, lettering, UI overlays, logos, watermark, additional people or pets.\nMaya-style rigging workshop. They are both wearing the navy rigger backpack harnesses from the LEFT pair of the second reference. In a dusky cobalt-blue miniature theater workshop an elegant articulated mechanical paper crane (an origami BIRD made of warm ivory paper and brass hinges, wings wide) is suspended in the middle of the frame above a mahogany workbench. Clear left-to-right work sequence in a single scene: Classic on the left carefully holds a small physical violet three-joint linkage, the bird is in the center with a thin ghosted violet two-bone tapered diamond joint chain and 3 brass pivot points accurately tracking its left wing, on the right Fold reaches up to turn a glowing thin golden circular rig control around the posed and lifted right wing tip. Show thin cyan and violet 3D NURBS control rings at the bird's chest and wing hinges like an animator's character rig. Clean precise control curves integrated in space, not a tangle. Both characters are in dynamic intent poses, looking up at the actual wing. Shallow depth of field with soft-focus wood tools behind. Dramatic cool rim light and warm work lamp. Make the wing articulation understandable from one glance."
+    },
+    {
+      "id": "fx",
+      "source": "sources/fx.png",
+      "preview": "fx.webp",
+      "reference": [
+        "sources/cast.png",
+        "sources/gear.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: stylized-concept, original DCC-MCP mini-series key frame. First reference: exact faces, identity and size of our two human pocket artisans (center pair ONLY). Second reference: wardrobe and props. Boy Classic: short tousled navy hair with sky-blue forelock and tiny floating three-point gold crown, cyan boxy jacket, cobalt cuffs, square coral zipper, dark shorts. Girl Fold: navy bob with cream forelock, folded turquoise fabric tab with square amber pin on upper viewer-right, quilted pale teal smock with three X clasps and plum pocket. Keep them two heads tall, warm skin, tiny tan boots, glossy dark eyes and rosy blush; equal billing, fully clothed. Consistent miniature soft-touch vinyl toy art direction, handstitched cloth, polished brass, soft volumetric cinematic lighting, an evocative and focused still with clean silhouette separation. Landscape 16:9. No text, labels, lettering, UI overlays, logos, watermark, additional people or pets.\nHoudini particle FX, spectacle scene. Both wear the translucent apricot projectionist capes from the RIGHT pair of the second reference. In a dark miniature indigo paper theater, the girl Fold on the LEFT, climbing a little gilt stage step, tilts her glowing brass star lantern. From the lantern emerges a single luminous sweeping stream of fine golden dust with bright small blue motes, sinuous curled advection, physically beautiful suspended particles. It curls across the center and builds the silhouette of one soaring ivory folded PAPER CRANE with brass hinges (origami bird) in the upper right. The bird's trailing wing is still made of particles. Boy Classic stands on the right of the stage holding a cyan glowing film reel, gazing upward in astonishment. Clear three stages emitter to swirling particles to bird all in one image. Dust lights their excited faces realistically, rich deep navy shadows, scalloped theater proscenium in silhouette, atmospheric depth, moody, nuanced, visually arresting. No clipping main subjects. A real story moment."
+    },
+    {
+      "id": "cel",
+      "source": "sources/cel.png",
+      "preview": "cel.webp",
+      "reference": [
+        "sources/fx.png",
+        "sources/cast.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: illustration-story. Translate the supplied first image of a handmade paper-crane theater climax into ONE horizontal 16:9 frame of an original hand-drawn 2D animated short. Preserve the two human character identities, wardrobe, and props as in the first reference, and their face design from the second. An exciting different shot: low angle, medium-wide dynamic camera looking up from the stage floor. The giant ivory origami crane with brass hinges swoops over our heads from upper left to upper right, wing boldly foreshortened, leaving a sweeping ribbon of golden stardust. In foreground the boy with floating three-point crown and one sky blue forelock ducks under a wing holding the cyan film reel, girl with navy bob, cream forelock, teal temple tab on viewer right, three coral X clasps and plum pocket raises the brass star lantern, her translucent orange cape billowing, both grinning excitedly. Inspired by traditional cel painting with aubergine brush outlines, exactly two flat tones per shape, vivid poster-like graphic shadow shapes, pencil dry brush, hand-painted gouache background of deep midnight blue scalloped theater curtains with distant cut paper clouds, restrained film grain, cinematic staging, exaggerated action lines, no 3D rendering. No pet duplicates, NO text/marks/speech bubbles/logos/UI."
+    },
+    {
+      "id": "level",
+      "source": "sources/level.png",
+      "preview": "level.webp",
+      "reference": [
+        "sources/cast.png",
+        "sources/gear.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: stylized-concept, original DCC-MCP mini-series key frame. First reference: exact faces, identity and size of our two human pocket artisans (center pair ONLY). Second reference: wardrobe and props. Boy Classic: short tousled navy hair with sky-blue forelock and tiny floating three-point gold crown, cyan boxy jacket, cobalt cuffs, square coral zipper, dark shorts. Girl Fold: navy bob with cream forelock, folded turquoise fabric tab with square amber pin on upper viewer-right, quilted pale teal smock with three X clasps and plum pocket. Keep them two heads tall, warm skin, tiny tan boots, glossy dark eyes and rosy blush; equal billing, fully clothed. Consistent miniature soft-touch vinyl toy art direction, handstitched cloth, polished brass, soft volumetric cinematic lighting, an evocative and focused still with clean silhouette separation. Landscape 16:9. No text, labels, lettering, UI overlays, logos, watermark, additional people or pets.\nWide side-on 2.5D puzzle platformer game environment concept for the Clockwork Paper Theater. The two characters should be SMALL (each 15% of frame height) in the LEFT THIRD in side view, backpacks, one holding a violet link, the other a brass ring. Zoomed-out dollhouse cutaway view of the entire level. Stage craft wood and folded navy paper, warm brass hardware. Main visual focus is a gigantic origami mechanical ivory paper crane with brass hinged wings, perfectly sideways, making a long playable folding bridge across a ravine between two chunky flat wooden platforms in the MIDDLE. On the LEFT spawn platform is one large three-joint purple switch. The RIGHT landing platform holds a glowing golden star lantern and leads up two thick steps to a beautiful bright arched exit on the far right. Above the main path floats a single blue film reel collectible on a short upper shelf. Deep navy cut-paper skyline and glowing cloud cutouts in the background, giant gears and ropes underfoot, scalloped curtains framing top. Warm pool of light at landing. Clear traversable horizontal silhouettes with bright brass rims. Crisp high-end handcrafted stop-motion game art. No HUD."
+    },
+    {
+      "id": "live",
+      "source": "sources/live.png",
+      "preview": "live.webp",
+      "reference": [
+        "sources/cast.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: photorealistic-natural. Original DCC-MCP live-action series concept still. Use the reference cast only as wardrobe color and icon inspiration. Recast the two center characters as real, fictional contemporary Chinese adult creatives, male and female, both in their late twenties, natural adult human proportions and faces, no resemblance to any public figure. The left young man has short textured black hair with ONE subtle ice blue streak, a teal canvas work jacket with cobalt cuffs and a coral square zipper tab over an ivory t-shirt, a tiny three-point gold crown enamel pin on his lapel. The right woman has a short inky bob with a cream streak, single folded cyan hair clip with amber stud on viewer right, a pale teal quilted work jacket with three coral X closures and a plum envelope pocket. They sit across a cluttered real walnut prop makers desk in a small practical effects studio at blue hour, leaning toward each other, absorbed, smiling at the same beautifully folded ivory origami crane with brass hinges that she is holding. He is adjusting a violet three-link mechanism. A very small physical model of the golden-crowned cyan cube pet stands in front of him and tiny model of the round ivory folded tab pet in front of her, like the two outer figures in the original. They are clearly visible and palm-sized. Background out of focus navy theater curtain, paper cut sets, desk lamp and a little brass lantern casting warm light. Medium shot on 35mm, editorial cinematography, subtle film grain and real skin texture, prestige live action series, jewel tone palette, warm faces with cool rim. No extra people or characters, no UI, lettering, logos or watermark. Landscape 16:9."
+    },
+    {
+      "id": "l",
+      "source": "sources/l.png",
+      "preview": "l.webp",
+      "reference": [
+        "sources/cover.png",
+        "sources/turn.png"
+      ],
+      "transparent": true,
+      "prompt": "Use case: illustration-story. The first reference is the primary model for this ORIGINAL 2D animated cartoon series. Preserve its precise linework, color design, hair, proportions and facial acting. The second reference is only for costume construction, not style. Clean expressive aubergine ink lines, flat cel shadows and just a hint of printed pencil texture. Crisp at small size. No text, captions, words, logos, watermark, backdrop, shadows, confetti, scenery or panels. A single isolated sticker-ready full body drawing of JUST the human BOY programmer from image 1. Transparent background, no sticker rim or border. No pets or other characters. Standing, head to toe, facing 3/4 right, holding his little open navy laptop on one arm, other hand over keys, looking up with a clever reassuring smile, slightly raised eyebrow, active weight on one foot. Three-point floating gold crown, short spiky dark indigo hair, one sky-blue angular forelock, bright eyes, cyan work jacket, cobalt cuffs, coral square zipper pull, cream shirt, charcoal cargo shorts and tan work boots. Mint code pictogram on laptop lid. Two heads tall. Portrait canvas; fit everything inside including crown and shoes with clean transparent margin around all sides."
+    },
+    {
+      "id": "x",
+      "source": "sources/x.png",
+      "preview": "x.webp",
+      "reference": [
+        "sources/cover.png",
+        "sources/turn.png"
+      ],
+      "transparent": true,
+      "prompt": "Use case: illustration-story. The first reference is the primary model for this ORIGINAL 2D animated cartoon series. Preserve its precise linework, color design, hair, proportions and facial acting. The second reference is only for costume construction, not style. Clean expressive aubergine ink lines, flat cel shadows and just a hint of printed pencil texture. Crisp at small size. No text, captions, words, logos, watermark, backdrop, shadows, confetti, scenery or panels. A single isolated sticker-ready full body drawing of JUST the human GIRL artist from image 1. Transparent background, no sticker rim or border. No pets or other characters. Standing, head to toe, facing 3/4 left, holding her ivory spiral bound sketchbook in one arm, right hand holding a raised wooden pencil sketching a short curving vermilion calligraphic stroke in the air. A joyful inspired smile. Navy bob with one cream forelock and a single turquoise folded temple ribbon with brass square stud on viewer right, bright eyes, quilted seafoam artist smock with three coral X clasps and plum envelope pocket, black leggings and tan boots. Two heads tall. Portrait canvas; fit the whole figure including hair, raised pencil and shoes inside with clean transparent margin around all sides."
+    },
+    {
+      "id": "faces",
+      "source": "sources/faces.png",
+      "preview": "faces.webp",
+      "reference": [
+        "sources/cover.png",
+        "sources/turn.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: illustration-story. The first reference is the primary model for this ORIGINAL 2D animated cartoon series. Preserve its precise linework, color design, hair, proportions and facial acting. The second reference is only for costume construction, not style. Clean expressive aubergine ink lines, flat cel shadows and just a hint of printed pencil texture. Crisp at small size. No text, captions, words, logos, watermark, backdrop, shadows, confetti, scenery or panels. Create an animation artist's clean expression model sheet. 16:9 wide landscape, warm plain ivory background. EXACTLY TEN equally sized BIG detached cartoon heads in a regular 5-column by 2-row grid with small white gaps, no frames or guidelines, no bodies or props. Top row: the SAME BOY five times, each has SAME chunky spiky navy hair, blue angular forelock and tiny floating three-point gold crown. Bottom row: the SAME GIRL five times, consistent short round midnight bob, cream fringe, turquoise folded hair tab with one square amber pin always on viewer right, no crown. Five expressions from LEFT to RIGHT for both rows: calm smile eyes open, deep focused thinking looking diagonally down with a pursed mouth, surprised with open round mouth and raised eyebrows, concerned and apologetic with a tiny sweat drop, bursting into delighted laughter eyes squeezed shut. Vary head tilt to sell acting. Keep margins all around without clipping any hair or crowns."
+    },
+    {
+      "id": "goods",
+      "source": "sources/goods.png",
+      "preview": "goods.webp",
+      "reference": [
+        "sources/hero.png",
+        "sources/cover.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: product-mockup. A beautifully art directed studio catalog photograph of a coordinated physical merchandise sampling set for the two ORIGINAL pet characters in the first reference. Omit all people. Preserve the exact shape language and facial details. Left character: blue sugar cube, cobalt side face, white rounded-square eye sockets, small embroidered pink cheeks, cute W mouth, little flat 3-point golden crown sewn directly to the head, slim vermilion lower band, attached white ball paws. Right character: ivory round seed with chubby cheeks, glossy dark brown oval eyes in embroidery, tiny pink cheek stitches, distinct teal folded tab (indigo underside) on VIEWER RIGHT with one embroidered amber square, ball paws. Both friendly and warm. \nNeat arranged samples shot as a slightly elevated three-quarter tabletop product photo against a seamless matte light powder-blue cyclorama, soft directional key and natural contact shadow. Back row, two matching 15cm tall velvety plush dolls, visibly short minky pile, understated stitching, premium plush feel, sitting front facing. Front left two small full-color flat circular 58mm fridge magnets with pale mint grounds (one features each of the same two PET characters with dark cartoon outline). Front center two 60mm tall unpainted solid ivory 3d printed desk figurines of the same pet designs, single tone with raised facial details, simple low oval plinths and physical crown and fold touching the head. Front right two separate 50mm oval acrylic key fobs with small steel key rings, each one has a clean printed cartoon PET. Precisely laid out with comfortable gaps, all designs fully visible, big to small, no people or hands. High-end sample photograph not a collage. No text, captions, numbers, branding, graphic overlay or watermark. Widescreen 16:9."
+    },
+    {
+      "id": "c",
+      "source": "sources/c.png",
+      "preview": "c.webp",
+      "reference": [
+        "user-supplied:sha256:6dc70e7707dfabe9445861634ff5f6e532e363ba33eb3bf72bf40da7683fa543",
+        "sources/cover.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: stylized-concept. Create an original animated series sidekick, Xiao C, from the funny scale contrast of image 1, a gigantic yellow duck watching a programmer's work desk. Use ONLY the idea, NO scenery, words, brands or screens from the reference photo. Follow the exact charming inked 2D cartoon model, line weights, hand-drawn print texture, warm colors and staging of reference 2. Xiao C is an absurdly CHUBBY baby duck with a ridiculously large butter-yellow squishy pear belly spilling over the tiny orange webbed toes, almost no neck, round cheeks, tiny orange flattened beak, oval dark expressive eyes with white glints, warm coral blush marked with two dashes. One curled crest feather. Two little yellow flipper wings. His signature is a SINGLE compact circular navy earpiece with a thick mint cyan C-shaped open arc around the outside, worn on the duck's own right side (VIEWER LEFT when frontal). No letters printed on it. Thin navy band across head. C-shaped arc is the distinctive physical geometry. No crown, ribbon or clothing. No text, numbers, labels, logos, watermark. Art directed cream sketchbook paper with a few halftone shadows. Landscape wide 16:9. A clean production character sheet of this duck only, 5 DISTINCT drawings in 2 sizes. Left 46% of frame shows one full body hero portrait of duck facing three quarters to the right seated, belly out and listening intently, one wing touching the earpiece. On right half, a grid of 2 x 2 smaller sketches, delightful and separate: full side profile facing right watching a tiny unbranded open laptop, rear view showing the tail and thin headband, leaning forward giggling eyes closed, sleeping flattened on top of a navy keycap. Keep scale, shape and earpiece placement extremely consistent. No additional characters or clothing. Clean generous spacing."
+    },
+    {
+      "id": "introC",
+      "source": "sources/introC.png",
+      "preview": "introC.webp",
+      "reference": [
+        "user-supplied:sha256:6dc70e7707dfabe9445861634ff5f6e532e363ba33eb3bf72bf40da7683fa543",
+        "sources/cover.png"
+      ],
+      "transparent": false,
+      "prompt": "Use case: stylized-concept. Create an original animated series sidekick, Xiao C, from the funny scale contrast of image 1, a gigantic yellow duck watching a programmer's work desk. Use ONLY the idea, NO scenery, words, brands or screens from the reference photo. Follow the exact charming inked 2D cartoon model, line weights, hand-drawn print texture, warm colors and staging of reference 2. Xiao C is an absurdly CHUBBY baby duck with a ridiculously large butter-yellow squishy pear belly spilling over the tiny orange webbed toes, almost no neck, round cheeks, tiny orange flattened beak, oval dark expressive eyes with white glints, warm coral blush marked with two dashes. One curled crest feather. Two little yellow flipper wings. His signature is a SINGLE compact circular navy earpiece with a thick mint cyan C-shaped open arc around the outside, worn on the duck's own right side (VIEWER LEFT when frontal). No letters printed on it. Thin navy band across head. C-shaped arc is the distinctive physical geometry. No crown, ribbon or clothing. No text, numbers, labels, logos, watermark. Art directed cream sketchbook paper with a few halftone shadows. Landscape wide 16:9. Illustrate a playful episode in this series: the giant duck is squeezed comically behind a tiny creative workstation, its bill just above a row of miniature blue monitors. The monitors have only simple stylized line/circle drawings of a paper crane being rigged, no interface text. Sitting on the desktop facing us, the human BOY and GIRL from the CENTER of the second reference look up at their new friend, in a burst of laughter. Preserve their exact cartoon designs, his spiky dark navy hair, angular sky blue forelock, floating three-point crown, cyan jacket with cobalt cuffs and red square zipper, his navy laptop; and her bob, cream forelock, turquoise tab with amber pin on viewer right, mint smock with three coral X fasteners, plum pocket and sketchbook. The duck's wing presses a large orange keycap in the middle, one ivory origami paper crane pops out of the workstation with golden sparks. Just three characters: two human artisans and duck. No other pets. No UI, no text or speech bubbles. Clean warm artist's workroom with tall window, golden afternoon light, pale cyan shadows. Cinematic and hilarious, polished hand-drawn story illustration."
+    },
+    {
+      "id": "pm1",
+      "source": "sources/pm1.png",
+      "preview": "pm1.webp",
+      "reference": [
+        "sources/x.png",
+        "sources/faces.png"
+      ],
+      "transparent": true,
+      "prompt": "Use case: illustration-story. Create a production TRANSPARENT SQUARE SPRITE SHEET of FOUR SEPARATE chat stickers in a rigid equally spaced TWO by TWO layout. Transparent PNG. Reference 1 is the exact original cartoon FEMALE character Xiao X to draw. Reference 2 bottom row is her expression guide. Use ONLY this GIRL with chin length navy bob, single cream forelock, turquoise folded ribbon with small amber square stud on screen RIGHT, plum eyes, blush and mint quilted artist smock with coral X fasteners. She is the project manager. Keep the character's coloring, outfit, warm lively cartoon linework, plum outline and cel shadows, simplified and bold for tiny chat size. Each drawing is a big expressive chibi HEAD AND UPPER TORSO bust with a small work prop, character acting exaggerated for comedy. Distinct gestures. NO other characters, no duck or pets, NO crown. NO words, lettering, writing, logos, watermark or speech bubbles anywhere. NO background or grid lines. No white sticker border. Each one floating independently in its OWN QUADRANT. IMPORTANT: keep a generous TRANSPARENT cross of empty pixels along the exact horizontal and vertical halfway lines of the canvas for mechanical slicing into four equal squares. Keep all four drawings complete with generous outer padding too. Equal face sizes. Do not let any hair, props or action marks touch a border. Visible hands with clear simple shapes. Square aspect. TOP LEFT: asking when she will get it, impatient raised eyebrow, pushing out an empty upturned palm toward the viewer while holding a tiny round alarm clock in her other hand. TOP RIGHT: estimating a task duration, quizzical tilted head, looking carefully at a miniature glass sand timer, pencil at her chin. BOTTOM LEFT: furious about yet another delay, puffed cheeks, eyebrows slanting sharply, brandishing a flipped grid calendar with a big red cross, little red anger mark. BOTTOM RIGHT: appalled at the budget being exceeded, shocked white eyes, clutching an upside-down empty coral coin purse with a single golden coin falling out, tiny sweatdrop."
+    },
+    {
+      "id": "pm2",
+      "source": "sources/pm2.png",
+      "preview": "pm2.webp",
+      "reference": [
+        "sources/x.png",
+        "sources/faces.png"
+      ],
+      "transparent": true,
+      "prompt": "Use case: illustration-story. Create a production TRANSPARENT SQUARE SPRITE SHEET of FOUR SEPARATE chat stickers in a rigid equally spaced TWO by TWO layout. Transparent PNG. Reference 1 is the exact original cartoon FEMALE character Xiao X to draw. Reference 2 bottom row is her expression guide. Use ONLY this GIRL with chin length navy bob, single cream forelock, turquoise folded ribbon with small amber square stud on screen RIGHT, plum eyes, blush and mint quilted artist smock with coral X fasteners. She is the project manager. Keep the character's coloring, outfit, warm lively cartoon linework, plum outline and cel shadows, simplified and bold for tiny chat size. Each drawing is a big expressive chibi HEAD AND UPPER TORSO bust with a small work prop, character acting exaggerated for comedy. Distinct gestures. NO other characters, no duck or pets, NO crown. NO words, lettering, writing, logos, watermark or speech bubbles anywhere. NO background or grid lines. No white sticker border. Each one floating independently in its OWN QUADRANT. IMPORTANT: keep a generous TRANSPARENT cross of empty pixels along the exact horizontal and vertical halfway lines of the canvas for mechanical slicing into four equal squares. Keep all four drawings complete with generous outer padding too. Equal face sizes. Do not let any hair, props or action marks touch a border. Visible hands with clear simple shapes. Square aspect. TOP LEFT: peeking suspiciously above a small open indigo laptop, expectant narrow eyes looking at camera. TOP RIGHT: she holds a tiny nearly empty battery meter with a red fill and one hand half raised, serious questioning eyes. BOTTOM LEFT: dramatically checking two wristwatches, frantic with a huge bead of sweat and wide eyes. BOTTOM RIGHT: pauses to listen holding a teal telephone receiver to her ear, arched eyebrow and skeptical expression."
+    },
+    {
+      "id": "pm3",
+      "source": "sources/pm3.png",
+      "preview": "pm3.webp",
+      "reference": [
+        "sources/x.png",
+        "sources/faces.png"
+      ],
+      "transparent": true,
+      "prompt": "Use case: illustration-story. Create a production TRANSPARENT SQUARE SPRITE SHEET of FOUR SEPARATE chat stickers in a rigid equally spaced TWO by TWO layout. Transparent PNG. Reference 1 is the exact original cartoon FEMALE character Xiao X to draw. Reference 2 bottom row is her expression guide. Use ONLY this GIRL with chin length navy bob, single cream forelock, turquoise folded ribbon with small amber square stud on screen RIGHT, plum eyes, blush and mint quilted artist smock with coral X fasteners. She is the project manager. Keep the character's coloring, outfit, warm lively cartoon linework, plum outline and cel shadows, simplified and bold for tiny chat size. Each drawing is a big expressive chibi HEAD AND UPPER TORSO bust with a small work prop, character acting exaggerated for comedy. Distinct gestures. NO other characters, no duck or pets, NO crown. NO words, lettering, writing, logos, watermark or speech bubbles anywhere. NO background or grid lines. No white sticker border. Each one floating independently in its OWN QUADRANT. IMPORTANT: keep a generous TRANSPARENT cross of empty pixels along the exact horizontal and vertical halfway lines of the canvas for mechanical slicing into four equal squares. Keep all four drawings complete with generous outer padding too. Equal face sizes. Do not let any hair, props or action marks touch a border. Visible hands with clear simple shapes. Square aspect. TOP LEFT: squinting through a big round magnifying glass that makes one eye huge, looking for details. TOP RIGHT: an absurdly tall colorful stack of paper documents in her arms, barely coping, tired half closed eyes. BOTTOM LEFT: calmly defending her time by crossing both arms in a clear X gesture in front of chest, stubborn pout, eyes closed. BOTTOM RIGHT: eyes sparkling with a mischievous smile, holding thumb and index finger close together to indicate just a tiny bit."
+    },
+    {
+      "id": "pm4",
+      "source": "sources/pm4.png",
+      "preview": "pm4.webp",
+      "reference": [
+        "sources/x.png",
+        "sources/faces.png"
+      ],
+      "transparent": true,
+      "prompt": "Use case: illustration-story. Create a production TRANSPARENT SQUARE SPRITE SHEET of FOUR SEPARATE chat stickers in a rigid equally spaced TWO by TWO layout. Transparent PNG. Reference 1 is the exact original cartoon FEMALE character Xiao X to draw. Reference 2 bottom row is her expression guide. Use ONLY this GIRL with chin length navy bob, single cream forelock, turquoise folded ribbon with small amber square stud on screen RIGHT, plum eyes, blush and mint quilted artist smock with coral X fasteners. She is the project manager. Keep the character's coloring, outfit, warm lively cartoon linework, plum outline and cel shadows, simplified and bold for tiny chat size. Each drawing is a big expressive chibi HEAD AND UPPER TORSO bust with a small work prop, character acting exaggerated for comedy. Distinct gestures. NO other characters, no duck or pets, NO crown. NO words, lettering, writing, logos, watermark or speech bubbles anywhere. NO background or grid lines. No white sticker border. Each one floating independently in its OWN QUADRANT. IMPORTANT: keep a generous TRANSPARENT cross of empty pixels along the exact horizontal and vertical halfway lines of the canvas for mechanical slicing into four equal squares. Keep all four drawings complete with generous outer padding too. Equal face sizes. Do not let any hair, props or action marks touch a border. Visible hands with clear simple shapes. Square aspect. TOP LEFT: holding a large red pencil checking a small proof sheet full of red circles, an intense determined expression. TOP RIGHT: leans eagerly toward camera with a shiny round brass hand bell ringing, lively open mouth and delighted eyes. BOTTOM LEFT: approving a delivery with a chunky red rubber stamp thumping onto a sheet of paper, decisive confident wink. BOTTOM RIGHT: overjoyed relief, laughing with tears at corners of eyes, triumphantly raises a small golden trophy, two tiny glints."
+    }
+  ]
+}

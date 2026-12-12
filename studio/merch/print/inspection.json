@@ -1,0 +1,142 @@
+[
+  {
+    "file": "F01-classic.stl",
+    "xyz_mm": [
+      54.0,
+      44.28,
+      60.0
+    ],
+    "triangles": 11144,
+    "volume_cm3": 70.14,
+    "watertight": true,
+    "shells": 1,
+    "euler": 2,
+    "base_z_mm": 0
+  },
+  {
+    "file": "F02-fold.stl",
+    "xyz_mm": [
+      54.0,
+      44.28,
+      49.844
+    ],
+    "triangles": 15046,
+    "volume_cm3": 56.46,
+    "watertight": true,
+    "shells": 1,
+    "euler": 2,
+    "base_z_mm": 0
+  },
+  {
+    "file": "F03-chick.stl",
+    "xyz_mm": [
+      54.0,
+      44.28,
+      57.2
+    ],
+    "triangles": 19356,
+    "volume_cm3": 53.24,
+    "watertight": true,
+    "shells": 1,
+    "euler": 2,
+    "base_z_mm": 0
+  },
+  {
+    "file": "F04-model.stl",
+    "xyz_mm": [
+      58.0,
+      58.0,
+      4.722
+    ],
+    "triangles": 19360,
+    "volume_cm3": 9.65,
+    "watertight": true,
+    "shells": 1,
+    "euler": 2,
+    "base_z_mm": 0
+  },
+  {
+    "file": "F05-rig.stl",
+    "xyz_mm": [
+      58.0,
+      58.0,
+      4.722
+    ],
+    "triangles": 19050,
+    "volume_cm3": 9.61,
+    "watertight": true,
+    "shells": 1,
+    "euler": 2,
+    "base_z_mm": 0
+  },
+  {
+    "file": "F06-skin.stl",
+    "xyz_mm": [
+      58.0,
+      58.0,
+      4.722
+    ],
+    "triangles": 19054,
+    "volume_cm3": 9.56,
+    "watertight": true,
+    "shells": 1,
+    "euler": 2,
+    "base_z_mm": 0
+  },
+  {
+    "file": "F07-anim.stl",
+    "xyz_mm": [
+      58.0,
+      58.0,
+      4.722
+    ],
+    "triangles": 19478,
+    "volume_cm3": 9.66,
+    "watertight": true,
+    "shells": 1,
+    "euler": 2,
+    "base_z_mm": 0
+  },
+  {
+    "file": "F08-param.stl",
+    "xyz_mm": [
+      58.0,
+      58.0,
+      4.722
+    ],
+    "triangles": 19408,
+    "volume_cm3": 9.79,
+    "watertight": true,
+    "shells": 1,
+    "euler": 2,
+    "base_z_mm": 0
+  },
+  {
+    "file": "F09-lookdev.stl",
+    "xyz_mm": [
+      58.0,
+      58.0,
+      4.722
+    ],
+    "triangles": 18914,
+    "volume_cm3": 9.61,
+    "watertight": true,
+    "shells": 1,
+    "euler": 2,
+    "base_z_mm": 0
+  },
+  {
+    "file": "F10-code.stl",
+    "xyz_mm": [
+      58.0,
+      58.0,
+      4.722
+    ],
+    "triangles": 19310,
+    "volume_cm3": 9.69,
+    "watertight": true,
+    "shells": 1,
+    "euler": 2,
+    "base_z_mm": 0
+  }
+]
