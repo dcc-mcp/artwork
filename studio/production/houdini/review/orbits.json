@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "appearance": "Voxy Classic KineFX + Vellum Cloth cape",
+  "camera": "Orthographic, +Y up, the model rotates around its own Y axis",
+  "source": "before = the shared authoritative model; after = the baked production scene at rest frame 1",
+  "files": {
+    "tools/houdini/build_voxy_classic_houdini.py": "14ea324399abfac6b237c0a55e6ee24fb75f484c76d71e64454f30797c6cea9e",
+    "studio/production/houdini/models/voxy_classic_model.bgeo.sc": "65490c92886c0da93b78136207ac499fc645e2ad44296be10a8392628e9806b6"
+  },
+  "units": "m",
+  "fps": 12,
+  "frame0": "0 degrees",
+  "frames": 72,
+  "degreesPerFrame": 5,
+  "samples": "12 directions, every 30 degrees, decoded from the encoded H.264 video",
+  "groups": [
+    {
+      "take": "voxy-classic-houdini22",
+      "captures": [
+        {
+          "stage": "before",
+          "video": "houdini22-before.mp4",
+          "sha256": "f1006b12d7e79d6ad08fc2f12fefbd47c7ca1e24cb9a9421bc1cf280d6043e61",
+          "probe": {
+            "codec_name": "h264",
+            "width": 640,
+            "height": 360,
+            "nb_read_frames": "72",
+            "duration": "6.000000",
+            "avg_frame_rate": "12/1"
+          },
+          "contactSheet": "houdini22-before.png",
+          "contactSheetSha256": "c45c39794de2b8a75383b452e848eaa261baa589b1422250706e7c9a70ae894a",
+          "samples": [
+            {
+              "degree": 0,
+              "frame": 0,
+              "sha256": "bf3ea2519340801de68ca365fadeacae0288180c2c130180ec8fb4b19379d06c"
+            },
+            {
+              "degree": 30,
+              "frame": 6,
+              "sha256": "1257fccf8185582803e5f872fe36b8e1dc0cd9566583e418a672c06bbb99fa52"
+            },
+            {
+              "degree": 60,
+              "frame": 12,
+              "sha256": "bfb591a9933651ef651298e969501fb109f9edf6a1d779b032812c35d4c2f17d"
+            },
+            {
+              "degree": 90,
+              "frame": 18,
+              "sha256": "effa215eba5c9724f4c4772af9f4f943003bbb9ca684e1071ef1c29947bb510e"
+            },
+            {
+              "degree": 120,
+              "frame": 24,
+              "sha256": "71772fba9ef25b03031b9199b48dfa0b42af4ec86fad17f34df0cdbf9e3eec7a"
+            },
+            {
+              "degree": 150,
+              "frame": 30,
+              "sha256": "a093ad2f804f09d01c51a4699d871b6f831919604eeb07bc3006aebd20ffab77"
+            },
+            {
+              "degree": 180,
+              "frame": 36,
+              "sha256": "b4bffc47051d8d8774c1958852b98bd4610da344ab1f3280998815e0677127fa"
+            },
+            {
+              "degree": 210,
+              "frame": 42,
+              "sha256": "8815b10c77458001f2bb3c5b65d4b9aeb1bfd93b399d537ec910598568f0aee6"
+            },
+            {
+              "degree": 240,
+              "frame": 48,
+              "sha256": "fe417d5b26a94de0e6f7d357f333d26d89ecc7a71bbf993edebdf4fec4a9cc70"
+            },
+            {
+              "degree": 270,
+              "frame": 54,
+              "sha256": "49b138a1c4d1b2b3a0608df6357ffe2d04d9a4bec39cd5d5a9ed0a0b36c6b4c2"
+            },
+            {
+              "degree": 300,
+              "frame": 60,
+              "sha256": "3e2cc33218261834b6c89e1d8bafabb96fb7df1a70d328f7c2259e282c7e73f6"
+            },
+            {
+              "degree": 330,
+              "frame": 66,
+              "sha256": "5918a2d776e2ef9a48755f2744f87f72cb213009bc713b54a6b1c27b5d3f290f"
+            }
+          ]
+        },
+        {
+          "stage": "after",
+          "video": "houdini22-after.mp4",
+          "sha256": "721e2a729d309937a62b19cb702e34e082b194aee530833fc04c0f986f3fae10",
+          "probe": {
+            "codec_name": "h264",
+            "width": 640,
+            "height": 360,
+            "nb_read_frames": "72",
+            "duration": "6.000000",
+            "avg_frame_rate": "12/1"
+          },
+          "contactSheet": "houdini22-after.png",
+          "contactSheetSha256": "10f85d1f9bdad65736a621dd740de7587b4b0cb1c208391f6fe2e01af5f97422",
+          "samples": [
+            {
+              "degree": 0,
+              "frame": 0,
+              "sha256": "1de07fb9faba0e8cdebdfb4f5beffb60b6dc318a9aca62953a4e0ba00d807aa8"
+            },
+            {
+              "degree": 30,
+              "frame": 6,
+              "sha256": "834d73527e1ca1df76521bb059e19206bdb4e54a0da31dedf5299197d8b85205"
+            },
+            {
+              "degree": 60,
+              "frame": 12,
+              "sha256": "629da93a51ee10861103e964993d769b117c15d82449087784e6131d49fe93b3"
+            },
+            {
+              "degree": 90,
+              "frame": 18,
+              "sha256": "d8dc20f9cab01f085a04d744430d3ce84af10d4a6f7b398b27ea4917e78abd8b"
+            },
+            {
+              "degree": 120,
+              "frame": 24,
+              "sha256": "cb0806e23042300770783f37e731db89e244a0da1ed270f2666a128aa5a87512"
+            },
+            {
+              "degree": 150,
+              "frame": 30,
+              "sha256": "f9fc9a1dbb6d19339399895a5fc6651469e5377357f732732f2e9e771a8c6106"
+            },
+            {
+              "degree": 180,
+              "frame": 36,
+              "sha256": "8d5b04b89a1300070df667f3374fad6d2e0e90b2093749d5938700009f817af8"
+            },
+            {
+              "degree": 210,
+              "frame": 42,
+              "sha256": "1e671965fb48fb0f7f36b58cf129daf9a7e12827a18ffe44f528dca6a217f58b"
+            },
+            {
+              "degree": 240,
+              "frame": 48,
+              "sha256": "5bf309df6430502205c04cae1f75b4279df4279080bd4f1ac835d2f108d09f16"
+            },
+            {
+              "degree": 270,
+              "frame": 54,
+              "sha256": "1c5bbbff9fd5156d7b9777aa446400645877d73abdf63d912be584b4347e2353"
+            },
+            {
+              "degree": 300,
+              "frame": 60,
+              "sha256": "3615119eabce598f79b2169d02c2174bc6f9d6190de68e2673191123b51a9893"
+            },
+            {
+              "degree": 330,
+              "frame": 66,
+              "sha256": "f78b9d9e2d654c58e7454d7a44a541a6c82ab995cc709792a4520305b4e9db2a"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

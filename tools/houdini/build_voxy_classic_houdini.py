@@ -37,7 +37,7 @@ def build_scene():
     # Exact bbox: X[-0.1025..0.1025], Y[0.0002..0.1727], Z[-0.0568..0.0657]
     # =========================================================================
     fbx_read = geo.createNode("file", "voxy_model_fbx")
-    fbx_read.parm("file").set("$HIP/../models/voxy_classic_model.bgeo.sc")
+    fbx_read.parm("file").set(FBX_MODEL.replace("\\", "/"))
 
     # Assign exact original Voxy Classic material palette onto @Cd + create clean part groups
     mat_wr = geo.createNode("attribwrangle", "voxy_original_colors")
@@ -199,34 +199,52 @@ def build_scene():
     biharmonic.setInput(2, rig_doc)
 
     # Silhouette Polish 2: Enforce 100% rigid single-joint weights on detached floating paws, feet & crown
-    # so spherical paws NEVER stretch into teardrops during waving/hopping!
-    # Joint indices in voxy_kinefx_skeleton: 0=root, 1=hips, 2=spine, 3=chest, 4=crown, 5=foot_L, 6=foot_R, 7=paw_L, 8=paw_R
+    # so spherical paws NEVER stretch into teardrops during waving/hopping.
+    # jointcapturebiharmonic emits a PACKED boneCapture attribute. Bonedeform only reads that
+    # packed array, so writing loose boneCapture_index/boneCapture_data on top of it has no effect.
+    # The correct contract is: unpack -> edit loose capture arrays -> repack. Joints are addressed
+    # by name via boneCapture_pCaptPath, never by hard-coded array positions.
+    capture_unpack = geo.createNode("captureattribunpack", "kinefx_capture_unpack")
+    capture_unpack.setInput(0, biharmonic)
+    set_parm(capture_unpack, "attrib", "boneCapture")
+
     rigid_w = geo.createNode("attribwrangle", "rigid_limb_weights")
-    rigid_w.setInput(0, biharmonic)
+    rigid_w.setInput(0, capture_unpack)
     rigid_w.parm("snippet").set(
         'int prims[] = pointprims(0, @ptnum);\n'
         'int p0 = len(prims) > 0 ? prims[0] : -1;\n'
         'if (p0 >= 0) {\n'
-        '    int target_j = -1;\n'
-        '    if (inprimgroup(0, "paw_L", p0)) target_j = 7;\n'
-        '    else if (inprimgroup(0, "paw_R", p0)) target_j = 8;\n'
-        '    else if (inprimgroup(0, "foot_L", p0)) target_j = 5;\n'
-        '    else if (inprimgroup(0, "foot_R", p0)) target_j = 6;\n'
-        '    else if (inprimgroup(0, "crown", p0)) target_j = 4;\n'
-        '    if (target_j >= 0) {\n'
-        '        i[]@boneCapture_index = array(target_j);\n'
-        '        f[]@boneCapture_data = array(1.0);\n'
+        '    string target = "";\n'
+        '    if (inprimgroup(0, "paw_L", p0)) target = "paw_L";\n'
+        '    else if (inprimgroup(0, "paw_R", p0)) target = "paw_R";\n'
+        '    else if (inprimgroup(0, "foot_L", p0)) target = "foot_L";\n'
+        '    else if (inprimgroup(0, "foot_R", p0)) target = "foot_R";\n'
+        '    else if (inprimgroup(0, "crown", p0)) target = "crown";\n'
+        '    if (target != "") {\n'
+        '        string paths[] = detail(0, "boneCapture_pCaptPath");\n'
+        '        int target_idx = -1;\n'
+        '        for (int i = 0; i < len(paths); i++) {\n'
+        '            if (paths[i] == target) target_idx = i;\n'
+        '        }\n'
+        '        if (target_idx >= 0) {\n'
+        '            i[]@boneCapture_index = array(target_idx);\n'
+        '            f[]@boneCapture_data = array(1.0);\n'
+        '        }\n'
         '    }\n'
         '}\n'
     )
+
+    capture_repack = geo.createNode("captureattribpack", "kinefx_capture_repack")
+    capture_repack.setInput(0, rigid_w)
+    set_parm(capture_repack, "attrib", "boneCapture")
 
     cape_capture = geo.createNode("kinefx::jointcaptureproximity", "cape_pin_capture")
     cape_capture.setInput(0, out_cape_rest)
     cape_capture.setInput(1, rig_doc)
 
-    # Time-dependent facial expressions AFTER Biharmonic capture so FEM weights cook ONCE!
+    # Time-dependent facial expressions AFTER the capture is repacked so FEM weights cook ONCE!
     expr_wr = geo.createNode("attribwrangle", "facial_expression_anim")
-    expr_wr.setInput(0, rigid_w)
+    expr_wr.setInput(0, capture_repack)
     expr_wr.parm("snippet").set(
         'float f = @Frame;\n'
         'float t = (f - 1.0) / 30.0;\n'
@@ -409,7 +427,8 @@ def build_scene():
     rop_geo.render(frame_range=(1, 180))
 
     file_read = geo.createNode("file", "cached_voxy_vellum")
-    file_read.parm("file").set("$HIP/cache/voxy_hero.$F4.bgeo.sc")
+    cache_read = os.path.join(CACHE_DIR, "voxy_hero.$F4.bgeo.sc").replace("\\", "/")
+    file_read.parm("file").set(cache_read)
 
     out_final = geo.createNode("null", "OUT_FINAL_HERO")
     out_final.setInput(0, file_read)
@@ -506,6 +525,60 @@ def build_scene():
     set_parm(env_l, "light_intensity", 0.65)
 
     obj.layoutChildren()
+
+    # Read-back verification: unpack the repacked capture and assert the rigid groups really
+    # carry a single joint with full weight. This catches silent loose-array writes (the P0 bug).
+    verify_unpack = geo.createNode("captureattribunpack", "verify_rigid_capture")
+    verify_unpack.setInput(0, capture_repack)
+    set_parm(verify_unpack, "attrib", "boneCapture")
+    verify_wr = geo.createNode("attribwrangle", "verify_rigid_capture_weights")
+    verify_wr.setInput(0, verify_unpack)
+    verify_wr.parm("snippet").set(
+        'string paths[] = detail(0, "boneCapture_pCaptPath");\n'
+        'string target = "";\n'
+        'int prims[] = pointprims(0, @ptnum);\n'
+        'int p0 = len(prims) > 0 ? prims[0] : -1;\n'
+        'if (p0 >= 0) {\n'
+        '    if (inprimgroup(0, "crown", p0)) target = "crown";\n'
+        '    else if (inprimgroup(0, "paw_L", p0)) target = "paw_L";\n'
+        '    else if (inprimgroup(0, "paw_R", p0)) target = "paw_R";\n'
+        '    else if (inprimgroup(0, "foot_L", p0)) target = "foot_L";\n'
+        '    else if (inprimgroup(0, "foot_R", p0)) target = "foot_R";\n'
+        '}\n'
+        's@rigid_target = target;\n'
+        'int ok = 1;\n'
+        'if (target != "") {\n'
+        '    int ti = -1;\n'
+        '    for (int i = 0; i < len(paths); i++) if (paths[i] == target) ti = i;\n'
+        '    int idx[] = i[]@boneCapture_index;\n'
+        '    float w[] = f[]@boneCapture_data;\n'
+        '    if (ti < 0 || len(idx) != 1 || idx[0] != ti || len(w) != 1 || abs(w[0] - 1.0) > 1e-6) ok = 0;\n'
+        '}\n'
+        'i@rigid_ok = ok;\n'
+    )
+    verify_wr.cook()
+    vg = verify_wr.geometry()
+    if vg is None:
+        raise RuntimeError("Rigid capture read-back failed: no geometry")
+    expected = ("crown", "paw_L", "paw_R", "foot_L", "foot_R")
+    counts = {name: 0 for name in expected}
+    failures = {name: 0 for name in expected}
+    for point in vg.points():
+        target = point.attribValue("rigid_target")
+        if target in counts:
+            counts[target] += 1
+            if point.attribValue("rigid_ok") != 1:
+                failures[target] += 1
+    for name in expected:
+        if counts[name] == 0:
+            raise RuntimeError("Rigid capture read-back: empty group " + name)
+        if failures[name]:
+            raise RuntimeError(
+                "Rigid capture read-back failed for %s: %d/%d points not rigid"
+                % (name, failures[name], counts[name])
+            )
+    print("VOXY_RIGID_CAPTURE_VERIFIED:", json.dumps({"groups": list(expected), "points": counts}))
+    verify_wr.setDisplayFlag(False)
 
     os.makedirs(os.path.dirname(OUT_HIP), exist_ok=True)
     hou.hipFile.save(OUT_HIP)

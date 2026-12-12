@@ -10,11 +10,15 @@ Authoritative Houdini 22.0 procedural rigging, facial expression, and Vellum Clo
   - **Procedural Facial Expressions** (`facial_expression_anim`): periodic eye blinks, eye glance, and motion-synced mouth/blush animation.
   - **Vellum Cloth Cape** (`5.2 mm` uniform `remesh::2.0`, proxy body collider, `5` substeps, `100` constraint iterations, tucked arched collar and foot-clearing hem).
   - **Visible Rig Control Rings** (`/obj/voxy_rig_controls`) for interactive viewport review.
-- `review/` — 6-angle turnaround & silhouette audit evidence (`BEFORE` vs `AFTER`) plus the 30 fps live Houdini 22 GUI showcase video:
+- `review/` — 360° before/after turntables with per-angle audit records, plus 6-angle turnaround & silhouette stills and the 30 fps live Houdini 22 GUI showcase:
+  - `houdini22-before.mp4` / `houdini22-after.mp4` — full 360° turntables (72 frames, 12 fps), decoded per 30° into 12 angles.
+  - `houdini22-before.png` / `houdini22-after.png` — 12-angle contact sheets decoded from the encoded videos.
+  - `orbits.json` — camera, source hashes, probe and per-frame hashes for every decoded angle.
+  - [360° review & per-angle notes](review/README.md) — observations, fixes and unverified receivers.
   - `multiview_shaded_before.png` / `multiview_shaded_after.png`
   - `multiview_silhouette_before.png` / `multiview_silhouette_after.png`
   - `voxy-houdini22-capability-demo.mp4`
-- Generator script: `../../../tools/houdini/build_voxy_classic_houdini.py`
+- Generator scripts: `../../../tools/houdini/build_voxy_classic_houdini.py`, `export_orbit_mesh.py` and `render_orbit.mjs`.
 
 ## 6-Angle Silhouette Review Summary
 
