@@ -1,0 +1,15 @@
+{
+  "name": "dcc-mcp-artwork",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test tools/studio.test.mjs",
+    "proofs": "node tools/proofs.mjs"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "gifenc": "1.0.3",
+    "sharp": "0.34.5"
+  }
+}
