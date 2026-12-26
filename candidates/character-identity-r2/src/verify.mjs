@@ -22,8 +22,19 @@ ok('chinese name', canon.canonical.name_zh === '小白龙');
 ok('species is a dog', canon.canonical.species === 'white Pomeranian dog');
 ok('form is not a dragon', canon.canonical.form === 'dog; not a dragon');
 ok('existing design acknowledged', canon.canonical.existing_design === true);
-ok('five design anchors preserved', canon.design_anchors.length === 5);
-ok('source/rights gate waiting', canon.gate.state === 'waiting');
+ok('character id', canon.canonical.id === 'shay-belle-long');
+ok('skin id', canon.canonical.skin_id === 'dcc-mcp.shay-belle-long');
+ok('fixed bilingual name policy', canon.canonical.name_policy.includes('fixed'));
+ok('six design anchors preserved', canon.design_anchors.length === 6);
+ok('source hashes verified', canon.source_verification.state === 'hashes-verified');
+ok('47 verified source files', canon.source_verification.verified_files === 47);
+ok('source package digest', canon.source_verification.package_sha256 ===
+  'f88815a38d674e86c7961161dda0d775bbfcf43dd94b59e1b708093436c07a18');
+ok('motion revision recorded', canon.source_verification.provenance.motion_revision ===
+  '54d057847ac9ad4b723c3b7f52da70dddae73813');
+ok('five runtime states', canon.reference_motion.states.length === 5);
+ok('eight turn frames', canon.reference_motion.turn_frames === 8);
+ok('commercial-rights gate waiting', canon.gate.state === 'waiting');
 ok('round-1 history preserved', canon.rules.preserve_round1_history === true);
 ok('dragon candidates not canonical', canon.rules.round1_dragon_candidates_are_canonical === false);
 ok('no overwrite', canon.rules.overwrite_existing_assets === false);
@@ -37,17 +48,35 @@ const spec = read('candidates/character-identity-r2/docs/CHARACTER-SPEC.md').toS
 const flatSpec = spec.replace(/\s+/g, ' ');
 ok('spec names the dog identity', flatSpec.includes('White Pomeranian dog') && flatSpec.includes('Shay Belle Long'));
 ok('spec rejects dragon identity', flatSpec.includes('not a dragon'));
-for (const anchor of ['Silhouette', 'Face', 'Ears', 'Fur', 'Styling']) {
+for (const anchor of ['Silhouette', 'Face', 'Ears', 'Fur and tail', 'Styling', 'Motion language']) {
   ok('spec anchor ' + anchor, spec.includes('**' + anchor));
 }
 ok('spec keeps round-1 history', spec.includes('design history'));
 ok('spec states the rights gate', spec.includes('Rights gate'));
+ok('spec rejects dragon traits', flatSpec.includes('no dragon horns'));
+
+const receipt = JSON.parse(read('candidates/character-identity-r2/docs/source-receipt.json'));
+ok('receipt schema', receipt.schema === 'artwork.character-source-receipt/1');
+ok('receipt package digest', receipt.package.sha256 === canon.source_verification.package_sha256);
+ok('receipt verified file count', receipt.package.verifiedFiles === 47);
+ok('receipt file hashes', receipt.files.length === 47);
+ok('receipt rights pending', receipt.rights.state === 'pending');
+ok('receipt provenance artwork', receipt.provenance.artworkRevision === canon.source_verification.provenance.artwork_revision);
+ok('receipt provenance motion', receipt.provenance.motionRevision === canon.source_verification.provenance.motion_revision);
+
+// No local environment details may leak into public candidate records.
+const publicText = [spec, read('candidates/character-identity-r2/README.md').toString(),
+  JSON.stringify(canon), JSON.stringify(receipt),
+  read('candidates/character-identity-r2/docs/CONTINUATION-PLAN.md').toString()].join('\n');
+ok('no local paths in public records', !/\b[A-Za-z]:[\\/][^\s"']*|\bUsers[\\/]|\.woa\.com|mat_[a-z0-9]+|\.scratch|node_modules/.test(publicText));
+ok('no internal issue ids in public records', !/PIP-\d+|01a2b0|feb80763/.test(publicText));
 
 const plan = read('candidates/character-identity-r2/docs/CONTINUATION-PLAN.md').toString();
 for (const stage of ['Four views', 'Expressions', 'Portrait studies', 'Derivatives']) {
   ok('plan stage ' + stage, plan.includes(stage));
 }
-ok('plan gate is explicit', plan.includes('single gate'));
+ok('plan source stage done', plan.includes('47/47 SHA-256 checks pass'));
+ok('plan gate is explicit', plan.includes('remaining gate'));
 
 const readme = read('candidates/character-identity-r2/README.md').toString();
 ok('readme declares no new art', readme.includes('No new character art'));

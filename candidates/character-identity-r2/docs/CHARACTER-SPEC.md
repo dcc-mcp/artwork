@@ -1,6 +1,7 @@
 # Character specification · Shay Belle Long
 
-**Status: corrected identity canon. No canonical art is included here.**
+**Status: corrected identity canon with a hash-verified source package. No
+canonical art is included here and no new character art is produced.**
 
 ## Identity
 
@@ -8,30 +9,43 @@
 | --- | --- |
 | English name | Shay Belle Long |
 | Chinese name | 小白龙 |
+| Character ID | `shay-belle-long` |
+| Skin ID | `dcc-mcp.shay-belle-long` |
 | Species | White Pomeranian dog |
-| Existing design | Yes; an existing white-dog character design is the reference |
+| Name policy | Fixed bilingual names, no aliases |
+| Existing design | Yes; the canonical sprite package is the only reference |
 
 The name is a name, not a species description. The character is a **dog**, not
-a dragon. An existing demo frame showing the white dog character is the
-identity anchor. It is evidence of identity only; it is not treated as a
-licensed, cleared or distribution-ready asset.
+a dragon. The canonical package supplies five static runtime states, an
+eight-direction turn sequence, and run / jump / wait / greeting motion, all as
+256 × 256 transparent PNG frames plus side-run and greeting GIF / WebP clips.
+The ZIP digest and all 47 in-package file hashes were verified locally;
+[`source-receipt.json`](source-receipt.json) records the package digest,
+per-file SHA-256 values and provenance revisions. The package stays a private
+reference artifact; it is not committed here.
 
 ## Anchors that must be preserved
 
 Any later drawing, turnaround, expression, avatar, CG study or derivative must
 follow the real existing design rather than inventing a new one from the name:
 
-1. **Silhouette and proportions** — the existing dog body shape and head-to-body
-   relationship.
-2. **Face** — existing muzzle, eye placement, nose and facial proportions.
-3. **Ears** — existing ear shape, size and placement.
-4. **Fur** — existing fur type, fluff direction, texture reading and grooming.
-5. **Styling** — existing overall look, color reading and any signature accent.
+1. **Silhouette and proportions** — compact fluffy dog body, large head and
+   short legs.
+2. **Face** — small muzzle, round dark eyes, dark nose and the existing facial
+   proportions.
+3. **Ears** — small upright triangular ears with pink inner shading.
+4. **Fur and tail** — white / cream fluffy fur, ruff around the face, and the
+   signature curled plume tail.
+5. **Styling** — cream / ivory body (`#FFF6E5` family), coral blush (`#F19D90`
+   family), cyan accent (`#16B9E6` family), aubergine ink contour, flat cel
+   shading, no mirroring.
+6. **Motion language** — five states, eight-direction turn, side run, jump,
+   wait and greeting clips at 120 ms per frame; no dragon horns, wings, fins or
+   long whiskers.
 
 Changing any anchor requires explicit confirmation against the canonical
-source, not a stylistic preference. No gender, ear-side, crown, palette or
-accessory assumption is introduced here for this character; those attributes
-are read from the source once it is confirmed.
+source, not a stylistic preference. Attributes not stated by the source are
+left unspecified rather than invented.
 
 ## Relationship to round 1
 
@@ -49,12 +63,15 @@ this correction. They remain in the repository as **design history**:
 
 ## Rights gate
 
-The origin of the canonical source asset and permission to reuse it are not
-yet confirmed. This round therefore produces no character artwork, no
-turnaround, no expression sheet, no avatar crop, no CG portrait and no
-derivative design. Inventing those from the corrected name would repeat the
-round-1 mistake with a different subject. The ordered continuation after the
-gate is in [`CONTINUATION-PLAN.md`](CONTINUATION-PLAN.md).
+The source origin and file hashes are now verified; **commercial authorization
+and mainline integration are still pending**. The verified package may be used
+as the single visual reference for candidate work, but it is not licensed,
+cleared or distribution-ready. This round therefore produces no character
+artwork, no turnaround, no expression sheet, no avatar crop, no CG portrait and
+no derivative design. Inventing those from the corrected name rather than the
+source would repeat the round-1 mistake with a different subject. The ordered
+continuation after the rights decision is in
+[`CONTINUATION-PLAN.md`](CONTINUATION-PLAN.md).
 
 ## Boundaries
 

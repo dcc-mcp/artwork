@@ -1,0 +1,221 @@
+{
+  "schema": "artwork.character-source-receipt/1",
+  "status": "hash-verified-rights-pending",
+  "date": "2026-12-26",
+  "character": {
+    "name_zh": "小白龙",
+    "name_en": "Shay Belle Long",
+    "id": "shay-belle-long",
+    "skin_id": "dcc-mcp.shay-belle-long",
+    "species": "white Pomeranian dog"
+  },
+  "package": {
+    "file": "shay-belle-long.zip",
+    "sha256": "f88815a38d674e86c7961161dda0d775bbfcf43dd94b59e1b708093436c07a18",
+    "bytes": 2642469,
+    "entries": 48,
+    "verifiedFiles": 47,
+    "hashManifest": "SHA256SUMS.txt"
+  },
+  "provenance": {
+    "artworkRevision": "a4271ef8266e5233f7f260e6de93b186eb0bb83f",
+    "motionRevision": "54d057847ac9ad4b723c3b7f52da70dddae73813",
+    "namePolicy": "fixed",
+    "version": "0.1.0-candidate"
+  },
+  "rights": {
+    "state": "pending",
+    "note": "Commercial authorization and mainline integration are not confirmed; package used as a local reference only."
+  },
+  "scope": "Independent candidate directory; no shared studio assets, UI tokens, fonts, main manifest, archives or approved bytes are modified.",
+  "files": [
+    {
+      "file": "README.zh-CN.md",
+      "sha256": "c5425a35c0d343929467fe896d8a2cce6889fc3f47c7c399031ceb895aa4eda0"
+    },
+    {
+      "file": "manifest.json",
+      "sha256": "a338e0c22fd1cb65f420e350f4c7a307dc26fbb3b68f7e3fe7e45461e3d0267e"
+    },
+    {
+      "file": "motion/jump-0.png",
+      "sha256": "c4ae4868cc85f8b4a98c4c24b4350829a272d6e5cf7d245061e9fe9e08f0d06e"
+    },
+    {
+      "file": "motion/jump-1.png",
+      "sha256": "05f1b456dc52d740916db6a32c2e58a13b35b03bcfed13d1d476e8185abd8ce4"
+    },
+    {
+      "file": "motion/jump-2.png",
+      "sha256": "8f3bc17649c87759bf981d03c2b640354c33146f791d28991a044d700670d6ad"
+    },
+    {
+      "file": "motion/jump-3.png",
+      "sha256": "42c1ba76832c6dd16d9a8c9d67f0faa63c43c3351daf1e1f03611b1fdb0c83a0"
+    },
+    {
+      "file": "motion/jump-4.png",
+      "sha256": "5bb605f7192544812e33f0fef0a6dd156aa8b284409ecd96f7e0d1dfa3625b16"
+    },
+    {
+      "file": "motion/jump-5.png",
+      "sha256": "c0d05134b77a9ab6878f8dd8e4228a36b7e03f17c7acc337a7085e9c5184658a"
+    },
+    {
+      "file": "motion/jump-6.png",
+      "sha256": "ee69caeafca91db7e5cb54e41669aa59d8b16f22766398d4fd5262d3ebf7345e"
+    },
+    {
+      "file": "motion/jump-7.png",
+      "sha256": "d010127a0bbfa965cc09bbebca63bb352750953a1ec0bd0f01ee9958ef647761"
+    },
+    {
+      "file": "motion/turn-0.png",
+      "sha256": "d60402dfc82ad8542fae9fbd854936e3faa039b699d6280508d104ce3e5e493a"
+    },
+    {
+      "file": "motion/turn-1.png",
+      "sha256": "494a57050b5dca9da6b942851fe0931fa8b2d769a54641c43f26d2e3a1eaf733"
+    },
+    {
+      "file": "motion/turn-2.png",
+      "sha256": "22af3950ed40161f2c7fc7bd363fdb0b99bc07c5fcec4f6c63585fbc2ee1ae09"
+    },
+    {
+      "file": "motion/turn-3.png",
+      "sha256": "b647311acb597cf146cdfdc74d1071c6710429214992e1a5dbcbd8b2dc115df9"
+    },
+    {
+      "file": "motion/turn-4.png",
+      "sha256": "a1c70570eec8fcda36850ee53f74426571ff4820b300461640c4b68446c98f82"
+    },
+    {
+      "file": "motion/turn-5.png",
+      "sha256": "2e85fd0c7d31cf9831cbe6f758675431a831957ff143084666ab7d868a1a9dcf"
+    },
+    {
+      "file": "motion/turn-6.png",
+      "sha256": "cd2e8bba60113318b88cf2c51fac9e21de36cfd3faec41a11d8dccef92beee26"
+    },
+    {
+      "file": "motion/turn-7.png",
+      "sha256": "a18a8c9c6bd2461bc09e407d86f80ef687c13692661e55cdd27eabf8e4de553f"
+    },
+    {
+      "file": "motion/wait-0.png",
+      "sha256": "69a6659655de219f832446cdad9f8538aa112667e07c7a047656e39ef65af04e"
+    },
+    {
+      "file": "motion/wait-1.png",
+      "sha256": "26d1f8bc83c90ab27a4b30fca0da7e46f302575f83e5533f82886cc7c488041e"
+    },
+    {
+      "file": "motion/wait-2.png",
+      "sha256": "329251450116f562707fd4cd122fcefabcf5dd9408fc08c4ff2fcf6dd9db17a4"
+    },
+    {
+      "file": "motion/wait-3.png",
+      "sha256": "355ae5646b02aa2689025d617ab944509691d071cec9eb8ed86309079de57541"
+    },
+    {
+      "file": "motion/wait-4.png",
+      "sha256": "66c49f33f57d061e725d086310d620c7f40e4958173a2962c76e149fd3e3be8e"
+    },
+    {
+      "file": "motion/wait-5.png",
+      "sha256": "048f828cad2b754393b6976fe61c101304539ce641ed887f09f6cd47fee9c085"
+    },
+    {
+      "file": "motion/wait-6.png",
+      "sha256": "512fedf55c61122704567ebc51a73a1f5f9dadc6d221bd71c3c2a79c3b6a4b3e"
+    },
+    {
+      "file": "motion/wait-7.png",
+      "sha256": "8741b8e127b41d380d6667deb975a797c8f7fee5fbc7ed33d787cb623a899195"
+    },
+    {
+      "file": "motion/wait-8.png",
+      "sha256": "989bdb0449738000edf34ae407f1d94e5fec08148f7f455ff3516b47622a41f7"
+    },
+    {
+      "file": "playback.json",
+      "sha256": "10e007a801ede872fac1438c5bc61abd63073ccb9cf21c51850cea61f75f59ac"
+    },
+    {
+      "file": "provenance.json",
+      "sha256": "d264d23a88478dc2d07497b2b68d7aa811097398ff8d310e81491f30c5a2e22d"
+    },
+    {
+      "file": "runtime/happy.png",
+      "sha256": "ad68b211648eadc8e26245b80cd17c546efc275445c28ecca48f0c0d284ad63f"
+    },
+    {
+      "file": "runtime/idle.png",
+      "sha256": "d33d2fed233e922f0709370d4f1085afe1b38d6bf9f6ae4d50511dd9e579b235"
+    },
+    {
+      "file": "runtime/look.png",
+      "sha256": "d33d2fed233e922f0709370d4f1085afe1b38d6bf9f6ae4d50511dd9e579b235"
+    },
+    {
+      "file": "runtime/run-happy-01.png",
+      "sha256": "ac4ea1862e5089a2423c260a417cdc62c0f8dff372bae3833a50e81dbc70f572"
+    },
+    {
+      "file": "runtime/run-happy-02.png",
+      "sha256": "86529578cf8d41935dd908e47022b67143fc7585a427a29bd76563f256d473ce"
+    },
+    {
+      "file": "runtime/run-happy-03.png",
+      "sha256": "53ba40041ed37f8fc2acfffb41b9a98ddd25e45e2c1d43cd053852087c405d4f"
+    },
+    {
+      "file": "runtime/run-happy-04.png",
+      "sha256": "9827b1b05cfc73bdab64ff87607be52035198aa183f895ba1224066bb8052249"
+    },
+    {
+      "file": "runtime/run-happy-05.png",
+      "sha256": "2a5f88e9a3d7158c5f0b5c20e7ad582712797ac1cc96618a7db42ad334294759"
+    },
+    {
+      "file": "runtime/run-happy-06.png",
+      "sha256": "3c105b4378c7bdf2b0fd29e84ee38685973e7dd6a750010c376aa1a145e73c16"
+    },
+    {
+      "file": "runtime/run-happy-07.png",
+      "sha256": "743f0029ca89834990c4411645822e61005049d3555acfea7ba4c1b65328e206"
+    },
+    {
+      "file": "runtime/run-happy-08.png",
+      "sha256": "6655544034b4f869803217004302e690e9e537212bb0c431afca9cbe437beb25"
+    },
+    {
+      "file": "runtime/run-happy-greeting-v2.gif",
+      "sha256": "6d6a202b0db2b6a18afd2ee3331e161b88ba67b550c5e2259415d501be6e1a40"
+    },
+    {
+      "file": "runtime/run-happy-greeting-v2.webp",
+      "sha256": "e14812f01a18546fdecaf10fe15ec5355b26a710942efa742a0963b4e5e90c0d"
+    },
+    {
+      "file": "runtime/run-happy-side-v2.gif",
+      "sha256": "6f2582d8dbd4af62bd1047ba68ffdf92461f45c338d54606551580c851f5856d"
+    },
+    {
+      "file": "runtime/run-happy-side-v2.webp",
+      "sha256": "622660428a189eb01409684b8a73a0500a6426bfe253d8f825046c16fdc7e348"
+    },
+    {
+      "file": "runtime/warn.png",
+      "sha256": "f77f94f177b675c46965e741369d63942a8d0bddf439bc19851ae6fcf2029eba"
+    },
+    {
+      "file": "runtime/work.png",
+      "sha256": "e168718cb423ec411715ad6c6468275dab683818ed02816ffee48478084df423"
+    },
+    {
+      "file": "shay-belle-long.skin.json",
+      "sha256": "dac4bb2635daa7b421d75bd6c39c41420fd784fbb0e11aa5e5d2cada043090d4"
+    }
+  ]
+}

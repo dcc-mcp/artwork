@@ -1,20 +1,24 @@
 {
   "schema": "artwork.character-identity/1",
-  "status": "identity-confirmed-source-pending",
+  "status": "identity-and-hash-verified-rights-pending",
   "date": "2026-12-26",
   "canonical": {
     "name_en": "Shay Belle Long",
     "name_zh": "小白龙",
+    "id": "shay-belle-long",
+    "skin_id": "dcc-mcp.shay-belle-long",
     "species": "white Pomeranian dog",
     "form": "dog; not a dragon",
+    "name_policy": "fixed bilingual names, no aliases",
     "existing_design": true,
-    "existing_design_evidence": "An existing demo frame shows the white dog character; it is treated as the identity anchor, not as a licensed asset."
+    "existing_design_evidence": "Canonical sprite package with five runtime states, an eight-direction turn sequence and run / jump / wait / greeting motion. Verified locally by per-file SHA-256; see docs/source-receipt.json."
   },
   "design_anchors": [
     "Existing dog silhouette and body proportions",
     "Existing face shape and facial feature placement",
     "Existing ear shape and ear placement",
-    "Existing fur type, fur texture and grooming",
+    "Existing curled tail and white fluffy fur",
+    "Existing cream / ivory and coral palette with aubergine ink contour",
     "Existing overall styling and signature accents"
   ],
   "rules": {
@@ -26,11 +30,21 @@
     "write_ui_tokens_or_shared_manifest": false,
     "concurrent_enterprise_token_edits": false
   },
+  "source_verification": {
+    "state": "hashes-verified",
+    "package_sha256": "f88815a38d674e86c7961161dda0d775bbfcf43dd94b59e1b708093436c07a18",
+    "verified_files": 47,
+    "receipt": "docs/source-receipt.json",
+    "provenance": {
+      "artwork_revision": "a4271ef8266e5233f7f260e6de93b186eb0bb83f",
+      "motion_revision": "54d057847ac9ad4b723c3b7f52da70dddae73813"
+    }
+  },
   "gate": {
-    "id": "source-rights-confirmation",
+    "id": "commercial-rights-and-mainline-integration",
     "state": "waiting",
-    "waiting_on": "Origin and rights confirmation for the canonical source asset",
-    "resume_condition": "Canonical source location and permission to reuse it are confirmed"
+    "waiting_on": "Commercial authorization and mainline integration confirmation",
+    "resume_condition": "Rights holder confirms commercial reuse and mainline integration; the verified package is the only reference"
   },
   "continuation": [
     "Character specification and design-anchor sign-off",
@@ -38,5 +52,12 @@
     "Expression set",
     "Q-version and stylized CG studies",
     "Derivative design"
-  ]
+  ],
+  "reference_motion": {
+    "states": ["idle", "look", "work", "happy", "warn"],
+    "turn_frames": 8,
+    "clips": ["run", "greeting", "wait", "turn", "jump"],
+    "frame_size": [256, 256],
+    "frame_duration_ms": 120
+  }
 }
