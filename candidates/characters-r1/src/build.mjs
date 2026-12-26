@@ -1,9 +1,10 @@
 // Build the entire characters-r1 candidate study from its editable SVG sources.
-// Run from the repository root: node studio/candidates/characters-r1/src/build.mjs
+// Run from the repository root: node candidates/characters-r1/src/build.mjs
 import { fileURLToPath } from 'node:url';
+import fs from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { writeFileSync, statSync } from 'node:fs';
-import { saveSvg, savePng, saveLoop, contactSheet, raster, sha, doc, G, F, P, L, O, E, C, map } from './lib.mjs';
+import { saveSvg, savePng, saveLoop, contactSheet, labeledSheet, raster, sha, doc, G, F, P, L, O, E, C, map } from './lib.mjs';
 import { candidates, views, viewLabels, dragonSvg } from './dragon.mjs';
 import { castSvg, personSvg } from './cast.mjs';
 import { portraitSvg, avatarSvg, crops, stateSvg, states, expressionSvg, expressions } from './portraits.mjs';
@@ -11,7 +12,7 @@ import { loops, loopFrames } from './loops.mjs';
 
 const src = dirname(fileURLToPath(import.meta.url));
 const root = join(src, '..');
-const repo = join(root, '../../..');
+const repo = join(root, '../..');
 const p = (...x) => join(root, ...x);
 const rel = f => relative(repo, f).replace(/\\/g, '/');
 const files = [];
@@ -35,6 +36,12 @@ for (const c of candidates) for (const v of views) viewsTiles.push({ svg: dragon
 const vSheet = p('previews', 'dragon-turnarounds.png');
 let r = await contactSheet(vSheet, viewsTiles, 4, { w: 168, h: 168 });
 await add('preview', vSheet, r.sha, { width: r.width, height: r.height, note: '3 candidates x 4 views' });
+
+// 1b. Selection sheet: three clearly captioned candidate heroes for review.
+const selectTiles = candidates.map(c => ({ svg: dragonSvg(c.id, 'front'), label: c.en + ' / ' + c.id }));
+const sSheet = p('previews', 'dragon-selection.png');
+r = await labeledSheet(sSheet, selectTiles, 3, { w: 220, h: 220 });
+await add('preview', sSheet, r.sha, { width: r.width, height: r.height, note: 'captioned candidate selection sheet' });
 
 // 2. Cast line-up for each candidate (existing three partners + dragon).
 for (const c of candidates) {
@@ -121,23 +128,43 @@ for (const m of mini) {
   await add('themed-thumb', f, await savePng(f, m.svg, { w: 320, h: 200 }), { note: 'small themed readable preview' });
 }
 
+// 8. Cover the hand-authored documentation and generators in the same
+// per-file record. The record file itself and verify.mjs are excluded so the
+// rebuild stays byte-reproducible and avoids self-referential hashes.
+const authored = [
+  'README.md', 'docs/DESIGN-REFERENCES.md', 'docs/VALIDATION.md',
+  'src/build.mjs', 'src/cast.mjs', 'src/dragon.mjs', 'src/lib.mjs',
+  'src/loops.mjs', 'src/portraits.mjs'
+];
+for (const name of authored) {
+  const f = p(...name.split('/'));
+  await add(name.startsWith('src/') ? 'editable-source' : 'design-reference', f,
+    sha(fs.readFileSync(f)), { note: 'hand-authored candidate source or documentation' });
+}
+files.sort((a, b) => a.file.localeCompare(b.file));
+
 const report = {
   schema: 'artwork.character-candidate-source-record/1',
   // Re-verified and finalized by verify.mjs after this build writes the record.
   status: 'candidate-only',
   date: '2026-12-26',
-  generator: 'studio/candidates/characters-r1/src/build.mjs',
+  generator: 'candidates/characters-r1/src/build.mjs',
   toolchain: ['node', '@resvg/resvg-js', 'sharp', 'gifenc'],
   method: 'Original hand-authored SVG vectors rasterized locally; no external image assets, no third-party IP, no real-person likeness.',
   rights: 'Original candidate study; review required before manufacture, publication or third-party use.',
-  scope: 'Independent candidate directory only. No studio/system.json, UI tokens, fonts, main manifest or 3D source files are written or changed.',
+  scope: 'Independent candidate directory outside the pinned studio tree. No studio/system.json, UI tokens, fonts, main manifest or 3D source files are written or changed.',
   counts: {
     candidates: candidates.length, turnaroundViews: views.length,
     castLineups: candidates.length, portraits: 5, avatarCrops: crops.length,
     transparentStates: states.length, expressionDrafts: expressions.length,
-    previewLoops: loops.length, previews: mini.length + 5
+    previewLoops: loops.length, previews: mini.length + 6, documentationAndSources: authored.length
   },
-  files
+  files,
+  studioSnapshot: {
+    file: 'studio.sha256',
+    status: 'unchanged',
+    note: 'Main studio snapshot intentionally not rewritten; candidate entries live in this independent source record.'
+  }
 };
 const reportFile = p('docs', 'source-record.json');
 writeFileSync(reportFile, JSON.stringify(report, null, 2) + '\n');

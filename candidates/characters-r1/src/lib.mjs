@@ -124,6 +124,27 @@ export async function saveLoop(path, frames, { side = 240, delay = 40, colors = 
   return sha(bytes);
 }
 
+export async function labeledSheet(path, tiles, cols, { w, h, bg = '#ffffff', labelH = 34, gap = 12, pad = 16, labelFill = '#fffef8' } = {}) {
+  mkdirSync(dirname(path), { recursive: true });
+  const rows = Math.ceil(tiles.length / cols);
+  const W = pad * 2 + cols * w + (cols - 1) * gap;
+  const H = pad * 2 + rows * (h + labelH) + (rows - 1) * gap;
+  const composites = [];
+  for (const [i, tile] of tiles.entries()) {
+    const x = pad + (i % cols) * (w + gap);
+    const y = pad + Math.floor(i / cols) * (h + labelH + gap);
+    composites.push({ input: await raster(tile.svg).resize(w, h, { fit: 'fill' }).png().toBuffer(), left: x, top: y });
+    if (tile.label) {
+      const text = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${labelH}"><rect width="${w}" height="${labelH}" fill="${labelFill}"/><text x="${w / 2}" y="${labelH - 10}" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#2b2340">${tile.label}</text></svg>`;
+      composites.push({ input: await raster(text).png().toBuffer(), left: x, top: y + h });
+    }
+  }
+  const bytes = await sharp({ create: { width: W, height: H, channels: 4, background: bg } })
+    .composite(composites).png().toBuffer();
+  writeFileSync(path, bytes);
+  return { sha: sha(bytes), width: W, height: H };
+}
+
 export async function contactSheet(path, tiles, cols, { w, h, bg = '#f3f7fb', gap = 12, pad = 16 } = {}) {
   mkdirSync(dirname(path), { recursive: true });
   const rows = Math.ceil(tiles.length / cols);

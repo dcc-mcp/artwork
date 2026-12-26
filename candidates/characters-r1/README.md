@@ -1,7 +1,7 @@
 # Character candidates · round 1
 
 **Status: independent visual candidate study, not released.** Everything under
-`studio/candidates/characters-r1/` is a proposal. The approved `studio/` assets,
+`candidates/characters-r1/` is a proposal. The approved `studio/` assets,
 `studio/system.json`, `studio/ui/tokens.css`, fonts, the main manifest and all
 existing archives are untouched. No logo is replaced. No 3D model or editable
 model source is part of this round.
@@ -25,8 +25,10 @@ None is a final character.
 | `b-prism-fold` | 折光 / Prism Fold | compact folded-egg body, twin amber triangle horns, origami wing-fins, amber square pin | echoes the girl's folded tab and square pin |
 | `c-star-shuttle` | 星梭 / Star Shuttle | streamlined body, twin curved horns, long whiskers, indigo fins, star-tipped tail | most distinctive, highest production cost |
 
-Each has four turnaround views (`front`, `front 3/4`, `side`, `back`) in
-[`svg/`](svg/) and [`png/`](png/). See
+[`previews/dragon-selection.png`](previews/dragon-selection.png) is the captioned
+selection sheet for choosing a direction. Each candidate has four turnaround
+views (`front`, `front 3/4`, `side`, `back`) in
+[`svg/`](svg/) and [`png/`](png/); see
 [`previews/dragon-turnarounds.png`](previews/dragon-turnarounds.png) for the
 3 × 4 contact sheet. The cast studies in
 [`png/cast-with-*.png`](png/) show each candidate at the same scale as the three
@@ -70,14 +72,15 @@ All art is original hand-authored 2D vector geometry in
 SVG sources. Rebuild with:
 
 ```bash
-node studio/candidates/characters-r1/src/build.mjs
+node candidates/characters-r1/src/build.mjs
 ```
 
 Requires the repository's locked dev dependencies (`sharp`,
 `@resvg/resvg-js`, `gifenc`). [`docs/source-record.json`](docs/source-record.json)
 lists every deliverable with its SHA-256, semantic metadata, toolchain, method
-and rights. [`docs/VALIDATION.md`](docs/VALIDATION.md) records local checks and
-the one known baseline test failure caused by the untouched shared snapshot.
+and rights. [`docs/VALIDATION.md`](docs/VALIDATION.md) records local checks;
+the repository suite passes 25/25 because the candidates live outside the
+pinned `studio/` snapshot tree.
 Rights: original candidate study; review required before
 manufacture, publication or third-party use. No external image assets,
 competitor branding, competitor character names, or real-person references
