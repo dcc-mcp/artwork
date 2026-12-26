@@ -1,0 +1,42 @@
+{
+  "schema": "artwork.character-identity/1",
+  "status": "identity-confirmed-source-pending",
+  "date": "2026-12-26",
+  "canonical": {
+    "name_en": "Shay Belle Long",
+    "name_zh": "小白龙",
+    "species": "white Pomeranian dog",
+    "form": "dog; not a dragon",
+    "existing_design": true,
+    "existing_design_evidence": "An existing demo frame shows the white dog character; it is treated as the identity anchor, not as a licensed asset."
+  },
+  "design_anchors": [
+    "Existing dog silhouette and body proportions",
+    "Existing face shape and facial feature placement",
+    "Existing ear shape and ear placement",
+    "Existing fur type, fur texture and grooming",
+    "Existing overall styling and signature accents"
+  ],
+  "rules": {
+    "preserve_round1_history": true,
+    "round1_dragon_candidates_are_canonical": false,
+    "overwrite_existing_assets": false,
+    "fabricate_character_art_from_name": false,
+    "merge_into_main_studio": false,
+    "write_ui_tokens_or_shared_manifest": false,
+    "concurrent_enterprise_token_edits": false
+  },
+  "gate": {
+    "id": "source-rights-confirmation",
+    "state": "waiting",
+    "waiting_on": "Origin and rights confirmation for the canonical source asset",
+    "resume_condition": "Canonical source location and permission to reuse it are confirmed"
+  },
+  "continuation": [
+    "Character specification and design-anchor sign-off",
+    "Four-view turnaround",
+    "Expression set",
+    "Q-version and stylized CG studies",
+    "Derivative design"
+  ]
+}

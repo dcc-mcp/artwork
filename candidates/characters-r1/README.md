@@ -1,7 +1,13 @@
 # Character candidates · round 1
 
-**Status: independent visual candidate study, not released.** Everything under
-`candidates/characters-r1/` is a proposal. The approved `studio/` assets,
+**Status: superseded historical study, not released and not a character
+definition.** Everything under `candidates/characters-r1/` is a proposal. The
+three *dragon* designs here were drawn from a name reading that has since been
+corrected: the character is a white Pomeranian dog with an existing design, so
+these three are **not** the character, are not final, and are not for selection
+as the character. They are kept unchanged as design history; see
+[`../character-identity-r2/docs/CHARACTER-SPEC.md`](../character-identity-r2/docs/CHARACTER-SPEC.md)
+for the corrected identity and the planned continuation. The approved `studio/` assets,
 `studio/system.json`, `studio/ui/tokens.css`, fonts, the main manifest and all
 existing archives are untouched. No logo is replaced. No 3D model or editable
 model source is part of this round.
