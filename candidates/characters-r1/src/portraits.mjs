@@ -45,11 +45,26 @@ export function chibiInner(expr = 'idle') {
 
 // ---------- stylized CG human-leaning portrait (synthetic character) ----------
 function cgPortrait(id = 'dragon') {
-  const tone = id === 'l' ? 'url(#hair)' : id === 'x' ? '#4b3c6b' : 'url(#hairGold)';
-  const accent = id === 'l' ? C.cyanDeep : id === 'x' ? C.cyan : C.goldDeep;
+  const tone = id === 'dragon' ? 'url(#body)' : id === 'l' ? 'url(#hair)' : id === 'x' ? '#4b3c6b' : 'url(#hairGold)';
+  const accent = id === 'dragon' ? C.cyanDeep : id === 'l' ? C.cobalt : id === 'x' ? C.amber : C.goldDeep;
+  const cloth = id === 'dragon' ? 'url(#cloth)' : id === 'l' ? 'url(#cloth)' : id === 'x' ? '#a9d8d0' : 'url(#clothGold)';
+  const accessories = id === 'dragon'
+    ? P('M74 106Q62 72 82 60Q96 66 92 100Z', 'url(#horn)', ink, 2) +
+      P('M182 106Q194 72 174 60Q160 66 164 100Z', 'url(#horn)', ink, 2) +
+      F('M118 84L128 72L138 84L128 96Z', accent)
+    : id === 'l'
+      ? P('M112 52L120 34L128 48L136 34L144 52Z', C.gold, ink, 2) +
+        R(124, 198, 8, 8, 1.5, C.coral, ink, 1.8)
+      : id === 'x'
+        ? P('M152 64L176 52L180 76L156 84Z', C.cyanLight, ink, 2) +
+          R(164, 62, 9, 9, 1.5, C.amber, ink, 1.8)
+        : pair(s => G(0, 0, 0,
+            P(`M${128 + s * 52} 108Q${128 + s * 68} 92 ${128 + s * 64} 130Q${128 + s * 60} 144 ${128 + s * 50} 134Z`, C.cyan, ink, 2.2) +
+            L(`M${128 + s * 53} 114Q${128 + s * 58} 122 ${128 + s * 55} 132`, C.cyanLight, 1.8))) +
+          P('M116 66L128 54L140 66L128 78Z', C.cyanLight, ink, 1.8);
   const art =
     F('M0 0H256V256H0Z', 'url(#night)') +
-    E(128, 214, 104, 78, 'url(#cloth)', ink, 2) +
+    E(128, 214, 104, 78, cloth, ink, 2) +
     P('M100 178Q128 206 156 178L166 250H90Z', 'url(#skinCG)', ink, 2) +
     L('M104 184q24 26 48 0', C.skinShade, 2) +
     E(128, 122, 52, 64, 'url(#faceCG)', ink, 2.2) +
@@ -61,9 +76,7 @@ function cgPortrait(id = 'dragon') {
       O(s * 2 - 2, -2, 2, C.white) + L(`M${-14} ${-12}q13 -7 26 -1`, ink, 2.6), s)) +
     E(96, 150, 13, 7, 'url(#cheek)', 'none', 0) + E(160, 150, 13, 7, 'url(#cheek)', 'none', 0) +
     L('M120 166q8 6 16 0', '#a35e58', 2.4) +
-    P('M74 106Q62 72 82 60Q96 66 92 100Z', 'url(#horn)', ink, 2) +
-    P('M182 106Q194 72 174 60Q160 66 164 100Z', 'url(#horn)', ink, 2) +
-    F('M118 84L128 72L138 84L128 96Z', accent) +
+    accessories +
     pair(s => G(128 + s * 60, 208, 0, L(`M0 0q${s * 20} -14 ${s * 26} -2`, accent, 3), s)) +
     O(128, 232, 6, C.gold, ink, 1.8) +
     `<circle cx="128" cy="122" r="118" fill="url(#glow)" opacity="0.12"/>`;
@@ -77,11 +90,30 @@ export const crops = [
   { id: 'bust', label: 'bust / 240', mask: 'M24 40Q128 16 232 40V240H24Z', bg: 'url(#night)' },
   { id: 'tiny', label: 'icon / 50', mask: 'M16 16H240V240H16Z', bg: 'url(#sky)' }
 ];
+function tinyHeadIcon() {
+  // Simplified, high-contrast head-only artwork tailored for 50x50 readability.
+  return pair(s => G(128 + s * 64, 118, s * 10,
+      P('M0 0Q24 -42 36 -18Q22 -4 18 22Q6 14 0 0Z', 'url(#fin)', ink, 4.5), s)) +
+    E(128, 136, 78, 72, 'url(#body)', ink, 5.2) +
+    P('M102 68C94 38 128 28 136 48C144 34 166 44 158 68', 'url(#horn)', ink, 4.5) +
+    P('M114 78L128 62L142 78L128 94Z', C.cyanLight, ink, 3.2) +
+    O(98, 132, 18, C.white, ink, 4.2) + O(158, 132, 18, C.white, ink, 4.2) +
+    O(100, 134, 10, '#243a6b') + O(160, 134, 10, '#243a6b') +
+    O(95, 128, 4.2, C.white) + O(155, 128, 4.2, C.white) +
+    E(78, 162, 16, 9, 'url(#cheek)', 'none', 0) + E(178, 162, 16, 9, 'url(#cheek)', 'none', 0) +
+    E(128, 158, 8, 5.5, C.coral, ink, 3) +
+    L('M112 172q16 14 32 0', ink, 4.2);
+}
+
 export function avatarSvg(crop, subject = 'dragon') {
-  const inner = subject === 'dragon' ? candidates[0].draw('front') : '';
+  const isTiny = crop.id === 'tiny';
+  const inner = subject === 'dragon'
+    ? (isTiny ? tinyHeadIcon() : candidates[0].draw('front'))
+    : '';
   const clip = `<clipPath id="crop">${P(crop.mask, C.white, 'none', 0)}</clipPath>`;
-  return doc(F(crop.mask, crop.bg) +
-    `<g clip-path="url(#crop)">` + G(0, -8, 0, inner, .94) + '</g>' +
+  const placement = isTiny ? G(0, 6, 0, inner, 1) : G(0, -8, 0, inner, .94);
+  return doc(`<defs>${clip}</defs>` + F(crop.mask, crop.bg) +
+    `<g clip-path="url(#crop)">` + placement + '</g>' +
     P(crop.mask, 'none', C.shadeDeep, 2), 256, 256, '0 0 256 256');
 }
 
@@ -126,7 +158,7 @@ export function expressionSvg(index, { caption = false } = {}) {
     G(0, -6, 0, chibiArt(e[3]), .94) +
     G(202, 40, 0, O(0, 0, 13, e[4], ink, 2.2) +
       L('M-5 0H5M0 -5V5', C.white, 2), 1) +
-    (caption ? `<text x="120" y="228" text-anchor="middle" font-family="sans-serif" font-size="20" fill="${ink}">${e[1]}</text>` : '');
+    (caption ? `<text x="120" y="228" text-anchor="middle" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, Hiragino Sans GB, sans-serif" font-size="20" fill="${ink}">${e[1]}</text>` : '');
   return doc(art, 240, 240, '0 0 240 240');
 }
 

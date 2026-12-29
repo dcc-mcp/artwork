@@ -40,11 +40,25 @@ function A(view) {
   const paws = pair(s => G(126 + s * 34, 226, 0,
     E(0, 0, 14, 10, C.ivory, C.ink, 2.8) + map(2, i => L(`M${-6 + i * 8} -3v6`, C.shadeDeep, 1.6)), s));
   const base = tail + body + spine + paws;
-  if (view === 'back') return G(252, 0, 0, base, .82, 1) + back;
+  if (view === 'back') return G(13, 0, 0, base, .9, 1) + back;
   if (view === 'side') return G(30, 0, 0,
     base + G(0, 0, 0, head, .78) + eye(104, 122, 13, 6) + cheek(92, 145) +
     L('M96 152q10 8 20 2', C.ink, 3.2) + diamond(120, 96, 9, C.cyanLight), .9);
-  if (view === 'threequarter') return G(12, 0, 0, base + front, .94);
+  if (view === 'threequarter') {
+    const tqBody = G(10, 2, 0, tail + body + spine + paws, .96, 1);
+    const tqHead = E(122, 126, 58, 56, 'url(#body)', C.ink, 3.6) +
+      P('M80 108Q66 86 76 74Q88 68 96 92', 'url(#fin)', C.ink, 3) +
+      P('M166 106Q186 80 178 68Q160 66 148 92', 'url(#fin)', C.ink, 3) +
+      P('M108 72C102 48 126 40 134 56C140 44 156 52 150 72', 'url(#horn)', C.ink, 3) +
+      L('M120 70Q134 60 146 70', C.goldDeep, 2);
+    const tqFace = tqHead + eye(94, 122, 11.5, -2) + eye(138, 122, 14, -1) +
+      cheek(84, 145, 11) + cheek(152, 145, 14) +
+      O(114, 145, 4.8, C.coral, C.ink, 2) + smile(114, 153, 12) +
+      G(72, 156, 0, L('M0 0q-10 7 -20 1', C.cyanDeep, 2.4)) +
+      G(168, 155, 0, L('M0 0q16 8 28 2', C.cyanDeep, 2.4)) +
+      diamond(114, 96, 8.5, C.cyanLight) + spark(114, 96, 3.2, C.white);
+    return tqBody + G(2, 0, -3, tqFace);
+  }
   return base + front;
 }
 
@@ -66,7 +80,7 @@ function B(view) {
     R(136, 48, 12, 12, 2, C.amber, C.ink, 2);
   const front = head + eye(103, 120, 15, 1) + eye(149, 120, 15, 1) +
     cheek(88, 144) + cheek(164, 144) +
-    O(126, 143, 7, 5, C.coral, C.ink, 2) + smile(126, 151, 12) +
+    E(126, 143, 7, 5, C.coral, C.ink, 2) + smile(126, 151, 12) +
     diamond(126, 92, 9, C.gold) +
     pair(s => G(126 + s * 54, 150, 0, L('M0 0q10 6 18 0', C.cyanDeep, 2.2), s));
   const back = head + P('M94 66L126 46L158 66', 'none', C.cyanDeep, 2.6) +
@@ -74,11 +88,26 @@ function B(view) {
     map(3, i => L(`M${108 + i * 18} 150q8 8 16 0`, C.shade, 2.2));
   const paws = pair(s => G(126 + s * 36, 226, 0, E(0, 0, 13, 9, C.ivory, C.ink, 2.8), s));
   const base = tail + body + wings + paws;
-  if (view === 'back') return G(252, 0, 0, base, .82, 1) + back;
+  if (view === 'back') return G(13, 0, 0, base, .9, 1) + back;
   if (view === 'side') return G(28, 0, 0,
     base + G(0, 0, 0, head, .8) + eye(105, 120, 15, 6) + cheek(90, 144) +
     L('M96 150q10 8 20 0', C.ink, 3.2) + diamond(122, 92, 8, C.gold), .9);
-  if (view === 'threequarter') return G(12, 0, 0, base + front, .94);
+  if (view === 'threequarter') {
+    const tqBase = G(10, 2, 0, tail + body + wings + paws, .95, 1);
+    const tqHead = P('M72 112Q72 62 122 60Q178 62 178 112Q176 168 122 172Q72 168 72 112Z',
+      'url(#bodyB)', C.ink, 3.6) +
+      G(88, 68, 0, P('M0 0L-8 -28L-22 -4Z', 'url(#horn)', C.ink, 3)) +
+      G(158, 66, 0, P('M0 0L14 -32L34 -4Z', 'url(#horn)', C.ink, 3)) +
+      P('M98 60L120 40L142 60Z', 'url(#fin)', C.ink, 2.8) +
+      R(130, 48, 12, 12, 2, C.amber, C.ink, 2);
+    const tqFace = tqHead + eye(93, 120, 12.5, -2) + eye(137, 120, 15.5, -1) +
+      cheek(82, 144, 10) + cheek(150, 144, 14) +
+      E(113, 143, 6.5, 4.8, C.coral, C.ink, 2) + smile(113, 151, 11) +
+      diamond(112, 92, 8.5, C.gold) +
+      G(72, 150, 0, L('M0 0q-8 5 -14 0', C.cyanDeep, 2.2)) +
+      G(170, 150, 0, L('M0 0q12 6 20 0', C.cyanDeep, 2.2));
+    return tqBase + G(2, 0, -2, tqFace);
+  }
   return base + front;
 }
 
@@ -101,7 +130,7 @@ function Cfn(view) {
     P('M164 98Q182 82 176 70Q160 68 152 88', 'url(#finBack)', C.ink, 2.6);
   const front = head + eye(105, 120, 13, 1) + eye(147, 120, 13, 1) +
     cheek(90, 142) + cheek(162, 142) +
-    O(126, 141, 7, 5, C.coral, C.ink, 2) + smile(126, 149, 12) +
+    E(126, 141, 7, 5, C.coral, C.ink, 2) + smile(126, 149, 12) +
     pair(s => G(126 + s * 52, 150, 0,
       L(`M0 0q${s * 30} 10 ${s * 48} -6`, C.violet, 2.6) + O(s * 48, -6, 3, C.gold), s)) +
     spark(126, 90, 9, C.cyanLight) + O(126, 90, 3, C.white);
@@ -110,11 +139,26 @@ function Cfn(view) {
     map(3, i => L(`M${108 + i * 18} 152q8 8 16 0`, C.shade, 2.2));
   const paws = pair(s => G(126 + s * 34, 224, 0, E(0, 0, 13, 9, C.ivory, C.ink, 2.8), s));
   const base = tail + body + fin + paws;
-  if (view === 'back') return G(252, 0, 0, base, .82, 1) + back;
+  if (view === 'back') return G(13, 0, 0, base, .9, 1) + back;
   if (view === 'side') return G(28, 0, 0,
     base + G(0, 0, 0, head, .8) + eye(105, 120, 13, 6) + cheek(90, 142) +
     L('M96 148q10 8 20 0', C.ink, 3.2) + spark(122, 90, 8, C.cyanLight), .9);
-  if (view === 'threequarter') return G(12, 0, 0, base + front, .94);
+  if (view === 'threequarter') {
+    const tqBase = G(10, 2, 0, tail + body + fin + paws, .95, 1);
+    const tqHead = E(122, 122, 56, 55, 'url(#bodyC)', C.ink, 3.6) +
+      G(92, 74, -14, P('M0 0C-4 -24 8 -38 16 -40C10 -24 14 -12 10 0Z', 'url(#horn)', C.ink, 3)) +
+      G(156, 74, 20, P('M0 0C-4 -28 12 -44 22 -46C16 -30 20 -14 14 0Z', 'url(#horn)', C.ink, 3)) +
+      P('M120 70C130 52 148 48 154 62C142 62 134 70 132 80Z', 'url(#fin)', C.ink, 2.6) +
+      P('M86 98Q72 84 78 72Q90 70 98 88', 'url(#finBack)', C.ink, 2.6) +
+      P('M158 98Q180 82 174 68Q156 68 148 88', 'url(#finBack)', C.ink, 2.6);
+    const tqFace = tqHead + eye(95, 120, 11, -2) + eye(136, 120, 14, -1) +
+      cheek(84, 142, 10) + cheek(150, 142, 14) +
+      E(114, 141, 6.5, 4.8, C.coral, C.ink, 2) + smile(114, 149, 11) +
+      G(74, 150, 0, L('M0 0q-20 8 -32 -4', C.violet, 2.6) + O(-32, -4, 2.8, C.gold)) +
+      G(168, 150, 0, L('M0 0q32 10 52 -6', C.violet, 2.6) + O(52, -6, 3.2, C.gold)) +
+      spark(114, 90, 8.5, C.cyanLight) + O(114, 90, 2.8, C.white);
+    return tqBase + G(2, 0, -2, tqFace);
+  }
   return base + front;
 }
 

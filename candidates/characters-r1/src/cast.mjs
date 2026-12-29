@@ -33,7 +33,7 @@ function head(id) {
     L('M-6 20q6 6 12 0', ink, 2.4) +
     pair(s => G(0, 0, 0,
       P(`M${s * 32} -8Q${s * 44} -22 ${s * 40} 6Q${s * 36} 16 ${s * 30} 8Z`, C.cyan, ink, 2.6) +
-      L(`M${s * 31} -2Q${s * 36} 4 ${s * 33} 10`, C.cyanLight, 2), s));
+      L(`M${s * 31} -2Q${s * 36} 4 ${s * 33} 10`, C.cyanLight, 2)));
 }
 
 function body(id) {
@@ -43,51 +43,52 @@ function body(id) {
     R(-4, 58, 8, 8, 1.5, C.coral, ink, 2) +
     L('M-22 48L-16 96M22 48L16 96', C.cyanLight, 2) +
     pair(s => G(0, 0, 0, P(`M${s * 34} 48Q${s * 48} 60 ${s * 40} 84`, 'none', ink, 3) +
-      O(s * 40, 86, 7, C.skin, ink, 2.4), s));
+      O(s * 40, 86, 7, C.skin, ink, 2.4)));
   if (id === 'x') return P(coat, '#a9d8d0', ink, 3) +
     map(3, i => P(`M${-8} ${44 + i * 18}L0 ${50 + i * 18}L8 ${44 + i * 18}L0 ${38 + i * 18}Z`, C.coral, ink, 2)) +
     P('M8 76H26V94H8Z', C.plum, ink, 2.4) +
     pair(s => G(0, 0, 0, P(`M${s * 34} 48Q${s * 48} 62 ${s * 40} 84`, 'none', ink, 3) +
-      O(s * 40, 86, 7, C.skin, ink, 2.4), s));
+      O(s * 40, 86, 7, C.skin, ink, 2.4)));
   return P(coat, C.gold, ink, 3) +
     P('M-20 30L-12 96M20 30L12 96', C.cobalt, 4) +
     P('M-14 44Q0 58 14 44', 'none', C.ivory, 2.6) +
     pair(s => G(0, 0, 0, P(`M${s * 34} 48Q${s * 48} 62 ${s * 40} 84`, 'none', ink, 3) +
-      O(s * 40, 86, 7, C.skin, ink, 2.4), s));
+      O(s * 40, 86, 7, C.skin, ink, 2.4)));
 }
 
 function person(id) {
   return G(0, 0, 0,
-    pair(s => G(0, 0, 0, R(-12 + s * 12, 92, 20, 16, 6, C.brown, ink, 2.4), s)) +
+    pair(s => G(0, 0, 0, R(-10 + s * 12, 92, 20, 16, 6, C.brown, ink, 2.4))) +
     body(id) + G(0, -6, 0, head(id)));
 }
 
 export function castSvg({ w = 960, h = 480, dragon = null, label = false } = {}) {
+  const W = 960, H = 480;
   const people = [
     { id: 'l', x: 160 }, { id: 'x', x: 380 }, { id: 'c', x: 600 }
   ];
-  let art = F(`M0 0H${w}V${h}H0Z`, 'url(#sky)') +
-    F(`M0 ${h - 90}H${w}V${h}H0Z`, '#e7eef2') +
-    L(`M0 ${h - 90}H${w}`, C.shadeDeep, 2) +
+  let art = F(`M0 0H${W}V${H}H0Z`, 'url(#sky)') +
+    F(`M0 ${H - 90}H${W}V${H}H0Z`, '#e7eef2') +
+    L(`M0 ${H - 90}H${W}`, C.shadeDeep, 2) +
     map(8, i => O(60 + i * 130, 60 + (i % 3) * 34, 3, C.cyanLight));
   for (const p of people) art += G(p.x, 208, 0, person(p.id), 1.55);
   if (dragon) {
     art += G(810, 208, 0,
       F('M-50 -16L-16 -34L18 -16L-16 2Z', C.ivory, ink, 2.4) +
       L('M-16 -34L-16 2M-50 -16H18', C.cyanLight, 2) +
-      G(0, -60, 0, dragon, 1.05), .9);
+      G(-16, -54, 0, G(-126, -126, 0, dragon), .98), .9);
   }
   if (label) {
-    art += F(`M0 ${h - 44}H${w}V${h}H0Z`, C.ivory) +
-      L(`M0 ${h - 44}H${w}`, C.shadeDeep, 2);
+    art += F(`M0 ${H - 44}H${W}V${H}H0Z`, C.ivory) +
+      L(`M0 ${H - 44}H${W}`, C.shadeDeep, 2);
     const names = ['小L / 代码', '小X / 美术', '小C / 声音', dragon ? '小白龙 · 候选' : ''];
     for (const [i, n] of names.entries()) {
       if (!n) continue;
-      art += `<text x="${160 + i * 220}" y="${h - 14}" text-anchor="middle" ` +
-        `font-family="sans-serif" font-size="18" fill="${C.ink}">${n}</text>`;
+      art += `<text x="${160 + i * 220}" y="${H - 14}" text-anchor="middle" ` +
+        `font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, Hiragino Sans GB, sans-serif" font-size="18" fill="${C.ink}">${n}</text>`;
     }
   }
-  return doc(art, w, h, `0 0 ${w} ${h}`);
+  return doc(art, w, h, `0 0 ${W} ${H}`, '#eaf5fb');
 }
 
 export function personSvg(id, size = 256) {

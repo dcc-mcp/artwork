@@ -27,7 +27,7 @@ for (const c of candidates) {
     const png = p('png', `${c.id}-${v}.png`);
     await add('dragon-turnaround-png', png, await savePng(png, svg), { candidate: c.id, view: viewLabels[v] });
   }
-  const hero = doc(G(128, 136, 0, c.draw('front'), 1.04), 256);
+  const hero = doc(G(128, 128, 0, G(-126, -126, 0, c.draw('front')), 1.04), 256);
   const hf = p('png', `${c.id}-hero.png`);
   await add('dragon-hero', hf, await savePng(hf, hero, { w: 512, h: 512 }), { candidate: c.id });
 }
@@ -116,10 +116,10 @@ await add('preview', lSheet, r.sha, { width: r.width, height: r.height });
 
 // 7. Small themed readable previews (different subjects, not one repeated sheet).
 const mini = [
-  { id: 'theme-paper', svg: doc(F('M0 0H320V200H0Z', 'url(#sky)') + G(110, 104, 0, candidates[0].draw('front'), .8) +
+  { id: 'theme-paper', svg: doc(F('M0 0H320V200H0Z', 'url(#sky)') + G(100, 100, 0, G(-126, -126, 0, candidates[0].draw('front')), .8) +
     F('M196 62H296V138H196Z', C.ivory) + L('M196 62H296V138H196Z', C.shadeDeep, 2) +
     map(3, i => L(`M208 ${80 + i * 20}H284`, C.shadeDeep, 2)), 320, 200, '0 0 320 200') },
-  { id: 'theme-night', svg: doc(F('M0 0H320V200H0Z', 'url(#night)') + G(110, 104, 0, candidates[2].draw('front'), .8) +
+  { id: 'theme-night', svg: doc(F('M0 0H320V200H0Z', 'url(#night)') + G(100, 100, 0, G(-126, -126, 0, candidates[2].draw('front')), .8) +
     map(12, i => O(210 + (i * 37) % 90, 40 + (i * 29) % 130, i % 3 ? 1.6 : 2.4, C.cyanLight)), 320, 200, '0 0 320 200') },
   { id: 'theme-lineup', svg: castSvg({ w: 320, h: 200, dragon: candidates[1].draw('front') }) }
 ];
@@ -162,6 +162,7 @@ const report = {
   files,
   studioSnapshot: {
     file: 'studio.sha256',
+    sha256: sha(fs.readFileSync(join(repo, 'studio.sha256'))),
     status: 'unchanged',
     note: 'Main studio snapshot intentionally not rewritten; candidate entries live in this independent source record.'
   }

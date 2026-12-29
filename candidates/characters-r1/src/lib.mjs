@@ -31,7 +31,7 @@ export const O = (x, y, r, f, s = C.ink, w = 3) => E(x, y, r, r, f, s, w);
 export const circle = O;
 export const R = (x, y, a, b, r, f, s = C.ink, w = 3) =>
   `<rect x="${x}" y="${y}" width="${a}" height="${b}" rx="${r}"` + paint(f, s, w);
-export const G = (x, y, deg, art, k = 1, h = k) =>
+export const G = (x, y, deg, art, k = 1, h = Math.abs(k)) =>
   `<g transform="translate(${x} ${y}) rotate(${deg}) scale(${k} ${h})">${art}</g>`;
 export const map = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
 export const pair = f => f(-1) + f(1);
@@ -71,7 +71,16 @@ export function doc(art, w = 256, h = w, view = `0 0 ${w} ${h}`, bg = null) {
 }
 
 export function raster(svgText) {
-  const { width, height, pixels } = new Resvg(svgText, { font: { loadSystemFonts: false } }).render();
+  const hasText = svgText.includes('<text');
+  const { width, height, pixels } = new Resvg(svgText, {
+    font: hasText
+      ? {
+          loadSystemFonts: true,
+          defaultFontFamily: 'Noto Sans SC',
+          sansSerifFamily: 'Noto Sans SC'
+        }
+      : { loadSystemFonts: false }
+  }).render();
   return sharp(Buffer.from(pixels), { raw: { width, height, channels: 4 } });
 }
 
@@ -135,7 +144,7 @@ export async function labeledSheet(path, tiles, cols, { w, h, bg = '#ffffff', la
     const y = pad + Math.floor(i / cols) * (h + labelH + gap);
     composites.push({ input: await raster(tile.svg).resize(w, h, { fit: 'fill' }).png().toBuffer(), left: x, top: y });
     if (tile.label) {
-      const text = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${labelH}"><rect width="${w}" height="${labelH}" fill="${labelFill}"/><text x="${w / 2}" y="${labelH - 10}" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#2b2340">${tile.label}</text></svg>`;
+      const text = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${labelH}"><rect width="${w}" height="${labelH}" fill="${labelFill}"/><text x="${w / 2}" y="${labelH - 10}" text-anchor="middle" font-family="Noto Sans SC, Microsoft YaHei, PingFang SC, Hiragino Sans GB, sans-serif" font-size="17" fill="#2b2340">${tile.label}</text></svg>`;
       composites.push({ input: await raster(text).png().toBuffer(), left: x, top: y + h });
     }
   }

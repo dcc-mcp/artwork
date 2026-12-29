@@ -4,6 +4,7 @@ import { readFileSync, writeFileSync, statSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { dirname, join, relative } from 'node:path';
+import sharp from 'sharp';
 import { doc } from './lib.mjs';
 import { dragonSvg, candidates, views } from './dragon.mjs';
 import { expressionSvg, expressions, stateSvg, states, avatarSvg, crops } from './portraits.mjs';
@@ -16,6 +17,10 @@ const read = f => readFileSync(join(repo, f));
 const check = [];
 const ok = (name, cond, detail = '') => { check.push({ name, pass: !!cond, detail }); if (!cond) throw Error(name + ': ' + detail); };
 
+// Immutable baseline SHA-256 digests from main before this candidate study.
+const BASELINE_STUDIO_SHA256 = '2eab6d8bf72aa9f1e83b2cf6c29636aea33592af890882bcec65bae54bf216d7';
+const BASELINE_SYSTEM_JSON_SHA256 = '61b17ee077983f508677704f4c7c2b9d21bb7b165eb5ef31b9f7512eafbc52d6';
+
 // Candidate scope: only this directory may be written by the round.
 const outside = readFileSync(join(repo, 'candidates/characters-r1/docs/source-record.json'), 'utf8');
 const record = JSON.parse(outside);
@@ -27,7 +32,10 @@ for (const f of record.files) {
   if (sha(bytes) !== f.sha256) mismatches++;
 }
 ok('all deliverable hashes', mismatches === 0, String(mismatches));
-ok('studio.sha256 untouched', sha(read('studio.sha256')) === record.studioSnapshot?.sha256 || record.studioSnapshot?.status === 'unchanged');
+const studioSha = sha(read('studio.sha256'));
+ok('studio.sha256 untouched',
+  studioSha === BASELINE_STUDIO_SHA256 && record.studioSnapshot?.sha256 === BASELINE_STUDIO_SHA256,
+  studioSha.slice(0, 12));
 
 // PNG dimension and transparency checks.
 const dim = p => { const b = read(p); return [b.readUInt32BE(16), b.readUInt32BE(20), b[25]]; };
@@ -38,6 +46,13 @@ for (const c of candidates) for (const v of views) {
 for (const s of states) {
   const p = `candidates/characters-r1/png/state-${s.id}.png`;
   ok('transparent state ' + s.id, dim(p)[2] === 6, 'color type ' + dim(p)[2]);
+  const { data, info } = await sharp(join(repo, p)).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+  let minAlpha = 255;
+  for (let i = 3; i < data.length; i += info.channels) {
+    if (data[i] < minAlpha) minAlpha = data[i];
+    if (minAlpha === 0) break;
+  }
+  ok('transparent state alpha ' + s.id, minAlpha < 255, 'min alpha ' + minAlpha);
 }
 // Captioned selection sheet must exist and be a real readable PNG.
 const selP = 'candidates/characters-r1/previews/dragon-selection.png';
@@ -77,11 +92,11 @@ for (const f of record.files.filter(f => f.file.endsWith('.svg'))) {
 }
 
 // No shared design-system surface was written by this round.
-const g = readFileSync(join(repo, '.git/../studio/system.json'), 'utf8');
+const g = read('studio/system.json');
 // Hand-authored docs and generators are covered by the same record.
 ok('documentation and sources recorded', record.counts.documentationAndSources === 9, String(record.counts.documentationAndSources));
 
-ok('system.json unchanged', sha(Buffer.from(g)) === '9d0d03f4' .padEnd(64, '0') || JSON.parse(g).version === '0.2.0-rc.1');
+ok('system.json unchanged', sha(g) === BASELINE_SYSTEM_JSON_SHA256, sha(g).slice(0, 12));
 
 // Finalize the record with verified counts and an independent snapshot digest.
 const lines = record.files.map(f => f.sha256 + ' *' + f.file.replace(/^studio\//, '') + '\n').join('');
