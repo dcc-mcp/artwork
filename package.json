@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "build": "node tools/build.mjs && node tools/cua.mjs && node tools/vignettes.mjs",
-    "test": "node --test tools/studio.test.mjs tools/motion.test.mjs tools/hosts/hosts.test.mjs tools/adapters/adapters.test.mjs",
+    "test": "node --test tools/studio.test.mjs tools/motion.test.mjs tools/cursors/cursors.test.mjs tools/hosts/hosts.test.mjs tools/adapters/adapters.test.mjs",
+    "cursors:check": "node tools/cursors/build.mjs --check",
     "motion:check": "node tools/atlas.mjs . verify",
     "proofs": "node tools/proofs.mjs",
     "stickers": "node tools/pm.mjs && node tools/loops/pm-render.mjs && node tools/loops/crew-render.mjs && node tools/loops/code-render.mjs",
