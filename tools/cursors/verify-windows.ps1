@@ -5,7 +5,45 @@ param(
 
 $ErrorActionPreference = 'Stop'
 $root = (Resolve-Path $PackDir).Path
+$repoRoot = (Resolve-Path (Join-Path $PSScriptRoot '..\..')).Path
+$contract = Get-Content -LiteralPath (Join-Path $repoRoot 'studio\cursors\contract.json') -Raw -Encoding UTF8 | ConvertFrom-Json
 $m = Get-Content -LiteralPath (Join-Path $root 'manifest.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+
+$expectedSizes = @($contract.native_cursor_sizes)
+$actualSizes = @($m.native_cursor_sizes)
+if ($actualSizes.Count -eq 0 -or ($actualSizes -join ',') -ne ($expectedSizes -join ',')) {
+  throw "Manifest native_cursor_sizes mismatch: expected [$($expectedSizes -join ',')], got [$($actualSizes -join ',')]"
+}
+
+$expectedStates = @($contract.state_contract.runtime_actions) + @($contract.state_contract.presentation_overrides)
+$expectedThemes = @()
+foreach ($prop in $contract.roles.PSObject.Properties) {
+  foreach ($st in $expectedStates) {
+    $expectedThemes += "$($prop.Name).$st"
+  }
+}
+
+$themeMap = @{}
+foreach ($t in $m.themes.PSObject.Properties) {
+  $themeMap[$t.Name] = $t.Value
+}
+if ($themeMap.Count -eq 0) {
+  throw "Manifest themes must not be empty"
+}
+$missingThemes = @($expectedThemes | Where-Object { -not $themeMap.ContainsKey($_) })
+if ($missingThemes.Count -gt 0) {
+  throw "Manifest is missing $($missingThemes.Count) required theme(s): $($missingThemes[0])"
+}
+foreach ($name in $expectedThemes) {
+  $rel = $themeMap[$name].windows_cur
+  if ([string]::IsNullOrWhiteSpace($rel)) {
+    throw "Manifest theme '$name' has empty windows_cur path"
+  }
+  $curPath = Join-Path $root ($rel -replace '/', '\')
+  if (-not (Test-Path -LiteralPath $curPath -PathType Leaf)) {
+    throw "Missing CUR file for theme '$name': $rel"
+  }
+}
 
 Add-Type -TypeDefinition @'
 using System;
@@ -36,9 +74,9 @@ public static class BuddyCursorNativeCheck {
 }
 '@
 
-$results = foreach ($t in $m.themes.PSObject.Properties) {
-  foreach ($size in $m.native_cursor_sizes) {
-    $curPath = Join-Path $root ($t.Value.windows_cur -replace '/', '\')
+$results = foreach ($themeName in $expectedThemes) {
+  foreach ($size in $expectedSizes) {
+    $curPath = Join-Path $root ($themeMap[$themeName].windows_cur -replace '/', '\')
     $h = [BuddyCursorNativeCheck]::LoadImage([IntPtr]::Zero, $curPath, 2, $size, $size, 16)
     $i = New-Object BuddyCursorNativeCheck+ICONINFO
     $bm = New-Object BuddyCursorNativeCheck+BITMAP
@@ -66,7 +104,7 @@ $results = foreach ($t in $m.themes.PSObject.Properties) {
       }
     }
     [pscustomobject]@{
-      theme = $t.Name
+      theme = $themeName
       size = $size
       hotspot = @($i.xHotspot, $i.yHotspot)
       expected = @($x, $y)

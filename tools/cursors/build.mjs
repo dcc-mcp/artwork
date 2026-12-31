@@ -48,7 +48,7 @@ export const PROFILE_STATE_TO_SLOT = {
   waiting: 'look',
   done: 'happy',
   failed: 'warn',
-  takeover: 'idle',
+  takeover: 'takeover',
 };
 
 export const PROFILE_ACCENTS = {
@@ -245,13 +245,19 @@ export function generateContract() {
       missing_or_unsupported: 'fallback to native host safe pointer without altering permissions or routing',
     },
     roles,
-    verification_baseline: {
-      source_pack_sha256: '22829455f39dc9d5134c7c6a0038dab46594f340182fad2a868e4c1a695bc869',
+    expected_matrix: {
       profile_count: Object.keys(roles).length,
       windows_cur_count: Object.keys(roles).length * ALL_STATES.length,
-      windows_native_checks_passed: Object.keys(roles).length * ALL_STATES.length * NATIVE_CURSOR_SIZES.length,
-      cua_v2_themes_compiled: Object.keys(roles).length,
-      cua_v2_stills_passed: Object.keys(roles).length * RUNTIME_ACTIONS.length,
+      windows_native_checks: Object.keys(roles).length * ALL_STATES.length * NATIVE_CURSOR_SIZES.length,
+    },
+    verification_baseline: {
+      source_pack_sha256: '22829455f39dc9d5134c7c6a0038dab46594f340182fad2a868e4c1a695bc869',
+      profile_count: 13,
+      windows_cur_count: 208,
+      windows_native_checks_passed: 1248,
+      cua_v2_themes_compiled: 13,
+      cua_v2_stills_passed: 156,
+      cua_v2_compiler_note: 'Historical receipt from the external source pack; .cua-theme compilation is not implemented in this repository.',
       unverified_platforms: ['macos_native', 'dcc_skydive_live', 'desktop_mixed_dpi_live'],
     },
   };

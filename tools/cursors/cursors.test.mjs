@@ -36,6 +36,7 @@ test('cursor contract matches studio/system.json and verified source hashes', ()
     assert.ok(role, `missing Studio profile in cursor contract: ${key}`);
     assert.equal(role.id, system.profiles[key].id);
     assert.deepEqual(Object.keys(role.states), ALL_STATES);
+    assert.equal(role.states.takeover, 'takeover', key);
   }
   for (const [key, role] of contractVariants) {
     assert.equal(role.variant, 'portrait', key);

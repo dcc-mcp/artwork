@@ -120,7 +120,7 @@
         "waiting": "look",
         "done": "happy",
         "failed": "warn",
-        "takeover": "idle"
+        "takeover": "takeover"
       }
     },
     "fold": {
@@ -167,7 +167,7 @@
         "waiting": "look",
         "done": "happy",
         "failed": "warn",
-        "takeover": "idle"
+        "takeover": "takeover"
       }
     },
     "chick": {
@@ -214,7 +214,7 @@
         "waiting": "look",
         "done": "happy",
         "failed": "warn",
-        "takeover": "idle"
+        "takeover": "takeover"
       }
     },
     "model": {
@@ -261,7 +261,7 @@
         "waiting": "look",
         "done": "happy",
         "failed": "warn",
-        "takeover": "idle"
+        "takeover": "takeover"
       }
     },
     "rig": {
@@ -308,7 +308,7 @@
         "waiting": "look",
         "done": "happy",
         "failed": "warn",
-        "takeover": "idle"
+        "takeover": "takeover"
       }
     },
     "skin": {
@@ -355,7 +355,7 @@
         "waiting": "look",
         "done": "happy",
         "failed": "warn",
-        "takeover": "idle"
+        "takeover": "takeover"
       }
     },
     "anim": {
@@ -402,7 +402,7 @@
         "waiting": "look",
         "done": "happy",
         "failed": "warn",
-        "takeover": "idle"
+        "takeover": "takeover"
       }
     },
     "param": {
@@ -449,7 +449,7 @@
         "waiting": "look",
         "done": "happy",
         "failed": "warn",
-        "takeover": "idle"
+        "takeover": "takeover"
       }
     },
     "lookdev": {
@@ -496,7 +496,7 @@
         "waiting": "look",
         "done": "happy",
         "failed": "warn",
-        "takeover": "idle"
+        "takeover": "takeover"
       }
     },
     "code": {
@@ -543,7 +543,7 @@
         "waiting": "look",
         "done": "happy",
         "failed": "warn",
-        "takeover": "idle"
+        "takeover": "takeover"
       }
     },
     "portrait-x": {
@@ -907,6 +907,11 @@
       }
     }
   },
+  "expected_matrix": {
+    "profile_count": 13,
+    "windows_cur_count": 208,
+    "windows_native_checks": 1248
+  },
   "verification_baseline": {
     "source_pack_sha256": "22829455f39dc9d5134c7c6a0038dab46594f340182fad2a868e4c1a695bc869",
     "profile_count": 13,
@@ -914,6 +919,7 @@
     "windows_native_checks_passed": 1248,
     "cua_v2_themes_compiled": 13,
     "cua_v2_stills_passed": 156,
+    "cua_v2_compiler_note": "Historical receipt from the external source pack; .cua-theme compilation is not implemented in this repository.",
     "unverified_platforms": [
       "macos_native",
       "dcc_skydive_live",

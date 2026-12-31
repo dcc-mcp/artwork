@@ -173,8 +173,12 @@ foreach ($prop in $contract.roles.PSObject.Properties) {
     $masterOut = Join-Path $roleDir "$st-master.png"
     if ($role.kind -eq 'studio_profile') {
       $slot = $role.states.$st
-      $srcPng = Join-Path $repoRoot ($role.slots.$slot.path -replace '/', '\')
-      Render-ProfileCursor $srcPng $masterOut $st $role.accent
+      if ($slot -eq 'takeover') {
+        Copy-Item -LiteralPath $takeoverMaster -Destination $masterOut -Force
+      } else {
+        $srcPng = Join-Path $repoRoot ($role.slots.$slot.path -replace '/', '\')
+        Render-ProfileCursor $srcPng $masterOut $st $role.accent
+      }
     } else {
       $pose = $role.states.$st
       if ($pose -eq 'takeover') {
