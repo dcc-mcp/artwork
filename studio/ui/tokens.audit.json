@@ -4,8 +4,8 @@
   "source": "studio/system.json",
   "scopeNote": "Measured against resolved sRGB or alpha-composited token pairs. Palette ratios do not claim whole-product conformance; disabled and decorative elements are exempt.",
   "summary": {
-    "totalPairs": 172,
-    "passedPairs": 172,
+    "totalPairs": 176,
+    "passedPairs": 176,
     "failedPairs": 0
   },
   "baselineCandidates": {
@@ -491,6 +491,16 @@
             "min": 3,
             "ratio": 3.959,
             "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#6C829B",
+            "bg": "overlay",
+            "bgValue": "#FFFFFF",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 3.959,
+            "pass": true
           }
         ]
       },
@@ -957,6 +967,16 @@
             "min": 3,
             "ratio": 3.617,
             "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#6584A4",
+            "bg": "overlay",
+            "bgValue": "#20344D",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 3.247,
+            "pass": true
           }
         ]
       }
@@ -1413,6 +1433,16 @@
             "min": 3,
             "ratio": 4.197,
             "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#7B7B83",
+            "bg": "overlay",
+            "bgValue": "#FFFFFF",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 4.197,
+            "pass": true
           }
         ]
       },
@@ -1836,42 +1866,52 @@
           },
           {
             "fg": "controlBorder",
-            "fgValue": "#6F6F78",
+            "fgValue": "#74747D",
             "bg": "canvas",
             "bgValue": "#161618",
             "category": "controlBorder",
             "min": 3,
-            "ratio": 3.632,
+            "ratio": 3.904,
             "pass": true
           },
           {
             "fg": "controlBorder",
-            "fgValue": "#6F6F78",
+            "fgValue": "#74747D",
             "bg": "panel",
             "bgValue": "#1D1D20",
             "category": "controlBorder",
             "min": 3,
-            "ratio": 3.38,
+            "ratio": 3.633,
             "pass": true
           },
           {
             "fg": "controlBorder",
-            "fgValue": "#6F6F78",
+            "fgValue": "#74747D",
             "bg": "inset",
             "bgValue": "#1D1D20",
             "category": "controlBorder",
             "min": 3,
-            "ratio": 3.38,
+            "ratio": 3.633,
             "pass": true
           },
           {
             "fg": "controlBorder",
-            "fgValue": "#6F6F78",
+            "fgValue": "#74747D",
             "bg": "elevated",
             "bgValue": "#242428",
             "category": "controlBorder",
             "min": 3,
-            "ratio": 3.108,
+            "ratio": 3.341,
+            "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#74747D",
+            "bg": "overlay",
+            "bgValue": "#2B2B30",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 3.043,
             "pass": true
           }
         ]

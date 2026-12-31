@@ -40,10 +40,7 @@ export function toHex({ r, g, b }) {
   return `#${ch(r)}${ch(g)}${ch(b)}`;
 }
 
-/** Alpha-composite foreground over an opaque background in sRGB. */
-export function compositeOver(fgInput, bgInput) {
-  const fg = parseColor(fgInput);
-  const bg = parseColor(bgInput);
+function compositeRgba(fg, bg) {
   const a = fg.a;
   if (a >= 1) return { r: fg.r, g: fg.g, b: fg.b, a: 1 };
   return {
@@ -54,20 +51,48 @@ export function compositeOver(fgInput, bgInput) {
   };
 }
 
+/** Alpha-composite foreground over an opaque background in sRGB. */
+export function compositeOver(fgInput, bgInput) {
+  const fg = parseColor(fgInput);
+  const bg = parseColor(bgInput);
+  return compositeRgba(fg, bg);
+}
+
 function srgbToLinear(c) {
   return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+}
+
+function luminanceFromRgba(c) {
+  return 0.2126 * srgbToLinear(c.r) + 0.7152 * srgbToLinear(c.g) + 0.0722 * srgbToLinear(c.b);
 }
 
 /** WCAG 2.2 relative luminance for a color (optionally composited over background). */
 export function relativeLuminance(colorInput, backgroundInput) {
   const c = backgroundInput ? compositeOver(colorInput, backgroundInput) : parseColor(colorInput);
-  return 0.2126 * srgbToLinear(c.r) + 0.7152 * srgbToLinear(c.g) + 0.0722 * srgbToLinear(c.b);
+  return luminanceFromRgba(c);
 }
 
-/** WCAG 2.2 contrast ratio between foreground and background (1..21). */
-export function contrastRatio(fgInput, bgInput) {
-  const bgLum = relativeLuminance(bgInput);
-  const fgLum = relativeLuminance(fgInput, bgInput);
+/**
+ * WCAG 2.2 contrast ratio between foreground and background (1..21).
+ * Transparent backgrounds are rejected unless an opaque backdrop is supplied.
+ */
+export function contrastRatio(fgInput, bgInput, backdropInput) {
+  const fg = parseColor(fgInput);
+  const bg = parseColor(bgInput);
+  let resolvedBg = bg;
+  if (bg.a < 1) {
+    if (backdropInput === undefined) {
+      throw new Error(`Background color must be opaque unless a backdrop is supplied: ${bgInput}`);
+    }
+    const backdrop = parseColor(backdropInput);
+    if (backdrop.a < 1) {
+      throw new Error(`Backdrop color must be opaque: ${backdropInput}`);
+    }
+    resolvedBg = compositeRgba(bg, backdrop);
+  }
+  const resolvedFg = fg.a < 1 ? compositeRgba(fg, resolvedBg) : fg;
+  const bgLum = luminanceFromRgba(resolvedBg);
+  const fgLum = luminanceFromRgba(resolvedFg);
   const lighter = Math.max(fgLum, bgLum);
   const darker = Math.min(fgLum, bgLum);
   return (lighter + 0.05) / (darker + 0.05);

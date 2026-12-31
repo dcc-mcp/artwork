@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { test } from 'node:test';
 import { contrastRatio, oklabLightness, parseColor, compositeOver, toDtcgColor, round3, round4 } from './color.mjs';
 import { assertBaselinePreserved, buildAudit, buildDtcgTokens, buildTokensCss, validateDtcg } from './build.mjs';
+import { buildSwatchSvg } from './swatch.mjs';
 
 const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 const STUDIO = join(ROOT, 'studio');
@@ -35,6 +36,11 @@ test('color math: sRGB parsing, alpha compositing, WCAG 2.2 luminance, and OKLab
   assert.throws(() => parseColor('not-a-color'), /Invalid sRGB color format/);
   assert.throws(() => parseColor(123), TypeError);
   assert.throws(() => parseColor('rgba(300, 0, 0, 1)'), RangeError);
+
+  // Transparent backgrounds require an opaque backdrop
+  assert.throws(() => contrastRatio('#F5F5F7', '#00000000'), /opaque/);
+  assert.throws(() => contrastRatio('#F5F5F7', '#00000080', '#FFFFFF80'), /Backdrop color must be opaque/);
+  assert.ok(contrastRatio('#F5F5F7', '#00000000', '#FFFFFF') < 1.2);
 });
 
 test('generated tokens.css, tokens.dtcg.json, and tokens.audit.json stay in sync with studio/system.json', () => {
@@ -46,19 +52,30 @@ test('generated tokens.css, tokens.dtcg.json, and tokens.audit.json stay in sync
       assert.ok(css.includes(color), `Missing legacy ${mode} color ${color}`);
     }
   }
+  assert.ok(css.includes('[data-dcc-profile="matte"], [data-dcc-profile="matte"][data-dcc-theme="light"]'));
   assert.ok(css.includes('[data-dcc-profile="matte"][data-dcc-theme="dark"]'));
-  assert.ok(css.includes('[data-dcc-profile="matte"][data-dcc-theme="light"]'));
   assert.ok(css.includes('[data-dcc-density="compact"]'));
   assert.ok(css.includes('[data-dcc-density="regular"]'));
   assert.ok(css.includes('[data-dcc-density="touch"]'));
 
   const dtcg = buildDtcgTokens(system);
   assert.deepEqual(validateDtcg(dtcg), []);
+  assert.ok(dtcg.elevation?.light?.card?.$type === 'shadow');
+  assert.ok(dtcg.elevation?.dark?.overlay?.$type === 'shadow');
+  assert.deepEqual(dtcg.density.regular.paddingX.$value, { value: 12, unit: 'px' });
+  assert.deepEqual(dtcg.density.regular.paddingY.$value, { value: 8, unit: 'px' });
+  assert.deepEqual(dtcg.density.regular.gap.$value, { value: 8, unit: 'px' });
   assert.equal(readText('ui/tokens.dtcg.json'), JSON.stringify(dtcg, null, 2) + '\n');
 
   const audit = buildAudit(system);
   assert.equal(audit.summary.failedPairs, 0);
-  assert.ok(audit.summary.totalPairs >= 160);
+  assert.equal(audit.summary.totalPairs, 176);
+  for (const p of ['navy', 'matte']) {
+    for (const m of ['light', 'dark']) {
+      const overlayCheck = audit.profiles[p][m].checks.find(c => c.fg === 'controlBorder' && c.bg === 'overlay');
+      assert.ok(overlayCheck && overlayCheck.pass, `Missing passing controlBorder/overlay check for ${p}.${m}`);
+    }
+  }
   assert.equal(readText('ui/tokens.audit.json'), JSON.stringify(audit, null, 2) + '\n');
 });
 
@@ -67,6 +84,26 @@ test('negative/boundary checks: baseline drift, dangling DTCG aliases, cycles, a
   const drifted = structuredClone(system);
   drifted.tokenProfiles.navy.light.action = '#000000';
   assert.throws(() => assertBaselinePreserved(drifted), /drifted from legacy theme\.light\.action/);
+
+  // Missing required contrast token rejected instead of skipped
+  const missingBorder = structuredClone(system);
+  delete missingBorder.tokenProfiles.matte.dark.controlBorder;
+  assert.throws(() => buildAudit(missingBorder), /Missing required contrast token matte\.dark\.controlBorder/);
+
+  // Unrounded contrast threshold check (rounds to 4.500 but is < 4.5)
+  const borderline = structuredClone(system);
+  borderline.tokenProfiles.matte.light.subtle = 'rgba(0, 0, 0, 0.542499)';
+  const borderlineAudit = buildAudit(borderline);
+  const subtleCheck = borderlineAudit.profiles.matte.light.checks.find(c => c.fg === 'subtle' && c.bg === 'inset');
+  assert.equal(subtleCheck.pass, false);
+  assert.equal(subtleCheck.ratio, 4.5);
+
+  // Role lineHeight reflects declared value, not r.size lookup
+  const customLh = structuredClone(system);
+  customLh.typography.roles.body.lineHeight = 28;
+  assert.equal(buildDtcgTokens(customLh).typography.role.body.lineHeight.$value, '{foundation.lineHeight.20}');
+  customLh.typography.roles.body.lineHeight = 26;
+  assert.deepEqual(buildDtcgTokens(customLh).typography.role.body.lineHeight.$value, { value: 26, unit: 'px' });
 
   // Dangling alias rejected
   assert.ok(validateDtcg({
@@ -84,6 +121,14 @@ test('negative/boundary checks: baseline drift, dangling DTCG aliases, cycles, a
     bad: { $type: 'dimension', $value: { value: 12, unit: 'pt' } },
   }).some(e => e.includes('Invalid dimension')));
 
+  // Invalid cubicBezier rejected
+  assert.ok(validateDtcg({
+    badEase: { $type: 'cubicBezier', $value: [0, 1, 1] },
+  }).some(e => e.includes('Invalid cubicBezier')));
+  assert.ok(validateDtcg({
+    badEaseX: { $type: 'cubicBezier', $value: [1.5, 0, 0.5, 1] },
+  }).some(e => e.includes('Invalid cubicBezier')));
+
   // Invalid DTCG color shape rejected
   assert.ok(validateDtcg({
     badColor: { $type: 'color', $value: '#FF0000' },
@@ -95,6 +140,18 @@ test('swatch board SVG/PNG are self-contained and valid without scripts or exter
   assert.doesNotMatch(svg, /<(?:script|image|foreignObject)\b|href=|url\(/i);
   assert.ok(svg.includes('Studio Navy'));
   assert.ok(svg.includes('Agent UI Matte'));
+
+  // Swatch icon specimens react to system.iconography changes
+  const customIcon = structuredClone(system);
+  customIcon.iconography.masterGrid = 32;
+  customIcon.iconography.sizes = [18, 24, 32];
+  customIcon.iconography.stroke = { compact: 1, master: 3 };
+  customIcon.iconography.internalPadding = 4;
+  const customSvg = buildSwatchSvg(customIcon);
+  assert.ok(customSvg.includes('32 master · 1/3px stroke · 4px pad'));
+  assert.ok(customSvg.includes('18px compact'));
+  assert.ok(customSvg.includes('32px master'));
+
   const png = readFileSync(join(STUDIO, 'ui/swatches.png'));
   assert.equal(png.toString('ascii', 1, 4), 'PNG');
   assert.equal(png.readUInt32BE(16), 1200);

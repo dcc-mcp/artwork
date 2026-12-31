@@ -144,7 +144,7 @@ export function buildTokensCss(system) {
     declarations(semanticExtra(tokenProfiles.navy.dark, legacyDarkKeys)),
     declarations(darkElevation),
     '}',
-    '[data-dcc-profile="matte"][data-dcc-theme="light"] {',
+    '[data-dcc-profile="matte"], [data-dcc-profile="matte"][data-dcc-theme="light"] {',
     declarations(tokenProfiles.matte.light),
     declarations(lightElevation),
     '}',
@@ -165,7 +165,7 @@ export function buildTokensCss(system) {
 /** Generate DTCG 2025.10 compatible design token export from studio/system.json. */
 export function buildDtcgTokens(system) {
   assertBaselinePreserved(system);
-  const { version, date, space, color, layout, motion, tokenProfiles, density, typography, iconography, breakpoints, roles } = system;
+  const { version, date, space, color, layout, motion, tokenProfiles, density, typography, iconography, breakpoints, elevation, roles } = system;
 
   const colorToken = (hex, desc) => {
     const token = { $type: 'color', $value: toDtcgColor(hex) };
@@ -174,6 +174,21 @@ export function buildDtcgTokens(system) {
   };
   const dimPx = n => ({ $type: 'dimension', $value: { value: n, unit: 'px' } });
   const durMs = n => ({ $type: 'duration', $value: { value: n, unit: 'ms' } });
+  const shadowToken = raw => {
+    const m = /^(-?\d+(?:\.\d+)?)(px)?\s+(-?\d+(?:\.\d+)?)(px)?\s+(-?\d+(?:\.\d+)?)(px)?(?:\s+(-?\d+(?:\.\d+)?)(px)?)?\s+(.+)$/.exec(raw.trim());
+    if (!m) throw new Error(`Invalid CSS shadow value: ${raw}`);
+    const dim = (num, unit) => ({ value: Number(num), unit: unit || 'px' });
+    return {
+      $type: 'shadow',
+      $value: {
+        offsetX: dim(m[1], m[2]),
+        offsetY: dim(m[3], m[4]),
+        blur: dim(m[5], m[6]),
+        spread: m[7] !== undefined ? dim(m[7], m[8]) : { value: 0, unit: 'px' },
+        color: toDtcgColor(m[9]),
+      },
+    };
+  };
 
   const foundationColor = Object.fromEntries(
     Object.entries(color).map(([k, v]) => [k, colorToken(v)])
@@ -215,11 +230,17 @@ export function buildDtcgTokens(system) {
       Object.entries(typography.weights).map(([k, v]) => [k, { $type: 'fontWeight', $value: v }])
     );
     typographyGroup.role = Object.fromEntries(
-      Object.entries(typography.roles).map(([k, r]) => [k, {
-        size: { $type: 'dimension', $value: `{foundation.typeSize.${r.size}}` },
-        lineHeight: { $type: 'dimension', $value: `{foundation.lineHeight.${r.size}}` },
-        weight: { $type: 'fontWeight', $value: r.weight },
-      }])
+      Object.entries(typography.roles).map(([k, r]) => {
+        const lhIdx = layout.lineHeight.indexOf(r.lineHeight);
+        const lineHeightToken = lhIdx !== -1
+          ? { $type: 'dimension', $value: `{foundation.lineHeight.${layout.type[lhIdx]}}` }
+          : dimPx(r.lineHeight);
+        return [k, {
+          size: { $type: 'dimension', $value: `{foundation.typeSize.${r.size}}` },
+          lineHeight: lineHeightToken,
+          weight: { $type: 'fontWeight', $value: r.weight },
+        }];
+      })
     );
   }
 
@@ -256,15 +277,24 @@ export function buildDtcgTokens(system) {
         control: dimPx(density.modes.compact.control),
         minControl: dimPx(density.modes.compact.minControl),
         icon: dimPx(density.modes.compact.icon),
+        paddingX: dimPx(density.modes.compact.paddingX),
+        paddingY: dimPx(density.modes.compact.paddingY),
+        gap: dimPx(density.modes.compact.gap),
       },
       regular: {
         control: dimPx(density.modes.regular.control),
         maxControl: dimPx(density.modes.regular.maxControl),
         icon: dimPx(density.modes.regular.icon),
+        paddingX: dimPx(density.modes.regular.paddingX),
+        paddingY: dimPx(density.modes.regular.paddingY),
+        gap: dimPx(density.modes.regular.gap),
       },
       touch: {
         control: dimPx(density.modes.touch.control),
         icon: dimPx(density.modes.touch.icon),
+        paddingX: dimPx(density.modes.touch.paddingX),
+        paddingY: dimPx(density.modes.touch.paddingY),
+        gap: dimPx(density.modes.touch.gap),
       },
     } : undefined,
     typography: typographyGroup,
@@ -278,6 +308,10 @@ export function buildDtcgTokens(system) {
     breakpoints: breakpoints ? Object.fromEntries(
       Object.entries(breakpoints).map(([k, v]) => [k, dimPx(v)])
     ) : undefined,
+    elevation: elevation ? {
+      light: Object.fromEntries(Object.entries(elevation.light).map(([k, v]) => [k, shadowToken(v)])),
+      dark: Object.fromEntries(Object.entries(elevation.dark).map(([k, v]) => [k, shadowToken(v)])),
+    } : undefined,
     motion: {
       press: durMs(motion.pressMs),
       enter: durMs(motion.enterMs),
@@ -302,7 +336,7 @@ export const REQUIRED_PAIRS = [
   { fg: 'onAction', bgs: ['accent', 'hover', 'pressed'], min: 4.5, category: 'actionLabel' },
   // Non-text UI essential boundaries and focus indicators: >= 3.0:1
   { fg: 'focus', bgs: ['canvas', 'panel', 'inset', 'elevated'], min: 3.0, category: 'focus' },
-  { fg: 'controlBorder', bgs: ['canvas', 'panel', 'inset', 'elevated'], min: 3.0, category: 'controlBorder' },
+  { fg: 'controlBorder', bgs: ['canvas', 'panel', 'inset', 'elevated', 'overlay'], min: 3.0, category: 'controlBorder' },
 ];
 
 const SURFACE_RAMPS = {
@@ -330,9 +364,15 @@ export function buildAudit(system) {
       const checks = [];
       for (const spec of REQUIRED_PAIRS) {
         for (const bg of spec.bgs) {
-          if (!tokens[spec.fg] || !tokens[bg]) continue;
-          const ratio = round3(contrastRatio(tokens[spec.fg], tokens[bg]));
-          const pass = ratio >= spec.min;
+          if (!tokens[spec.fg]) {
+            throw new Error(`Missing required contrast token ${profileName}.${mode}.${spec.fg}`);
+          }
+          if (!tokens[bg]) {
+            throw new Error(`Missing required contrast token ${profileName}.${mode}.${bg}`);
+          }
+          const rawRatio = contrastRatio(tokens[spec.fg], tokens[bg]);
+          const pass = rawRatio >= spec.min;
+          const ratio = round3(rawRatio);
           totalPairs++;
           if (!pass) failedPairs++;
           checks.push({
@@ -438,6 +478,36 @@ export function validateDtcg(dtcg) {
       } else if (type === 'dimension' || type === 'duration') {
         if (!val || typeof val !== 'object' || typeof val.value !== 'number' || !validUnits.has(val.unit)) {
           errors.push(`Invalid ${type} at ${path}: ${JSON.stringify(val)}`);
+        }
+      } else if (type === 'cubicBezier') {
+        if (
+          !Array.isArray(val) ||
+          val.length !== 4 ||
+          val.some(n => typeof n !== 'number' || !Number.isFinite(n)) ||
+          val[0] < 0 || val[0] > 1 ||
+          val[2] < 0 || val[2] > 1
+        ) {
+          errors.push(`Invalid cubicBezier at ${path}: ${JSON.stringify(val)}`);
+        }
+      } else if (type === 'shadow') {
+        if (!val || typeof val !== 'object' || !val.offsetX || !val.offsetY || !val.blur || !val.spread || !val.color) {
+          errors.push(`Invalid shadow at ${path}: ${JSON.stringify(val)}`);
+        } else {
+          for (const part of ['offsetX', 'offsetY', 'blur', 'spread']) {
+            const d = val[part];
+            if (!d || typeof d !== 'object' || typeof d.value !== 'number' || !validUnits.has(d.unit)) {
+              errors.push(`Invalid shadow.${part} at ${path}: ${JSON.stringify(d)}`);
+            }
+          }
+          if (!val.color || typeof val.color !== 'object' || val.color.colorSpace !== 'srgb' || !Array.isArray(val.color.components) || val.color.components.length !== 3) {
+            errors.push(`Invalid shadow.color at ${path}`);
+          } else {
+            try {
+              parseColor(val.color.hex);
+            } catch (err) {
+              errors.push(`Invalid shadow.color hex at ${path}: ${err.message}`);
+            }
+          }
         }
       }
       return;

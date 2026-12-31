@@ -121,7 +121,7 @@
   --dcc-elevation-popover: 0 8px 24px rgba(0, 0, 0, 0.36);
   --dcc-elevation-overlay: 0 16px 40px rgba(0, 0, 0, 0.48);
 }
-[data-dcc-profile="matte"][data-dcc-theme="light"] {
+[data-dcc-profile="matte"], [data-dcc-profile="matte"][data-dcc-theme="light"] {
   --dcc-chrome: #F5F5F7;
   --dcc-canvas: #FFFFFF;
   --dcc-inset: #F1F1F4;
@@ -168,7 +168,7 @@
   --dcc-disabled: #6E6E75;
   --dcc-hairline: #2E2E34;
   --dcc-line: #2E2E34;
-  --dcc-control-border: #6F6F78;
+  --dcc-control-border: #74747D;
   --dcc-focus: #7DA2D6;
   --dcc-selected: #253142;
   --dcc-action: #7DA2D6;

@@ -111,20 +111,31 @@ function renderIconAndTypeRow(x, y, w, system) {
   }
 
   // Optical icon grid card
+  const icon = system.iconography;
+  const iconSizes = icon.sizes;
+  const minSize = iconSizes[0];
+  const maxSize = iconSizes[iconSizes.length - 1];
+  const sizeRole = i => (i === 0 ? 'compact' : i === iconSizes.length - 1 ? 'master' : 'regular');
+  const strokeForSize = px => {
+    if (maxSize === minSize) return icon.stroke.master;
+    const t = (px - minSize) / (maxSize - minSize);
+    return Math.round((icon.stroke.compact + (icon.stroke.master - icon.stroke.compact) * t) * 100) / 100;
+  };
   const ox = half + 16;
   out += `<rect x="${ox}" y="0" width="${half}" height="150" rx="12" fill="${t.panel}" stroke="${t.hairline}" stroke-width="1"/>`;
-  out += `<text x="${ox + 16}" y="24" font-family="sans-serif" font-size="13" font-weight="600" fill="${t.text}">Optical Icon Grid (24 master · 1.5/2px stroke · 2px pad)</text>`;
-  const sizes = [
-    { px: 16, stroke: 1.5, label: '16px compact' },
-    { px: 20, stroke: 1.75, label: '20px regular' },
-    { px: 24, stroke: 2, label: '24px master' },
-  ];
+  out += `<text x="${ox + 16}" y="24" font-family="sans-serif" font-size="13" font-weight="600" fill="${t.text}">Optical Icon Grid (${icon.masterGrid} master · ${icon.stroke.compact}/${icon.stroke.master}px stroke · ${icon.internalPadding}px pad)</text>`;
+  const sizes = iconSizes.map((px, i) => ({
+    px,
+    stroke: strokeForSize(px),
+    label: `${px}px ${sizeRole(i)}`,
+  }));
+  const slotW = (half - 72) / Math.max(sizes.length, 1);
   sizes.forEach((s, i) => {
-    const sx = ox + 36 + i * 165;
+    const sx = ox + 36 + i * slotW;
     const scale = 2;
     const box = s.px * scale;
-    const pad = 2 * scale;
-    const by = 48 + (48 - box) / 2;
+    const pad = icon.internalPadding * scale;
+    const by = 48 + (maxSize * scale - box) / 2;
     out += `<rect x="${sx}" y="${by}" width="${box}" height="${box}" rx="2" fill="${t.inset}" stroke="${t.hairline}" stroke-width="1"/>`;
     out += `<rect x="${sx + pad}" y="${by + pad}" width="${box - pad * 2}" height="${box - pad * 2}" rx="4" fill="none" stroke="${t.accent}" stroke-width="${s.stroke * scale}" stroke-linejoin="round" stroke-linecap="round"/>`;
     out += `<circle cx="${sx + box / 2}" cy="${by + box / 2}" r="${(box - pad * 2) * 0.22}" fill="none" stroke="${t.text}" stroke-width="${s.stroke * scale}"/>`;
