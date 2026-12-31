@@ -15,7 +15,7 @@
     "adapters/catalog.json": "0f75df2419896ecd77381163d7c68ff34a1bf89d83ff50532c439877aa782a8c",
     "adapters/hosts.json": "71a0dc786a1d29e0ace4f47c8273754cf136e78ad2dd78d20b3cfa490282f5b2",
     "ui/hosts/profiles.json": "81d6c9b9827cd7f1555f905634cba81936ce7d347f32ccc5e488b86bfea2584a",
-    "system.json": "61b17ee077983f508677704f4c7c2b9d21bb7b165eb5ef31b9f7512eafbc52d6"
+    "system.json": "f5f40b53d2c46de7bf41a98de426623f2464400d8437ed1c0051b7cf03da00ee"
   },
   "sharedTools": {
     "art.mjs": "638fe27f6db11ab3914391ee6e38e7a7603800c2e468fec881875d19f8bddae3",

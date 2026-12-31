@@ -36,8 +36,8 @@
     "portraits/fold-thinking.png": "f875b6e6b49618c001cd353711eac6993104d7d90402b7d55074bf2e560acb78",
     "portraits/fold-waiting.png": "00ebb19f423dfb42d6fd05bb839c239c237c86d87d2b2b657b936b886e5dfef7",
     "portraits/fold.png": "0aad731325aeee71792f21a74e02cf4eee4cd11a4788d3945d2db276fa8894bf",
-    "system.json": "61b17ee077983f508677704f4c7c2b9d21bb7b165eb5ef31b9f7512eafbc52d6",
-    "ui/tokens.css": "e7608365c29d3410247bbb59c4cf671ce18bda3542c6b9a8ecee434884bc0649"
+    "system.json": "f5f40b53d2c46de7bf41a98de426623f2464400d8437ed1c0051b7cf03da00ee",
+    "ui/tokens.css": "e0330d56d51b8b5e993c8896f264ab57559f84c795692d38079bbd925e69941b"
   },
   "generators": {
     "adapters/assets.mjs": "3303feb8c1ca951f4d89ca1c95895ade8f2800ba1de6bfd1c5cabc7309fb99b0",

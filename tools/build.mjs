@@ -1,6 +1,7 @@
 import { read, save, system, png, svg } from './art.mjs';
 import { symbol, wordmark, app, motif } from './identity.mjs';
 import { pet, skin } from './pets.mjs';
+import { buildTokensCss } from './tokens/build.mjs';
 import { makeIco, appSizes } from '../backup/2026-12-12/tools/icons.mjs';
 
 for (const id of ['family','desktop','buddy']) {
@@ -38,27 +39,4 @@ for(const id of Object.keys(system.profiles)) {
   save(system.profiles[id].skin,JSON.stringify(skin(id),null,2));
 }
 
-const declarations = (pairs) => Object.entries(pairs).map(([k,v]) =>
-  '  --dcc-'+k.replace(/[A-Z]/g,c=>'-'+c.toLowerCase())+': '+v+';').join('\n');
-const px = (prefix,list) => Object.fromEntries(list.map(n=>[prefix+'-'+n,n+'px']));
-const {layout,motion,theme}=system;
-const dimensions={...px('space',layout.space),...px('radius',layout.radius),...px('type',layout.type),
-  ...Object.fromEntries(layout.type.map((n,i)=>['leading-'+n,layout.lineHeight[i]+'px'])),
-  target:layout.target+'px',focusWidth:layout.focusWidth+'px',focusOffset:layout.focusOffset+'px'};
-const timing = reduced => ({press:(reduced?motion.reducedMs:motion.pressMs)+'ms',
-  enter:(reduced?motion.reducedMs:motion.enterMs)+'ms',panelTime:(reduced?motion.reducedMs:motion.panelMs)+'ms'});
-save('ui/tokens.css',`/* Generated from studio/system.json */
-:root {
-${declarations({...dimensions,...timing(false),ease:motion.ease})}
-}
-:root, [data-dcc-theme="light"] {
-${declarations(theme.light)}
-}
-[data-dcc-theme="dark"] {
-${declarations(theme.dark)}
-}
-@media (prefers-reduced-motion: reduce) {
-  :root {
-${declarations(timing(true))}
-  }
-}`);
+save('ui/tokens.css', buildTokensCss(system));
