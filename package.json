@@ -4,7 +4,10 @@
   "type": "module",
   "scripts": {
     "build": "node tools/build.mjs && node tools/cua.mjs && node tools/vignettes.mjs",
-    "test": "node --test tools/studio.test.mjs tools/motion.test.mjs tools/cursors/cursors.test.mjs tools/hosts/hosts.test.mjs tools/adapters/adapters.test.mjs",
+    "test": "node --test tools/studio.test.mjs tools/motion.test.mjs tools/cursors/cursors.test.mjs tools/hosts/hosts.test.mjs tools/adapters/adapters.test.mjs tools/tokens/tokens.test.mjs",
+    "tokens:build": "node tools/tokens/build.mjs",
+    "tokens:check": "node tools/tokens/check.mjs",
+    "tokens:swatch": "node tools/tokens/swatch.mjs",
     "cursors:check": "node tools/cursors/build.mjs --check",
     "motion:check": "node tools/atlas.mjs . verify",
     "proofs": "node tools/proofs.mjs",

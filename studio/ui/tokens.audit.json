@@ -1,0 +1,1881 @@
+{
+  "standard": "WCAG 2.2 AA",
+  "version": "0.2.0-rc.1",
+  "source": "studio/system.json",
+  "scopeNote": "Measured against resolved sRGB or alpha-composited token pairs. Palette ratios do not claim whole-product conformance; disabled and decorative elements are exempt.",
+  "summary": {
+    "totalPairs": 172,
+    "passedPairs": 172,
+    "failedPairs": 0
+  },
+  "baselineCandidates": {
+    "matteDarkSubtle": {
+      "surface": "#242428",
+      "legacy": "#73737A",
+      "legacyRatio": 3.286,
+      "candidate": "#929299",
+      "candidateRatio": 5.003
+    },
+    "matteLightSubtle": {
+      "surface": "#F1F1F4",
+      "legacy": "#6E6E75",
+      "legacyRatio": 4.489,
+      "candidate": "#67676D",
+      "candidateRatio": 4.984
+    },
+    "matteDarkFocus": {
+      "surface": "#242428",
+      "legacy": "rgba(125,162,214,0.45)",
+      "legacyRatio": 2.302,
+      "candidate": "#7DA2D6",
+      "candidateRatio": 5.899
+    },
+    "matteLightFocus": {
+      "surface": "#F1F1F4",
+      "legacy": "rgba(42,98,176,0.45)",
+      "legacyRatio": 1.951,
+      "candidate": "#2A62B0",
+      "candidateRatio": 5.365
+    }
+  },
+  "profiles": {
+    "navy": {
+      "light": {
+        "surfaces": [
+          {
+            "token": "panel",
+            "hex": "#FFFFFF",
+            "oklabL": 1,
+            "deltaL": null
+          },
+          {
+            "token": "canvas",
+            "hex": "#F1F5F9",
+            "oklabL": 0.9683,
+            "deltaL": 0.0317
+          },
+          {
+            "token": "inset",
+            "hex": "#E6EEF6",
+            "oklabL": 0.9454,
+            "deltaL": 0.0229
+          }
+        ],
+        "checks": [
+          {
+            "fg": "text",
+            "fgValue": "#102544",
+            "bg": "canvas",
+            "bgValue": "#F1F5F9",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 13.991,
+            "pass": true
+          },
+          {
+            "fg": "text",
+            "fgValue": "#102544",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 15.327,
+            "pass": true
+          },
+          {
+            "fg": "text",
+            "fgValue": "#102544",
+            "bg": "inset",
+            "bgValue": "#E6EEF6",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 13.083,
+            "pass": true
+          },
+          {
+            "fg": "text",
+            "fgValue": "#102544",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 15.327,
+            "pass": true
+          },
+          {
+            "fg": "secondary",
+            "fgValue": "#49607A",
+            "bg": "canvas",
+            "bgValue": "#F1F5F9",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 5.921,
+            "pass": true
+          },
+          {
+            "fg": "secondary",
+            "fgValue": "#49607A",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 6.487,
+            "pass": true
+          },
+          {
+            "fg": "secondary",
+            "fgValue": "#49607A",
+            "bg": "inset",
+            "bgValue": "#E6EEF6",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 5.537,
+            "pass": true
+          },
+          {
+            "fg": "secondary",
+            "fgValue": "#49607A",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 6.487,
+            "pass": true
+          },
+          {
+            "fg": "subtle",
+            "fgValue": "#526982",
+            "bg": "canvas",
+            "bgValue": "#F1F5F9",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 5.178,
+            "pass": true
+          },
+          {
+            "fg": "subtle",
+            "fgValue": "#526982",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 5.673,
+            "pass": true
+          },
+          {
+            "fg": "subtle",
+            "fgValue": "#526982",
+            "bg": "inset",
+            "bgValue": "#E6EEF6",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 4.842,
+            "pass": true
+          },
+          {
+            "fg": "subtle",
+            "fgValue": "#526982",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 5.673,
+            "pass": true
+          },
+          {
+            "fg": "success",
+            "fgValue": "#04725B",
+            "bg": "canvas",
+            "bgValue": "#F1F5F9",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 5.38,
+            "pass": true
+          },
+          {
+            "fg": "success",
+            "fgValue": "#04725B",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 5.894,
+            "pass": true
+          },
+          {
+            "fg": "success",
+            "fgValue": "#04725B",
+            "bg": "inset",
+            "bgValue": "#E6EEF6",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 5.031,
+            "pass": true
+          },
+          {
+            "fg": "success",
+            "fgValue": "#04725B",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 5.894,
+            "pass": true
+          },
+          {
+            "fg": "warning",
+            "fgValue": "#914700",
+            "bg": "canvas",
+            "bgValue": "#F1F5F9",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.173,
+            "pass": true
+          },
+          {
+            "fg": "warning",
+            "fgValue": "#914700",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.763,
+            "pass": true
+          },
+          {
+            "fg": "warning",
+            "fgValue": "#914700",
+            "bg": "inset",
+            "bgValue": "#E6EEF6",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 5.773,
+            "pass": true
+          },
+          {
+            "fg": "warning",
+            "fgValue": "#914700",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.763,
+            "pass": true
+          },
+          {
+            "fg": "error",
+            "fgValue": "#B12640",
+            "bg": "canvas",
+            "bgValue": "#F1F5F9",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 5.952,
+            "pass": true
+          },
+          {
+            "fg": "error",
+            "fgValue": "#B12640",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.52,
+            "pass": true
+          },
+          {
+            "fg": "error",
+            "fgValue": "#B12640",
+            "bg": "inset",
+            "bgValue": "#E6EEF6",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 5.566,
+            "pass": true
+          },
+          {
+            "fg": "error",
+            "fgValue": "#B12640",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.52,
+            "pass": true
+          },
+          {
+            "fg": "info",
+            "fgValue": "#00658D",
+            "bg": "canvas",
+            "bgValue": "#F1F5F9",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 5.905,
+            "pass": true
+          },
+          {
+            "fg": "info",
+            "fgValue": "#00658D",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.469,
+            "pass": true
+          },
+          {
+            "fg": "info",
+            "fgValue": "#00658D",
+            "bg": "inset",
+            "bgValue": "#E6EEF6",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 5.522,
+            "pass": true
+          },
+          {
+            "fg": "info",
+            "fgValue": "#00658D",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.469,
+            "pass": true
+          },
+          {
+            "fg": "link",
+            "fgValue": "#1559BC",
+            "bg": "canvas",
+            "bgValue": "#F1F5F9",
+            "category": "link",
+            "min": 4.5,
+            "ratio": 6.015,
+            "pass": true
+          },
+          {
+            "fg": "link",
+            "fgValue": "#1559BC",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "link",
+            "min": 4.5,
+            "ratio": 6.589,
+            "pass": true
+          },
+          {
+            "fg": "link",
+            "fgValue": "#1559BC",
+            "bg": "inset",
+            "bgValue": "#E6EEF6",
+            "category": "link",
+            "min": 4.5,
+            "ratio": 5.624,
+            "pass": true
+          },
+          {
+            "fg": "link",
+            "fgValue": "#1559BC",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "link",
+            "min": 4.5,
+            "ratio": 6.589,
+            "pass": true
+          },
+          {
+            "fg": "onAction",
+            "fgValue": "#FFFFFF",
+            "bg": "accent",
+            "bgValue": "#1559BC",
+            "category": "actionLabel",
+            "min": 4.5,
+            "ratio": 6.589,
+            "pass": true
+          },
+          {
+            "fg": "onAction",
+            "fgValue": "#FFFFFF",
+            "bg": "hover",
+            "bgValue": "#10489E",
+            "category": "actionLabel",
+            "min": 4.5,
+            "ratio": 8.597,
+            "pass": true
+          },
+          {
+            "fg": "onAction",
+            "fgValue": "#FFFFFF",
+            "bg": "pressed",
+            "bgValue": "#0E377B",
+            "category": "actionLabel",
+            "min": 4.5,
+            "ratio": 11.344,
+            "pass": true
+          },
+          {
+            "fg": "focus",
+            "fgValue": "#00658D",
+            "bg": "canvas",
+            "bgValue": "#F1F5F9",
+            "category": "focus",
+            "min": 3,
+            "ratio": 5.905,
+            "pass": true
+          },
+          {
+            "fg": "focus",
+            "fgValue": "#00658D",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "focus",
+            "min": 3,
+            "ratio": 6.469,
+            "pass": true
+          },
+          {
+            "fg": "focus",
+            "fgValue": "#00658D",
+            "bg": "inset",
+            "bgValue": "#E6EEF6",
+            "category": "focus",
+            "min": 3,
+            "ratio": 5.522,
+            "pass": true
+          },
+          {
+            "fg": "focus",
+            "fgValue": "#00658D",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "focus",
+            "min": 3,
+            "ratio": 6.469,
+            "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#6C829B",
+            "bg": "canvas",
+            "bgValue": "#F1F5F9",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 3.614,
+            "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#6C829B",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 3.959,
+            "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#6C829B",
+            "bg": "inset",
+            "bgValue": "#E6EEF6",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 3.38,
+            "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#6C829B",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 3.959,
+            "pass": true
+          }
+        ]
+      },
+      "dark": {
+        "surfaces": [
+          {
+            "token": "chrome",
+            "hex": "#091220",
+            "oklabL": 0.1815,
+            "deltaL": null
+          },
+          {
+            "token": "canvas",
+            "hex": "#0D1728",
+            "oklabL": 0.2047,
+            "deltaL": 0.0232
+          },
+          {
+            "token": "panel",
+            "hex": "#142338",
+            "oklabL": 0.2541,
+            "deltaL": 0.0494
+          },
+          {
+            "token": "elevated",
+            "hex": "#1A2C45",
+            "oklabL": 0.2907,
+            "deltaL": 0.0366
+          },
+          {
+            "token": "inset",
+            "hex": "#20344D",
+            "oklabL": 0.3206,
+            "deltaL": 0.0299
+          }
+        ],
+        "checks": [
+          {
+            "fg": "text",
+            "fgValue": "#F1F7FC",
+            "bg": "canvas",
+            "bgValue": "#0D1728",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 16.62,
+            "pass": true
+          },
+          {
+            "fg": "text",
+            "fgValue": "#F1F7FC",
+            "bg": "panel",
+            "bgValue": "#142338",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 14.654,
+            "pass": true
+          },
+          {
+            "fg": "text",
+            "fgValue": "#F1F7FC",
+            "bg": "inset",
+            "bgValue": "#20344D",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 11.719,
+            "pass": true
+          },
+          {
+            "fg": "text",
+            "fgValue": "#F1F7FC",
+            "bg": "elevated",
+            "bgValue": "#1A2C45",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 13.053,
+            "pass": true
+          },
+          {
+            "fg": "secondary",
+            "fgValue": "#B2C4D9",
+            "bg": "canvas",
+            "bgValue": "#0D1728",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 10.075,
+            "pass": true
+          },
+          {
+            "fg": "secondary",
+            "fgValue": "#B2C4D9",
+            "bg": "panel",
+            "bgValue": "#142338",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 8.884,
+            "pass": true
+          },
+          {
+            "fg": "secondary",
+            "fgValue": "#B2C4D9",
+            "bg": "inset",
+            "bgValue": "#20344D",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 7.104,
+            "pass": true
+          },
+          {
+            "fg": "secondary",
+            "fgValue": "#B2C4D9",
+            "bg": "elevated",
+            "bgValue": "#1A2C45",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 7.913,
+            "pass": true
+          },
+          {
+            "fg": "subtle",
+            "fgValue": "#8FA8C4",
+            "bg": "canvas",
+            "bgValue": "#0D1728",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 7.319,
+            "pass": true
+          },
+          {
+            "fg": "subtle",
+            "fgValue": "#8FA8C4",
+            "bg": "panel",
+            "bgValue": "#142338",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 6.454,
+            "pass": true
+          },
+          {
+            "fg": "subtle",
+            "fgValue": "#8FA8C4",
+            "bg": "inset",
+            "bgValue": "#20344D",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 5.161,
+            "pass": true
+          },
+          {
+            "fg": "subtle",
+            "fgValue": "#8FA8C4",
+            "bg": "elevated",
+            "bgValue": "#1A2C45",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 5.749,
+            "pass": true
+          },
+          {
+            "fg": "success",
+            "fgValue": "#59DDB1",
+            "bg": "canvas",
+            "bgValue": "#0D1728",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 10.597,
+            "pass": true
+          },
+          {
+            "fg": "success",
+            "fgValue": "#59DDB1",
+            "bg": "panel",
+            "bgValue": "#142338",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 9.344,
+            "pass": true
+          },
+          {
+            "fg": "success",
+            "fgValue": "#59DDB1",
+            "bg": "inset",
+            "bgValue": "#20344D",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 7.472,
+            "pass": true
+          },
+          {
+            "fg": "success",
+            "fgValue": "#59DDB1",
+            "bg": "elevated",
+            "bgValue": "#1A2C45",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 8.323,
+            "pass": true
+          },
+          {
+            "fg": "warning",
+            "fgValue": "#FFC373",
+            "bg": "canvas",
+            "bgValue": "#0D1728",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 11.369,
+            "pass": true
+          },
+          {
+            "fg": "warning",
+            "fgValue": "#FFC373",
+            "bg": "panel",
+            "bgValue": "#142338",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 10.025,
+            "pass": true
+          },
+          {
+            "fg": "warning",
+            "fgValue": "#FFC373",
+            "bg": "inset",
+            "bgValue": "#20344D",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 8.017,
+            "pass": true
+          },
+          {
+            "fg": "warning",
+            "fgValue": "#FFC373",
+            "bg": "elevated",
+            "bgValue": "#1A2C45",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 8.929,
+            "pass": true
+          },
+          {
+            "fg": "error",
+            "fgValue": "#FF94A0",
+            "bg": "canvas",
+            "bgValue": "#0D1728",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 8.541,
+            "pass": true
+          },
+          {
+            "fg": "error",
+            "fgValue": "#FF94A0",
+            "bg": "panel",
+            "bgValue": "#142338",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 7.531,
+            "pass": true
+          },
+          {
+            "fg": "error",
+            "fgValue": "#FF94A0",
+            "bg": "inset",
+            "bgValue": "#20344D",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.022,
+            "pass": true
+          },
+          {
+            "fg": "error",
+            "fgValue": "#FF94A0",
+            "bg": "elevated",
+            "bgValue": "#1A2C45",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.708,
+            "pass": true
+          },
+          {
+            "fg": "info",
+            "fgValue": "#78E2FE",
+            "bg": "canvas",
+            "bgValue": "#0D1728",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 12.055,
+            "pass": true
+          },
+          {
+            "fg": "info",
+            "fgValue": "#78E2FE",
+            "bg": "panel",
+            "bgValue": "#142338",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 10.63,
+            "pass": true
+          },
+          {
+            "fg": "info",
+            "fgValue": "#78E2FE",
+            "bg": "inset",
+            "bgValue": "#20344D",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 8.5,
+            "pass": true
+          },
+          {
+            "fg": "info",
+            "fgValue": "#78E2FE",
+            "bg": "elevated",
+            "bgValue": "#1A2C45",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 9.468,
+            "pass": true
+          },
+          {
+            "fg": "link",
+            "fgValue": "#57D4F3",
+            "bg": "canvas",
+            "bgValue": "#0D1728",
+            "category": "link",
+            "min": 4.5,
+            "ratio": 10.354,
+            "pass": true
+          },
+          {
+            "fg": "link",
+            "fgValue": "#57D4F3",
+            "bg": "panel",
+            "bgValue": "#142338",
+            "category": "link",
+            "min": 4.5,
+            "ratio": 9.129,
+            "pass": true
+          },
+          {
+            "fg": "link",
+            "fgValue": "#57D4F3",
+            "bg": "inset",
+            "bgValue": "#20344D",
+            "category": "link",
+            "min": 4.5,
+            "ratio": 7.3,
+            "pass": true
+          },
+          {
+            "fg": "link",
+            "fgValue": "#57D4F3",
+            "bg": "elevated",
+            "bgValue": "#1A2C45",
+            "category": "link",
+            "min": 4.5,
+            "ratio": 8.131,
+            "pass": true
+          },
+          {
+            "fg": "onAction",
+            "fgValue": "#102544",
+            "bg": "accent",
+            "bgValue": "#57D4F3",
+            "category": "actionLabel",
+            "min": 4.5,
+            "ratio": 8.844,
+            "pass": true
+          },
+          {
+            "fg": "onAction",
+            "fgValue": "#102544",
+            "bg": "hover",
+            "bgValue": "#83E2F9",
+            "category": "actionLabel",
+            "min": 4.5,
+            "ratio": 10.372,
+            "pass": true
+          },
+          {
+            "fg": "onAction",
+            "fgValue": "#102544",
+            "bg": "pressed",
+            "bgValue": "#38BDDF",
+            "category": "actionLabel",
+            "min": 4.5,
+            "ratio": 6.943,
+            "pass": true
+          },
+          {
+            "fg": "focus",
+            "fgValue": "#78E2FE",
+            "bg": "canvas",
+            "bgValue": "#0D1728",
+            "category": "focus",
+            "min": 3,
+            "ratio": 12.055,
+            "pass": true
+          },
+          {
+            "fg": "focus",
+            "fgValue": "#78E2FE",
+            "bg": "panel",
+            "bgValue": "#142338",
+            "category": "focus",
+            "min": 3,
+            "ratio": 10.63,
+            "pass": true
+          },
+          {
+            "fg": "focus",
+            "fgValue": "#78E2FE",
+            "bg": "inset",
+            "bgValue": "#20344D",
+            "category": "focus",
+            "min": 3,
+            "ratio": 8.5,
+            "pass": true
+          },
+          {
+            "fg": "focus",
+            "fgValue": "#78E2FE",
+            "bg": "elevated",
+            "bgValue": "#1A2C45",
+            "category": "focus",
+            "min": 3,
+            "ratio": 9.468,
+            "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#6584A4",
+            "bg": "canvas",
+            "bgValue": "#0D1728",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 4.606,
+            "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#6584A4",
+            "bg": "panel",
+            "bgValue": "#142338",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 4.061,
+            "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#6584A4",
+            "bg": "inset",
+            "bgValue": "#20344D",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 3.247,
+            "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#6584A4",
+            "bg": "elevated",
+            "bgValue": "#1A2C45",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 3.617,
+            "pass": true
+          }
+        ]
+      }
+    },
+    "matte": {
+      "light": {
+        "surfaces": [
+          {
+            "token": "canvas",
+            "hex": "#FFFFFF",
+            "oklabL": 1,
+            "deltaL": null
+          },
+          {
+            "token": "chrome",
+            "hex": "#F5F5F7",
+            "oklabL": 0.9707,
+            "deltaL": 0.0293
+          },
+          {
+            "token": "inset",
+            "hex": "#F1F1F4",
+            "oklabL": 0.959,
+            "deltaL": 0.0117
+          }
+        ],
+        "checks": [
+          {
+            "fg": "text",
+            "fgValue": "#1D1D1F",
+            "bg": "canvas",
+            "bgValue": "#FFFFFF",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 16.83,
+            "pass": true
+          },
+          {
+            "fg": "text",
+            "fgValue": "#1D1D1F",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 16.83,
+            "pass": true
+          },
+          {
+            "fg": "text",
+            "fgValue": "#1D1D1F",
+            "bg": "inset",
+            "bgValue": "#F1F1F4",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 14.929,
+            "pass": true
+          },
+          {
+            "fg": "text",
+            "fgValue": "#1D1D1F",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 16.83,
+            "pass": true
+          },
+          {
+            "fg": "secondary",
+            "fgValue": "#5C5C63",
+            "bg": "canvas",
+            "bgValue": "#FFFFFF",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 6.633,
+            "pass": true
+          },
+          {
+            "fg": "secondary",
+            "fgValue": "#5C5C63",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 6.633,
+            "pass": true
+          },
+          {
+            "fg": "secondary",
+            "fgValue": "#5C5C63",
+            "bg": "inset",
+            "bgValue": "#F1F1F4",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 5.884,
+            "pass": true
+          },
+          {
+            "fg": "secondary",
+            "fgValue": "#5C5C63",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 6.633,
+            "pass": true
+          },
+          {
+            "fg": "subtle",
+            "fgValue": "#67676D",
+            "bg": "canvas",
+            "bgValue": "#FFFFFF",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 5.619,
+            "pass": true
+          },
+          {
+            "fg": "subtle",
+            "fgValue": "#67676D",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 5.619,
+            "pass": true
+          },
+          {
+            "fg": "subtle",
+            "fgValue": "#67676D",
+            "bg": "inset",
+            "bgValue": "#F1F1F4",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 4.984,
+            "pass": true
+          },
+          {
+            "fg": "subtle",
+            "fgValue": "#67676D",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 5.619,
+            "pass": true
+          },
+          {
+            "fg": "success",
+            "fgValue": "#04725B",
+            "bg": "canvas",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 5.894,
+            "pass": true
+          },
+          {
+            "fg": "success",
+            "fgValue": "#04725B",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 5.894,
+            "pass": true
+          },
+          {
+            "fg": "success",
+            "fgValue": "#04725B",
+            "bg": "inset",
+            "bgValue": "#F1F1F4",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 5.228,
+            "pass": true
+          },
+          {
+            "fg": "success",
+            "fgValue": "#04725B",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 5.894,
+            "pass": true
+          },
+          {
+            "fg": "warning",
+            "fgValue": "#914700",
+            "bg": "canvas",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.763,
+            "pass": true
+          },
+          {
+            "fg": "warning",
+            "fgValue": "#914700",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.763,
+            "pass": true
+          },
+          {
+            "fg": "warning",
+            "fgValue": "#914700",
+            "bg": "inset",
+            "bgValue": "#F1F1F4",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 5.999,
+            "pass": true
+          },
+          {
+            "fg": "warning",
+            "fgValue": "#914700",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.763,
+            "pass": true
+          },
+          {
+            "fg": "error",
+            "fgValue": "#B12640",
+            "bg": "canvas",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.52,
+            "pass": true
+          },
+          {
+            "fg": "error",
+            "fgValue": "#B12640",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.52,
+            "pass": true
+          },
+          {
+            "fg": "error",
+            "fgValue": "#B12640",
+            "bg": "inset",
+            "bgValue": "#F1F1F4",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 5.784,
+            "pass": true
+          },
+          {
+            "fg": "error",
+            "fgValue": "#B12640",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.52,
+            "pass": true
+          },
+          {
+            "fg": "info",
+            "fgValue": "#2A62B0",
+            "bg": "canvas",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.048,
+            "pass": true
+          },
+          {
+            "fg": "info",
+            "fgValue": "#2A62B0",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.048,
+            "pass": true
+          },
+          {
+            "fg": "info",
+            "fgValue": "#2A62B0",
+            "bg": "inset",
+            "bgValue": "#F1F1F4",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 5.365,
+            "pass": true
+          },
+          {
+            "fg": "info",
+            "fgValue": "#2A62B0",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.048,
+            "pass": true
+          },
+          {
+            "fg": "link",
+            "fgValue": "#2A62B0",
+            "bg": "canvas",
+            "bgValue": "#FFFFFF",
+            "category": "link",
+            "min": 4.5,
+            "ratio": 6.048,
+            "pass": true
+          },
+          {
+            "fg": "link",
+            "fgValue": "#2A62B0",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "link",
+            "min": 4.5,
+            "ratio": 6.048,
+            "pass": true
+          },
+          {
+            "fg": "link",
+            "fgValue": "#2A62B0",
+            "bg": "inset",
+            "bgValue": "#F1F1F4",
+            "category": "link",
+            "min": 4.5,
+            "ratio": 5.365,
+            "pass": true
+          },
+          {
+            "fg": "link",
+            "fgValue": "#2A62B0",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "link",
+            "min": 4.5,
+            "ratio": 6.048,
+            "pass": true
+          },
+          {
+            "fg": "onAction",
+            "fgValue": "#FFFFFF",
+            "bg": "accent",
+            "bgValue": "#2A62B0",
+            "category": "actionLabel",
+            "min": 4.5,
+            "ratio": 6.048,
+            "pass": true
+          },
+          {
+            "fg": "onAction",
+            "fgValue": "#FFFFFF",
+            "bg": "hover",
+            "bgValue": "#224F8F",
+            "category": "actionLabel",
+            "min": 4.5,
+            "ratio": 8.13,
+            "pass": true
+          },
+          {
+            "fg": "onAction",
+            "fgValue": "#FFFFFF",
+            "bg": "pressed",
+            "bgValue": "#1A3E70",
+            "category": "actionLabel",
+            "min": 4.5,
+            "ratio": 10.676,
+            "pass": true
+          },
+          {
+            "fg": "focus",
+            "fgValue": "#2A62B0",
+            "bg": "canvas",
+            "bgValue": "#FFFFFF",
+            "category": "focus",
+            "min": 3,
+            "ratio": 6.048,
+            "pass": true
+          },
+          {
+            "fg": "focus",
+            "fgValue": "#2A62B0",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "focus",
+            "min": 3,
+            "ratio": 6.048,
+            "pass": true
+          },
+          {
+            "fg": "focus",
+            "fgValue": "#2A62B0",
+            "bg": "inset",
+            "bgValue": "#F1F1F4",
+            "category": "focus",
+            "min": 3,
+            "ratio": 5.365,
+            "pass": true
+          },
+          {
+            "fg": "focus",
+            "fgValue": "#2A62B0",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "focus",
+            "min": 3,
+            "ratio": 6.048,
+            "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#7B7B83",
+            "bg": "canvas",
+            "bgValue": "#FFFFFF",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 4.197,
+            "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#7B7B83",
+            "bg": "panel",
+            "bgValue": "#FFFFFF",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 4.197,
+            "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#7B7B83",
+            "bg": "inset",
+            "bgValue": "#F1F1F4",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 3.723,
+            "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#7B7B83",
+            "bg": "elevated",
+            "bgValue": "#FFFFFF",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 4.197,
+            "pass": true
+          }
+        ]
+      },
+      "dark": {
+        "surfaces": [
+          {
+            "token": "chrome",
+            "hex": "#111113",
+            "oklabL": 0.1785,
+            "deltaL": null
+          },
+          {
+            "token": "canvas",
+            "hex": "#161618",
+            "oklabL": 0.2011,
+            "deltaL": 0.0226
+          },
+          {
+            "token": "card",
+            "hex": "#1D1D20",
+            "oklabL": 0.232,
+            "deltaL": 0.0309
+          },
+          {
+            "token": "elevated",
+            "hex": "#242428",
+            "oklabL": 0.262,
+            "deltaL": 0.03
+          }
+        ],
+        "checks": [
+          {
+            "fg": "text",
+            "fgValue": "#F5F5F7",
+            "bg": "canvas",
+            "bgValue": "#161618",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 16.597,
+            "pass": true
+          },
+          {
+            "fg": "text",
+            "fgValue": "#F5F5F7",
+            "bg": "panel",
+            "bgValue": "#1D1D20",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 15.444,
+            "pass": true
+          },
+          {
+            "fg": "text",
+            "fgValue": "#F5F5F7",
+            "bg": "inset",
+            "bgValue": "#1D1D20",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 15.444,
+            "pass": true
+          },
+          {
+            "fg": "text",
+            "fgValue": "#F5F5F7",
+            "bg": "elevated",
+            "bgValue": "#242428",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 14.202,
+            "pass": true
+          },
+          {
+            "fg": "secondary",
+            "fgValue": "#9C9CA3",
+            "bg": "canvas",
+            "bgValue": "#161618",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 6.624,
+            "pass": true
+          },
+          {
+            "fg": "secondary",
+            "fgValue": "#9C9CA3",
+            "bg": "panel",
+            "bgValue": "#1D1D20",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 6.164,
+            "pass": true
+          },
+          {
+            "fg": "secondary",
+            "fgValue": "#9C9CA3",
+            "bg": "inset",
+            "bgValue": "#1D1D20",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 6.164,
+            "pass": true
+          },
+          {
+            "fg": "secondary",
+            "fgValue": "#9C9CA3",
+            "bg": "elevated",
+            "bgValue": "#242428",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 5.668,
+            "pass": true
+          },
+          {
+            "fg": "subtle",
+            "fgValue": "#929299",
+            "bg": "canvas",
+            "bgValue": "#161618",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 5.846,
+            "pass": true
+          },
+          {
+            "fg": "subtle",
+            "fgValue": "#929299",
+            "bg": "panel",
+            "bgValue": "#1D1D20",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 5.44,
+            "pass": true
+          },
+          {
+            "fg": "subtle",
+            "fgValue": "#929299",
+            "bg": "inset",
+            "bgValue": "#1D1D20",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 5.44,
+            "pass": true
+          },
+          {
+            "fg": "subtle",
+            "fgValue": "#929299",
+            "bg": "elevated",
+            "bgValue": "#242428",
+            "category": "text",
+            "min": 4.5,
+            "ratio": 5.003,
+            "pass": true
+          },
+          {
+            "fg": "success",
+            "fgValue": "#59DDB1",
+            "bg": "canvas",
+            "bgValue": "#161618",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 10.673,
+            "pass": true
+          },
+          {
+            "fg": "success",
+            "fgValue": "#59DDB1",
+            "bg": "panel",
+            "bgValue": "#1D1D20",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 9.931,
+            "pass": true
+          },
+          {
+            "fg": "success",
+            "fgValue": "#59DDB1",
+            "bg": "inset",
+            "bgValue": "#1D1D20",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 9.931,
+            "pass": true
+          },
+          {
+            "fg": "success",
+            "fgValue": "#59DDB1",
+            "bg": "elevated",
+            "bgValue": "#242428",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 9.133,
+            "pass": true
+          },
+          {
+            "fg": "warning",
+            "fgValue": "#FFC373",
+            "bg": "canvas",
+            "bgValue": "#161618",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 11.45,
+            "pass": true
+          },
+          {
+            "fg": "warning",
+            "fgValue": "#FFC373",
+            "bg": "panel",
+            "bgValue": "#1D1D20",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 10.654,
+            "pass": true
+          },
+          {
+            "fg": "warning",
+            "fgValue": "#FFC373",
+            "bg": "inset",
+            "bgValue": "#1D1D20",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 10.654,
+            "pass": true
+          },
+          {
+            "fg": "warning",
+            "fgValue": "#FFC373",
+            "bg": "elevated",
+            "bgValue": "#242428",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 9.798,
+            "pass": true
+          },
+          {
+            "fg": "error",
+            "fgValue": "#FF94A0",
+            "bg": "canvas",
+            "bgValue": "#161618",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 8.602,
+            "pass": true
+          },
+          {
+            "fg": "error",
+            "fgValue": "#FF94A0",
+            "bg": "panel",
+            "bgValue": "#1D1D20",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 8.004,
+            "pass": true
+          },
+          {
+            "fg": "error",
+            "fgValue": "#FF94A0",
+            "bg": "inset",
+            "bgValue": "#1D1D20",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 8.004,
+            "pass": true
+          },
+          {
+            "fg": "error",
+            "fgValue": "#FF94A0",
+            "bg": "elevated",
+            "bgValue": "#242428",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 7.36,
+            "pass": true
+          },
+          {
+            "fg": "info",
+            "fgValue": "#7DA2D6",
+            "bg": "canvas",
+            "bgValue": "#161618",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.894,
+            "pass": true
+          },
+          {
+            "fg": "info",
+            "fgValue": "#7DA2D6",
+            "bg": "panel",
+            "bgValue": "#1D1D20",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.415,
+            "pass": true
+          },
+          {
+            "fg": "info",
+            "fgValue": "#7DA2D6",
+            "bg": "inset",
+            "bgValue": "#1D1D20",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 6.415,
+            "pass": true
+          },
+          {
+            "fg": "info",
+            "fgValue": "#7DA2D6",
+            "bg": "elevated",
+            "bgValue": "#242428",
+            "category": "status",
+            "min": 4.5,
+            "ratio": 5.899,
+            "pass": true
+          },
+          {
+            "fg": "link",
+            "fgValue": "#7DA2D6",
+            "bg": "canvas",
+            "bgValue": "#161618",
+            "category": "link",
+            "min": 4.5,
+            "ratio": 6.894,
+            "pass": true
+          },
+          {
+            "fg": "link",
+            "fgValue": "#7DA2D6",
+            "bg": "panel",
+            "bgValue": "#1D1D20",
+            "category": "link",
+            "min": 4.5,
+            "ratio": 6.415,
+            "pass": true
+          },
+          {
+            "fg": "link",
+            "fgValue": "#7DA2D6",
+            "bg": "inset",
+            "bgValue": "#1D1D20",
+            "category": "link",
+            "min": 4.5,
+            "ratio": 6.415,
+            "pass": true
+          },
+          {
+            "fg": "link",
+            "fgValue": "#7DA2D6",
+            "bg": "elevated",
+            "bgValue": "#242428",
+            "category": "link",
+            "min": 4.5,
+            "ratio": 5.899,
+            "pass": true
+          },
+          {
+            "fg": "onAction",
+            "fgValue": "#111113",
+            "bg": "accent",
+            "bgValue": "#7DA2D6",
+            "category": "actionLabel",
+            "min": 4.5,
+            "ratio": 7.195,
+            "pass": true
+          },
+          {
+            "fg": "onAction",
+            "fgValue": "#111113",
+            "bg": "hover",
+            "bgValue": "#94B3E0",
+            "category": "actionLabel",
+            "min": 4.5,
+            "ratio": 8.787,
+            "pass": true
+          },
+          {
+            "fg": "onAction",
+            "fgValue": "#111113",
+            "bg": "pressed",
+            "bgValue": "#678EC5",
+            "category": "actionLabel",
+            "min": 4.5,
+            "ratio": 5.615,
+            "pass": true
+          },
+          {
+            "fg": "focus",
+            "fgValue": "#7DA2D6",
+            "bg": "canvas",
+            "bgValue": "#161618",
+            "category": "focus",
+            "min": 3,
+            "ratio": 6.894,
+            "pass": true
+          },
+          {
+            "fg": "focus",
+            "fgValue": "#7DA2D6",
+            "bg": "panel",
+            "bgValue": "#1D1D20",
+            "category": "focus",
+            "min": 3,
+            "ratio": 6.415,
+            "pass": true
+          },
+          {
+            "fg": "focus",
+            "fgValue": "#7DA2D6",
+            "bg": "inset",
+            "bgValue": "#1D1D20",
+            "category": "focus",
+            "min": 3,
+            "ratio": 6.415,
+            "pass": true
+          },
+          {
+            "fg": "focus",
+            "fgValue": "#7DA2D6",
+            "bg": "elevated",
+            "bgValue": "#242428",
+            "category": "focus",
+            "min": 3,
+            "ratio": 5.899,
+            "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#6F6F78",
+            "bg": "canvas",
+            "bgValue": "#161618",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 3.632,
+            "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#6F6F78",
+            "bg": "panel",
+            "bgValue": "#1D1D20",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 3.38,
+            "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#6F6F78",
+            "bg": "inset",
+            "bgValue": "#1D1D20",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 3.38,
+            "pass": true
+          },
+          {
+            "fg": "controlBorder",
+            "fgValue": "#6F6F78",
+            "bg": "elevated",
+            "bgValue": "#242428",
+            "category": "controlBorder",
+            "min": 3,
+            "ratio": 3.108,
+            "pass": true
+          }
+        ]
+      }
+    }
+  }
+}

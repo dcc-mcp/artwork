@@ -116,6 +116,229 @@
     "ease": "cubic-bezier(.23,1,.32,1)",
     "reducedMs": 0
   },
+  "tokenProfiles": {
+    "navy": {
+      "label": "Studio Navy",
+      "description": "Default blue-tinted Studio Artwork profile for desktop, web, and brand-aligned surfaces.",
+      "light": {
+        "chrome": "#E6EEF6",
+        "canvas": "#F1F5F9",
+        "inset": "#E6EEF6",
+        "panel": "#FFFFFF",
+        "elevated": "#FFFFFF",
+        "overlay": "#FFFFFF",
+        "text": "#102544",
+        "secondary": "#49607A",
+        "subtle": "#526982",
+        "disabled": "#6E8299",
+        "hairline": "#D5DFEA",
+        "line": "#D5DFEA",
+        "controlBorder": "#6C829B",
+        "focus": "#00658D",
+        "selected": "#DCEAF7",
+        "action": "#1559BC",
+        "accent": "#1559BC",
+        "link": "#1559BC",
+        "hover": "#10489E",
+        "pressed": "#0E377B",
+        "onAction": "#FFFFFF",
+        "success": "#04725B",
+        "warning": "#914700",
+        "error": "#B12640",
+        "danger": "#B12640",
+        "info": "#00658D"
+      },
+      "dark": {
+        "chrome": "#091220",
+        "canvas": "#0D1728",
+        "inset": "#20344D",
+        "panel": "#142338",
+        "elevated": "#1A2C45",
+        "overlay": "#20344D",
+        "text": "#F1F7FC",
+        "secondary": "#B2C4D9",
+        "subtle": "#8FA8C4",
+        "disabled": "#6B829D",
+        "hairline": "#314962",
+        "line": "#314962",
+        "controlBorder": "#6584A4",
+        "focus": "#78E2FE",
+        "selected": "#1F3C5C",
+        "action": "#57D4F3",
+        "accent": "#57D4F3",
+        "link": "#57D4F3",
+        "hover": "#83E2F9",
+        "pressed": "#38BDDF",
+        "onAction": "#102544",
+        "success": "#59DDB1",
+        "warning": "#FFC373",
+        "error": "#FF94A0",
+        "danger": "#FF94A0",
+        "info": "#78E2FE"
+      }
+    },
+    "matte": {
+      "label": "Agent UI Matte",
+      "description": "Shared neutral matte profile for embedded agent conversation surfaces and focused panes.",
+      "light": {
+        "chrome": "#F5F5F7",
+        "canvas": "#FFFFFF",
+        "inset": "#F1F1F4",
+        "input": "#F1F1F4",
+        "panel": "#FFFFFF",
+        "card": "#FFFFFF",
+        "elevated": "#FFFFFF",
+        "overlay": "#FFFFFF",
+        "text": "#1D1D1F",
+        "secondary": "#5C5C63",
+        "subtle": "#67676D",
+        "disabled": "#86868B",
+        "hairline": "#E5E5EA",
+        "line": "#E5E5EA",
+        "controlBorder": "#7B7B83",
+        "focus": "#2A62B0",
+        "selected": "#E8EFF9",
+        "action": "#2A62B0",
+        "accent": "#2A62B0",
+        "link": "#2A62B0",
+        "hover": "#224F8F",
+        "pressed": "#1A3E70",
+        "onAction": "#FFFFFF",
+        "success": "#04725B",
+        "warning": "#914700",
+        "error": "#B12640",
+        "danger": "#B12640",
+        "info": "#2A62B0"
+      },
+      "dark": {
+        "chrome": "#111113",
+        "canvas": "#161618",
+        "inset": "#1D1D20",
+        "panel": "#1D1D20",
+        "card": "#1D1D20",
+        "elevated": "#242428",
+        "overlay": "#2B2B30",
+        "text": "#F5F5F7",
+        "secondary": "#9C9CA3",
+        "subtle": "#929299",
+        "disabled": "#6E6E75",
+        "hairline": "#2E2E34",
+        "line": "#2E2E34",
+        "controlBorder": "#6F6F78",
+        "focus": "#7DA2D6",
+        "selected": "#253142",
+        "action": "#7DA2D6",
+        "accent": "#7DA2D6",
+        "link": "#7DA2D6",
+        "hover": "#94B3E0",
+        "pressed": "#678EC5",
+        "onAction": "#111113",
+        "success": "#59DDB1",
+        "warning": "#FFC373",
+        "error": "#FF94A0",
+        "danger": "#FF94A0",
+        "info": "#7DA2D6"
+      }
+    }
+  },
+  "density": {
+    "unit": 4,
+    "micro": 2,
+    "spaceScale": [2, 4, 6, 8, 12, 16, 24, 32, 48],
+    "units": "CSS px; distinguish from native pt/sp and host DPI scaling",
+    "modes": {
+      "compact": {
+        "control": 32,
+        "minControl": 28,
+        "icon": 16,
+        "paddingX": 8,
+        "paddingY": 4,
+        "gap": 6
+      },
+      "regular": {
+        "control": 36,
+        "maxControl": 40,
+        "icon": 20,
+        "paddingX": 12,
+        "paddingY": 8,
+        "gap": 8
+      },
+      "touch": {
+        "control": 44,
+        "minControl": 44,
+        "icon": 24,
+        "paddingX": 16,
+        "paddingY": 12,
+        "gap": 12
+      }
+    }
+  },
+  "typography": {
+    "sans": "system-ui, -apple-system, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans CJK SC\", sans-serif",
+    "mono": "ui-monospace, \"SFMono-Regular\", \"Cascadia Mono\", \"Consolas\", \"Menlo\", monospace",
+    "display": "\"Buddy Ink\", system-ui, sans-serif",
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600
+    },
+    "tracking": {
+      "body": "0em",
+      "display": "-0.01em"
+    },
+    "roles": {
+      "utility": { "size": 12, "lineHeight": 16, "weight": 400 },
+      "control": { "size": 14, "lineHeight": 20, "weight": 500 },
+      "body": { "size": 16, "lineHeight": 24, "weight": 400 },
+      "section": { "size": 20, "lineHeight": 28, "weight": 600 },
+      "title": { "size": 28, "lineHeight": 36, "weight": 600 },
+      "display": { "size": 36, "lineHeight": 44, "weight": 600 }
+    }
+  },
+  "iconography": {
+    "masterGrid": 24,
+    "sizes": [16, 20, 24],
+    "stroke": {
+      "compact": 1.5,
+      "master": 2
+    },
+    "internalPadding": 2,
+    "scales": [1, 1.5, 2, 3],
+    "cap": "round",
+    "join": "round",
+    "separateFrom": ["brand-logos", "portraits", "workflow-illustrations"]
+  },
+  "breakpoints": {
+    "narrow": 720,
+    "compact": 1024,
+    "wide": 1440
+  },
+  "elevation": {
+    "light": {
+      "card": "0 1px 2px rgba(16, 37, 68, 0.06)",
+      "popover": "0 6px 20px rgba(16, 37, 68, 0.10)",
+      "overlay": "0 12px 32px rgba(16, 37, 68, 0.16)"
+    },
+    "dark": {
+      "card": "0 1px 2px rgba(0, 0, 0, 0.24)",
+      "popover": "0 8px 24px rgba(0, 0, 0, 0.36)",
+      "overlay": "0 16px 40px rgba(0, 0, 0, 0.48)"
+    }
+  },
+  "contrastPolicy": {
+    "standard": "WCAG 2.2 AA",
+    "normalTextMin": 4.5,
+    "largeTextMin": 3.0,
+    "nonTextUiMin": 3.0,
+    "scopeNote": "Measured against resolved sRGB or alpha-composited token pairs. Palette ratios do not claim whole-product conformance; disabled and decorative elements are exempt.",
+    "stateRule": "Never encode approval, running, warning, or error state solely in color.",
+    "auditBaselineCandidates": {
+      "matteDarkSubtle": { "legacy": "#73737A", "candidate": "#929299", "surface": "#242428" },
+      "matteLightSubtle": { "legacy": "#6E6E75", "candidate": "#67676D", "surface": "#F1F1F4" },
+      "matteDarkFocus": { "legacy": "rgba(125,162,214,0.45)", "candidate": "#7DA2D6", "surface": "#242428" },
+      "matteLightFocus": { "legacy": "rgba(42,98,176,0.45)", "candidate": "#2A62B0", "surface": "#F1F1F4" }
+    }
+  },
   "profiles": {
     "classic": {
       "id": "voxy.l",
