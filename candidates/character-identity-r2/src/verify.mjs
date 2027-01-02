@@ -15,6 +15,10 @@ const ok = (name, cond, detail = '') => {
   if (!cond) throw Error(name + ': ' + detail);
 };
 
+// Immutable baseline SHA-256 digests from main before this candidate study.
+const BASELINE_STUDIO_SHA256 = '2eab6d8bf72aa9f1e83b2cf6c29636aea33592af890882bcec65bae54bf216d7';
+const BASELINE_SYSTEM_JSON_SHA256 = '61b17ee077983f508677704f4c7c2b9d21bb7b165eb5ef31b9f7512eafbc52d6';
+
 const canon = JSON.parse(read('candidates/character-identity-r2/character.json'));
 ok('schema', canon.schema === 'artwork.character-identity/1');
 ok('english name', canon.canonical.name_en === 'Shay Belle Long');
@@ -87,12 +91,19 @@ const r1 = JSON.parse(read('candidates/characters-r1/docs/source-record.json'));
 const bad = r1.files.filter(f => sha(read(f.file)) !== f.sha256);
 ok('round-1 files unchanged', bad.length === 0, bad.map(f => f.file).join(', '));
 ok('round-1 status', r1.status === 'candidate-only');
-ok('round-1 verification', r1.verification.failed === 0);
+ok('round-1 verification', r1.verification?.failed === 0,
+  r1.verification ? String(r1.verification.failed) : 'missing verification block; run candidates/characters-r1/src/verify.mjs');
 ok('round-1 readme marks superseded history',
   read('candidates/characters-r1/README.md').toString().includes('superseded historical study'));
 
 // No shared design-system surface is written by this round.
-ok('studio.sha256 unchanged', sha(read('studio.sha256')) === r1.studioSnapshot?.sha256 || r1.studioSnapshot?.status === 'unchanged');
-ok('studio/system.json version', JSON.parse(read('studio/system.json')).version === '0.2.0-rc.1');
+const studioSha = sha(read('studio.sha256'));
+ok('studio.sha256 unchanged',
+  studioSha === BASELINE_STUDIO_SHA256 && r1.studioSnapshot?.sha256 === BASELINE_STUDIO_SHA256,
+  studioSha.slice(0, 12));
+const systemBytes = read('studio/system.json');
+ok('studio/system.json unchanged',
+  sha(systemBytes) === BASELINE_SYSTEM_JSON_SHA256 && JSON.parse(systemBytes).version === '0.2.0-rc.1',
+  sha(systemBytes).slice(0, 12));
 
 console.log(JSON.stringify({ checks: checks.length, failed: 0, round1Files: r1.files.length }, null, 2));

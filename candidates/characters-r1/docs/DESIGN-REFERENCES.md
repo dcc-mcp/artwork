@@ -62,6 +62,9 @@ step.
 ## What a separate model workstream should wait for
 
 The high-quality editable model, cloth and dynamics work should keep testing
-against existing approved assets until a white-dragon design is actually
-selected. The vector turnarounds here are 2D design references only: they are
-not rigging-ready topology, UV layouts, cloth patterns or simulation inputs.
+against existing approved assets; the round-1 dragon designs are superseded
+history and are not candidates for selection, so downstream character work
+follows the commercial-rights gate and staged milestones in
+[`../../character-identity-r2/docs/CONTINUATION-PLAN.md`](../../character-identity-r2/docs/CONTINUATION-PLAN.md).
+The vector turnarounds here are 2D design references only: they are not
+rigging-ready topology, UV layouts, cloth patterns or simulation inputs.

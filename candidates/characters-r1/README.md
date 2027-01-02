@@ -75,14 +75,22 @@ for active tool calls. No protocol enumeration or role key is changed.
 
 All art is original hand-authored 2D vector geometry in
 [`src/`](src/); PNG, contact sheets and GIFs are local rasterizations of those
-SVG sources. Rebuild with:
+SVG sources. Rebuild and re-verify with:
 
 ```bash
 node candidates/characters-r1/src/build.mjs
+node candidates/characters-r1/src/verify.mjs
 ```
 
-Requires the repository's locked dev dependencies (`sharp`,
-`@resvg/resvg-js`, `gifenc`). [`docs/source-record.json`](docs/source-record.json)
+Running `verify.mjs` after `build.mjs` restores the verification metadata in
+[`docs/source-record.json`](docs/source-record.json), which the round-2
+identity check (`node candidates/character-identity-r2/src/verify.mjs`)
+requires. Requires the repository's locked dev dependencies (`sharp`,
+`@resvg/resvg-js`, `gifenc`), and matching installed system CJK sans-serif fonts
+(`Noto Sans SC`, `Microsoft YaHei`, `PingFang SC`, or `Hiragino Sans GB`) for
+the 17 text-captioned PNGs; compare the rebuilt `docs/source-record.json`
+against the committed record (`git diff -- candidates/characters-r1/docs/source-record.json`)
+to verify byte-reproducibility. [`docs/source-record.json`](docs/source-record.json)
 lists every deliverable with its SHA-256, semantic metadata, toolchain, method
 and rights. [`docs/VALIDATION.md`](docs/VALIDATION.md) records local checks;
 the repository suite passes 25/25 because the candidates live outside the

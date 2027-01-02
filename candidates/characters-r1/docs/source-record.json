@@ -28,13 +28,13 @@
     {
       "group": "design-reference",
       "file": "candidates/characters-r1/docs/DESIGN-REFERENCES.md",
-      "sha256": "28f17c5537b430ffc0b4650833fc84d6ca97a509beef6a9f10160727d282f4d9",
+      "sha256": "e0d672735e3fcf94d7b91dc90d3f9ffb4d54418c94450147a60bd08fdd7fe7ac",
       "note": "hand-authored candidate source or documentation"
     },
     {
       "group": "design-reference",
       "file": "candidates/characters-r1/docs/VALIDATION.md",
-      "sha256": "7c34ccdf91005d6b68b5948f427c2cc307312beff0431e2468b9394a232b772b",
+      "sha256": "a4031ecf50c182be03e7b260fa4c57a704716e3cd7f0ae209246fb0e45ffc26a",
       "note": "hand-authored candidate source or documentation"
     },
     {
@@ -422,7 +422,7 @@
     {
       "group": "design-reference",
       "file": "candidates/characters-r1/README.md",
-      "sha256": "99e9c841378cd656c540265bf455aee45e6944a23b597ce5bdca38c296bc641d",
+      "sha256": "9718865326643b15695a80dfe6ba5c1c5bf9eb165b83da10e91a37aa715ec11d",
       "note": "hand-authored candidate source or documentation"
     },
     {
@@ -701,5 +701,5 @@
     "failed": 0,
     "command": "node candidates/characters-r1/src/verify.mjs"
   },
-  "candidateSnapshotDigest": "9581fa463b0911b0e5a3f99e5d6851ed68e12a3907b90776e0e524e67cb33a8e"
+  "candidateSnapshotDigest": "ac57a6d51c9b7f0e7853926fdcaf3ea66b988836f8718491f48c8a608ab135bb"
 }
