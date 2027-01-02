@@ -1,0 +1,705 @@
+{
+  "schema": "artwork.character-candidate-source-record/1",
+  "status": "candidate-only",
+  "date": "2026-12-26",
+  "generator": "candidates/characters-r1/src/build.mjs",
+  "toolchain": [
+    "node",
+    "@resvg/resvg-js",
+    "sharp",
+    "gifenc"
+  ],
+  "method": "Original hand-authored SVG vectors rasterized locally; no external image assets, no third-party IP, no real-person likeness.",
+  "rights": "Original candidate study; review required before manufacture, publication or third-party use.",
+  "scope": "Independent candidate directory outside the pinned studio tree. No studio/system.json, UI tokens, fonts, main manifest or 3D source files are written or changed.",
+  "counts": {
+    "candidates": 3,
+    "turnaroundViews": 4,
+    "castLineups": 3,
+    "portraits": 5,
+    "avatarCrops": 4,
+    "transparentStates": 5,
+    "expressionDrafts": 12,
+    "previewLoops": 3,
+    "previews": 9,
+    "documentationAndSources": 9
+  },
+  "files": [
+    {
+      "group": "design-reference",
+      "file": "candidates/characters-r1/docs/DESIGN-REFERENCES.md",
+      "sha256": "e0d672735e3fcf94d7b91dc90d3f9ffb4d54418c94450147a60bd08fdd7fe7ac",
+      "note": "hand-authored candidate source or documentation"
+    },
+    {
+      "group": "design-reference",
+      "file": "candidates/characters-r1/docs/VALIDATION.md",
+      "sha256": "a4031ecf50c182be03e7b260fa4c57a704716e3cd7f0ae209246fb0e45ffc26a",
+      "note": "hand-authored candidate source or documentation"
+    },
+    {
+      "group": "preview-loop",
+      "file": "candidates/characters-r1/loops/01-cloud-ink-breathe.gif",
+      "sha256": "f35637c5b9939b138be94dc93615e02d546b63842782fb883f8455c09aadef8b",
+      "frames": 24,
+      "delayMs": 40,
+      "meaning": "呼吸",
+      "theme": "paper"
+    },
+    {
+      "group": "preview-loop",
+      "file": "candidates/characters-r1/loops/02-prism-keyframe.gif",
+      "sha256": "f27c7e1712123fdf1816478defeb6c406eff450e4193a6134dfa77bd9273099d",
+      "frames": 24,
+      "delayMs": 40,
+      "meaning": "关键帧",
+      "theme": "pale blue"
+    },
+    {
+      "group": "preview-loop",
+      "file": "candidates/characters-r1/loops/03-star-orbit.gif",
+      "sha256": "1cc74e3e0cdd01fd328e8090afed73c987bc8505a857df0588c893665d88298b",
+      "frames": 24,
+      "delayMs": 40,
+      "meaning": "巡星",
+      "theme": "night"
+    },
+    {
+      "group": "dragon-turnaround-png",
+      "file": "candidates/characters-r1/png/a-cloud-ink-back.png",
+      "sha256": "3410cefb1b57b83758eb507da3b88dbebf2ba56b8b67b5d0cbe5b3f522cf87ea",
+      "candidate": "a-cloud-ink",
+      "view": "back"
+    },
+    {
+      "group": "dragon-turnaround-png",
+      "file": "candidates/characters-r1/png/a-cloud-ink-front.png",
+      "sha256": "11c33e8db17ef32511678f97e9fc9828067a89906d8fb733c4ebd2358bb57394",
+      "candidate": "a-cloud-ink",
+      "view": "front"
+    },
+    {
+      "group": "dragon-hero",
+      "file": "candidates/characters-r1/png/a-cloud-ink-hero.png",
+      "sha256": "8ba4799ffabaf911a9b5471f21a7a546f3a089be77b873642997a26337515b29",
+      "candidate": "a-cloud-ink"
+    },
+    {
+      "group": "dragon-turnaround-png",
+      "file": "candidates/characters-r1/png/a-cloud-ink-side.png",
+      "sha256": "c3ff7bd88f99658a8701784e524b05e2a8f5c26950ac624bbc68c78319e0ed76",
+      "candidate": "a-cloud-ink",
+      "view": "side"
+    },
+    {
+      "group": "dragon-turnaround-png",
+      "file": "candidates/characters-r1/png/a-cloud-ink-threequarter.png",
+      "sha256": "b1e9e1783b673ea39d5f86bd04a954b4253865622f5faaead50634116c2f5251",
+      "candidate": "a-cloud-ink",
+      "view": "front 3/4"
+    },
+    {
+      "group": "avatar-crop-png",
+      "file": "candidates/characters-r1/png/avatar-bust-240.png",
+      "sha256": "ee003bda333de5e1dfc3bd059938b85205dc61a6d3b59aa1e1380f34cb5fb39a",
+      "crop": "bust / 240",
+      "px": 240
+    },
+    {
+      "group": "avatar-crop-png",
+      "file": "candidates/characters-r1/png/avatar-circle-240.png",
+      "sha256": "fc4a3cfef8d3f24f8521ef103c1901ae5b969f2f3c6bf9f8557d30aa80b998bc",
+      "crop": "circle / 240",
+      "px": 240
+    },
+    {
+      "group": "avatar-crop-png",
+      "file": "candidates/characters-r1/png/avatar-square-240.png",
+      "sha256": "a11c93d6cf4558aee84b9e26cdd6c0c890d1566ed8b15fb3ca5911a450b8dfe7",
+      "crop": "square / 240",
+      "px": 240
+    },
+    {
+      "group": "avatar-crop-png",
+      "file": "candidates/characters-r1/png/avatar-tiny-50.png",
+      "sha256": "d89a3e891dd931212be341a017607337c0b7f8b675f87c69b479cc6a92321175",
+      "crop": "icon / 50",
+      "px": 50
+    },
+    {
+      "group": "dragon-turnaround-png",
+      "file": "candidates/characters-r1/png/b-prism-fold-back.png",
+      "sha256": "4ff8a3b0d84bb0d4466f76e71a6f4498c94c198067caeb93531eaf80aee27e99",
+      "candidate": "b-prism-fold",
+      "view": "back"
+    },
+    {
+      "group": "dragon-turnaround-png",
+      "file": "candidates/characters-r1/png/b-prism-fold-front.png",
+      "sha256": "a3598e14e8f0df32746010200335bf68b3f380a72a9105764f8bced7d4686f57",
+      "candidate": "b-prism-fold",
+      "view": "front"
+    },
+    {
+      "group": "dragon-hero",
+      "file": "candidates/characters-r1/png/b-prism-fold-hero.png",
+      "sha256": "3c4d0203f24ea498cb48b50cb41f307d93bad426a4173551d5ffa3558f29c188",
+      "candidate": "b-prism-fold"
+    },
+    {
+      "group": "dragon-turnaround-png",
+      "file": "candidates/characters-r1/png/b-prism-fold-side.png",
+      "sha256": "26c834d5c5f8d7185dc797c1282ca042cea5e193b2ac03e92177b634d50025dd",
+      "candidate": "b-prism-fold",
+      "view": "side"
+    },
+    {
+      "group": "dragon-turnaround-png",
+      "file": "candidates/characters-r1/png/b-prism-fold-threequarter.png",
+      "sha256": "68def2fca00bbf615453176a2a95a04c890258b352aa2471d30e66e53172f0bb",
+      "candidate": "b-prism-fold",
+      "view": "front 3/4"
+    },
+    {
+      "group": "dragon-turnaround-png",
+      "file": "candidates/characters-r1/png/c-star-shuttle-back.png",
+      "sha256": "2bacaab404da82a658a0b7044371c8d8b7e1e13f1776e6ef4d16a3b309b154e7",
+      "candidate": "c-star-shuttle",
+      "view": "back"
+    },
+    {
+      "group": "dragon-turnaround-png",
+      "file": "candidates/characters-r1/png/c-star-shuttle-front.png",
+      "sha256": "c5e81f985ef4d0dcbeec1aecc7788f7af69c2d50c3acc1f802be98054473a0e2",
+      "candidate": "c-star-shuttle",
+      "view": "front"
+    },
+    {
+      "group": "dragon-hero",
+      "file": "candidates/characters-r1/png/c-star-shuttle-hero.png",
+      "sha256": "d8eed7ea8e700633ff61119747533926ebc9c6084c81710d4d4601e9ccec5534",
+      "candidate": "c-star-shuttle"
+    },
+    {
+      "group": "dragon-turnaround-png",
+      "file": "candidates/characters-r1/png/c-star-shuttle-side.png",
+      "sha256": "15c55ceafbe91b540837fe6206d061b017ee2349c24900f0ee984d0fbd1edca6",
+      "candidate": "c-star-shuttle",
+      "view": "side"
+    },
+    {
+      "group": "dragon-turnaround-png",
+      "file": "candidates/characters-r1/png/c-star-shuttle-threequarter.png",
+      "sha256": "b6e0d8be4eb42d10bf5ae2e20e764f180454fbe2726747c55cc83c8b19655fe0",
+      "candidate": "c-star-shuttle",
+      "view": "front 3/4"
+    },
+    {
+      "group": "cast-lineup-png",
+      "file": "candidates/characters-r1/png/cast-with-a-cloud-ink.png",
+      "sha256": "73ac513a75fb8524c9537038401f10560122056cf8fababad9df92d5433c73d0",
+      "candidate": "a-cloud-ink"
+    },
+    {
+      "group": "cast-lineup-png",
+      "file": "candidates/characters-r1/png/cast-with-b-prism-fold.png",
+      "sha256": "de4f6853a1a46ea65b12d1b89be66ffbf9a91acb1fc245bdb1be5d90efce5279",
+      "candidate": "b-prism-fold"
+    },
+    {
+      "group": "cast-lineup-png",
+      "file": "candidates/characters-r1/png/cast-with-c-star-shuttle.png",
+      "sha256": "6e1486a8b3c1d4e53ae09cea19e086fc1ef082185f8106c5943f0e81798324fd",
+      "candidate": "c-star-shuttle"
+    },
+    {
+      "group": "expression-draft",
+      "file": "candidates/characters-r1/png/expr-01-greeting.png",
+      "sha256": "3cfed428bc7305b0e3d99f097d47aaede23702ad318d7c77729005a7f9698254",
+      "meaning": "你好",
+      "key": "greeting",
+      "mood": "idle"
+    },
+    {
+      "group": "expression-draft",
+      "file": "candidates/characters-r1/png/expr-02-ack.png",
+      "sha256": "986ad2db199444b8500a1677a230532a6d8b6e680290c2b745dcf61884468f06",
+      "meaning": "收到",
+      "key": "ack",
+      "mood": "happy"
+    },
+    {
+      "group": "expression-draft",
+      "file": "candidates/characters-r1/png/expr-03-thinking.png",
+      "sha256": "99c9ec202a10790d5eddba1d87c9dd61777663030d62e8aca36b9849d9fdfc50",
+      "meaning": "想想",
+      "key": "thinking",
+      "mood": "think"
+    },
+    {
+      "group": "expression-draft",
+      "file": "candidates/characters-r1/png/expr-04-start-work.png",
+      "sha256": "22b0fadc47e3e459fe0076b76bcbf3812c8b84f6e330c4f594d417c085224621",
+      "meaning": "开工",
+      "key": "start-work",
+      "mood": "angry"
+    },
+    {
+      "group": "expression-draft",
+      "file": "candidates/characters-r1/png/expr-05-success.png",
+      "sha256": "373740d56c6be7d7998a0c74db828ee1f21d2f1fda324c9423b33ab04e53f02f",
+      "meaning": "好耶",
+      "key": "success",
+      "mood": "happy"
+    },
+    {
+      "group": "expression-draft",
+      "file": "candidates/characters-r1/png/expr-06-surprised.png",
+      "sha256": "8536287a19d3f6c142d00ad4bea37aa273421532c7e8b39956cb6f5ade8b7268",
+      "meaning": "咦？",
+      "key": "surprised",
+      "mood": "wow"
+    },
+    {
+      "group": "expression-draft",
+      "file": "candidates/characters-r1/png/expr-07-hold-on.png",
+      "sha256": "57c8d763c75c04d7cd96fab3883f69f996ab4a85290dca63fb425789cf381eca",
+      "meaning": "等等",
+      "key": "hold-on",
+      "mood": "think"
+    },
+    {
+      "group": "expression-draft",
+      "file": "candidates/characters-r1/png/expr-08-error.png",
+      "sha256": "73c69cb7ef8acb4178e9e44cded42a4f185fc1fa4c06ca5e71884f0dd5159f9a",
+      "meaning": "报错",
+      "key": "error",
+      "mood": "sad"
+    },
+    {
+      "group": "expression-draft",
+      "file": "candidates/characters-r1/png/expr-09-cheer.png",
+      "sha256": "9197b446a0e7d15d3af417473ac8164357cb3ac73798cd711e75ec991d613176",
+      "meaning": "加油",
+      "key": "cheer",
+      "mood": "happy"
+    },
+    {
+      "group": "expression-draft",
+      "file": "candidates/characters-r1/png/expr-10-later.png",
+      "sha256": "ff09856cbb5133788fc4ffa6af9a0a50eb51f0ecab1f9ba240e9c9684e19fb30",
+      "meaning": "晚点",
+      "key": "later",
+      "mood": "idle"
+    },
+    {
+      "group": "expression-draft",
+      "file": "candidates/characters-r1/png/expr-11-determined.png",
+      "sha256": "6f301b46faba92390b25d6f1c758452eb3f51bbd367b9a387404ec65a6c68794",
+      "meaning": "不服",
+      "key": "determined",
+      "mood": "angry"
+    },
+    {
+      "group": "expression-draft",
+      "file": "candidates/characters-r1/png/expr-12-thanks.png",
+      "sha256": "c073d2ec3122ec782354d27896d58cb8e256590b1215bab06af2fc3b36cdf759",
+      "meaning": "谢谢",
+      "key": "thanks",
+      "mood": "happy"
+    },
+    {
+      "group": "portrait-study-png",
+      "file": "candidates/characters-r1/png/portrait-cg-c.png",
+      "sha256": "9c6c5fb8c1ab269ab289290c64e5bbef9cd6bd6d354312cb07cc15f8cac58e52",
+      "kind": "cg",
+      "subject": "c"
+    },
+    {
+      "group": "portrait-study-png",
+      "file": "candidates/characters-r1/png/portrait-cg-dragon.png",
+      "sha256": "fe34f99be2c22d1d3fc3b6cdb2d065514e45e31cfb48011e2ed58bae95b25ff6",
+      "kind": "cg",
+      "subject": "dragon"
+    },
+    {
+      "group": "portrait-study-png",
+      "file": "candidates/characters-r1/png/portrait-cg-l.png",
+      "sha256": "c0740312284a2717fc3bec28317a0fd3b313dca8b9082fcf01f006a753f1cf78",
+      "kind": "cg",
+      "subject": "l"
+    },
+    {
+      "group": "portrait-study-png",
+      "file": "candidates/characters-r1/png/portrait-cg-x.png",
+      "sha256": "bf6ab8031eeded75ec199f5b93fc8d56002931fa26a34e57c1b6be4b30c3a407",
+      "kind": "cg",
+      "subject": "x"
+    },
+    {
+      "group": "portrait-study-png",
+      "file": "candidates/characters-r1/png/portrait-chibi-dragon.png",
+      "sha256": "0469f5c10deca95e09fb6e8f414000e13980a855b5f026e567937d2e6c64972c",
+      "kind": "chibi",
+      "subject": "dragon"
+    },
+    {
+      "group": "transparent-state-png",
+      "file": "candidates/characters-r1/png/state-happy.png",
+      "sha256": "ea8ae88ba88adbb7e97d6e9591ceb9ce9755b9242a7696638416a169370429a0",
+      "state": "happy / 完成"
+    },
+    {
+      "group": "transparent-state-png",
+      "file": "candidates/characters-r1/png/state-idle.png",
+      "sha256": "475565342be93a3e09cda3be1f6d188f971b28e1d5806852ffee7097a1245157",
+      "state": "idle / 待机"
+    },
+    {
+      "group": "transparent-state-png",
+      "file": "candidates/characters-r1/png/state-thinking.png",
+      "sha256": "b4658402054024fd4cc248cdc1ab43a51f49249720ad8742b5bca57d83856855",
+      "state": "thinking / 思考"
+    },
+    {
+      "group": "transparent-state-png",
+      "file": "candidates/characters-r1/png/state-warn.png",
+      "sha256": "d3aa874012212ff672f3e6b8c74c385ce2737947ba3ae14967dea173ee034f7f",
+      "state": "warn / 警示"
+    },
+    {
+      "group": "transparent-state-png",
+      "file": "candidates/characters-r1/png/state-working.png",
+      "sha256": "adf87513e1d9371d8e42c8b52982e353453c8542ca39a8d969cabd498b092078",
+      "state": "working / 执行"
+    },
+    {
+      "group": "preview",
+      "file": "candidates/characters-r1/previews/avatar-crops.png",
+      "sha256": "aa491bc09618225bc7032c7b1e1feaf1f1fe2586287a1a8494eb755a2299ba76",
+      "width": 740,
+      "height": 200
+    },
+    {
+      "group": "preview",
+      "file": "candidates/characters-r1/previews/dragon-selection.png",
+      "sha256": "f053c1f7c5d145a3a9be33aa58ce4fb623f8bad4237a69eab32e80303a49cfaf",
+      "width": 716,
+      "height": 286,
+      "note": "captioned candidate selection sheet"
+    },
+    {
+      "group": "preview",
+      "file": "candidates/characters-r1/previews/dragon-turnarounds.png",
+      "sha256": "03ce91c4bbbabb634aa3a9488051a3b3eddadd9d937ec608677e8565acefaddc",
+      "width": 740,
+      "height": 560,
+      "note": "3 candidates x 4 views"
+    },
+    {
+      "group": "preview",
+      "file": "candidates/characters-r1/previews/expression-drafts.png",
+      "sha256": "ac02435c6f5c5160af801bbe8c44bf019f5f678beafdaed0540486a1cc083ab3",
+      "width": 740,
+      "height": 560,
+      "note": "12 static drafts"
+    },
+    {
+      "group": "preview",
+      "file": "candidates/characters-r1/previews/loop-first-frames.png",
+      "sha256": "38ffda282ec4cf999c6f68a4c97a741c3153768077ea7005a11da2fc2d7003d6",
+      "width": 656,
+      "height": 232
+    },
+    {
+      "group": "preview",
+      "file": "candidates/characters-r1/previews/portrait-studies.png",
+      "sha256": "e11ab48b37b74c70fd3664f783aa1dc0f5d10cd0e9a18efa43ad32d124d9f42d",
+      "width": 788,
+      "height": 212,
+      "note": "chibi + synthetic CG portraits"
+    },
+    {
+      "group": "design-reference",
+      "file": "candidates/characters-r1/README.md",
+      "sha256": "9718865326643b15695a80dfe6ba5c1c5bf9eb165b83da10e91a37aa715ec11d",
+      "note": "hand-authored candidate source or documentation"
+    },
+    {
+      "group": "editable-source",
+      "file": "candidates/characters-r1/src/build.mjs",
+      "sha256": "273165b8fbce361d85a960d110a039c71985e8e17fba931ee59da668526299ce",
+      "note": "hand-authored candidate source or documentation"
+    },
+    {
+      "group": "editable-source",
+      "file": "candidates/characters-r1/src/cast.mjs",
+      "sha256": "84828a410de7e763e6c07726d6f069173f9b81df9dd6ddcb7347c760ac13ac62",
+      "note": "hand-authored candidate source or documentation"
+    },
+    {
+      "group": "editable-source",
+      "file": "candidates/characters-r1/src/dragon.mjs",
+      "sha256": "5981b38edbca58bc1bf20b7629e257340a41a305ea68552ef42b40fe7bb070c5",
+      "note": "hand-authored candidate source or documentation"
+    },
+    {
+      "group": "editable-source",
+      "file": "candidates/characters-r1/src/lib.mjs",
+      "sha256": "bc3796cdfbbc00b019bbda237991b9daf7265c5c7b770415e84eaee1b30ca045",
+      "note": "hand-authored candidate source or documentation"
+    },
+    {
+      "group": "editable-source",
+      "file": "candidates/characters-r1/src/loops.mjs",
+      "sha256": "820cc08159aead37c035cba28867d5beead721f18b451ea0fb515e95cb7b8217",
+      "note": "hand-authored candidate source or documentation"
+    },
+    {
+      "group": "editable-source",
+      "file": "candidates/characters-r1/src/portraits.mjs",
+      "sha256": "a7eac1a92c63577c927b7739467f20c5b8ee5e42719dec2bd9b7ee8ea08f3681",
+      "note": "hand-authored candidate source or documentation"
+    },
+    {
+      "group": "dragon-turnaround",
+      "file": "candidates/characters-r1/svg/a-cloud-ink-back.svg",
+      "sha256": "365882b93fb1d6477f5e2a2de312fd57bd19c954b2b9cfacb5ed15431885dbfa",
+      "candidate": "a-cloud-ink",
+      "view": "back"
+    },
+    {
+      "group": "dragon-turnaround",
+      "file": "candidates/characters-r1/svg/a-cloud-ink-front.svg",
+      "sha256": "029f9d26f68e62a112b3db97b83053d24269eb3a42695a4f8c0c4040fa1ccb12",
+      "candidate": "a-cloud-ink",
+      "view": "front"
+    },
+    {
+      "group": "dragon-turnaround",
+      "file": "candidates/characters-r1/svg/a-cloud-ink-side.svg",
+      "sha256": "9daf2e1d8efe2d19a1222e2f07724f820a035fb45da0efaac235ec6038ff2086",
+      "candidate": "a-cloud-ink",
+      "view": "side"
+    },
+    {
+      "group": "dragon-turnaround",
+      "file": "candidates/characters-r1/svg/a-cloud-ink-threequarter.svg",
+      "sha256": "59c0d354187549c29a1e6bd2351820df1a6b12252510527753ed0fe8af013456",
+      "candidate": "a-cloud-ink",
+      "view": "front 3/4"
+    },
+    {
+      "group": "avatar-crop",
+      "file": "candidates/characters-r1/svg/avatar-bust.svg",
+      "sha256": "6f422bdbbf8732ec27d921b54e34bb28442526bac297c1215dcef59b6fea61fc",
+      "crop": "bust / 240"
+    },
+    {
+      "group": "avatar-crop",
+      "file": "candidates/characters-r1/svg/avatar-circle.svg",
+      "sha256": "f087ca0e10c7c572376bd0513e6e04170980ba7d55266b80107875570467d7f1",
+      "crop": "circle / 240"
+    },
+    {
+      "group": "avatar-crop",
+      "file": "candidates/characters-r1/svg/avatar-square.svg",
+      "sha256": "e57cf07ce22751bcabf23fe5e3c361b6d847ae8026ee8a4d56df0ce094bef304",
+      "crop": "square / 240"
+    },
+    {
+      "group": "avatar-crop",
+      "file": "candidates/characters-r1/svg/avatar-tiny.svg",
+      "sha256": "65d66cd228ea7e68cbae9a821705e17410df4415b7334cf5dd6a929d4f61ee76",
+      "crop": "icon / 50"
+    },
+    {
+      "group": "dragon-turnaround",
+      "file": "candidates/characters-r1/svg/b-prism-fold-back.svg",
+      "sha256": "1cd62e73a9f89a4d155279543292d9f3d100cea7c3b19d375fa058f09d8d412d",
+      "candidate": "b-prism-fold",
+      "view": "back"
+    },
+    {
+      "group": "dragon-turnaround",
+      "file": "candidates/characters-r1/svg/b-prism-fold-front.svg",
+      "sha256": "146ef423a9d09c6fd217f87fc149e522a9087c6bf6c5f4c57505ba65fb82c60e",
+      "candidate": "b-prism-fold",
+      "view": "front"
+    },
+    {
+      "group": "dragon-turnaround",
+      "file": "candidates/characters-r1/svg/b-prism-fold-side.svg",
+      "sha256": "e712dea594a35959d6ed7794bbd665a32530edc26f789cd3ea165c20b6bb214a",
+      "candidate": "b-prism-fold",
+      "view": "side"
+    },
+    {
+      "group": "dragon-turnaround",
+      "file": "candidates/characters-r1/svg/b-prism-fold-threequarter.svg",
+      "sha256": "0b00db28850e2de12f2cc3ff05d21bf221136b17e723db835e13e86e071c76e0",
+      "candidate": "b-prism-fold",
+      "view": "front 3/4"
+    },
+    {
+      "group": "dragon-turnaround",
+      "file": "candidates/characters-r1/svg/c-star-shuttle-back.svg",
+      "sha256": "b00ea6724c00ca689b1e101c50f8c3709e684f475e8e085f4fb1663964e7dab1",
+      "candidate": "c-star-shuttle",
+      "view": "back"
+    },
+    {
+      "group": "dragon-turnaround",
+      "file": "candidates/characters-r1/svg/c-star-shuttle-front.svg",
+      "sha256": "ff69e16d1d1190e72317302d5e66e5bb01c56a4b806a04aba38ed05d90f0fa79",
+      "candidate": "c-star-shuttle",
+      "view": "front"
+    },
+    {
+      "group": "dragon-turnaround",
+      "file": "candidates/characters-r1/svg/c-star-shuttle-side.svg",
+      "sha256": "569e6656fec3d28bc3b44861c46399c783f87ed5833e648d1723017958dbf3ae",
+      "candidate": "c-star-shuttle",
+      "view": "side"
+    },
+    {
+      "group": "dragon-turnaround",
+      "file": "candidates/characters-r1/svg/c-star-shuttle-threequarter.svg",
+      "sha256": "04e593ff9f9bfdecf698d4d191036ee91172854026d5e6e006bd1a7b3785e981",
+      "candidate": "c-star-shuttle",
+      "view": "front 3/4"
+    },
+    {
+      "group": "cast-lineup",
+      "file": "candidates/characters-r1/svg/cast-with-a-cloud-ink.svg",
+      "sha256": "ed549bf9810fa6c491f402cc4494e2f485041e86aea7c7933dbc333168458acd",
+      "candidate": "a-cloud-ink"
+    },
+    {
+      "group": "cast-lineup",
+      "file": "candidates/characters-r1/svg/cast-with-b-prism-fold.svg",
+      "sha256": "34018f249d33832aedb7aafb347fb5cf5c0da98ba76fc1810dec07bb1a1884c8",
+      "candidate": "b-prism-fold"
+    },
+    {
+      "group": "cast-lineup",
+      "file": "candidates/characters-r1/svg/cast-with-c-star-shuttle.svg",
+      "sha256": "438546d1f9c27febeed91e040ee7d8eb296bb6f24c0f5d774def73a23766c1be",
+      "candidate": "c-star-shuttle"
+    },
+    {
+      "group": "partner-study",
+      "file": "candidates/characters-r1/svg/partner-c.svg",
+      "sha256": "5d5e57631d85b0486c49de999e217cdddf1180bece9ac5aec2cec13d2351dd85",
+      "partner": "c"
+    },
+    {
+      "group": "partner-study",
+      "file": "candidates/characters-r1/svg/partner-l.svg",
+      "sha256": "a56b0b7bdb226153bdb10d5cb5d81e6b691832e5062b474ca84820419977d40d",
+      "partner": "l"
+    },
+    {
+      "group": "partner-study",
+      "file": "candidates/characters-r1/svg/partner-x.svg",
+      "sha256": "69cd6ec05f7f04d6c5aa39bdd855acc8b6e8a14e6c77cd81ce4416c53502347c",
+      "partner": "x"
+    },
+    {
+      "group": "portrait-study",
+      "file": "candidates/characters-r1/svg/portrait-cg-c.svg",
+      "sha256": "5dab1e21f3dd0bfcbbddd6f07627d5338f0a29d7c871be7d33925e19911e7997",
+      "kind": "cg",
+      "subject": "c"
+    },
+    {
+      "group": "portrait-study",
+      "file": "candidates/characters-r1/svg/portrait-cg-dragon.svg",
+      "sha256": "77c25b84131135e41a65dad9f111414ae296e223d80d1d9bbc872f47e712d0d8",
+      "kind": "cg",
+      "subject": "dragon"
+    },
+    {
+      "group": "portrait-study",
+      "file": "candidates/characters-r1/svg/portrait-cg-l.svg",
+      "sha256": "328378bdf3e731937671a351737d50b1ec306487261c94f459e9f721e6037b12",
+      "kind": "cg",
+      "subject": "l"
+    },
+    {
+      "group": "portrait-study",
+      "file": "candidates/characters-r1/svg/portrait-cg-x.svg",
+      "sha256": "ab1157d880975ff7b803f9afcffd8586d9eb406332d10f0a1cc1f688b2cd02c2",
+      "kind": "cg",
+      "subject": "x"
+    },
+    {
+      "group": "portrait-study",
+      "file": "candidates/characters-r1/svg/portrait-chibi-dragon.svg",
+      "sha256": "744f32e897cb9d0759509262a8bbcbf100a7c1318ac4fe50d6ab323f50f3a2d9",
+      "kind": "chibi",
+      "subject": "dragon"
+    },
+    {
+      "group": "transparent-state",
+      "file": "candidates/characters-r1/svg/state-happy.svg",
+      "sha256": "1793a34d5ed6e9cf6345ab7896b48e0b5c150d8a8fde90852e1b0f0a40282e6d",
+      "state": "happy / 完成"
+    },
+    {
+      "group": "transparent-state",
+      "file": "candidates/characters-r1/svg/state-idle.svg",
+      "sha256": "54887e574f55388ae3e83b16842f11d7cd9bc5a0ed9a8c6ab72edeee3331a25a",
+      "state": "idle / 待机"
+    },
+    {
+      "group": "transparent-state",
+      "file": "candidates/characters-r1/svg/state-thinking.svg",
+      "sha256": "2822e64aa77b0f64e53e95d0f8abd9156f1ec5261fcaf134e07d46ae9f8192db",
+      "state": "thinking / 思考"
+    },
+    {
+      "group": "transparent-state",
+      "file": "candidates/characters-r1/svg/state-warn.svg",
+      "sha256": "e638a163971d29635296e26d72abeda38dcd522a1e81e184da8be387761a595c",
+      "state": "warn / 警示"
+    },
+    {
+      "group": "transparent-state",
+      "file": "candidates/characters-r1/svg/state-working.svg",
+      "sha256": "91a2059497c220422ae28770b8295d469c741b7c21c9c4c74eca00d7be68a726",
+      "state": "working / 执行"
+    },
+    {
+      "group": "themed-thumb",
+      "file": "candidates/characters-r1/thumbs/theme-lineup.png",
+      "sha256": "7d462edc7645647bfdf6615d7f2af9febc5d62c7e0935ce5160f3c5e39ccee00",
+      "note": "small themed readable preview"
+    },
+    {
+      "group": "themed-thumb",
+      "file": "candidates/characters-r1/thumbs/theme-night.png",
+      "sha256": "37ebca50bad418312393ba2d9c9a92ad98812ed955a30f93a551d0b9a70ede21",
+      "note": "small themed readable preview"
+    },
+    {
+      "group": "themed-thumb",
+      "file": "candidates/characters-r1/thumbs/theme-paper.png",
+      "sha256": "adc6d6c6c65243dd48d76fec510f8ee2768d23dcdbad7b8bf360ac28f548316e",
+      "note": "small themed readable preview"
+    }
+  ],
+  "studioSnapshot": {
+    "file": "studio.sha256",
+    "sha256": "2eab6d8bf72aa9f1e83b2cf6c29636aea33592af890882bcec65bae54bf216d7",
+    "status": "unchanged",
+    "note": "Main studio snapshot intentionally not rewritten; candidate entries live in this independent source record."
+  },
+  "verification": {
+    "status": "local-verification-pass",
+    "checks": 53,
+    "failed": 0,
+    "command": "node candidates/characters-r1/src/verify.mjs"
+  },
+  "candidateSnapshotDigest": "ac57a6d51c9b7f0e7853926fdcaf3ea66b988836f8718491f48c8a608ab135bb"
+}
